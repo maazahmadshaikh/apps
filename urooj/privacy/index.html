@@ -16,7 +16,7 @@
 
 <main><div class="wrap">
 <h1>Urooj Privacy Policy</h1>
-<p class="muted">Last updated: 29 October 2026</p>
+<p class="muted">Last updated: 9 December 2026</p>
 
 <p>This policy covers Urooj on iPhone, iPad, Apple Watch, Mac and Android. Urooj is made by Maaz Ahmad Shaikh, an independent developer in Canada (“I” below).</p>
 
@@ -37,36 +37,46 @@
   <li><strong>Your settings</strong>, such as the calculation method, reminders, the wake-up alarm, language and appearance</li>
   <li><strong>Your prayer tracker</strong>, including prayers you've marked, fasts, excused days and make-up counts</li>
   <li><strong>Masjids and timetables</strong> you've saved or imported, and any adhan recordings you've added</li>
+  <li><strong>Your Quran reading</strong>: where you stopped, your bookmarks, your chosen reciter, and any translations or recitations you've downloaded</li>
 </ul>
 <p>On Apple devices, the iPhone app shares some of this with your own Apple Watch directly, and with Urooj's widgets on the same device, so they show the same times. Nothing in this passes through any server of mine.</p>
-<p>Your device's own backup (iCloud Backup, or Google's Android backup) may include Urooj's data, as it does for most apps. That backup belongs to your account and is handled by Apple or Google under their terms. On Android, imported adhan recordings are left out of backups.</p>
+<p>Your device's own backup (iCloud Backup, or Google's Android backup) may include Urooj's data, as it does for most apps. That backup belongs to your account and is handled by Apple or Google under their terms. On Android, imported adhan recordings, downloaded Quran translations and saved recitations are left out of backups; you can download the Quran files again after restoring.</p>
 
 <h2>When Urooj uses the internet</h2>
 <p>Each of these happens only when you use the feature.</p>
 
 <h3>Place names and city search</h3>
-<p>To show the name of your area, or to find a city you type, Urooj sends the coordinates or search text to the system's geocoding service: Apple's on iPhone, iPad and Mac, and the one built into your Android device (usually provided by Google Play services).</p>
+<p>To show the name of your area (when you use your current location, and each time you open Urooj while it follows your location), or to find a city you type, including your home for travel, Urooj sends the search text, or on Android your coordinates rounded to within about 3 km, to the system's geocoding service: Apple's on iPhone, iPad and Mac, and the one built into your Android device (usually provided by Google Play services).</p>
 
 <h3>Finding nearby masjids</h3>
 <ul>
   <li><strong>iPhone, iPad and Mac:</strong> the search uses Apple Maps (MapKit) for the area shown.</li>
-  <li><strong>Android:</strong> the area you're looking at is sent to OpenStreetMap's Overpass servers (overpass-api.de, with overpass.kumi.systems as a fallback) to list masjids, and map images are loaded from OpenStreetMap's tile servers. Like any website, these servers receive your device's IP address.</li>
+  <li><strong>Android:</strong> when you open the Masjids tab, your prayer-times location, rounded to within about 3 km, and a 25 km search radius are sent to OpenStreetMap's Overpass servers (overpass-api.de, with overpass.kumi.systems as a fallback) to list masjids nearby, and map images for the area on screen are loaded from OpenStreetMap's tile servers. Distances to each masjid are worked out on your device. These requests name the app and its version, not you; like any website, the servers receive your device's IP address.</li>
 </ul>
 
 <h3>Masjid timetable links</h3>
-<p>If you add a link to a masjid's calendar or timetable, Urooj downloads it from that address.</p>
+<p>If you add a link to a masjid's calendar or timetable, Urooj downloads it from that address when you add it, and checks it again when you open the app, at most every 12 hours. Nothing else is sent with the request.</p>
+
+<h3>Quran translations</h3>
+<p>The Quran text and one translation come with the app. If you download another translation, Urooj requests it from <a href="https://quranenc.com">QuranEnc.com</a>, which publishes it, and checks it against the published version before keeping it. When you open the translations screen with a translation already downloaded, Urooj asks QuranEnc whether a newer version exists. These requests contain only the translation asked for; Urooj adds no identifier, account or location, and keeps no cookies. Like any website, QuranEnc receives your device's IP address.</p>
+
+<h3>Quran recitations</h3>
+<p>When you play a surah's recitation, Urooj plays it from <a href="https://mp3quran.net">mp3quran.net</a>, which publishes the recordings, unless you have saved that surah on your device. Saving a surah for offline listening downloads it from the same place, and for most reciters Urooj also fetches the times at which each ayah starts, so the reader can follow along. These requests contain only the recording or timings asked for; Urooj adds no identifier, account or location, and sends no cookies. Taraweeh recordings (Ali Jaber, Muhammad Ayyub and Abu Bakr al-Shatri) play the same way from <a href="https://quranicaudio.com">QuranicAudio.com</a>, run by Quran Foundation. Like any website, mp3quran.net and QuranicAudio.com receive your device's IP address. Which surahs you play is not recorded anywhere.</p>
 
 <h3>Reading timetables from photos and PDFs</h3>
-<p>When you import a timetable from a photo, scan or PDF, the text is read on your device: with Apple's Vision framework on Apple devices, and with Google's ML Kit on Android. The images and the text are not sent anywhere. Google's ML Kit sends Google anonymous metrics about how its text recognition performs and is used, and may download model updates; see <a href="https://developers.google.com/ml-kit/terms">Google's ML Kit terms</a>. Android's document scanner is provided by Google Play services.</p>
+<p>When you import a timetable from a photo, scan or PDF, the text is read on your device: with Apple's Vision framework on Apple devices, and with Google's ML Kit on Android. The images and the text are not sent anywhere. Urooj turns off ML Kit's usage reports, and its text recognition model is part of the app (see <a href="https://developers.google.com/ml-kit/terms">Google's ML Kit terms</a>). Android's document scanner is provided by Google Play services under Google's terms.</p>
+<h3>Ask the guides</h3>
+<p>Ask the guides searches the guides on your device; your questions aren't sent or stored. If you tap Suggest this topic, your email app opens with your question, and it reaches me only if you send it.</p>
 
 <h3>Community masjid times (iPhone, iPad and Mac)</h3>
 <p>If you choose to share a masjid's timetable, or to confirm or report one someone else shared, Urooj saves it in Urooj's public iCloud database (Apple CloudKit), where other Urooj users can see it. A shared timetable contains the masjid's name, its map location and identifier, and the prayer and iqamah times; it contains nothing about you. Confirmations and reports are stored with an anonymous iCloud identifier that Apple creates for Urooj, so that each person counts once; I can't see your name or your Apple Account from it. Sharing needs you to be signed in to iCloud and never happens unless you tap Share, Confirm or Report. To have a timetable you shared removed, email me.</p>
 
 <h3>Purchases</h3>
-<p>Supporter subscriptions, lifetime purchases and tips are handled entirely by the App Store or Google Play. I never receive your payment details. Urooj checks what you've bought on your device, using Apple's StoreKit or Google Play Billing. Apple and Google give developers sales reports that don't identify you.</p>
+<p>Supporter subscriptions, lifetime purchases and tips are handled entirely by the App Store or Google Play. I never receive your payment details. Urooj checks what you've bought on your device, using Apple's StoreKit or Google Play Billing. On Android, prices are asked from Google Play only when you open the Support screen. Apple and Google give developers sales reports that don't identify you.</p>
+<p>Now and then Urooj may ask the App Store or Google Play to show its rating window. Any rating you give goes to the store; Urooj doesn't see it.</p>
 
 <h3>Links you open</h3>
-<p>References in the guides (for example to Sunnah.com or Quran.com) open in your browser, under that website's own privacy policy.</p>
+<p>References in the guides and the Quran's credits (for example Sunnah.com, Quran.com, QuranEnc.com, mp3quran.net and QuranicAudio.com) open in your browser, under that website's own privacy policy.</p>
 
 <h2>Camera, notifications and permissions</h2>
 <ul>
