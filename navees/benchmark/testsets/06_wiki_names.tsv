@@ -1,0 +1,285 @@
+roman	expected	category	en_title	hi_title
+thupstan	थुप्सतान	People from Leh district	Thupstan Chhewang	थुप्सतान छेवांग
+chhewang	छेवांग	People from Leh district	Thupstan Chhewang	थुप्सतान छेवांग
+kushok	कुशक	People from Leh district	20th Kushok Bakula Rinpoche	२०वें कुशक बकुला रिनपोछे
+bakula	बकुला	People from Leh district	20th Kushok Bakula Rinpoche	२०वें कुशक बकुला रिनपोछे
+rinpoche	रिनपोछे	People from Leh district	20th Kushok Bakula Rinpoche	२०वें कुशक बकुला रिनपोछे
+sonam	सोनम	People from Leh district	Sonam Wangchuk (soldier)	सोनम वांगचुक (सैनिक)
+wangchuk	वांगचुक	People from Leh district	Sonam Wangchuk (soldier)	सोनम वांगचुक (सैनिक)
+jamyang	जमयांग	People from Leh district	Jamyang Tsering Namgyal	जमयांग सेरिंग नामग्याल
+tsering	सेरिंग	People from Leh district	Jamyang Tsering Namgyal	जमयांग सेरिंग नामग्याल
+namgyal	नामग्याल	People from Leh district	Jamyang Tsering Namgyal	जमयांग सेरिंग नामग्याल
+nilza	निल्जा	People from Leh district	Nilza Wangmo	निल्जा वांगमो
+wangmo	वांगमो	People from Leh district	Nilza Wangmo	निल्जा वांगमो
+skalzang	स्कलजंग	People from Leh district	Skalzang Kalyan	स्कलजंग कल्याण
+kalyan	कल्याण	People from Leh district	Skalzang Kalyan	स्कलजंग कल्याण
+akhone	अखोन	People from Kargil district	Akhone Asgar Ali Basharat	अखोन असगर अली बशारत
+asgar	असगर	People from Kargil district	Akhone Asgar Ali Basharat	अखोन असगर अली बशारत
+ali	अली	People from Kargil district	Akhone Asgar Ali Basharat	अखोन असगर अली बशारत
+basharat	बशारत	People from Kargil district	Akhone Asgar Ali Basharat	अखोन असगर अली बशारत
+mohmad	मोहम्मद	People from Kargil district	Mohmad Haneefa	मोहम्मद हनीफा
+haneefa	हनीफा	People from Kargil district	Mohmad Haneefa	मोहम्मद हनीफा
+landol	लैंडौल	Ladakhi people	Tsering Landol	सेरिंग लैंडौल
+tsultrim	त्सुल्त्रिम	Ladakhi people	Tsultrim Chonjor	त्सुल्त्रिम चोंजोर
+chonjor	चोंजोर	Ladakhi people	Tsultrim Chonjor	त्सुल्त्रिम चोंजोर
+kaifi	कैफ़ी	People from Azamgarh district	Kaifi Azmi	कैफ़ी आज़मी
+azmi	आज़मी	People from Azamgarh district	Kaifi Azmi	कैफ़ी आज़मी
+shibli	शिबली	People from Azamgarh district	Shibli Nomani	शिबली नोमानी
+nomani	नोमानी	People from Azamgarh district	Shibli Nomani	शिबली नोमानी
+rahul	राहुल	People from Azamgarh district	Rahul Sankrityayan	राहुल सांकृत्यायन
+sankrityayan	सांकृत्यायन	People from Azamgarh district	Rahul Sankrityayan	राहुल सांकृत्यायन
+mohammad	मोहम्मद	People from Azamgarh district	Mohammad Usman	मोहम्मद उस्मान
+usman	उस्मान	People from Azamgarh district	Mohammad Usman	मोहम्मद उस्मान
+kausar	कौसर	People from Azamgarh district	Kausar Yazdani	कौसर यज़दानी
+yazdani	यज़दानी	People from Azamgarh district	Kausar Yazdani	कौसर यज़दानी
+ayodhya	अयोध्यासिंह	People from Azamgarh district	Ayodhya Prasad Upadhyay	अयोध्यासिंह उपाध्याय 'हरिऔध'
+prasad	उपाध्याय	People from Azamgarh district	Ayodhya Prasad Upadhyay	अयोध्यासिंह उपाध्याय 'हरिऔध'
+abdul	अब्दुल	People from Azamgarh district	Abdul Haq Azmi	अब्दुल हक़ आजमी
+haq	हक़	People from Azamgarh district	Abdul Haq Azmi	अब्दुल हक़ आजमी
+azmi	आजमी	People from Azamgarh district	Abdul Haq Azmi	अब्दुल हक़ आजमी
+shukrullah	शुक्रुल्ला	People from Azamgarh district	Shukrullah Mubarakpuri	शुक्रुल्ला मुबारकपुरी
+mubarakpuri	मुबारकपुरी	People from Azamgarh district	Shukrullah Mubarakpuri	शुक्रुल्ला मुबारकपुरी
+habibur	हबीबुर	People from Azamgarh district	Habibur Rahman Khairabadi	हबीबुर रहमान खैराबादी
+rahman	रहमान	People from Azamgarh district	Habibur Rahman Khairabadi	हबीबुर रहमान खैराबादी
+khairabadi	खैराबादी	People from Azamgarh district	Habibur Rahman Khairabadi	हबीबुर रहमान खैराबादी
+habibur	हबीबुर्रहमान	People from Azamgarh district	Habibur Rahman Azami (scholar, born 1941)	हबीबुर्रहमान क़ासिमी आज़मी
+rahman	क़ासिमी	People from Azamgarh district	Habibur Rahman Azami (scholar, born 1941)	हबीबुर्रहमान क़ासिमी आज़मी
+azami	आज़मी	People from Azamgarh district	Habibur Rahman Azami (scholar, born 1941)	हबीबुर्रहमान क़ासिमी आज़मी
+subhash	सुभाष	People from Srinagar	Subhash Kak	सुभाष काक
+kak	काक	People from Srinagar	Subhash Kak	सुभाष काक
+avinash	अविनाश	People from Srinagar	Avinash Kak	अविनाश काक
+vidhu	विधु	People from Srinagar	Vidhu Vinod Chopra	विधु विनोद चोपड़ा
+vinod	विनोद	People from Srinagar	Vidhu Vinod Chopra	विधु विनोद चोपड़ा
+chopra	चोपड़ा	People from Srinagar	Vidhu Vinod Chopra	विधु विनोद चोपड़ा
+manohar	मनोहर	People from Srinagar	Manohar Kaul	मनोहर कौल
+kaul	कौल	People from Srinagar	Manohar Kaul	मनोहर कौल
+braj	ब्रज	People from Srinagar	Braj Kachru	ब्रज काचरू
+kachru	काचरू	People from Srinagar	Braj Kachru	ब्रज काचरू
+satish	सतीश	People from Srinagar	Satish Dhawan	सतीश धवन
+dhawan	धवन	People from Srinagar	Satish Dhawan	सतीश धवन
+predhiman	प्रद्युम्न	People from Srinagar	Predhiman Krishan Kaw	प्रद्युम्न कृष्ण काव
+krishan	कृष्ण	People from Srinagar	Predhiman Krishan Kaw	प्रद्युम्न कृष्ण काव
+kaw	काव	People from Srinagar	Predhiman Krishan Kaw	प्रद्युम्न कृष्ण काव
+bansi	बंशी	People from Srinagar	Bansi Kaul	बंशी कौल
+shakeel	शकील	People from Srinagar	Shakeel Ahmad Bhat	शकील अहमद भट
+ahmad	अहमद	People from Srinagar	Shakeel Ahmad Bhat	शकील अहमद भट
+bhat	भट	People from Srinagar	Shakeel Ahmad Bhat	शकील अहमद भट
+ghulam	ग़ुलाम	People from Srinagar	Ghulam Nabi Firaq	ग़ुलाम नबी फिराक़
+nabi	नबी	People from Srinagar	Ghulam Nabi Firaq	ग़ुलाम नबी फिराक़
+firaq	फिराक़	People from Srinagar	Ghulam Nabi Firaq	ग़ुलाम नबी फिराक़
+shameema	शमीम	People from Srinagar	Shameema Dev Azad	शमीम देव आज़ाद
+dev	देव	People from Srinagar	Shameema Dev Azad	शमीम देव आज़ाद
+azad	आज़ाद	People from Srinagar	Shameema Dev Azad	शमीम देव आज़ाद
+kashmir	कश्मीर	People from Srinagar	Kashmir Singh Katoch	कश्मीर सिंह कटोच
+singh	सिंह	People from Srinagar	Kashmir Singh Katoch	कश्मीर सिंह कटोच
+katoch	कटोच	People from Srinagar	Kashmir Singh Katoch	कश्मीर सिंह कटोच
+khan	खान	People from Srinagar	Abdul Haq Khan (advocate)	अब्दुल हक़ खान
+karan	करण	People from Srinagar	Karan Thapar	करण थापर
+thapar	थापर	People from Srinagar	Karan Thapar	करण थापर
+raina	रैना	People from Srinagar	M. K. Raina	महाराज कृष्ण रैना
+tapishwar	तपीश्वर	People from Srinagar	Tapishwar Narain Raina	तपीश्वर नारायण रैना
+narain	नारायण	People from Srinagar	Tapishwar Narain Raina	तपीश्वर नारायण रैना
+bhajan	भजन	People from Srinagar	Bhajan Sopori	भजन सोपोरी
+sopori	सोपोरी	People from Srinagar	Bhajan Sopori	भजन सोपोरी
+yasin	यासीन	People from Srinagar	Yasin Malik	यासीन मलिक
+malik	मलिक	People from Srinagar	Yasin Malik	यासीन मलिक
+amitabh	अमिताभ	People from Srinagar	Amitabh Mattoo	अमिताभ मट्टू
+mattoo	मट्टू	People from Srinagar	Amitabh Mattoo	अमिताभ मट्टू
+farah	फ़राह	People from Srinagar	Farah Pandith	फ़राह पंडित
+pandith	पंडित	People from Srinagar	Farah Pandith	फ़राह पंडित
+dina	दीना	People from Srinagar	Dina Nath Walli	दीना नाथ वल्ली
+nath	नाथ	People from Srinagar	Dina Nath Walli	दीना नाथ वल्ली
+walli	वल्ली	People from Srinagar	Dina Nath Walli	दीना नाथ वल्ली
+mehmooda	महमूदा	People from Srinagar	Mehmooda Ali Shah	महमूदा अली शाह
+shah	शाह	People from Srinagar	Mehmooda Ali Shah	महमूदा अली शाह
+masrat	मसरत	People from Srinagar	Masrat Zahra	मसरत ज़हरा
+zahra	ज़हरा	People from Srinagar	Masrat Zahra	मसरत ज़हरा
+rafiq	रफीक	People from Srinagar	Rafiq Ahmad Pampori	रफीक अहमद पम्पोरी
+pampori	पम्पोरी	People from Srinagar	Rafiq Ahmad Pampori	रफीक अहमद पम्पोरी
+vikram	विक्रम	People from Srinagar	Vikram Misri	विक्रम मिस्री
+misri	मिस्री	People from Srinagar	Vikram Misri	विक्रम मिस्री
+dhar	धर	Kashmiri people	P. N. Dhar	पृथ्वी नाथ धर
+mahmud	महमूद	Kashmiri people	Mahmud Gami	महमूद गामी
+gami	गामी	Kashmiri people	Mahmud Gami	महमूद गामी
+arnimal	अर्णिमाल	Kashmiri people	Arnimal	अर्णिमाल
+shereen	शीरीन	Kashmiri people	Shereen Bhan	शीरीन भान
+bhan	भान	Kashmiri people	Shereen Bhan	शीरीन भान
+pamposh	पम्पोश	Kashmiri people	Pamposh Bhat	पम्पोश भट
+faesal	फैसल	Kashmiri people	Shah Faesal	शाह फैसल
+sudhir	सुधीर	Kashmiri people	Sudhir Dar	सुधीर डार
+dar	डार	Kashmiri people	Sudhir Dar	सुधीर डार
+alia	आलिया	Kashmiri people	Alia Bhatt	आलिया भट्ट
+bhatt	भट्ट	Kashmiri people	Alia Bhatt	आलिया भट्ट
+neelkanth	नीलकंठ	Kashmiri people	Neelkanth Ganjoo	नीलकंठ गंजू
+ganjoo	गंजू	Kashmiri people	Neelkanth Ganjoo	नीलकंठ गंजू
+shamit	शमित	Kashmiri people	Shamit Kachru	शमित काचरू
+mani	मणि	Kashmiri people	Mani Kaul	मणि कौल
+arun	अरुण	Kashmiri people	Arun Kaul	अरुण कौल
+jonaraja	जोनराज	Kashmiri people	Jonaraja	जोनराज
+amar	अमर	Kashmiri people	Amar Nath Kak	अमर नाथ काक
+kailash	कैलाश	Kashmiri people	Kailash Nath Katju	कैलाश नाथ काटजू
+katju	काटजू	Kashmiri people	Kailash Nath Katju	कैलाश नाथ काटजू
+kapil	कपिल	Kashmiri people	Kapil Kak	कपिल काक
+prithivi	पृथिवी	Kashmiri people	Prithivi Nath Kaul Bamzai	पृथिवी नाथ कौल बामज़ाई
+bamzai	बामज़ाई	Kashmiri people	Prithivi Nath Kaul Bamzai	पृथिवी नाथ कौल बामज़ाई
+sanjay	संजय	Kashmiri people	Sanjay Kak	संजय काक
+haksar	हक्सर	Kashmiri people	P. N. Haksar	परमेश्वर नारायण हक्सर
+hangal	हंगल	Kashmiri people	A. K. Hangal	ए के हंगल
+samsar	संसार	Kashmiri people	Samsar Chand Kaul	संसार चन्द कौल
+chand	चन्द	Kashmiri people	Samsar Chand Kaul	संसार चन्द कौल
+triloki	त्रिलोकी	Kashmiri people	Triloki Nath Kaul	त्रिलोकी नाथ कौल
+markandey	मार्कण्डेय	Kashmiri people	Markandey Katju	मार्कण्डेय काट्जू
+katju	काट्जू	Kashmiri people	Markandey Katju	मार्कण्डेय काट्जू
+ajit	अजित	Kashmiri people	Ajit Narain Haksar	अजित नारायण हक्सर
+nisar	निसार	Kashmiri people	Nisar Ahmad Kakru	निसार अहमद काकरू
+kakru	काकरू	Kashmiri people	Nisar Ahmad Kakru	निसार अहमद काकरू
+jawahar	जवाहर	Kashmiri people	Jawahar Lal Kaul	जवाहर लाल कौल
+lal	लाल	Kashmiri people	Jawahar Lal Kaul	जवाहर लाल कौल
+sudha	सुधा	Kashmiri people	Sudha Kaul	सुधा कौल
+nitasha	निताशा	Kashmiri people	Nitasha Kaul	निताशा कौल
+brahma	ब्रह्मा	Kashmiri people	Brahma Nath Katju	ब्रह्मा नाथ काटजू
+habba	हब्बा	Kashmiri people	Habba Khatoon	हब्बा ख़ातून
+khatoon	ख़ातून	Kashmiri people	Habba Khatoon	हब्बा ख़ातून
+gopi	गोपी	Kashmiri people	Gopi Krishna (yogi)	गोपी कृष्ण
+krishna	कृष्ण	Kashmiri people	Gopi Krishna (yogi)	गोपी कृष्ण
+khoshoo	खोशू	Kashmiri people	Triloki Nath Khoshoo	त्रिलोकी नाथ खोशू
+madan	मदन	Kashmiri people	T. N. Madan	त्रिलोकी नाथ मदन
+ratan	रतन	Kashmiri people	Ratan Kumar Nehru	रतन कुमार नेहरू
+kumar	कुमार	Kashmiri people	Ratan Kumar Nehru	रतन कुमार नेहरू
+nehru	नेहरू	Kashmiri people	Ratan Kumar Nehru	रतन कुमार नेहरू
+ravi	रवि	Kashmiri people	Ravi Kichlu	रवि किचलू
+kichlu	किचलू	Kashmiri people	Ravi Kichlu	रवि किचलू
+hamid	हामिद	Kashmiri people	Hamid Mir	हामिद मीर
+mir	मीर	Kashmiri people	Hamid Mir	हामिद मीर
+saifuddin	सैफुद्दीन	Kashmiri people	Saifuddin Kitchlew	सैफुद्दीन किचलू
+kitchlew	किचलू	Kashmiri people	Saifuddin Kitchlew	सैफुद्दीन किचलू
+kher	खेर	Kashmiri people	Kailash Kher	कैलाश खेर
+dinanath	दीनानाथ	Kashmiri people	Dinanath Nadim	दीनानाथ नादिम
+nadim	नादिम	Kashmiri people	Dinanath Nadim	दीनानाथ नादिम
+raju	राजू	Kashmiri people	Raju Kher	राजू खेर
+tochi	तोची	Kashmiri people	Tochi Raina	तोची रैना
+pandita	पंडिता	Kashmiri people	Rahul Pandita	राहुल पंडिता
+brijlal	बृजलाल	Kashmiri people	Brijlal Nehru	बृजलाल नेहरू
+priya	प्रिया	Kashmiri people	Priya Raina	प्रिया रैना
+vatesvara	वटेश्वर	Kashmiri people	Vaṭeśvara	वटेश्वर
+dhanvanthi	धनवंती	Kashmiri people	Dhanvanthi Rama Rau	धनवंती आर रामाराव
+rama	आर	Kashmiri people	Dhanvanthi Rama Rau	धनवंती आर रामाराव
+rau	रामाराव	Kashmiri people	Dhanvanthi Rama Rau	धनवंती आर रामाराव
+santosh	सन्तोष	Kashmiri people	G. R. Santosh	गुलाम रसूल सन्तोष
+geeta	गीता	Kashmiri people	Geeta Zutshi	गीता ज़ुत्शी
+zutshi	ज़ुत्शी	Kashmiri people	Geeta Zutshi	गीता ज़ुत्शी
+shaan	शान	Kashmiri people	Shaan Shahid	शान शाहिद
+shahid	शाहिद	Kashmiri people	Shaan Shahid	शान शाहिद
+begum	बेगम	Kashmiri people	Begum Samru	बेगम समरू
+samru	समरू	Kashmiri people	Begum Samru	बेगम समरू
+mehrajuddin	मेहराजुद्दीन	Kashmiri people	Mehrajuddin Wadoo	मेहराजुद्दीन वाडू
+wadoo	वाडू	Kashmiri people	Mehrajuddin Wadoo	मेहराजुद्दीन वाडू
+kailas	के	Kashmiri people	Kailas Nath Wanchoo	के एन वान्चू
+nath	एन	Kashmiri people	Kailas Nath Wanchoo	के एन वान्चू
+wanchoo	वान्चू	Kashmiri people	Kailas Nath Wanchoo	के एन वान्चू
+razdan	राज़दान	Kashmiri people	Karan Razdan	करण राज़दान
+parvez	परवेज़	Kashmiri people	Parvez Rasool	परवेज़ रसूल
+rasool	रसूल	Kashmiri people	Parvez Rasool	परवेज़ रसूल
+nund	नन्द	Kashmiri people	Nund Rishi	नन्द ऋषि
+rishi	ऋषि	Kashmiri people	Nund Rishi	नन्द ऋषि
+jayaprakash	जयप्रकाश	People from Ballia district	Jayaprakash Narayan	जयप्रकाश नारायण
+narayan	नारायण	People from Ballia district	Jayaprakash Narayan	जयप्रकाश नारायण
+mangal	मंगल	People from Ballia district	Mangal Pandey	मंगल पांडे
+pandey	पांडे	People from Ballia district	Mangal Pandey	मंगल पांडे
+kedarnath	केदारनाथ	People from Ballia district	Kedarnath Singh	केदारनाथ सिंह
+nushoor	नुशूर	People from Ballia district	Nushoor Wahidi	नुशूर वहीदी'
+baldev	बलदेव	People from Ballia district	Baldev Upadhyaya	बलदेव उपाध्याय
+upadhyaya	उपाध्याय	People from Ballia district	Baldev Upadhyaya	बलदेव उपाध्याय
+janeshwar	जनेश्वर	People from Ballia district	Janeshwar Mishra	जनेश्वर मिश्र
+mishra	मिश्र	People from Ballia district	Janeshwar Mishra	जनेश्वर मिश्र
+chittu	चित्तू	People from Ballia district	Chittu Pandey	चित्तू पाण्डे
+pandey	पाण्डे	People from Ballia district	Chittu Pandey	चित्तू पाण्डे
+gauri	गौरी	People from Ballia district	Gauri Shankar Rai	गौरी शंकर राय
+shankar	शंकर	People from Ballia district	Gauri Shankar Rai	गौरी शंकर राय
+rai	राय	People from Ballia district	Gauri Shankar Rai	गौरी शंकर राय
+amarkant	अमरकांत	People from Ballia district	Amarkant	अमरकांत
+ravindra	रविन्द्र	People from Ballia district	Ravindra Kushawaha	रविन्द्र कुशवाहा
+kushawaha	कुशवाहा	People from Ballia district	Ravindra Kushawaha	रविन्द्र कुशवाहा
+bharat	भरत	People from Ballia district	Bharat Singh	भरत सिंह
+jagannath	जगन्नाथ	People from Ballia district	Jagannath Chowdhary	जगन्नाथ चौधरी
+chowdhary	चौधरी	People from Ballia district	Jagannath Chowdhary	जगन्नाथ चौधरी
+suryakumar	सूर्यकुमार	People from Ballia district	Suryakumar Pandey	सूर्यकुमार पाण्डेय
+pandey	पाण्डेय	People from Ballia district	Suryakumar Pandey	सूर्यकुमार पाण्डेय
+tiwari	तिवारी	People from Ballia district	Upendra Tiwari	उपेन्‍द्र तिवारी
+doodhnath	दूधनाथ	People from Ballia district	Doodhnath Singh	दूधनाथ सिंह
+ketakee	केतकी	People from Ballia district	Ketakee Singh	केतकी सिंह
+danish	दानिश	People from Ballia district	Danish Azad Ansari	दानिश आज़ाद अंसारी
+ansari	अंसारी	People from Ballia district	Danish Azad Ansari	दानिश आज़ाद अंसारी
+paramahansa	परमहंस	People from Gorakhpur	Paramahansa Yogananda	परमहंस योगानन्द
+yogananda	योगानन्द	People from Gorakhpur	Paramahansa Yogananda	परमहंस योगानन्द
+jimmy	जिमी	People from Gorakhpur	Jimmy Sheirgill	जिमी शेरगिल
+sheirgill	शेरगिल	People from Gorakhpur	Jimmy Sheirgill	जिमी शेरगिल
+ram	राम	People from Gorakhpur	Ram Prasad Bismil	राम प्रसाद 'बिस्मिल'
+prasad	प्रसाद	People from Gorakhpur	Ram Prasad Bismil	राम प्रसाद 'बिस्मिल'
+syed	सैयद	People from Gorakhpur	Syed Modi	सैयद मोदी
+modi	मोदी	People from Gorakhpur	Syed Modi	सैयद मोदी
+firaq	फ़िराक़	People from Gorakhpur	Firaq Gorakhpuri	फ़िराक़ गोरखपुरी
+gorakhpuri	गोरखपुरी	People from Gorakhpur	Firaq Gorakhpuri	फ़िराक़ गोरखपुरी
+saurabh	सौरभ	People from Gorakhpur	Saurabh Shukla	सौरभ शुक्ला
+shukla	शुक्ला	People from Gorakhpur	Saurabh Shukla	सौरभ शुक्ला
+anurag	अनुराग	People from Gorakhpur	Anurag Kashyap	अनुराग कश्यप
+kashyap	कश्यप	People from Gorakhpur	Anurag Kashyap	अनुराग कश्यप
+billy	बिली	People from Gorakhpur	Billy Arjan Singh	बिली अर्जन सिंह
+arjan	अर्जन	People from Gorakhpur	Billy Arjan Singh	बिली अर्जन सिंह
+amrapali	आम्रपाली	People from Gorakhpur	Amrapali Dubey	आम्रपाली दुबे
+dubey	दुबे	People from Gorakhpur	Amrapali Dubey	आम्रपाली दुबे
+saeeda	सईदा	People from Gorakhpur	Saeeda Faiz	सईदा फ़ैज़
+faiz	फ़ैज़	People from Gorakhpur	Saeeda Faiz	सईदा फ़ैज़
+zoya	ज़ोया	People from Gorakhpur	Zoya Afroz	ज़ोया अफ़रोज़
+afroz	अफ़रोज़	People from Gorakhpur	Zoya Afroz	ज़ोया अफ़रोज़
+lilavati	लीलावती	People from Gorakhpur	Lilavati Singh	लीलावती सिंह
+list	उर्दू	Urdu-language poets	List of Urdu poets	उर्दू शायरों की सूची
+of	शायरों	Urdu-language poets	List of Urdu poets	उर्दू शायरों की सूची
+urdu	की	Urdu-language poets	List of Urdu poets	उर्दू शायरों की सूची
+poets	सूची	Urdu-language poets	List of Urdu poets	उर्दू शायरों की सूची
+altaf	अल्ताफ	Urdu-language poets	Altaf Hussain Hali	अल्ताफ हुसैन हाली
+hussain	हुसैन	Urdu-language poets	Altaf Hussain Hali	अल्ताफ हुसैन हाली
+hali	हाली	Urdu-language poets	Altaf Hussain Hali	अल्ताफ हुसैन हाली
+khwaja	ख़्वाजा	Urdu-language poets	Khwaja Mir Dard	ख़्वाजा मीर दर्द
+dard	दर्द	Urdu-language poets	Khwaja Mir Dard	ख़्वाजा मीर दर्द
+muhammad	मुहम्मद	Urdu-language poets	Muhammad Quli Qutb Shah	मुहम्मद क़ुली क़ुतुब शाह
+quli	क़ुली	Urdu-language poets	Muhammad Quli Qutb Shah	मुहम्मद क़ुली क़ुतुब शाह
+qutb	क़ुतुब	Urdu-language poets	Muhammad Quli Qutb Shah	मुहम्मद क़ुली क़ुतुब शाह
+hasrat	हसरत	Urdu-language poets	Hasrat Mohani	हसरत मोहानी
+mohani	मोहानी	Urdu-language poets	Hasrat Mohani	हसरत मोहानी
+nazeer	नज़ीर	Urdu-language poets	Nazeer Akbarabadi	नज़ीर अकबराबादी
+akbarabadi	अकबराबादी	Urdu-language poets	Nazeer Akbarabadi	नज़ीर अकबराबादी
+khumar	खुमार	Urdu-language poets	Khumar Barabankvi	खुमार बाराबंकवी
+barabankvi	बाराबंकवी	Urdu-language poets	Khumar Barabankvi	खुमार बाराबंकवी
+muhammad	मोहम्मद	Urdu-language poets	Malik Muhammad Jayasi	मलिक मोहम्मद जायसी
+jayasi	जायसी	Urdu-language poets	Malik Muhammad Jayasi	मलिक मोहम्मद जायसी
+gulzar	गुलज़ार	Urdu-language poets	Gulzar	गुलज़ार (गीतकार)
+salaam	सलाम	Urdu-language poets	Salaam Machhalishahari	सलाम मछलीशहरी
+machhalishahari	मछलीशहरी	Urdu-language poets	Salaam Machhalishahari	सलाम मछलीशहरी
+iqbal	इक़बाल	Urdu-language poets	Muhammad Iqbal	मुहम्मद इक़बाल
+harbans	हरबंस	Urdu-language poets	Harbans Bhalla	हरबंस भल्ला
+bhalla	भल्ला	Urdu-language poets	Harbans Bhalla	हरबंस भल्ला
+fareed	फरीद	Urdu-language poets	Fareed Parbati	फरीद पर्बती
+parbati	पर्बती	Urdu-language poets	Fareed Parbati	फरीद पर्बती
+suman	सुमन	Urdu-language poets	Suman Pokhrel	सुमन पोखरेल
+pokhrel	पोखरेल	Urdu-language poets	Suman Pokhrel	सुमन पोखरेल
+bashar	बशर	Urdu-language poets	Bashar Nawaz	बशर नवाज
+nawaz	नवाज	Urdu-language poets	Bashar Nawaz	बशर नवाज
+ashraf	अशरफ़	Urdu-language poets	Syed Muhammad Ashraf	सैयद मुहम्मद अशरफ़
+akbar	अकबर	Urdu-language poets	Shah Akbar Danapuri	शाह अकबर दानापूरी
+danapuri	दानापूरी	Urdu-language poets	Shah Akbar Danapuri	शाह अकबर दानापूरी
+bahadur	बहादुर	Urdu-language poets	Bahadur Shah Zafar	बहादुर शाह ज़फ़र
+zafar	ज़फ़र	Urdu-language poets	Bahadur Shah Zafar	बहादुर शाह ज़फ़र
+sajjad	सज्जाद	Urdu-language poets	Sajjad Zaheer	सज्जाद ज़हीर
+zaheer	ज़हीर	Urdu-language poets	Sajjad Zaheer	सज्जाद ज़हीर
+ibrahim	इब्राहिम	Urdu-language poets	Mohammad Ibrahim Zauq	मोहम्मद इब्राहिम ज़ौक़
+zauq	ज़ौक़	Urdu-language poets	Mohammad Ibrahim Zauq	मोहम्मद इब्राहिम ज़ौक़
+mirza	मिर्जा	Urdu-language poets	Mirza Hadi Ruswa	मिर्जा हादी रुसवा
+hadi	हादी	Urdu-language poets	Mirza Hadi Ruswa	मिर्जा हादी रुसवा
+ruswa	रुसवा	Urdu-language poets	Mirza Hadi Ruswa	मिर्जा हादी रुसवा
+toor	तूर	Urdu-language poets	Krishna Kumar Toor	कृष्ण कुमार तूर
+syed	सय्यद	Urdu-language poets	Syed Ali Akhtar Rizvi	सय्यद अली अख्तर रिजवी
+akhtar	अख्तर	Urdu-language poets	Syed Ali Akhtar Rizvi	सय्यद अली अख्तर रिजवी
+rizvi	रिजवी	Urdu-language poets	Syed Ali Akhtar Rizvi	सय्यद अली अख्तर रिजवी
+rajindar	राजेंद्र	Urdu-language poets	Rajindar Nath Rehbar	राजेंद्र नाथ रहबर
+rehbar	रहबर	Urdu-language poets	Rajindar Nath Rehbar	राजेंद्र नाथ रहबर
