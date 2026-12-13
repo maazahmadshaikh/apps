@@ -44,6 +44,7 @@ A KEYBOARD THAT FEELS FAMILIAR
 - Comma and full stop beside the space bar (। in Hindi, ۔ in Urdu)
 - Touch and hold for more marks
 - Text shortcuts: type dhn and get धन्यवाद
+- Emoji, with skin tones and a recently used row. Search them in English or your own language: type dil for ❤️
 
 PRIVATE BY DESIGN
 - Works without Full Access, so the keyboard can't reach the internet
@@ -52,7 +53,7 @@ PRIVATE BY DESIGN
 - No account, no ads, no analytics
 
 FREE, WITH AN OPTIONAL NAVEES PRO
-Navees is free to use with one language at a time, its Roman-letter style and English, the suggestion bar and the ⌄ panel, text shortcuts and every spelling setting.
+Navees is free to use with one language at a time, its Roman-letter style and English, the suggestion bar and the ⌄ panel, emoji, text shortcuts and every spelling setting.
 
 Navees Pro is a one-time purchase, not a subscription. It adds:
 - Two or more languages on the keyboard at once
