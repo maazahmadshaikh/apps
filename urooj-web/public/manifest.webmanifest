@@ -1,7 +1,7 @@
 {
   "name": "Urooj Prayer Times",
   "short_name": "Urooj",
-  "description": "Prayer times and Qibla, worked out on your device. Free, no ads, no account.",
+  "description": "Prayer times, Qibla, the Quran and guides, worked out on your device. Free, no ads, no account.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
