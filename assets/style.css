@@ -219,9 +219,13 @@ footer.site a { color: inherit; }
 .tile--urooj { --accent: #85590a; --accent-soft: rgba(244, 206, 128, .3); }
 .tile--navees { --accent: #a84f0c; --accent-soft: rgba(242, 140, 40, .14); }
 .tile--takhti { --accent: #a8432c; --accent-soft: rgba(196, 86, 59, .12); }
+/* Navees on light pages: the icon's own orange for the bar, a slightly deeper one for the large name and arrow (3.6:1), the deepest for small text */
+.tile--navees { border-top-color: #f28c28; }
+.tile--navees .tile-ar, .tile--navees::after { color: #d06a12; }
 @media (prefers-color-scheme: dark) {
   .tile--urooj { --accent: #f4ce80; --accent-soft: rgba(244, 206, 128, .16); }
   .tile--navees { --accent: #f28c28; --accent-soft: rgba(242, 140, 40, .16); }
+  .tile--navees .tile-ar, .tile--navees::after { color: #f28c28; }
   .tile--takhti { --accent: #f08a70; --accent-soft: rgba(240, 138, 112, .14); }
 }
 
