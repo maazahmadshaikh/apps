@@ -33,3 +33,14 @@ npx tsx tools/parity.ts swift-out.json
 
 The only differences allowed are from different time-zone database versions (they move the local-noon reference
 instant, never a prayer time).
+
+## The web app
+
+Preact + Vite, no server and no tracking: prayer times, Qibla and settings, in the apps' 32 languages, working offline
+once loaded (service worker in `public/sw.js`, file list written by `tools/postbuild.mjs`).
+
+- `npm run dev`: local server; `npm run build`: type check, build to `dist/`, write the precache list
+- `npm run strings -- <Localizable.xcstrings>`: copies the apps' own reviewed translations for the keys the web app
+  uses into `public/i18n/` (the web app adds no strings of its own without a translation round)
+- `npm run cities`: rebuilds `public/data/cities.json` from i18n-cities (GeoNames, CC BY 4.0; cities over 10,000
+  people). Fetched only when someone searches; the search runs on the device
