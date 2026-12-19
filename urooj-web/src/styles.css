@@ -1,0 +1,217 @@
+:root {
+  --night: #0a1636;
+  --bg: #0a1636;
+  --surface: #111f45;
+  --surface-2: #17295a;
+  --text: #eef1f8;
+  --muted: #aab3c9;
+  --line: #22325e;
+  --accent: #f4ce80;
+  --accent-ink: #0a1636;
+  --ok: #6be8b3;
+  --radius: 16px;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f7f3ea;
+    --surface: #ffffff;
+    --surface-2: #f1eadb;
+    --text: #17203a;
+    --muted: #5b6378;
+    --line: #e4dccb;
+    --accent: #9a6a12;
+    --accent-ink: #ffffff;
+    --ok: #0d7a5e;
+    color-scheme: light;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.5 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, "Noto Sans", sans-serif;
+}
+:lang(ar), :lang(fa), :lang(ps) { font-family: "Segoe UI", "Noto Naskh Arabic", "Noto Sans Arabic", system-ui, sans-serif; }
+:lang(ur), :lang(pa-Arab) { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting", "Segoe UI", system-ui, sans-serif; line-height: 1.9; }
+/* Arabic script is never set in italics. */
+[dir="rtl"] i, [dir="rtl"] em, .ar { font-style: normal; }
+a { color: var(--accent); }
+button, input, select { font: inherit; color: inherit; }
+h1 { font-size: 1.6rem; margin: 0 0 4px; line-height: 1.25; }
+h2 { font-size: 1.05rem; margin: 0 0 10px; }
+p { margin: 0 0 10px; }
+.muted { color: var(--muted); }
+.small { font-size: 0.88rem; }
+.ok { color: var(--ok); font-weight: 600; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.app { max-width: 44rem; margin: 0 auto; padding: 20px 16px calc(96px + env(safe-area-inset-bottom)); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin: 14px 0; }
+
+button {
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 16px; cursor: pointer;
+}
+button:hover { border-color: var(--accent); }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+button.big { width: 100%; padding: 14px 18px; font-size: 1.05rem; text-align: start; }
+button:disabled { opacity: 0.6; cursor: progress; }
+
+/* Tabs */
+.tabs {
+  position: fixed; inset: auto 0 0 0; display: flex; justify-content: center; gap: 8px;
+  padding: 8px 8px calc(8px + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(12px); border-top: 1px solid var(--line);
+}
+.tabs a {
+  flex: 0 1 140px; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 10px; border-radius: 12px;
+  color: var(--muted); text-decoration: none; font-size: 0.8rem;
+}
+.tabs a.on { color: var(--accent); background: var(--surface); }
+.tabs svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Today */
+.place .hijri { color: var(--accent); margin: 0; }
+.next .label { color: var(--muted); margin: 0; font-size: 0.9rem; }
+.next-name { font-size: 1.7rem; font-weight: 600; margin: 0; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.next-time { color: var(--accent); }
+.next-count { font-size: 2.4rem; font-variant-numeric: tabular-nums; margin: 2px 0 6px; letter-spacing: 0.02em; }
+[dir="rtl"] .next-count { text-align: end; }
+.progress { height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; }
+.progress span { display: block; height: 100%; background: var(--accent); }
+.days { display: flex; gap: 8px; justify-content: center; margin: 6px 0; }
+.days button { min-width: 48px; }
+.days button.on { border-color: var(--accent); color: var(--accent); }
+.times { list-style: none; padding: 4px 18px; }
+.times li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.times li:last-child { border-bottom: 0; }
+.times li.extra { color: var(--muted); font-size: 0.95rem; }
+.times li.current { color: var(--accent); font-weight: 600; }
+.times .name small { display: block; font-size: 0.8rem; font-weight: 400; }
+.times .at { font-variant-numeric: tabular-nums; font-size: 1.1rem; }
+
+/* Qibla */
+.qibla { text-align: center; }
+.dial { width: min(78vw, 320px); margin: 18px auto; }
+.dial svg { width: 100%; height: auto; transition: transform 0.2s linear; }
+.dial .ring { fill: var(--surface); stroke: var(--line); stroke-width: 2; }
+.dial .tick { stroke: var(--muted); stroke-width: 1; }
+.dial .north { fill: var(--muted); font-size: 14px; text-anchor: middle; dominant-baseline: middle; font-weight: 600; }
+.dial .needle { stroke: var(--accent); stroke-width: 4; stroke-linecap: round; }
+.dial .needle-head { fill: var(--accent); }
+.dial .kaaba { fill: var(--text); }
+.dial .hub { fill: var(--accent); }
+.dial.facing .ring { stroke: var(--ok); stroke-width: 4; }
+.bearing { font-size: 1.3rem; font-weight: 600; }
+
+/* Settings */
+.setting h2 { color: var(--accent); }
+.choices { display: grid; gap: 6px; }
+.choices label { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: 10px; cursor: pointer; }
+.choices label.on { background: var(--surface-2); }
+.choices input { margin-top: 5px; accent-color: var(--accent); }
+.choices small { display: block; font-size: 0.82rem; }
+.toggle, .number { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 0; }
+.toggle input { width: 20px; height: 20px; accent-color: var(--accent); }
+.number input { width: 6.5em; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); text-align: end; }
+.fields { display: grid; gap: 2px; margin-top: 8px; }
+select { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); }
+
+/* Place picker and onboarding */
+.picker { display: grid; gap: 10px; }
+.search input { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); }
+.results { list-style: none; padding: 4px; margin: 0; max-height: 50vh; overflow: auto; }
+.results button { width: 100%; text-align: start; background: none; border: 0; border-radius: 10px; display: flex; flex-direction: column; padding: 10px 12px; }
+.results button:hover { background: var(--surface-2); }
+.onboarding { max-width: 30rem; margin: 6vh auto 0; text-align: center; }
+.onboarding .logo { border-radius: 22px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35); }
+.onboarding .ar { color: var(--accent); font-family: "Noto Nastaliq Urdu", "Urdu Typesetting", serif; font-weight: 400; }
+.onboarding h2 { margin-top: 22px; }
+.onboarding .stack { display: grid; gap: 10px; margin: 14px 0; }
+.onboarding .picker { text-align: start; }
+
+/* Chevrons point the way the days run: mirrored in right-to-left languages. */
+.days .chev { display: block; }
+[dir='rtl'] .days .chev { transform: scaleX(-1); }
+
+.warn { color: #e8a25a; }
+.settings section button:not(.big) { margin-top: 0.5rem; }
+
+/* Guides */
+.guides h1 { margin-bottom: 0.25rem; }
+.guides .group { font-size: 0.95rem; color: var(--accent); margin: 1.5rem 0 0.5rem; }
+.back { display: inline-flex; align-items: center; gap: 0.25rem; color: var(--accent); text-decoration: none; margin: 0.25rem 0 0.75rem; }
+[dir='rtl'] .back .chev { transform: scaleX(-1); }
+ul.links, ul.plain, ul.refs { list-style: none; margin: 0; padding: 0; }
+ul.links li + li, ul.plain li + li { border-top: 1px solid var(--line); }
+ul.links a { display: flex; flex-direction: column; gap: 0.1rem; padding: 0.8rem 1rem; color: var(--text); text-decoration: none; }
+ul.links a:hover { background: var(--surface-2); }
+ul.plain li { padding: 0.7rem 1rem; }
+ul.plain li p { margin: 0.25rem 0 0; }
+ul.refs li { margin: 0.35rem 0; }
+.refs a { color: var(--accent); }
+.guides label.toggle.card { margin-top: 1.5rem; padding: 0.8rem 1rem; }
+.guides .card { margin-bottom: 0.5rem; }
+.position { padding: 0.8rem 1rem; }
+.position p { margin: 0.2rem 0; }
+.position.mine { border: 1px solid var(--accent); }
+.badge { display: inline-block; margin-inline-start: 0.5rem; padding: 0 0.5rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 0.75rem; vertical-align: middle; }
+.arabic {
+  font-family: "KFGQPC Uthmanic Script HAFS", "Amiri Quran", "Amiri", "Noto Naskh Arabic", "Traditional Arabic", "Segoe UI", serif;
+  font-size: 1.6rem; line-height: 2.2; text-align: right; font-style: normal; margin: 1rem 0;
+}
+.translit { font-style: italic; color: var(--muted); }
+table.rakahs { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.rakahs th, .rakahs td { padding: 0.45rem 0.5rem; text-align: center; border-bottom: 1px solid var(--line); }
+.rakahs th[scope='row'] { text-align: start; font-weight: 600; }
+.rakahs thead th { font-size: 0.8rem; color: var(--muted); font-weight: 500; }
+.guide-section .card > p.small { margin: 0.5rem 1rem; }
+ul.links a > div { display: flex; flex-direction: column; gap: 0.1rem; }
+
+/* Quran */
+@font-face { font-family: "Amiri Quran Urooj"; src: url("../fonts/AmiriQuran.ttf") format("truetype"); font-display: swap; }
+.quran .ar-name, .ayah-ar, .basmala, .ar-title { font-family: "Amiri Quran Urooj", "Amiri Quran", "Noto Naskh Arabic", serif; font-style: normal; }
+.arabic { font-family: "Amiri Quran Urooj", "KFGQPC Uthmanic Script HAFS", "Amiri Quran", "Noto Naskh Arabic", "Traditional Arabic", serif; }
+.surah-row { flex-direction: row !important; align-items: center; gap: 0.8rem; }
+.surah-row .num { min-width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: 8px; background: var(--surface-2); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.surah-row .names { flex: 1; display: flex; flex-direction: column; }
+.surah-row .ar-name { font-size: 1.35rem; color: var(--accent); }
+.card.pad { padding: 0.8rem 1rem; }
+.card.continue { display: flex; flex-direction: column; padding: 0.8rem 1rem; margin: 1rem 0; color: var(--text); text-decoration: none; border: 1px solid var(--accent); }
+.segmented { display: flex; gap: 0.25rem; padding: 0.25rem; margin: 1rem 0 0.75rem; border-radius: 12px; background: var(--surface); }
+.segmented button { flex: 1; border: 0; background: none; padding: 0.5rem; border-radius: 9px; color: var(--text); }
+.segmented button.on { background: var(--surface-2); color: var(--accent); font-weight: 600; }
+.snippet { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: var(--muted); }
+.credits summary { cursor: pointer; color: var(--accent); }
+.credits { margin-top: 1.5rem; }
+.surah-head { text-align: center; margin-bottom: 1rem; }
+.surah-head .ar-title { font-size: 2.4rem; margin: 0; color: var(--accent); line-height: 1.6; }
+.surah-head h1 { font-size: 1.3rem; margin: 0; }
+.row-buttons { display: flex; gap: 0.75rem; justify-content: center; align-items: center; flex-wrap: wrap; margin-top: 0.75rem; }
+.toggle.inline { gap: 0.5rem; padding: 0; }
+.basmala { text-align: center; font-size: 1.9rem; line-height: 2; margin: 0.5rem 0 1rem; }
+ol.ayahs { list-style: none; margin: 0; padding: 0; }
+ol.ayahs li { padding: 0.8rem 0.5rem; border-bottom: 1px solid var(--line); border-radius: 10px; scroll-margin-top: 1rem; }
+ol.ayahs li.current { background: color-mix(in srgb, var(--accent) 16%, transparent); box-shadow: inset 3px 0 0 var(--accent); }
+[dir='rtl'] ol.ayahs li.current { box-shadow: inset -3px 0 0 var(--accent); }
+.ayah-ar { font-size: 1.85rem; line-height: 2.3; text-align: right; margin: 0 0 0.4rem; }
+.ayah-num { font: inherit; font-size: 1.6rem; color: var(--accent); background: none; border: 0; padding: 0 0.1rem; cursor: pointer; }
+.ayah-num:focus-visible { outline: 2px solid var(--accent); border-radius: 6px; }
+.mark { color: var(--accent); font-size: 0.9rem; margin-inline-start: 0.25rem; }
+.ayah-menu { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 0 0 0.5rem; }
+.ayah-en p { margin: 0.2rem 0; }
+.footnotes { white-space: pre-line; }
+.surah-nav { display: flex; justify-content: space-between; margin: 1.5rem 0; }
+.surah-nav a { color: var(--accent); }
+.player { position: fixed; inset-inline: 0; bottom: calc(64px + env(safe-area-inset-bottom)); margin: 0 auto; max-width: 680px; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; padding: 0.5rem 0.75rem; background: var(--surface-2); border-top: 1px solid var(--line); z-index: 5; }
+.player .play { width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 0; background: var(--accent); color: var(--accent-ink); font-size: 0.9rem; }
+.player .what { flex: 1; display: flex; flex-direction: column; color: var(--text); text-decoration: none; min-width: 0; }
+.player select { max-width: 100%; font-size: 0.85rem; background: none; color: var(--muted); border: 0; padding: 0; }
+.player .close { border: 0; background: none; color: var(--muted); font-size: 1rem; }
+.player .warn { flex-basis: 100%; margin: 0; }
+body:has(.player) main { padding-bottom: 140px; }
+.player strong { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
