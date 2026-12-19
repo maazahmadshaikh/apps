@@ -34,8 +34,11 @@ export function Qibla() {
 
   return (
     <section class="qibla">
-      <h1>{t('Qibla')}</h1>
-      <p class="muted">{place.name || t('Current location')}</p>
+      <header class="veil">
+        <h1 class="serif">{t('Qibla')}</h1>
+        <p class="ar" lang="ar" dir="rtl">القبلة</p>
+        <p class="muted">{place.name || t('Current location')}</p>
+      </header>
       <div class={`dial${facing ? ' facing' : ''}`} aria-hidden="true">
         <svg viewBox="-110 -110 220 220" style={{ transform: `rotate(${dial}deg)` }}>
           <circle r="100" class="ring" />
@@ -51,6 +54,7 @@ export function Qibla() {
           <circle r="5" class="hub" />
         </svg>
       </div>
+      <div class="card info">
       <p class="bearing">{tf('%.1f° from true north (%@)', bearing, t(cardinal(bearing)))}</p>
       <p class="muted">{tf('%@ km to Makkah', formatNumber(Math.round(km)))}</p>
       {heading === null ? (
@@ -60,6 +64,7 @@ export function Qibla() {
       ) : (
         <p class="muted small">{t('Directions come from the compass; keep away from metal and magnets.')}</p>
       )}
+      </div>
     </section>
   )
 }
