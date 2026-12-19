@@ -119,9 +119,11 @@ footer.site a { color: inherit; }
     linear-gradient(180deg, #060e24, var(--night) 75%, #122556);
   padding-block: clamp(36px, 6vw, 72px);
 }
+/* Navees follows its icon: black with orange */
 .masthead--navees {
-  background: radial-gradient(90% 70% at 75% -10%, rgba(94, 212, 204, .22), transparent 60%),
-    linear-gradient(180deg, #061b26, #0b2d3d 75%, #143f52);
+  --gold: #f28c28;
+  background: radial-gradient(90% 70% at 75% -10%, rgba(242, 140, 40, .2), transparent 60%),
+    linear-gradient(180deg, #050505, #101012 75%, #1b1b1f);
 }
 .masthead--takhti {
   background: radial-gradient(90% 70% at 75% -10%, rgba(224, 118, 86, .26), transparent 60%),
@@ -215,11 +217,11 @@ footer.site a { color: inherit; }
 .tile-pitch { margin: 0; color: var(--soft); flex: 1; }
 /* accents dark enough for text on the light panel (AA) */
 .tile--urooj { --accent: #85590a; --accent-soft: rgba(244, 206, 128, .3); }
-.tile--navees { --accent: #1a6f76; --accent-soft: rgba(29, 122, 130, .12); }
+.tile--navees { --accent: #a84f0c; --accent-soft: rgba(242, 140, 40, .14); }
 .tile--takhti { --accent: #a8432c; --accent-soft: rgba(196, 86, 59, .12); }
 @media (prefers-color-scheme: dark) {
   .tile--urooj { --accent: #f4ce80; --accent-soft: rgba(244, 206, 128, .16); }
-  .tile--navees { --accent: #56cfc8; --accent-soft: rgba(86, 207, 200, .14); }
+  .tile--navees { --accent: #f28c28; --accent-soft: rgba(242, 140, 40, .16); }
   .tile--takhti { --accent: #f08a70; --accent-soft: rgba(240, 138, 112, .14); }
 }
 
@@ -241,7 +243,8 @@ footer.site a { color: inherit; }
 
 /* Navees: typing demo */
 .demo {
-  background: var(--night);
+  --gold: #f28c28;
+  background: #111113;
   color: #eef1f8;
   border-radius: 22px;
   padding: 26px;
