@@ -18,12 +18,14 @@ export interface State {
   alerts: boolean
   /** Play the chime with each alert. */
   alertSound: boolean
+  /** The guides also list the other tradition's guides (the apps' "Include Shia/Sunni guides"). */
+  guidesOther: boolean
 }
 
 const KEY = 'urooj.web.v1'
 
 function load(): State {
-  const base: State = { settings: defaultSettings(), place: null, language: null, onboarded: false, alerts: false, alertSound: true }
+  const base: State = { settings: defaultSettings(), place: null, language: null, onboarded: false, alerts: false, alertSound: true, guidesOther: false }
   try {
     const raw = localStorage.getItem(KEY)
     if (!raw) return base

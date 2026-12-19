@@ -10,7 +10,8 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "strings": "node tools/build-strings.mjs",
-    "cities": "node tools/build-cities.mjs"
+    "cities": "node tools/build-cities.mjs",
+    "guides": "node tools/build-guides.mjs"
   },
   "license": "UNLICENSED",
   "devDependencies": {

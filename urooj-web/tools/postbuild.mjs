@@ -8,7 +8,8 @@ const all = files(dist).map((f) => relative(dist, f)).filter((f) => !['sw.js', '
 // The city list is large and only needed for search, and the 1024 px icon only for installing and store packages:
 // both are cached when first used, not up front.
 const later = new Set(['data/cities.json', 'icons/icon-1024.png'])
-const precache = all.filter((f) => !later.has(f)).map((f) => `./${f}`)
+// The guides (8 MB in 19 languages) are kept as each is opened.
+const precache = all.filter((f) => !later.has(f) && !(f.startsWith('guides/') && f !== 'guides/index.json')).map((f) => `./${f}`)
 writeFileSync(join(dist, 'precache.json'), JSON.stringify(precache))
 const hash = createHash('sha256')
 for (const f of all) hash.update(f).update(readFileSync(join(dist, f)))
