@@ -1,12 +1,17 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks'
 import { arabicDigits } from '../core/hijri'
-import { language, t, tf } from '../i18n'
+import { language, locale, t, tf } from '../i18n'
 import { type Reciter, RECITERS, hasTimings, surahName, isPlayingAyah, pause, play, setContinueToNext, setReciter, setSurahNames, stop, usePlayer } from '../quran/audio'
 import {
-  type AyahRef, type SurahInfo, SOURCES, TANZIL_URL, filterSurahs, isArabicScript, isMissingReference, juzOf,
-  quranEncBrowseURL, searchAyahs, searchesAyahs, showsBasmalaHeader, splitBasmala, typedReference,
+  type AyahRef, type SurahInfo, TANZIL_URL, filterSurahs, isArabicScript, isMissingReference, juzOf,
+  type SearchIndex, type TranslatedAyah, quranEncBrowseURL, searchAyahs, searchesAyahs, showsBasmalaHeader, splitBasmala,
+  translationIndex, typedReference,
 } from '../quran/data'
 import { type Quran as QuranData, isBookmarked, lastRead, setLastRead, toggleBookmark, useBookmarks, useQuran } from '../quran/load'
+import {
+  type TranslationInfo, DOWNLOADABLE, ENGLISH, availableList, cancel, checkForUpdates, download, downloadableFor, isInstalled,
+  isRightToLeftTranslation, loadTranslation, remove, select, selectedInfo, statusOf, updateOf, useTranslations,
+} from '../quran/translations'
 
 const surahHref = (s: number, a?: number) => `#quran/${s}${a ? `/${a}` : ''}`
 const reciterLabel = (r: Reciter) => `${r.name}${r.taraweeh ? ` · ${t('Taraweeh')}${r.year ? ` ${r.year}` : ''}` : ''}`
@@ -21,10 +26,40 @@ function Loading({ quran, retry }: { quran: 'failed' | null; retry: () => void }
   )
 }
 
+/** The translation chosen (or the one for the interface language), its ayahs once loaded, and its search index. */
+const indexes = new Map<string, SearchIndex>()
+function useSelectedTranslation(quran: QuranData): { info: TranslationInfo; ayahs: TranslatedAyah[][] | null; index: () => SearchIndex } {
+  useTranslations()
+  const info = selectedInfo(language())
+  const english = info.key === ENGLISH.key
+  const [state, setState] = useState<{ key: string; ayahs: TranslatedAyah[][] } | null>(null)
+  useEffect(() => {
+    if (english) return
+    let live = true
+    loadTranslation(info).then((ayahs) => live && setState({ key: info.key + info.version, ayahs })).catch(() => { /* dropped: English is shown */ })
+    return () => { live = false }
+  }, [info.key, info.version])
+  const ayahs = english ? quran.english : state?.key === info.key + info.version ? state.ayahs : null
+  const index = () => {
+    if (english || !ayahs) return quran.englishIndex()
+    const id = info.key + info.version
+    let i = indexes.get(id)
+    if (!i) indexes.set(id, (i = translationIndex(ayahs, isRightToLeftTranslation(info))))
+    return i
+  }
+  return { info, ayahs, index }
+}
+
+const languageName = (info: TranslationInfo) => {
+  try { return new Intl.DisplayNames([locale()], { type: 'language' }).of(info.language) ?? info.language } catch { return info.language }
+}
+const translationDir = (info: TranslationInfo) => (isRightToLeftTranslation(info) ? 'rtl' : 'ltr')
+
 export function Quran({ surah, ayah }: { surah?: string; ayah?: string }) {
   const { quran, retry } = useQuran()
   if (!quran || quran === 'failed') return <section class="quran"><h1>{t('Quran')}</h1><Loading quran={quran} retry={retry} /></section>
   setSurahNames((n) => `${quran.meta.surahs[n - 1]!.transliteration} · ${quran.meta.surahs[n - 1]!.arabicName}`)
+  if (surah === 'translations') return <Translations />
   const n = Number(surah)
   if (Number.isInteger(n) && n >= 1 && n <= 114) return <Reader quran={quran} surah={n} target={Number(ayah) || null} />
   return <Home quran={quran} />
@@ -48,6 +83,7 @@ function SurahRow({ s }: { s: SurahInfo }) {
 }
 
 function Home({ quran }: { quran: QuranData }) {
+  const tr = useSelectedTranslation(quran)
   const [query, setQuery] = useState('')
   const [view, setView] = useState<'surahs' | 'juz' | 'bookmarks'>('surahs')
   const marks = useBookmarks()
@@ -57,8 +93,12 @@ function Home({ quran }: { quran: QuranData }) {
   const surahs = q ? filterSurahs(quran.meta.surahs, q) : quran.meta.surahs
   const ayahs = useMemo(() => {
     if (!searchesAyahs(q)) return []
-    return searchAyahs(isArabicScript(q) ? quran.arabicIndex() : quran.englishIndex(), q, 50)
-  }, [q])
+    // Arabic script searches the Quran text, unless the translation itself is in Arabic script (Urdu, Persian, Pashto).
+    const arabic = isArabicScript(q) && !(tr.ayahs && isRightToLeftTranslation(tr.info) && searchAyahs(tr.index(), q, 1).length)
+    return searchAyahs(arabic ? quran.arabicIndex() : tr.index(), q, 50)
+  }, [q, tr.info.key, tr.ayahs])
+  const snippetSource = tr.ayahs ?? quran.english
+  const snippetInfo = tr.ayahs ? tr.info : ENGLISH
   const name = (r: AyahRef) => quran.meta.surahs[r.surah - 1]!.transliteration
 
   return (
@@ -82,7 +122,7 @@ function Home({ quran }: { quran: QuranData }) {
                   <li key={`${r.surah}:${r.ayah}`}>
                     <a href={surahHref(r.surah, r.ayah)}>
                       <strong>{name(r)} {r.surah}:{r.ayah}</strong>
-                      <span class="small snippet" lang="en">{quran.english[r.surah - 1]![r.ayah - 1]!.translation}</span>
+                      <span class="small snippet" lang={snippetInfo.language} dir={translationDir(snippetInfo)}>{snippetSource[r.surah - 1]![r.ayah - 1]!.translation}</span>
                     </a>
                   </li>
                 ))}
@@ -125,6 +165,7 @@ function Home({ quran }: { quran: QuranData }) {
               </ul>
             ) : <p class="muted">{t("Click or tap an ayah's number to bookmark it.")}</p>
           )}
+          <ul class="card links translations-link"><li><a href="#quran/translations"><strong>{t('Translations')}</strong><span class="muted small">{tr.info.title}</span></a></li></ul>
           <Credits />
         </>
       )}
@@ -135,7 +176,9 @@ function Home({ quran }: { quran: QuranData }) {
 function Reader({ quran, surah, target }: { quran: QuranData; surah: number; target: number | null }) {
   const info = quran.meta.surahs[surah - 1]!
   const ayahs = quran.text.ayahs[surah - 1]!
-  const english = quran.english[surah - 1]!
+  const tr = useSelectedTranslation(quran)
+  const translated = tr.ayahs?.[surah - 1] ?? null
+  const choices = availableList()
   const split = showsBasmalaHeader(surah) ? splitBasmala(ayahs[0]!) : null
   const player = usePlayer()
   const [menu, setMenu] = useState<number | null>(null)
@@ -195,6 +238,12 @@ function Reader({ quran, surah, target }: { quran: QuranData; surah: number; tar
               try { localStorage.setItem('urooj.web.quran.translation', on ? 'on' : 'off') } catch { /* private window */ }
             }} />
           </label>
+          {showTranslation && choices.length > 1 && (
+            <select class="translation-pick" aria-label={t('Translation')} value={tr.info.key} onChange={(e) => select((e.target as HTMLSelectElement).value)}>
+              {choices.map((c) => <option key={c.key} value={c.key}>{languageName(c)}</option>)}
+            </select>
+          )}
+          {showTranslation && <a class="small" href="#quran/translations">{t('Translations')}</a>}
         </div>
       </header>
       {split && <p class="basmala" lang="ar" dir="rtl">{split.basmala}</p>}
@@ -203,7 +252,7 @@ function Reader({ quran, surah, target }: { quran: QuranData; surah: number; tar
           const n = i + 1
           const ref = { surah, ayah: n }
           const shown = n === 1 && split ? split.rest : text
-          const tr = english[i]!
+          const row = translated?.[i]
           return (
             <li key={n} id={`ayah-${n}`} data-ayah={n} class={isPlayingAyah(player, ref) ? 'current' : ''}>
               <p class="ayah-ar" lang="ar" dir="rtl">
@@ -219,10 +268,10 @@ function Reader({ quran, surah, target }: { quran: QuranData; surah: number; tar
                   {hasTimings(player.reciter, surah) && <button type="button" role="menuitem" onClick={() => { void play(surah, n); setMenu(null) }}>{t('Play from this ayah')}</button>}
                 </div>
               )}
-              {showTranslation && (
-                <div class="ayah-en" lang="en" dir="ltr">
-                  <p><span class="muted small">{surah}:{n}</span> {tr.translation}</p>
-                  {tr.footnotes && <details><summary class="muted small">{t('Notes')}</summary><p class="small muted footnotes">{tr.footnotes}</p></details>}
+              {showTranslation && row && (
+                <div class="ayah-en" lang={tr.info.language} dir={translationDir(tr.info)}>
+                  <p><bdi dir="ltr" class="muted small">{surah}:{n}</bdi> {row.translation}</p>
+                  {row.footnotes && <details><summary class="muted small">{t('Notes')}</summary><p class="small muted footnotes">{row.footnotes}</p></details>}
                 </div>
               )}
             </li>
@@ -260,12 +309,14 @@ export function PlayerBar() {
 
 export function Credits() {
   const p = usePlayer()
-  const e = SOURCES.englishSaheeh
+  useTranslations()
   return (
     <details class="card pad credits">
       <summary>{t('About')}</summary>
       <p class="small"><strong>{t('Quran text')}:</strong> Tanzil Quran Text (Uthmani, Version 1.1), CC BY 3.0, <a href={TANZIL_URL} rel="noopener">tanzil.net</a></p>
-      <p class="small"><strong>{t('Translation')}:</strong> {e.title}. {e.issuer} {e.version}, <a href={quranEncBrowseURL(e.key)} rel="noopener">QuranEnc.com</a> · <a href={quranEncBrowseURL(e.key)} rel="noopener">{t('Report an error in the translation')}</a></p>
+      {availableList().map((e) => (
+        <p key={e.key} class="small"><strong>{t('Translation')}:</strong> {e.title}. {e.issuer} {tf('Version %@', e.version)}, <a href={quranEncBrowseURL(e.key)} rel="noopener">QuranEnc.com</a> · <a href={quranEncBrowseURL(e.key)} rel="noopener">{t('Report an error in the translation')}</a></p>
+      ))}
       <p class="small"><strong>{t('Recitations')}:</strong> {t('Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.')} {t('Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.')}</p>
       <p class="small muted">Amiri Quran font, SIL Open Font License 1.1 (<a href="./fonts/AmiriQuran-OFL.txt">licence</a>)</p>
       <label class="toggle">
@@ -273,5 +324,92 @@ export function Credits() {
         <input type="checkbox" role="switch" checked={p.continueToNext} onChange={(e) => setContinueToNext((e.target as HTMLInputElement).checked)} />
       </label>
     </details>
+  )
+}
+
+const megabytes = (bytes: number) =>
+  new Intl.NumberFormat(locale(), { style: 'unit', unit: 'megabyte', maximumFractionDigits: 1 }).format(bytes / 1_000_000)
+
+/** Download button, progress with Cancel, or what went wrong with Try again (the apps' DownloadControl). */
+function DownloadControl({ catalog, label }: { catalog: TranslationInfo; label: string }) {
+  const st = statusOf(catalog.key)
+  const name = languageName(catalog)
+  if (st?.state === 'downloading') {
+    return (
+      <div class="download-row">
+        <progress value={st.progress} max={1} aria-label={name} />
+        <button type="button" onClick={() => cancel(catalog.key)} aria-label={`${t('Cancel')}, ${name}`}>{t('Cancel')}</button>
+      </div>
+    )
+  }
+  if (st?.state === 'failed') {
+    return (
+      <div>
+        <p class="small muted">{t(st.reason === 'network' ? "The download didn't finish. Check your connection and try again." : "The downloaded file didn't match the published translation, so it wasn't kept.")}</p>
+        <button type="button" onClick={() => void download(catalog)} aria-label={`${t('Try again')}, ${name}`}>{t('Try again')}</button>
+      </div>
+    )
+  }
+  return <button type="button" onClick={() => void download(catalog)} aria-label={`${label}, ${name}`}>{label}</button>
+}
+
+function TranslationLabel({ info }: { info: TranslationInfo }) {
+  return (
+    <span class="names">
+      <strong>{languageName(info)}</strong>
+      <span class="muted small" lang="en" dir="ltr">{info.title}</span>
+      <span class="muted small">{tf('Version %@', info.version)}</span>
+    </span>
+  )
+}
+
+/** Translations kept in this browser (pick one, delete, update) and those available from QuranEnc. */
+function Translations() {
+  useTranslations()
+  useEffect(() => { void checkForUpdates() }, [])
+  const current = selectedInfo(language()).key
+  const own = downloadableFor(language())
+  const notInstalled = DOWNLOADABLE.filter((d) => !isInstalled(d.key)).sort((a, b) => Number(b.key === own?.key) - Number(a.key === own?.key))
+  return (
+    <section class="quran translations">
+      <a class="back" href="#quran">
+        <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        {t('Quran')}
+      </a>
+      <h1>{t('Translations')}</h1>
+      <h2 class="group">{t('On this device')}</h2>
+      <ul class="card plain" role="radiogroup" aria-label={t('Translation')}>
+        {availableList().map((info) => {
+          const catalog = DOWNLOADABLE.find((d) => d.key === info.key)
+          const update = updateOf(info.key)
+          return (
+            <li key={info.key}>
+              <div class="translation-row">
+                <button type="button" role="radio" aria-checked={current === info.key} class="choose" onClick={() => select(info.key)}>
+                  <TranslationLabel info={info} />
+                  {current === info.key && <span class="check" aria-hidden="true">✓</span>}
+                </button>
+                {catalog && <button type="button" class="delete" onClick={() => void remove(info.key)} aria-label={`${t('Delete')}, ${languageName(info)}`}>{t('Delete')}</button>}
+              </div>
+              {catalog && update && <DownloadControl catalog={catalog} label={tf('Update to version %@', update.version)} />}
+            </li>
+          )
+        })}
+      </ul>
+      {notInstalled.length > 0 && (
+        <>
+          <h2 class="group">{t('Available to download')}</h2>
+          <ul class="card plain">
+            {notInstalled.map((info) => (
+              <li key={info.key} class="translation-row">
+                <TranslationLabel info={info} />
+                <DownloadControl catalog={info} label={`${t('Download')} · ${megabytes(info.byteCount)}`} />
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      <p class="small muted">{t('Translations download from QuranEnc.com exactly as published. QuranEnc sees the request like any website visit; Urooj adds nothing about you.')}</p>
+    </section>
   )
 }
