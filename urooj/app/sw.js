@@ -1,5 +1,5 @@
 // Urooj web: keeps the app, its strings and the city list for offline use. Nothing else is fetched or sent.
-const VERSION = 'dfa78012c8e9'
+const VERSION = 'fc8e2a32d84c'
 const CACHE = `urooj-${VERSION}`
 
 self.addEventListener('install', (event) => {

@@ -13,7 +13,7 @@ export function Onboarding() {
   return (
     <section class="onboarding">
       <img src="./icons/icon-192.png" alt="" width="96" height="96" class="logo" />
-      <h1>Urooj <span class="ar" lang="ur" dir="rtl">عروج</span></h1>
+      <h1 class="serif">Urooj <span class="ar" lang="ur" dir="rtl">عروج</span></h1>
       {step === 'tradition' && (
         <>
           <h2>{t('Which tradition do you follow?')}</h2>

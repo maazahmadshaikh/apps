@@ -9,7 +9,7 @@ import { time } from './format'
 import { language, t, tf, isRightToLeft } from './i18n'
 import type { Place } from './store'
 
-const ARABIC: Record<PrayerKind, string> = {
+export const ARABIC: Record<PrayerKind, string> = {
   fajr: 'الفجر', sunrise: 'الشروق', dhuhr: 'الظهر', asr: 'العصر', maghrib: 'المغرب', isha: 'العشاء',
 }
 
