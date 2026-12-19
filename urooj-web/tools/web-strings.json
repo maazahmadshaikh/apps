@@ -2,5 +2,6 @@
   "_note": "Strings only the web app has. Each needs all 32 languages, done per language and checked against the English, before the public launch. Until then other languages show the English.",
   "Alerts come only while Urooj is open, in a browser tab or as an installed app. A minimised window still rings; a closed one doesn't.": {},
   "Notifications are blocked for this site. Allow them in your browser's site settings, then turn alerts on again.": {},
-  "This browser can't show notifications. Urooj will still play the chime while it's open.": {}
+  "This browser can't show notifications. Urooj will still play the chime while it's open.": {},
+  "Click or tap an ayah's number to bookmark it.": {}
 }

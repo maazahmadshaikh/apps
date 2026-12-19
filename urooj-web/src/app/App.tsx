@@ -5,14 +5,16 @@ import { useStore } from '../store'
 import { Onboarding } from './Onboarding'
 import { Qibla } from './Qibla'
 import { Guides } from './Guides'
+import { PlayerBar, Quran } from './Quran'
 import { Settings } from './Settings'
 import { Today } from './Today'
 
-type Tab = 'today' | 'qibla' | 'guides' | 'settings'
+type Tab = 'today' | 'qibla' | 'quran' | 'guides' | 'settings'
 const TABS: [Tab, string, string][] = [
   ['today', 'Today', 'M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M3 12h2M19 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8'],
   ['qibla', 'Qibla', 'M12 2l3 9l-3 11l-3-11zM12 11v.01'],
-  ['guides', 'Guides', 'M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5c-2.5-1.5-5.5-1.5-8-.5zM12 6v13.5'],
+  ['quran', 'Quran', 'M12 7c-2.5-2-5.5-2.5-8-2v13c2.5-.5 5.5 0 8 2c2.5-2 5.5-2.5 8-2V5c-2.5-.5-5.5 0-8 2zM12 7v13'],
+  ['guides', 'Guides', 'M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01'],
   ['settings', 'Settings', 'M4 6h16M4 12h16M4 18h16M8 4v4M16 10v4M10 16v4'],
 ]
 
@@ -20,7 +22,7 @@ const TABS: [Tab, string, string][] = [
 const route = () => location.hash.replace(/^#/, '').split('/').map(decodeURIComponent)
 const tabFromHash = (): Tab => {
   const h = route()[0]
-  return h === 'qibla' || h === 'settings' || h === 'guides' ? h : 'today'
+  return h === 'qibla' || h === 'settings' || h === 'guides' || h === 'quran' ? h : 'today'
 }
 
 export function App() {
@@ -48,7 +50,8 @@ export function App() {
   return (
     <div class="app">
       {state.alerts && <AlertWatcher />}
-      <main>{tab === 'today' ? <Today /> : tab === 'qibla' ? <Qibla /> : tab === 'guides' ? <Guides file={path[1]} item={path[2]} /> : <Settings />}</main>
+      <main>{tab === 'today' ? <Today /> : tab === 'qibla' ? <Qibla /> : tab === 'quran' ? <Quran surah={path[1]} ayah={path[2]} /> : tab === 'guides' ? <Guides file={path[1]} item={path[2]} /> : <Settings />}</main>
+      <PlayerBar />
       <nav class="tabs" aria-label="Urooj">
         {TABS.map(([id, label, icon]) => (
           <a key={id} href={`#${id}`} class={tab === id ? 'on' : ''} aria-current={tab === id ? 'page' : undefined}>

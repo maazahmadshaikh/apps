@@ -171,3 +171,47 @@ table.rakahs { width: 100%; border-collapse: collapse; font-variant-numeric: tab
 .rakahs thead th { font-size: 0.8rem; color: var(--muted); font-weight: 500; }
 .guide-section .card > p.small { margin: 0.5rem 1rem; }
 ul.links a > div { display: flex; flex-direction: column; gap: 0.1rem; }
+
+/* Quran */
+@font-face { font-family: "Amiri Quran Urooj"; src: url("../fonts/AmiriQuran.ttf") format("truetype"); font-display: swap; }
+.quran .ar-name, .ayah-ar, .basmala, .ar-title { font-family: "Amiri Quran Urooj", "Amiri Quran", "Noto Naskh Arabic", serif; font-style: normal; }
+.arabic { font-family: "Amiri Quran Urooj", "KFGQPC Uthmanic Script HAFS", "Amiri Quran", "Noto Naskh Arabic", "Traditional Arabic", serif; }
+.surah-row { flex-direction: row !important; align-items: center; gap: 0.8rem; }
+.surah-row .num { min-width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: 8px; background: var(--surface-2); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.surah-row .names { flex: 1; display: flex; flex-direction: column; }
+.surah-row .ar-name { font-size: 1.35rem; color: var(--accent); }
+.card.pad { padding: 0.8rem 1rem; }
+.card.continue { display: flex; flex-direction: column; padding: 0.8rem 1rem; margin: 1rem 0; color: var(--text); text-decoration: none; border: 1px solid var(--accent); }
+.segmented { display: flex; gap: 0.25rem; padding: 0.25rem; margin: 1rem 0 0.75rem; border-radius: 12px; background: var(--surface); }
+.segmented button { flex: 1; border: 0; background: none; padding: 0.5rem; border-radius: 9px; color: var(--text); }
+.segmented button.on { background: var(--surface-2); color: var(--accent); font-weight: 600; }
+.snippet { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: var(--muted); }
+.credits summary { cursor: pointer; color: var(--accent); }
+.credits { margin-top: 1.5rem; }
+.surah-head { text-align: center; margin-bottom: 1rem; }
+.surah-head .ar-title { font-size: 2.4rem; margin: 0; color: var(--accent); line-height: 1.6; }
+.surah-head h1 { font-size: 1.3rem; margin: 0; }
+.row-buttons { display: flex; gap: 0.75rem; justify-content: center; align-items: center; flex-wrap: wrap; margin-top: 0.75rem; }
+.toggle.inline { gap: 0.5rem; padding: 0; }
+.basmala { text-align: center; font-size: 1.9rem; line-height: 2; margin: 0.5rem 0 1rem; }
+ol.ayahs { list-style: none; margin: 0; padding: 0; }
+ol.ayahs li { padding: 0.8rem 0.5rem; border-bottom: 1px solid var(--line); border-radius: 10px; scroll-margin-top: 1rem; }
+ol.ayahs li.current { background: color-mix(in srgb, var(--accent) 16%, transparent); box-shadow: inset 3px 0 0 var(--accent); }
+[dir='rtl'] ol.ayahs li.current { box-shadow: inset -3px 0 0 var(--accent); }
+.ayah-ar { font-size: 1.85rem; line-height: 2.3; text-align: right; margin: 0 0 0.4rem; }
+.ayah-num { font: inherit; font-size: 1.6rem; color: var(--accent); background: none; border: 0; padding: 0 0.1rem; cursor: pointer; }
+.ayah-num:focus-visible { outline: 2px solid var(--accent); border-radius: 6px; }
+.mark { color: var(--accent); font-size: 0.9rem; margin-inline-start: 0.25rem; }
+.ayah-menu { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 0 0 0.5rem; }
+.ayah-en p { margin: 0.2rem 0; }
+.footnotes { white-space: pre-line; }
+.surah-nav { display: flex; justify-content: space-between; margin: 1.5rem 0; }
+.surah-nav a { color: var(--accent); }
+.player { position: fixed; inset-inline: 0; bottom: calc(64px + env(safe-area-inset-bottom)); margin: 0 auto; max-width: 680px; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; padding: 0.5rem 0.75rem; background: var(--surface-2); border-top: 1px solid var(--line); z-index: 5; }
+.player .play { width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 0; background: var(--accent); color: var(--accent-ink); font-size: 0.9rem; }
+.player .what { flex: 1; display: flex; flex-direction: column; color: var(--text); text-decoration: none; min-width: 0; }
+.player select { max-width: 100%; font-size: 0.85rem; background: none; color: var(--muted); border: 0; padding: 0; }
+.player .close { border: 0; background: none; color: var(--muted); font-size: 1rem; }
+.player .warn { flex-basis: 100%; margin: 0; }
+body:has(.player) main { padding-bottom: 140px; }
+.player strong { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
