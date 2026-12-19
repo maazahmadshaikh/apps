@@ -3,43 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maaz Shaikh Apps</title>
-<meta name="description" content="Apps by Maaz Ahmad Shaikh: privacy-respecting, ad-free apps.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+<title>Apps by Maaz Ahmad Shaikh</title>
+<meta name="description" content="Urooj, Navees and Takhti: apps by Maaz Ahmad Shaikh, with no ads, no account and no tracking.">
+<meta name="theme-color" content="#0a1636">
 <link rel="icon" href="assets/favicon.png">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <header class="site"><div class="wrap">
   <a class="home" href="./">Maaz Shaikh Apps</a>
-  <nav><a href="urooj/">Urooj</a><a href="urdu-reader/">Takhti</a><a href="navees/">Navees</a><a href="mailto:maazshaikh.apps@gmail.com">Contact</a></nav>
+  <nav aria-label="Main"><a href="urooj/">Urooj</a><a href="navees/">Navees</a><a href="urdu-reader/">Takhti</a><a href="mailto:maazshaikh.apps@gmail.com">Contact</a></nav>
 </div></header>
 
-<main><div class="wrap">
-<h1>Apps by Maaz Ahmad Shaikh</h1>
-<p class="muted">Small, careful apps. No ads, no tracking, and your data stays on your devices.</p>
-
-<div class="apps">
-  <a class="card app" href="urooj/">
-    <img src="assets/urooj-icon.png" alt="">
-    <span><strong>Urooj</strong><span class="muted">Prayer times, Qibla, reminders and guides for iPhone, Apple Watch, Mac and Android</span></span>
-  </a>
-  <a class="card app" href="navees/">
-    <img src="assets/navees-icon.png" alt="">
-    <span><strong>Navees</strong><span class="muted">Type Hindi, Urdu and 39 more languages phonetically, for iPhone and iPad</span></span>
-  </a>
-  <a class="card app" href="urdu-reader/">
-    <img src="assets/urdu-reader-icon.png" alt="">
-    <span><strong>Takhti</strong><span class="muted">Learn to read Urdu script with the Hindi you already know, for iPhone</span></span>
-  </a>
+<main class="flush">
+<div class="masthead">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap">
+    <!-- copy:home-h1 -->
+    <h1>Pray, write and read</h1>
+    <!-- copy:home-lead -->
+    <p class="lead muted">Three apps by Maaz Ahmad Shaikh, an independent developer and linguist in Edmonton, Canada. No ads, no account and no tracking in any of them.</p>
+  </div>
 </div>
 
-<h2>Contact</h2>
-<p><a href="mailto:maazshaikh.apps@gmail.com">maazshaikh.apps@gmail.com</a></p>
-</div></main>
+<section aria-label="The apps"><div class="wrap">
+  <div class="tiles">
+    <a class="tile tile--urooj reveal" href="urooj/">
+      <div class="tile-head">
+        <img src="assets/urooj-icon.png" alt="" width="64" height="64">
+        <div><h2 class="tile-title">Urooj</h2><span class="ar tile-ar" lang="ur" dir="rtl">عروج</span></div>
+      </div>
+      <!-- copy:urooj-pitch -->
+      <p class="tile-pitch">Your daily prayers, your masjid and the Quran, in one place. For iPhone, iPad, Apple Watch and Mac; Android coming soon.</p>
+      <span class="pill">On the App Store</span>
+    </a>
+    <a class="tile tile--navees reveal" href="navees/">
+      <div class="tile-head">
+        <img src="assets/navees-icon.png" alt="" width="64" height="64">
+        <div><h2 class="tile-title">Navees</h2><span class="ar tile-ar" lang="ur" dir="rtl">نویس</span></div>
+      </div>
+      <!-- copy:navees-pitch -->
+      <p class="tile-pitch">Type the way you speak, in 40 languages. For iPhone and iPad.</p>
+      <span class="pill">Coming soon</span>
+    </a>
+    <a class="tile tile--takhti reveal" href="urdu-reader/">
+      <div class="tile-head">
+        <img src="assets/urdu-reader-icon.png" alt="" width="64" height="64">
+        <div><h2 class="tile-title">Takhti</h2><span class="ar tile-ar" lang="ur" dir="rtl">تختی</span><span class="tile-dev" lang="hi">तख़्ती</span></div>
+      </div>
+      <!-- copy:takhti-pitch -->
+      <p class="tile-pitch">Learn to read Urdu through the words you already know. For iPhone.</p>
+      <span class="pill">Coming soon</span>
+    </a>
+  </div>
+</div></section>
+
+<section aria-label="Privacy" class="reveal"><div class="wrap">
+  <div class="promise">
+    <div class="promise-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 18.4 18.4 5.6"/></svg><span>No ads, ever</span></div>
+    <div class="promise-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg><span>No account</span></div>
+    <div class="promise-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 4v5c0 5-3.5 8.5-7 9.5-3.5-1-7-4.5-7-9.5V7l7-4z"/></svg><span>No tracking</span></div>
+    <div class="promise-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.6-7-11.5a7 7 0 0 1 14 0C19 15.4 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.2"/></svg><span>Made in Edmonton, Canada</span></div>
+  </div>
+</div></section>
+
+<section aria-labelledby="contact" class="reveal"><div class="wrap"><div class="prose">
+  <h2 id="contact">Contact</h2>
+  <p>Questions, corrections or ideas: <a href="mailto:maazshaikh.apps@gmail.com">maazshaikh.apps@gmail.com</a></p>
+</div></div></section>
+</main>
 
 <footer class="site"><div class="wrap">
   <span>© 2026 Maaz Ahmad Shaikh</span>
-  <span><a href="urooj/privacy/">Urooj privacy</a> · <a href="urooj/support/">Urooj support</a> · <a href="urdu-reader/privacy/">Takhti privacy</a> · <a href="urdu-reader/support/">Takhti support</a> · <a href="navees/privacy/">Navees privacy</a> · <a href="navees/support/">Navees support</a></span>
+  <span><a href="urooj/privacy/">Urooj privacy</a> · <a href="urooj/support/">Urooj support</a> · <a href="navees/privacy/">Navees privacy</a> · <a href="navees/support/">Navees support</a> · <a href="urdu-reader/privacy/">Takhti privacy</a> · <a href="urdu-reader/support/">Takhti support</a></span>
 </div></footer>
 </body>
 </html>
