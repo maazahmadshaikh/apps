@@ -331,3 +331,14 @@ section + section { padding-top: 0; }
 .demo .muted { color: #c7d1e8; }
 .demo + p, .wordcards + p { margin-top: 12px; }
 @media (max-width: 820px) { .masthead-icon { order: -1; width: 72px; height: 72px; border-radius: 17px; } }
+/* after ChatGPT's design review: larger script names, a clear "open" arrow, shorter masthead on phones */
+.tile { position: relative; }
+.tile-ar { font-size: 1.65rem; line-height: 1.9; }
+.tile-dev { font-size: 1.1rem; color: var(--accent); margin-inline-start: .5em; }
+.tile::after { content: "→"; position: absolute; right: 24px; bottom: 20px; font-size: 1.4rem; line-height: 1; color: var(--accent); transition: transform .22s ease; }
+.tile:hover::after { transform: translateX(4px); }
+@media (max-width: 600px) {
+  .masthead { padding-block: 28px 32px; }
+  .masthead .lead { font-size: 1.05rem; }
+  section { padding-block: 28px; }
+}
