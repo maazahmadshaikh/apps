@@ -5,8 +5,10 @@ import { createHash } from 'node:crypto'
 const dist = 'dist'
 const files = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? files(join(d, f)) : [join(d, f)]))
 const all = files(dist).map((f) => relative(dist, f)).filter((f) => !['sw.js', 'precache.json'].includes(f)).sort()
-// The city list is large and only needed for search: cached when first used, not up front.
-const precache = all.filter((f) => f !== 'data/cities.json').map((f) => `./${f}`)
+// The city list is large and only needed for search, and the 1024 px icon only for installing and store packages:
+// both are cached when first used, not up front.
+const later = new Set(['data/cities.json', 'icons/icon-1024.png'])
+const precache = all.filter((f) => !later.has(f)).map((f) => `./${f}`)
 writeFileSync(join(dist, 'precache.json'), JSON.stringify(precache))
 const hash = createHash('sha256')
 for (const f of all) hash.update(f).update(readFileSync(join(dist, f)))

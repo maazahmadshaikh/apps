@@ -4,6 +4,7 @@ import {
   type AsrMethod, type CalculationMethodOption, type HighLatitudeOption, type PolarRule, type PrayerKind, type School, type Tradition,
   CustomRanges, HIGH_LATITUDE_OPTIONS, PRAYER_KINDS, ShiaDefaults, chooseSchool, chooseTradition, methodOptions, schoolOptions,
 } from '../core/settings'
+import { chime, notificationsSupported, unlockSound } from '../alerts'
 import { LANGUAGES, nativeName, t, tf } from '../i18n'
 import { ASR_TITLES, HIGH_LATITUDE_TITLES, METHOD_TITLES, POLAR_TITLES, PRAYER_NAMES, SCHOOL_TITLES, TRADITION_TITLES } from '../labels'
 import { update, updateSettings, useStore } from '../store'
@@ -64,7 +65,8 @@ function NumberField({ label, value, min, max, step = 1, onChange }: {
 }
 
 export function Settings() {
-  const { settings: s, place, language } = useStore()
+  const { settings: s, place, language, alerts, alertSound } = useStore()
+  const [permission, setPermission] = useState(notificationsSupported() ? Notification.permission : 'unsupported')
   const [picking, setPicking] = useState(false)
   const shia = s.tradition === 'shia'
   const c = s.customMethod
@@ -81,6 +83,21 @@ export function Settings() {
         ) : (
           <button type="button" onClick={() => setPicking(true)}>{t('Change')}</button>
         )}
+      </Section>
+
+      <Section title={t('Prayer alerts')}>
+        <Toggle label={t('Turn on prayer alerts')} checked={alerts} onChange={async (on) => {
+          unlockSound()
+          if (on && notificationsSupported() && Notification.permission === 'default') {
+            setPermission(await Notification.requestPermission())
+          }
+          update({ alerts: on })
+        }} />
+        <Toggle label={t('Alert sound')} checked={alertSound} onChange={(v) => { unlockSound(); update({ alertSound: v }) }} />
+        <button type="button" onClick={() => { unlockSound(); chime() }}>{t('Preview')}</button>
+        {alerts && permission === 'denied' && <p class="small warn">{t("Notifications are blocked for this site. Allow them in your browser's site settings, then turn alerts on again.")}</p>}
+        {alerts && permission === 'unsupported' && <p class="small warn">{t("This browser can't show notifications. Urooj will still play the chime while it's open.")}</p>}
+        <p class="muted small">{t("Alerts come only while Urooj is open, in a browser tab or as an installed app. A minimised window still rings; a closed one doesn't.")}</p>
       </Section>
 
       <Section title={t('Tradition')}>

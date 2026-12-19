@@ -137,3 +137,6 @@ select { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid var(
 /* Chevrons point the way the days run: mirrored in right-to-left languages. */
 .days .chev { display: block; }
 [dir='rtl'] .days .chev { transform: scaleX(-1); }
+
+.warn { color: #e8a25a; }
+.settings section button:not(.big) { margin-top: 0.5rem; }

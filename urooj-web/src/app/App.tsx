@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks'
 import { deviceLanguage, loadLanguage, t } from '../i18n'
+import { AlertWatcher } from './AlertWatcher'
 import { useStore } from '../store'
 import { Onboarding } from './Onboarding'
 import { Qibla } from './Qibla'
@@ -41,6 +42,7 @@ export function App() {
 
   return (
     <div class="app">
+      {state.alerts && <AlertWatcher />}
       <main>{tab === 'today' ? <Today /> : tab === 'qibla' ? <Qibla /> : <Settings />}</main>
       <nav class="tabs" aria-label="Urooj">
         {TABS.map(([id, label, icon]) => (

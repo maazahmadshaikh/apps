@@ -17,6 +17,13 @@ for (const file of files('src').filter((f) => /\.(ts|tsx)$/.test(f))) {
     literals.add(raw.replace(/\\'/g, "'").replace(/\\"/g, '"').replace(/\\\\/g, '\\'))
   }
 }
+// Strings only the web app has (tools/web-strings.json): { key: { lang: value } }, English being the key itself.
+const web = JSON.parse(readFileSync(new URL('./web-strings.json', import.meta.url), 'utf8'))
+delete web._note
+for (const [key, values] of Object.entries(web)) {
+  if (key in catalogue.strings) throw new Error(`web string already in the catalogue: ${key}`)
+  catalogue.strings[key] = { localizations: Object.fromEntries(Object.entries(values).map(([l, v]) => [l, { stringUnit: { value: v } }])) }
+}
 const used = [...literals].filter((k) => k && k in catalogue.strings).sort()
 
 function unitValue(loc) {

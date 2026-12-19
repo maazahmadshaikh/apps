@@ -16,12 +16,14 @@ export interface State {
   onboarded: boolean
   /** Sound the adhan chime and show a notification at prayer times while Urooj is open. */
   alerts: boolean
+  /** Play the chime with each alert. */
+  alertSound: boolean
 }
 
 const KEY = 'urooj.web.v1'
 
 function load(): State {
-  const base: State = { settings: defaultSettings(), place: null, language: null, onboarded: false, alerts: false }
+  const base: State = { settings: defaultSettings(), place: null, language: null, onboarded: false, alerts: false, alertSound: true }
   try {
     const raw = localStorage.getItem(KEY)
     if (!raw) return base
