@@ -11,7 +11,8 @@
     "typecheck": "tsc --noEmit",
     "strings": "node tools/build-strings.mjs",
     "cities": "node tools/build-cities.mjs",
-    "guides": "node tools/build-guides.mjs"
+    "guides": "node tools/build-guides.mjs",
+    "deploy": "node tools/deploy.mjs"
   },
   "license": "UNLICENSED",
   "devDependencies": {
