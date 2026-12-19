@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
 <title>Takhti: Learn to Read Urdu</title>
-<meta name="description" content="Takhti: learn to read Urdu (Nastaliq) script with the Hindi you already know. 25 units, from the first letters to newspapers, Premchand and Ghalib. No ads, no tracking.">
+<meta name="description" content="Takhti: learn to read Urdu (Nastaliq) script with the Hindi you already know, from the first letters to newspapers, Premchand and Ghalib. No ads, no tracking.">
+<meta name="theme-color" content="#201936">
 <link rel="icon" href="../assets/favicon.png">
 <link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -14,28 +17,47 @@
   <nav><a href="./" aria-current="page">Takhti</a><a href="privacy/">Privacy</a><a href="support/">Support</a></nav>
 </div></header>
 
-<main><div class="wrap">
-<div class="hero">
-  <img src="../assets/urdu-reader-icon.png" alt="Takhti app icon">
-  <div>
-    <h1>Takhti <span class="ar" lang="ur" dir="rtl">تختی</span></h1>
-    <p class="muted">Learn to read Urdu with the Hindi you already know. For iPhone.</p>
-    <p class="muted" lang="hi">जो हिंदी आप जानते हैं, उसी से उर्दू पढ़ें।</p>
-    <span class="badge">Coming soon to the App Store</span>
+<main class="flush">
+<div class="masthead masthead--takhti">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap masthead-grid">
+    <div>
+      <h1>Takhti <span class="ar" lang="ur" dir="rtl">تختی</span></h1>
+      <p class="lead" lang="hi">हिंदी पढ़ने वाले, उर्दू पढ़ना सीखें</p>
+      <!-- copy:takhti-lead (ChatGPT) -->
+      <p class="lead">If you read Hindi, you already know many of the words you will meet in Urdu. Takhti teaches you to read them in their own script, from your first letters to the poetry of Mir and Ghalib.</p>
+      <div class="get"><span class="pill">Coming soon to iPhone</span></div>
+    </div>
+    <img class="masthead-icon" src="../assets/urdu-reader-icon.png" width="96" height="96" alt="Takhti app icon">
   </div>
 </div>
 
-<p>If you speak Hindi, you already speak most of Urdu. What you're missing is the script. This course teaches it a few letters at a time, always through words you already know, and every Urdu word comes with its Devanagari spelling.</p>
+<section><div class="wrap">
+  <h2>You already know these words</h2>
+  <p class="muted">Tap a word to see its Hindi spelling. Every Urdu word in Takhti comes with its Devanagari spelling like this.</p>
+  <div class="wordcards">
+    <button type="button" class="wordcard"><span class="ar" lang="ur" dir="rtl">کتاب</span><span class="dev" lang="hi">किताब</span><span class="gloss">book</span></button>
+    <button type="button" class="wordcard"><span class="ar" lang="ur" dir="rtl">دل</span><span class="dev" lang="hi">दिल</span><span class="gloss">heart</span></button>
+    <button type="button" class="wordcard"><span class="ar" lang="ur" dir="rtl">زندگی</span><span class="dev" lang="hi">ज़िंदगी</span><span class="gloss">life</span></button>
+    <button type="button" class="wordcard"><span class="ar" lang="ur" dir="rtl">خبر</span><span class="dev" lang="hi">ख़बर</span><span class="gloss">news</span></button>
+    <button type="button" class="wordcard"><span class="ar" lang="ur" dir="rtl">دنیا</span><span class="dev" lang="hi">दुनिया</span><span class="gloss">world</span></button>
+    <button type="button" class="wordcard"><span class="ar" lang="ur" dir="rtl">شہر</span><span class="dev" lang="hi">शहर</span><span class="gloss">city</span></button>
+  </div>
+  <p class="small muted"><em>Takhti</em> (तख़्ती) is the wooden slate children learned their letters on.</p>
+</div></section>
 
-<div class="grid2">
-  <div class="card"><h3>From letters to Ghalib</h3><p class="small">25 units in six stages: the alphabet, nasal sounds and hamza, then signs, forms, headlines, longer prose and classical couplets, and finally Premchand's stories, Ghalib's letters, Iqbal's poems and a page printed in 1855.</p></div>
-  <div class="card"><h3>Learn by doing</h3><p class="small">Short lessons with many kinds of exercises: read the word, pick the spelling, build words from letters, match pairs, put sentences in order, read words in context and read against the clock.</p></div>
-  <div class="card"><h3>English or Hindi</h3><p class="small">The whole app and its guidebook are available in English and in Hindi. Switch any time.</p></div>
-  <div class="card"><h3>Real print and poetry</h3><p class="small">Read newspaper headlines, shop signs and forms, and couplets by Mir, Ghalib, Zauq and Dagh, each checked against Rekhta.</p></div>
-  <div class="card"><h3>Review that remembers</h3><p class="small">Words you miss come back in review until you know them. Daily goal, streaks, achievements and an optional reminder.</p></div>
-  <div class="card"><h3>Made by a linguist</h3><p class="small">Written by Maaz Ahmad Shaikh, a linguist (PhD, University of Alberta) who translates between Hindi and Urdu.</p></div>
-</div>
+<section class="reveal"><div class="wrap">
+  <div class="features three">
+  <div class="feature"><h3>From letters to Ghalib</h3><p>Step by step: the alphabet, nasal sounds and hamza, then signs, forms, headlines, longer prose and classical couplets, and finally Premchand's stories, Ghalib's letters, Iqbal's poems and a page printed in 1855.</p></div>
+  <div class="feature"><h3>Learn by doing</h3><p>Short lessons with many kinds of exercises: read the word, pick the spelling, build words from letters, match pairs, put sentences in order, read words in context and read against the clock.</p></div>
+  <div class="feature"><h3>English or Hindi</h3><p>The whole app and its guidebook are available in English and in Hindi. Switch any time.</p></div>
+  <div class="feature"><h3>Real print and poetry</h3><p>Read newspaper headlines, shop signs and forms, and couplets by Mir, Ghalib, Zauq and Dagh, each checked against Rekhta.</p></div>
+  <div class="feature"><h3>Review that remembers</h3><p>Words you miss come back in review until you know them. Daily goal, streaks, achievements and an optional reminder.</p></div>
+  <div class="feature"><h3>Made by a linguist</h3><p>Written by Maaz Ahmad Shaikh, a linguist (PhD, University of Alberta) who translates between Hindi and Urdu.</p></div>
+  </div>
+</div></section>
 
+<section class="reveal"><div class="wrap"><div class="prose">
 <h2>Private by design</h2>
 <p>No account, no ads, no analytics. Your progress stays on your iPhone. Read the <a href="privacy/">privacy policy</a>.</p>
 
@@ -44,11 +66,12 @@
 
 <h2>Help</h2>
 <p>Questions or a problem? See <a href="support/">support</a>.</p>
-</div></main>
+</div></div></section>
+</main>
 
 <footer class="site"><div class="wrap">
   <span>© 2026 Maaz Ahmad Shaikh</span>
-  <span><a href="privacy/">Privacy</a> · <a href="support/">Support</a></span>
+  <span><a href="privacy/">Privacy</a> · <a href="support/">Support</a> · <a href="../">Other apps</a></span>
 </div></footer>
 </body>
 </html>

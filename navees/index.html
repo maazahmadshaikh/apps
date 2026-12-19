@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Navees Keyboard</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+<title>Navees: Phonetic Keyboard for 40 Languages</title>
 <meta name="description" content="Navees: type 40 languages phonetically on iPhone and iPad, from Hindi, Urdu and Tamil to Arabic and Greek. Works without Full Access, collects nothing.">
+<meta name="theme-color" content="#0b2d3d">
 <link rel="icon" href="../assets/favicon.png">
 <link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -14,25 +17,47 @@
   <nav><a href="./" aria-current="page">Navees</a><a href="privacy/">Privacy</a><a href="support/">Support</a></nav>
 </div></header>
 
-<main><div class="wrap">
-<div class="hero">
-  <img src="../assets/navees-icon.png" alt="Navees app icon">
-  <div>
-    <h1>Navees <span class="ar" lang="ur" dir="rtl">نویس</span></h1>
-    <p class="muted">A phonetic keyboard for 40 languages, for iPhone and iPad. Type the way you speak, in Roman letters, and get your language in its own script.</p>
-    <span class="badge">In testing</span>
+<main class="flush">
+<div class="masthead masthead--navees">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap masthead-grid">
+    <div>
+      <h1>Navees <span class="ar" lang="ur" dir="rtl">نویس</span></h1>
+      <!-- copy:navees-lead (ChatGPT) -->
+      <p class="lead">Type the way you speak, using Roman letters, and see your words appear in your language’s own script. Navees is a phonetic keyboard for 40 languages on iPhone and iPad.</p>
+      <div class="get"><span class="pill">Coming soon: in testing now</span></div>
+    </div>
+    <img class="masthead-icon" src="../assets/navees-icon.png" width="96" height="96" alt="Navees app icon">
   </div>
 </div>
 
-<p><em>Navees</em> means “one who writes”, as in <em>khushnavees</em>, a calligrapher. Type <em>vanakkam</em> in Tamil and Navees writes வணக்கம். Type <em>zaroorat</em>, <em>jarurat</em> or <em>zarurat</em> in Hindi and it writes ज़रूरत. Type <em>kaise ho</em> in Urdu and it writes کیسے ہو, or <em>kalimera</em> in Greek and it writes Καλημέρα.</p>
+<section><div class="wrap">
+  <div class="demo" data-demo>
+    <p class="small muted" id="demo-label">Pick a language and watch it type.</p>
+    <div class="demo-roman" aria-hidden="true">vanakkam</div>
+    <div class="demo-out" lang="ta">வணக்கம்</div>
+    <div class="demo-chips" role="group" aria-labelledby="demo-label">
+      <button type="button" data-roman="vanakkam" data-out="வணக்கம்" data-lang="ta" data-dir="ltr">Tamil</button>
+      <button type="button" data-roman="jarurat" data-out="ज़रूरत" data-lang="hi" data-dir="ltr">Hindi</button>
+      <button type="button" data-roman="kaise ho" data-out="کیسے ہو" data-lang="ur" data-dir="rtl">Urdu</button>
+      <button type="button" data-roman="kalimera" data-out="Καλημέρα" data-lang="el" data-dir="ltr">Greek</button>
+    </div>
+    <p class="sr-only" aria-live="polite"></p>
+  </div>
+  <p class="small muted">In Hindi, <em>zaroorat</em>, <em>jarurat</em> and <em>zarurat</em> all give ज़रूरत. <em>Navees</em> means “one who writes”, as in <em>khushnavees</em>, a calligrapher.</p>
+</div></section>
 
-<div class="grid2">
-  <div class="card"><h3>40 languages</h3><p class="small">Download only the ones you use. Each has its own script mode and a Roman mode with completion and next-word suggestions.</p></div>
-  <div class="card"><h3>Hindi as people speak it</h3><p class="small">Urdu-origin words get their nuqta (ज़रूरत, फ़िल्म, ग़लत), even when you type them plainly, like jarurat. Switch the nuqta or the chandrabindu off if you write without them.</p></div>
-  <div class="card"><h3>Names and regional words</h3><p class="small">Built with words from Ladakh, Azamgarh and other places big keyboards overlook. Tap ⌄ on the suggestion bar for up to 12 spellings.</p></div>
-  <div class="card"><h3>A keyboard that feels familiar</h3><p class="small">Comma and full stop beside the space bar (। in Hindi, ۔ in Urdu), and touch and hold for more marks.</p></div>
-</div>
+<section class="reveal"><div class="wrap">
+  <div class="features">
+    <!-- copy:navees-cards (ChatGPT, then the two cards from the old page) -->
+    <div class="feature"><h3>Your language, your script</h3><p>Each of the 40 languages has its own script mode and a Roman mode, with completion and next-word suggestions. Download only the ones you use.</p></div>
+    <div class="feature"><h3>More than one way to type</h3><p>Urdu-origin words in Hindi get their nuqta (ज़रूरत, फ़िल्म, ग़लत), even when you type them plainly. Switch the nuqta or the chandrabindu off if you write without them.</p></div>
+    <div class="feature"><h3>Names and regional words</h3><p>Built with words from Ladakh, Azamgarh and other places big keyboards overlook. Tap ⌄ on the suggestion bar for up to 12 spellings.</p></div>
+    <div class="feature"><h3>A keyboard that feels familiar</h3><p>Comma and full stop beside the space bar (। in Hindi, ۔ in Urdu), and touch and hold for more marks.</p></div>
+  </div>
+</div></section>
 
+<section class="reveal"><div class="wrap"><div class="prose">
 <h2>Languages</h2>
 <p class="small">Hindi, Urdu, Marathi, Nepali, Gujarati, Punjabi (Gurmukhi and Shahmukhi), Bengali, Sindhi, Kashmiri, Persian, Tamil, Telugu, Kannada, Malayalam, Odia, Assamese, Konkani, Maithili, Dogri, Sanskrit, Bodo, Sinhala, Bhojpuri, Awadhi, Pashto, Kurdish (Sorani), Uyghur, Amharic, Tigrinya, Arabic, Mongolian, Khmer, Burmese, Georgian, Armenian, Greek, Tajik, Kazakh, Kyrgyz and Balochi.</p>
 
@@ -66,11 +91,12 @@
 
 <h2>Help</h2>
 <p>Questions or a problem? See <a href="support/">support</a>.</p>
-</div></main>
+</div></div></section>
+</main>
 
 <footer class="site"><div class="wrap">
   <span>© 2026 Maaz Ahmad Shaikh</span>
-  <span><a href="privacy/">Privacy</a> · <a href="support/">Support</a></span>
+  <span><a href="privacy/">Privacy</a> · <a href="support/">Support</a> · <a href="../">Other apps</a></span>
 </div></footer>
 </body>
 </html>
