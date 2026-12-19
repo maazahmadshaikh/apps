@@ -298,3 +298,20 @@ ol.ayahs li.current { background: color-mix(in srgb, var(--accent) 16%, transpar
 .player .warn { flex-basis: 100%; margin: 0; }
 body:has(.player) main { padding-bottom: 140px; }
 .player strong { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Quran translations */
+.translation-pick { background: var(--glass); border: 1px solid var(--line); border-radius: 10px; padding: 0.35rem 0.5rem; max-width: 14rem; }
+.translation-pick option { background: #0A1636; }
+.row-buttons a { color: var(--accent); }
+.translations-link { margin-top: 1rem; }
+.translations ul.plain li { display: flex; flex-direction: column; gap: 0.5rem; }
+.translation-row { display: flex; align-items: center; gap: 0.75rem; justify-content: space-between; }
+li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
+.translation-row .names { display: flex; flex-direction: column; gap: 0.1rem; flex: 1; min-width: 12rem; text-align: start; }
+.translation-row .choose { flex: 1; display: flex; align-items: center; gap: 0.75rem; background: none; border: 0; padding: 0; text-align: start; color: var(--text); }
+.translation-row .check { color: var(--accent); font-size: 1.2rem; }
+.translation-row .delete { font-size: 0.85rem; }
+.download-row { display: flex; align-items: center; gap: 0.75rem; flex: 1; min-width: 12rem; }
+.download-row progress { flex: 1; accent-color: var(--accent); }
+.ayah-en[dir='rtl'] p { line-height: 2; }
+.ayah-en[lang='ur'] { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting", var(--rounded, sans-serif); }
