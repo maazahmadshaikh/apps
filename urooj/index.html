@@ -14,12 +14,13 @@
 <link rel="stylesheet" href="urooj.css">
 </head>
 <body>
+<main>
 <div class="sky" id="sky">
   <div class="stars"></div>
-  <header class="wrap top">
+  <div class="wrap top">
     <a href="../">Maaz Shaikh Apps</a>
-    <nav><a href="privacy/">Privacy</a><a href="support/">Support</a></nav>
-  </header>
+    <nav aria-label="Urooj pages"><a href="privacy/">Privacy</a><a href="support/">Support</a></nav>
+  </div>
   <div class="wrap">
     <div class="intro">
       <h1>Urooj <span class="ar" lang="ur" dir="rtl">عروج</span></h1>
@@ -41,27 +42,26 @@
   <div class="ground"><div class="wrap read">
     <div class="phase" id="phase">Zenith</div>
     <p id="say" aria-live="polite">The sun’s highest point: urooj. Dhuhr begins just after it.</p>
-    <input id="time" type="range" min="2" max="22" step="0.05" value="12" aria-label="Move the sun through the day">
+    <input id="time" type="range" min="2" max="22" step="0.25" value="12" aria-label="Move the sun through the day">
     <small>Drag the sun. This is a simple picture of a day; the app works out the real times for your place.</small>
   </div></div>
 </div>
 
-<main>
 <section><div class="wrap tour">
   <div>
     <h2>What’s inside</h2>
     <div class="tabs" role="tablist" aria-label="Parts of the app">
-      <button role="tab" aria-selected="true" data-s="today" data-c="Iqamah times provided by Masjidbox"><b>Prayer times</b><span>Worked out on your device, with all the major calculation methods, Hanafi or standard Asr, and rules for high latitudes. Reminders, and a Fajr alarm that moves with Fajr.</span></button>
-      <button role="tab" data-s="quran" data-c="Word-by-word highlighting is a Supporter extra"><b>The Quran</b><span>Read with a translation and listen ayah by ayah, with the recitation you choose. Translations come in many languages, shown exactly as published.</span></button>
-      <button role="tab" data-s="tajweed" data-c="Coloured tajweed on a white page"><b>Tajweed colours</b><span>See the rules of recitation in colour while you read, on a white or beige page. Or read the Madinah mushaf pages, or the IndoPak script.</span></button>
-      <button role="tab" data-s="masjids" data-c="Masjid data provided by Masjidbox"><b>Masjids near you</b><span>Find masjids on the map, choose yours and see its iqamah times beside the prayer times.</span></button>
-      <button role="tab" data-s="sun" data-c="Edmonton in December"><b>The sun’s path</b><span>See where the sun is now and where each prayer falls on its way across your sky.</span></button>
-      <button role="tab" data-s="guide" data-c="Each school’s view, with its sources"><b>Guides with sources</b><span>Wudu and tayammum, the Sunnah of prayer, travelling, and prayer at high latitudes. Each school’s view is shown with checked references.</span></button>
-      <button role="tab" data-s="tasbeeh" data-c="Tap anywhere to count"><b>Tasbeeh</b><span>Count the dhikr after prayer with a tap anywhere on the screen.</span></button>
+      <button role="tab" aria-controls="tour-panel" aria-selected="true" data-s="today" data-c="Iqamah times for a masjid listed on Masjidbox"><b>Prayer times</b><span>Worked out on your device, with all the major calculation methods, Hanafi or standard Asr, and rules for high latitudes. Reminders, and a Fajr alarm that moves with Fajr.</span></button>
+      <button role="tab" aria-controls="tour-panel" data-s="quran" data-c="Word-by-word highlighting is a Supporter extra"><b>The Quran</b><span>Read with a translation and listen ayah by ayah, with the recitation you choose. Translations come in many languages, shown exactly as published.</span></button>
+      <button role="tab" aria-controls="tour-panel" data-s="tajweed" data-c="Coloured tajweed on a white page"><b>Tajweed colours</b><span>See the rules of recitation in colour while you read, on a white or beige page. Or read the Madinah mushaf pages, or the IndoPak script.</span></button>
+      <button role="tab" aria-controls="tour-panel" data-s="masjids" data-c="Masjid search by Masjidbox"><b>Masjids near you</b><span>Find masjids on the map, choose yours and see its iqamah times beside the prayer times.</span></button>
+      <button role="tab" aria-controls="tour-panel" data-s="sun" data-c="Edmonton in December"><b>The sun’s path</b><span>See where the sun is now and where each prayer falls on its way across your sky.</span></button>
+      <button role="tab" aria-controls="tour-panel" data-s="guide" data-c="Each school’s view, with its sources"><b>Guides with sources</b><span>Wudu and tayammum, the Sunnah of prayer, travelling, and prayer at high latitudes. Each school’s view is shown with checked references.</span></button>
+      <button role="tab" aria-controls="tour-panel" data-s="tasbeeh" data-c="Tap anywhere to count"><b>Tasbeeh</b><span>Count the dhikr after prayer with a tap anywhere on the screen.</span></button>
     </div>
   </div>
   <p id="what"></p>
-  <figure class="phone"><div id="shots"><img class="on" src="img/today.webp" width="640" height="1391" alt="Prayer times in Urooj"></div><figcaption id="cap">Iqamah times provided by Masjidbox</figcaption></figure>
+  <figure class="phone" id="tour-panel" role="tabpanel"><div id="shots"><img class="on" src="img/today.webp" width="640" height="1391" alt="Prayer times in Urooj"></div><figcaption id="cap">Iqamah times for a masjid listed on Masjidbox</figcaption></figure>
 </div></section>
 
 <section class="band"><div class="wrap watch">
@@ -70,8 +70,8 @@
 </div></section>
 
 <section><div class="wrap free">
-  <div><h2>Private</h2><p>No account, no ads, no analytics and no tracking. Prayer times are worked out on your device, and your prayer tracker and settings stay there. <a href="privacy/">Read the privacy policy</a></p></div>
-  <div><h2>Free</h2><p>Everything that helps you pray is free. If Urooj helps you, you can become a Supporter and get a few extras as thanks: the Living Sky background, colour themes, app icons, widget designs and Ask the guides, and word-by-word highlighting in the Quran. Everything you need to pray, including the full guides and the Quran, stays free for everyone.</p></div>
+  <div><h2>Private</h2><p>No account, no ads, no analytics and no tracking. Prayer times are worked out on your device, and your prayer tracker and settings are kept on your device. <a href="privacy/">Read the privacy policy</a></p></div>
+  <div><h2>Free</h2><p>If Urooj helps you, you can become a Supporter and get a few extras as thanks: the Living Sky background, colour themes, alternate app icons, extra widget designs, Ask the guides, and word-by-word highlighting in the Quran. Everything you need to pray, including the full guides and the Quran, stays free for everyone.</p></div>
   <div><h2>In 32 languages</h2><p>Choose the app’s language inside Urooj, whatever your phone is set to.</p></div>
   <div><h2>From Edmonton</h2><p>Urooj is made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada. Questions and corrections are welcome. <a href="support/">Get in touch</a></p></div>
 </div></section>
@@ -82,8 +82,8 @@
 
 <footer><div class="wrap"><details><summary>Credits</summary>
 <p>Madinah mushaf pages: <a href="https://qurancomplex.gov.sa/">King Fahd Glorious Qur’an Printing Complex</a>, shown unchanged.</p>
-<p>IndoPak Nastaleeq text: Ayman Siddiqui and R. Siddiqua, from the <a href="https://qul.tarteel.ai/resources/quran-script/59">Quranic Universal Library</a> by Tarteel. Font: <a href="https://qul.tarteel.ai/resources/font/242">AlQuran IndoPak by QuranWBW</a>, by Ayman Siddiqui, based on the Al Qalam Quran Majeed fonts. Both are shown unchanged and free for everyone.</p>
-<p>Masjid data and iqamah times: Masjidbox.</p></details></div>
+<p>IndoPak Nastaleeq text: Ayman Siddiqui and R. Siddiqua, from the <a href="https://qul.tarteel.ai/resources/quran-script/59">Quranic Universal Library</a> by Tarteel. Font: <a href="https://qul.tarteel.ai/resources/font/242">AlQuran IndoPak by QuranWBW</a>, by Ayman Siddiqui, based on the Al Qalam Quran Majeed fonts. Both are shown unchanged.</p>
+<p>Masjid search, and iqamah times for masjids listed there: Masjidbox.</p></details></div>
 <div class="wrap"><span>© 2026 Maaz Ahmad Shaikh</span><span><a href="privacy/">Privacy</a> · <a href="support/">Support</a> · <a href="../">Other apps</a></span></div></footer>
 <script src="urooj.js" defer></script>
 </body>

@@ -1,5 +1,4 @@
 // Small enhancements for the home, Navees and Takhti pages. No libraries, no network requests, nothing stored.
-// Written by Gemini from Claude's brief; checked by Claude.
 (() => {
   "use strict";
 
@@ -17,7 +16,7 @@
         entry.target.classList.add("is-visible");
         observer.unobserve(entry.target);
       }
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0 });
     reveals.forEach((el) => observer.observe(el));
   }
 
@@ -30,12 +29,16 @@
     const liveEl = demo.querySelector("[aria-live]");
     let typeTimer = 0;
     let cycleTimer = 0;
-    let userTookControl = false;
+    let current = 0;
+    let stopped = false;
 
     const clearTimers = () => { window.clearInterval(typeTimer); window.clearTimeout(cycleTimer); };
 
-    const activate = (chip, animate) => {
+    // announce is true only for a visitor's own choice, so the automatic cycle stays quiet for screen readers
+    const activate = (index, animate, announce) => {
       clearTimers();
+      current = index;
+      const chip = chips[index];
       const roman = chip.dataset.roman || "";
       const output = chip.dataset.out || "";
       chips.forEach((b) => b.setAttribute("aria-pressed", String(b === chip)));
@@ -45,7 +48,7 @@
       const done = () => {
         romanEl.textContent = roman;
         outEl.textContent = output;
-        if (liveEl) liveEl.textContent = chip.textContent.trim() + ": " + roman + ", " + output;
+        if (announce && liveEl) liveEl.textContent = chip.textContent.trim() + ": " + roman + ", " + output;
       };
       if (reducedMotion || !animate) { done(); return; }
       romanEl.textContent = "";
@@ -58,20 +61,29 @@
       }, 90);
     };
 
-    const scheduleNext = (current) => {
-      if (reducedMotion || userTookControl || chips.length < 2) return;
+    // Show each language once, then stop; stop at once if the visitor points at or moves into the demo
+    const stop = () => {
+      if (stopped) return;
+      stopped = true;
+      clearTimers();
+      activate(current, false, false);
+    };
+    const scheduleNext = () => {
+      if (stopped || reducedMotion || chips.length < 2) return;
       cycleTimer = window.setTimeout(() => {
-        const next = (current + 1) % chips.length;
-        activate(chips[next], true);
-        scheduleNext(next);
+        const next = current + 1;
+        if (next >= chips.length) { stopped = true; return; }
+        activate(next, true, false);
+        scheduleNext();
       }, 4000);
     };
 
-    chips.forEach((chip) => {
-      chip.addEventListener("click", () => { userTookControl = true; activate(chip, true); });
-      chip.addEventListener("focus", () => { if (!userTookControl) { userTookControl = true; clearTimers(); } });
+    demo.addEventListener("mouseenter", stop);
+    demo.addEventListener("focusin", stop);
+    chips.forEach((chip, index) => {
+      chip.addEventListener("click", () => { stopped = true; activate(index, true, true); });
     });
-    if (chips.length) { activate(chips[0], false); scheduleNext(0); }
+    if (chips.length) { activate(0, false, false); scheduleNext(); }
   }
 
   // 3. Takhti: tap an Urdu word to see its Hindi spelling

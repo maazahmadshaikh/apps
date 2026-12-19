@@ -8,9 +8,10 @@ h1,h2,.phase { font-family:ui-serif,"New York",Georgia,"Times New Roman",serif; 
 h2 { font-size:clamp(1.7rem,3.6vw,2.5rem); }
 p { margin:0; }
 a { color:var(--link); text-underline-offset:3px; }
-:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+:focus-visible { outline:3px solid var(--link); outline-offset:3px; }
+.sky :focus-visible, .ground :focus-visible, .band :focus-visible { outline-color:var(--gold); }
 .wrap { max-width:70rem; margin:0 auto; padding:0 20px; }
-.ar { font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif; font-style:normal; font-weight:400; }
+.ar { font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Noto Naskh Arabic",serif; font-style:normal; font-weight:400; }
 
 .sky { position:relative; color:#fff; background:linear-gradient(var(--s1,#1c4f93),var(--s2,#4b86c4) 62%,var(--s3,#a9c9e2)); overflow:hidden; }
 .sky a { color:inherit; }
@@ -82,4 +83,9 @@ footer details p { margin-top:8px; }
   .dial { margin-inline:-20px; }
   .read p { min-height:4.9em; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .phone img { transition:none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *, *::before, *::after { transition:none !important; animation:none !important; } }
+
+/* Without JavaScript the sun can't move, so hide the dial and its controls */
+html:not(.js) .dial, html:not(.js) .read input, html:not(.js) .read small { display:none; }
+/* Day labels stay readable where they cross the arc */
+#dots text { paint-order:stroke; stroke:rgba(10,22,54,.55); stroke-width:4px; stroke-linejoin:round; }

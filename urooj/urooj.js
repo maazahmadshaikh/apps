@@ -15,7 +15,7 @@
     [12.25, 'Dhuhr', 'Begins when the sun has passed its highest point.'],
     [15.4, 'Asr', 'Begins when shadows have grown to a set length. The schools differ on which, and Urooj lets you choose.'],
     [18, 'Maghrib', 'Begins when the sun has set.'],
-    [19.5, 'Isha', 'Begins when the twilight has gone.']];
+    [19.5, 'Isha', 'Its time is tied to the fading twilight; the schools differ on the details.']];
   // sky colours by the sun's height: top, middle, horizon
   var skies = [[-1, [6, 12, 34], [10, 22, 54], [20, 34, 78]], [-.36, [10, 20, 54], [34, 44, 98], [92, 72, 120]],
     [-.05, [30, 44, 98], [134, 88, 124], [222, 134, 92]], [.2, [38, 84, 146], [112, 140, 178], [226, 180, 130]],
@@ -60,10 +60,11 @@
 
   var tabs = [].slice.call(document.querySelectorAll('.tabs button'));
   tabs.forEach(function (b, i) {
+    b.id = 'tab-' + b.dataset.s;
     var im = i === 0 && $('shots').querySelector('img');   // the first screenshot is already in the page
     if (!im) {
       im = new Image(); im.alt = b.querySelector('b').textContent + ' in Urooj'; im.width = 640; im.height = 1391;
-      im.src = 'img/' + b.dataset.s + '.webp'; $('shots').appendChild(im);
+      im.loading = 'lazy'; im.decoding = 'async'; im.src = 'img/' + b.dataset.s + '.webp'; $('shots').appendChild(im);
     }
     b._im = im;
     b.addEventListener('click', function () { pick(i); });
@@ -79,7 +80,8 @@
     });
     $('what').textContent = tabs[i].querySelector('span').textContent;
     $('cap').textContent = tabs[i].dataset.c;
-    if (small.matches) { var row = tabs[i].parentNode; row.scrollTo({ left: tabs[i].offsetLeft - 20, behavior: 'smooth' }); }
+    $('tour-panel').setAttribute('aria-labelledby', tabs[i].id);
+    if (small.matches) { var row = tabs[i].parentNode; row.scrollTo({ left: tabs[i].offsetLeft - 20, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
   }
   pick(0);
 })();

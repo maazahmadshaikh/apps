@@ -29,7 +29,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--paper);
@@ -50,7 +50,8 @@ p { margin: 0 0 1rem; }
 ul { margin: 0 0 1rem; padding-inline-start: 1.25rem; }
 li { margin: 4px 0; }
 a { color: var(--link); text-underline-offset: 3px; }
-:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 6px; }
+.masthead :focus-visible, .demo :focus-visible { outline-color: var(--gold); }
 
 .wrap { max-width: 70rem; margin: 0 auto; padding: 0 20px; }
 .prose { max-width: 46rem; }
@@ -283,8 +284,9 @@ footer.site a { color: inherit; }
 .wordcard .ar { display: block; font-size: 2.1rem; }
 .wordcard .gloss { display: block; margin-top: 6px; font-size: .92rem; color: var(--soft); }
 .wordcard .dev { display: block; margin-top: 6px; font-weight: 600; font-size: 1.2rem; color: var(--accent); }
-.js .wordcard .dev { visibility: hidden; }
-.js .wordcard[aria-pressed="true"] .dev { visibility: visible; }
+/* Hidden by opacity only, so screen readers always hear the full card */
+.js .wordcard .dev { opacity: 0; transition: opacity .2s ease; }
+.js .wordcard[aria-pressed="true"] .dev { opacity: 1; }
 
 /* Privacy promises */
 .promise {
@@ -342,3 +344,13 @@ section + section { padding-top: 0; }
   .masthead .lead { font-size: 1.05rem; }
   section { padding-block: 28px; }
 }
+
+@media print { .js .reveal { opacity: 1; transform: none; } }
+/* On phones the header scrolls away instead of covering the page */
+@media (max-width: 600px) {
+  header.site { position: static; }
+  html { scroll-padding-top: 0; }
+}
+/* Instructions for the demos only make sense when they can respond */
+html:not(.js) .needs-js { display: none; }
+.js .no-js-only { display: none; }

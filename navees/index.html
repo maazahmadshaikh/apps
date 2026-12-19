@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
 <title>Navees: Phonetic Keyboard for 40 Languages</title>
-<meta name="description" content="Navees: type 40 languages phonetically on iPhone and iPad, from Hindi, Urdu and Tamil to Arabic and Greek. Works without Full Access, collects nothing.">
+<meta name="description" content="Navees: type 40 languages phonetically on iPhone and iPad, from Hindi, Urdu and Tamil to Arabic and Greek. Works without Full Access; nothing you type is collected.">
 <meta name="theme-color" content="#0b2d3d">
 <link rel="icon" href="../assets/favicon.png">
 <link rel="stylesheet" href="../assets/style.css">
@@ -33,27 +33,29 @@
 
 <section><div class="wrap">
   <div class="demo" data-demo>
-    <p class="small muted" id="demo-label">Pick a language and watch it type.</p>
+    <p class="small muted needs-js" id="demo-label">Pick a language and watch it type.</p>
     <div class="demo-roman" aria-hidden="true">vanakkam</div>
     <div class="demo-out" lang="ta">வணக்கம்</div>
-    <div class="demo-chips" role="group" aria-labelledby="demo-label">
+    <div class="demo-chips needs-js" role="group" aria-labelledby="demo-label">
       <button type="button" data-roman="vanakkam" data-out="வணக்கம்" data-lang="ta" data-dir="ltr">Tamil</button>
       <button type="button" data-roman="jarurat" data-out="ज़रूरत" data-lang="hi" data-dir="ltr">Hindi</button>
       <button type="button" data-roman="kaise ho" data-out="کیسے ہو" data-lang="ur" data-dir="rtl">Urdu</button>
       <button type="button" data-roman="kalimera" data-out="Καλημέρα" data-lang="el" data-dir="ltr">Greek</button>
     </div>
     <p class="sr-only" aria-live="polite"></p>
+    <p class="small muted no-js-only">Also: <em>jarurat</em> gives <span lang="hi">ज़रूरत</span> in Hindi, <em>kaise ho</em> gives <span class="ar" lang="ur" dir="rtl">کیسے ہو</span> in Urdu, and <em>kalimera</em> gives <span lang="el">Καλημέρα</span> in Greek.</p>
   </div>
-  <p class="small muted">In Hindi, <em>zaroorat</em>, <em>jarurat</em> and <em>zarurat</em> all give ज़रूरत. <em>Navees</em> means “one who writes”, as in <em>khushnavees</em>, a calligrapher.</p>
+  <p class="small muted">In Hindi, <em>zaroorat</em>, <em>jarurat</em> and <em>zarurat</em> all give <span lang="hi">ज़रूरत</span>. <em>Navees</em> means “one who writes”, as in <em>khushnavees</em>, a calligrapher.</p>
 </div></section>
 
 <section class="reveal"><div class="wrap">
+  <h2>What it does</h2>
   <div class="features">
     <!-- copy:navees-cards (ChatGPT, then the two cards from the old page) -->
     <div class="feature"><h3>Your language, your script</h3><p>Each of the 40 languages has its own script mode and a Roman mode, with completion and next-word suggestions. Download only the ones you use.</p></div>
-    <div class="feature"><h3>More than one way to type</h3><p>Urdu-origin words in Hindi get their nuqta (ज़रूरत, फ़िल्म, ग़लत), even when you type them plainly. Switch the nuqta or the chandrabindu off if you write without them.</p></div>
+    <div class="feature"><h3>More than one way to type</h3><p>Urdu-origin words in Hindi get their nuqta (<span lang="hi">ज़रूरत, फ़िल्म, ग़लत</span>), even when you type them plainly. Switch the nuqta or the chandrabindu off if you write without them.</p></div>
     <div class="feature"><h3>Names and regional words</h3><p>Built with words from Ladakh, Azamgarh and other places big keyboards overlook. Tap ⌄ on the suggestion bar for up to 12 spellings.</p></div>
-    <div class="feature"><h3>A keyboard that feels familiar</h3><p>Comma and full stop beside the space bar (। in Hindi, ۔ in Urdu), and touch and hold for more marks.</p></div>
+    <div class="feature"><h3>A keyboard that feels familiar</h3><p>Comma and full stop beside the space bar (<span lang="hi">।</span> in Hindi, <span lang="ur" dir="rtl">۔</span> in Urdu), and touch and hold for more marks.</p></div>
     <div class="feature"><h3>Made by a linguist</h3><p>Built by Maaz Ahmad Shaikh, a linguist (PhD, University of Alberta) whose research runs from the Awadhi of Azamgarh to Zangskari in Ladakh.</p></div>
   </div>
 </div></section>
@@ -64,7 +66,7 @@
 
 <h2>Private by design</h2>
 <ul>
-  <li>Works without Full Access, so the keyboard can't reach the internet</li>
+  <li>Works without Full Access, so the keyboard can’t reach the internet</li>
   <li>Nothing you type is collected, logged or sent anywhere</li>
   <li>The words it learns from you stay on your device, are marked to be left out of iCloud Backup, and can be erased with “Forget learned words”</li>
   <li>No account, no ads, no analytics</li>
@@ -75,17 +77,17 @@
 <p>Navees is free to use with one language at a time, its Roman-letter style and English, with suggestions, emoji, text shortcuts and every spelling setting. Navees Pro is a one-time purchase, not a subscription. It adds two or more languages on the keyboard at once, the number row, learning your new words as you type in Roman letters, and keyboard themes. You can try it free for 14 days; nothing is charged when the trial ends.</p>
 
 <h2>How accurate is it?</h2>
-<p>We compared Navees with Google's Hindi and Urdu transliteration (Google Input Tools) on the same test words, in December 2026. The figures show how often the right spelling is the first suggestion.</p>
-<div class="table-scroll">
+<p>I compared Navees with Google’s Hindi and Urdu transliteration (Google Input Tools) on the same test words, in December 2026. The figures show how often the right spelling is the first suggestion.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Accuracy results">
 <table>
   <tr><th>Test</th><th>Words</th><th>Navees</th><th>Google</th></tr>
   <tr><td>Everyday Hindi words (public test sets: Dakshina, Aksharantar)</td><td>2,000</td><td>62%</td><td>63%</td></tr>
   <tr><td>Hindi in running text (Dakshina sentences)</td><td>5,155</td><td>90%</td><td>86%</td></tr>
-  <tr><td>Urdu-origin Hindi words typed plainly, e.g. <em>jarurat</em> (our own test set)</td><td>1,500</td><td>96%</td><td>8%</td></tr>
+  <tr><td>Urdu-origin Hindi words typed plainly, e.g. <em>jarurat</em> (my own test set, not an independent one)</td><td>1,500</td><td>96%</td><td>8%</td></tr>
   <tr><td>Urdu words (Aksharantar Urdu test set, independent part)</td><td>577</td><td>35%</td><td>28%</td></tr>
 </table>
 </div>
-<p class="small">Where Navees loses: words that aren't in its word list. On those, Google guesses better (42% vs 27% in Hindi). The method and the full results are in <a href="https://github.com/maazahmadshaikh/apps/tree/main/navees/benchmark">the benchmark folder</a>.</p>
+<p class="small">Where Navees loses: words that aren’t in its word list. On those, Google guesses better (42% vs 27% in Hindi). The method and the full results are in <a href="https://github.com/maazahmadshaikh/apps/tree/main/navees/benchmark">the benchmark folder</a>.</p>
 
 <h2>Open data</h2>
 <p>The language data comes from open sources, credited with their licences in the <a href="https://github.com/maazahmadshaikh/apps/releases/tag/navees-packs-1">language pack release notes</a>.</p>
