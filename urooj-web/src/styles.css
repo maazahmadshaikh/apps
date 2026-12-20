@@ -319,3 +319,6 @@ li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
 .not-in-set select { background: var(--glass); border: 1px solid var(--line); border-radius: 10px; padding: 0.35rem 0.5rem; max-width: 16rem; }
 .not-in-set select option { background: #0A1636; }
 .not-in-set .muted { flex-basis: 100%; text-align: center; }
+.reader .translation-source { text-align: center; margin: 0 0 0.75rem; }
+.translation-source { margin: 0.25rem 0 0.5rem; }
+.translation-source a { color: var(--accent); }
