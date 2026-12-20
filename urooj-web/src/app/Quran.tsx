@@ -58,6 +58,18 @@ const languageName = (info: TranslationInfo) => {
 }
 const translationDir = (info: TranslationInfo) => (isRightToLeftTranslation(info) ? 'rtl' : 'ltr')
 
+/**
+ * QuranEnc's condition for using its translations (IslamHouse.com, 20 Dec 2026): the translation's name, its version
+ * and "Source: QuranEnc.com" shown with the text. Kept in English as QuranEnc wrote it, like the titles themselves.
+ */
+function TranslationSource({ info }: { info: TranslationInfo }) {
+  return (
+    <p class="translation-source small muted" lang="en" dir="ltr">
+      {info.title} · Version {info.version} · Source: <a href={quranEncBrowseURL(info.key)} rel="noopener">QuranEnc.com</a>
+    </p>
+  )
+}
+
 export function Quran({ surah, ayah }: { surah?: string; ayah?: string }) {
   const { quran, retry } = useQuran()
   if (!quran || quran === 'failed') return <section class="quran"><h1>{t('Quran')}</h1><Loading quran={quran} retry={retry} /></section>
@@ -120,6 +132,7 @@ function Home({ quran }: { quran: QuranData }) {
           {ayahs.length > 0 && (
             <>
               <h2 class="group">{t('Ayahs')}</h2>
+              <TranslationSource info={snippetInfo} />
               <ul class="card links">
                 {ayahs.map((r) => (
                   <li key={`${r.surah}:${r.ayah}`}>
@@ -260,6 +273,7 @@ function Reader({ quran, surah, target }: { quran: QuranData; surah: number; tar
           {showTranslation && <a class="small" href="#quran/translations">{t('Translations')}</a>}
         </div>
       </header>
+      {showTranslation && translated && <TranslationSource info={tr.info} />}
       {split && <p class="basmala" lang="ar" dir="rtl">{split.basmala}</p>}
       <ol class="ayahs" ref={list}>
         {ayahs.map((text, i) => {
@@ -329,7 +343,7 @@ export function Credits() {
       <summary>{t('About')}</summary>
       <p class="small"><strong>{t('Quran text')}:</strong> Tanzil Quran Text (Uthmani, Version 1.1), CC BY 3.0, <a href={TANZIL_URL} rel="noopener">tanzil.net</a></p>
       {availableList().map((e) => (
-        <p key={e.key} class="small"><strong>{t('Translation')}:</strong> {e.title}. {e.issuer} {tf('Version %@', e.version)}, <a href={quranEncBrowseURL(e.key)} rel="noopener">QuranEnc.com</a> · <a href={quranEncBrowseURL(e.key)} rel="noopener">{t('Report an error in the translation')}</a></p>
+        <p key={e.key} class="small"><strong>{t('Translation')}:</strong> {e.title}. {e.issuer} {tf('Version %@', e.version)}. <span lang="en" dir="ltr">Source: <a href={quranEncBrowseURL(e.key)} rel="noopener">QuranEnc.com</a></span> · <a href={quranEncBrowseURL(e.key)} rel="noopener">{t('Report an error in the translation')}</a></p>
       ))}
       <p class="small"><strong>{t('Recitations')}:</strong> {t('Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.')} {t('Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.')}</p>
       <p class="small">
