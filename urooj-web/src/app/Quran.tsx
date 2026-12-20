@@ -1,7 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks'
 import { arabicDigits } from '../core/hijri'
 import { language, locale, t, tf } from '../i18n'
-import { type Reciter, RECITERS, hasTimings, surahName, isPlayingAyah, pause, play, setContinueToNext, setReciter, setSurahNames, stop, usePlayer } from '../quran/audio'
+import {
+  type Reciter, OWN_COPIES_CREDIT, OWN_COPIES_URL, RECITERS, YALDOSRY_SITE_NAME, YALDOSRY_URL, canPlayFromAyah, hasSurah, surahName,
+  isPlayingAyah, pause, play, setContinueToNext, setReciter, setSurahNames, stop, usePlayer,
+} from '../quran/audio'
 import {
   type AyahRef, type SurahInfo, TANZIL_URL, filterSurahs, isArabicScript, isMissingReference, juzOf,
   type SearchIndex, type TranslatedAyah, quranEncBrowseURL, searchAyahs, searchesAyahs, showsBasmalaHeader, splitBasmala,
@@ -214,6 +217,7 @@ function Reader({ quran, surah, target }: { quran: QuranData; surah: number; tar
   }, [player.ayah])
 
   const thisSurahPlaying = player.surah === surah && player.playing
+  const inSet = hasSurah(player.reciter, surah)
   return (
     <section class="quran reader">
       <a class="back" href="#quran">
@@ -227,9 +231,19 @@ function Reader({ quran, surah, target }: { quran: QuranData; surah: number; tar
           {language() === 'en' ? `${info.englishName} · ` : ''}{t(info.isMeccan ? 'Meccan' : 'Medinan')} · {tf('Ayahs: %lld', info.ayahCount)} · {tf('Juz %lld', juzOf(quran.meta, { surah, ayah: 1 }))}
         </p>
         <div class="row-buttons">
-          <button type="button" class="primary" onClick={() => (thisSurahPlaying ? pause() : play(surah))}>
-            {t(thisSurahPlaying ? 'Pause recitation' : 'Play recitation')}
-          </button>
+          {inSet ? (
+            <button type="button" class="primary" onClick={() => (thisSurahPlaying ? pause() : play(surah))}>
+              {t(thisSurahPlaying ? 'Pause recitation' : 'Play recitation')}
+            </button>
+          ) : (
+            <span class="not-in-set">
+              <button type="button" class="primary" disabled>{t('Play recitation')}</button>
+              <select aria-label={t('Reciter')} value={player.reciter.id} onChange={(e) => setReciter(Number((e.target as HTMLSelectElement).value))}>
+                {RECITERS.map((r) => <option key={r.id} value={r.id}>{reciterLabel(r)}</option>)}
+              </select>
+              <span class="small muted">{t('Not in this recitation')}</span>
+            </span>
+          )}
           <label class="toggle inline">
             <span>{t('Translation')}</span>
             <input type="checkbox" role="switch" checked={showTranslation} onChange={(e) => {
@@ -265,7 +279,7 @@ function Reader({ quran, surah, target }: { quran: QuranData; surah: number; tar
               {menu === n && (
                 <div class="ayah-menu" role="menu">
                   <button type="button" role="menuitem" onClick={() => { toggleBookmark(ref); setMenu(null) }}>{t(isBookmarked(ref) ? 'Remove bookmark' : 'Add bookmark')}</button>
-                  {hasTimings(player.reciter, surah) && <button type="button" role="menuitem" onClick={() => { void play(surah, n); setMenu(null) }}>{t('Play from this ayah')}</button>}
+                  {canPlayFromAyah(player.reciter, surah) && <button type="button" role="menuitem" onClick={() => { void play(surah, n); setMenu(null) }}>{t('Play from this ayah')}</button>}
                 </div>
               )}
               {showTranslation && row && (
@@ -318,6 +332,14 @@ export function Credits() {
         <p key={e.key} class="small"><strong>{t('Translation')}:</strong> {e.title}. {e.issuer} {tf('Version %@', e.version)}, <a href={quranEncBrowseURL(e.key)} rel="noopener">QuranEnc.com</a> · <a href={quranEncBrowseURL(e.key)} rel="noopener">{t('Report an error in the translation')}</a></p>
       ))}
       <p class="small"><strong>{t('Recitations')}:</strong> {t('Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.')} {t('Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.')}</p>
+      <p class="small">
+        {tf("Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.", `\u2068${YALDOSRY_SITE_NAME}\u2069`)}{' '}
+        <a href={YALDOSRY_URL} rel="noopener">yaldosry.com</a>
+      </p>
+      <p class="small">
+        {t("One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.")}{' '}
+        <a href={OWN_COPIES_URL} rel="noopener"><bdi dir="ltr">{OWN_COPIES_CREDIT.replace(' · 1425', '\u200E · 1425')}</bdi></a>
+      </p>
       <p class="small muted">Amiri Quran font, SIL Open Font License 1.1 (<a href="./fonts/AmiriQuran-OFL.txt">licence</a>)</p>
       <label class="toggle">
         <span>{t('Continue to the next surah')}</span>
