@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks'
 import { cardinal, type DaySchedule, type PrayerTime, schedule, timeOf, zoneOf } from '../core/calculator'
-import { moon, MOON_PHASE_TITLES, shadowRatio, solarNoon, type SunSample, sunPath, sunPosition } from '../core/astronomy'
+import { moon, MOON_PHASE_TITLES, shadowRatio, solarNoon, sunCrossings, type SunSample, sunPath, sunPosition } from '../core/astronomy'
 import { HIJRI_MONTHS, hijriDate } from '../core/hijri'
 import type { PrayerKind } from '../core/settings'
 import { addingDays, startOfDay, weekdayOfDayKey } from '../core/tz'
@@ -221,9 +221,11 @@ function SunFacts({ data }: { data: DialData }) {
   const { place, settings } = useStore()
   if (!place) return null
   const tz = zoneOf(place)
-  const sunrise = timeOf(data.schedule, 'sunrise')
+  // On estimated days (near polar day and night) the schedule's times are not the sun's; use the sun's own.
+  const real = data.schedule.estimate ? sunCrossings(data.start, data.end, place.latitude, place.longitude) : null
+  const sunrise = real ? real.rise : timeOf(data.schedule, 'sunrise')
   // The real sunset, not Maghrib (Shia Maghrib comes minutes later; Maghrib can also be adjusted).
-  const sunset = data.schedule.sunset ?? timeOf(data.schedule, 'maghrib')
+  const sunset = real ? real.set : data.schedule.sunset ?? timeOf(data.schedule, 'maghrib')
   const shadow = shadowRatio(data.noon.position.altitude)
   const at = (moment: number) => {
     const az = sunPosition(moment, place.latitude, place.longitude).azimuth
@@ -237,7 +239,7 @@ function SunFacts({ data }: { data: DialData }) {
     [t('Sunrise'), sunrise !== null ? at(sunrise) : '—'],
     [t('Zenith'), `${time(data.noon.date, tz)} · ${tf('%.1f° high', data.noon.position.altitude)}`],
     [t('Sunset'), sunset !== null ? at(sunset) : '—'],
-    ...(sunrise !== null && sunset !== null ? [[t('Daylight'), duration(sunset - sunrise)] as [string, string]] : []),
+    ...(sunrise !== null && sunset !== null && sunset > sunrise ? [[t('Daylight'), duration(sunset - sunrise)] as [string, string]] : []),
     [t('Noon shadow'), shadow !== null ? tf('%.2f× height (Asr at %.2f×)', shadow, shadow + (settings.asrMethod === 'hanafi' ? 2 : 1)) : '—'],
   ]
   return (

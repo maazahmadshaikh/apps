@@ -11,6 +11,22 @@ const RAKAH_NAMES: Record<string, string> = {
   night: 'Tahajjud (night prayer)',
 }
 
+// The apps' GuideKind titles and symbols (drop, book, airplane; a globe for high latitudes, as Today has the horizon), so the tiles need no guide text loaded.
+const DROP = 'M12 3.5c3.2 4 6 7.2 6 10.6a6 6 0 0 1-12 0c0-3.4 2.8-6.6 6-10.6zM9 14.5a3 3 0 0 0 2.5 2.8'
+const BOOK = 'M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5c2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19'
+const PLANE = 'M10.5 13.5L3.5 11l1.3-1.3l7 .6l4.7-4.7c1-1 2.7-1.5 3.4-.8s.2 2.4-.8 3.4l-4.7 4.7l.6 7l-1.3 1.3l-2.5-7l-3.2 3.2l.3 2.3l-1 1l-1.5-3l-3-1.5l1-1l2.3.3z'
+const GLOBE = 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9s1.3-6.4 3.8-9'
+const TILES: Record<GuideFile, [title: string, icon: string]> = {
+  wudu_guide: ['Wudu and Tayammum', DROP],
+  sunnah_guide: ['Sunnah of Prayer', BOOK],
+  travel_guide: ['Prayer While Travelling', PLANE],
+  high_latitude_guide: ['Prayer at High Latitudes', GLOBE],
+  shia_wudu_guide: ['Wudu and Tayammum', DROP],
+  shia_prayer_guide: ['The Prayer in Jaʿfari Practice', BOOK],
+  shia_travel_guide: ['Prayer While Travelling', PLANE],
+  shia_high_latitude_guide: ['Prayer at High Latitudes', GLOBE],
+}
+
 /** Loads the given guides in the guide language; null while loading, 'failed' if any can't be fetched. */
 function useGuides(files: readonly GuideFile[]) {
   const [state, setState] = useState<{ key: string; guides: { file: GuideFile; guide: Guide }[] | 'failed' } | null>(null)
@@ -42,12 +58,28 @@ function Failed({ retry }: { retry: () => void }) {
   )
 }
 
-function BackLink({ href, label }: { href: string; label: string }) {
+export function BackLink({ href, label }: { href: string; label: string }) {
   return (
     <a class="back" href={href}>
       <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
       {label}
     </a>
+  )
+}
+
+/** One tile per guide, on the Guides page and on More. */
+export function GuideTiles({ files }: { files: readonly GuideFile[] }) {
+  return (
+    <ul class="guide-tiles">
+      {files.map((file) => (
+        <li key={file}>
+          <a class="card" href={`#guides/${file}`}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d={TILES[file][1]} /></svg>
+            <span>{t(TILES[file][0])}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
   )
 }
 
@@ -63,13 +95,6 @@ function GuideList() {
   const [query, setQuery] = useState('')
   const shia = settings.tradition === 'shia'
   const hits: Hit[] = guides && guides !== 'failed' ? searchGuides(query, guides) : []
-  const list = (files: readonly GuideFile[]) => guides && guides !== 'failed' && (
-    <ul class="card links">
-      {guides.filter((g) => files.includes(g.file)).map(({ file, guide }) => (
-        <li key={file}><a href={`#guides/${file}`}><GuideText>{guideTitle(guide, t)}</GuideText></a></li>
-      ))}
-    </ul>
-  )
 
   return (
     <section class="guides">
@@ -97,9 +122,9 @@ function GuideList() {
       ) : (
         <>
           <h2 class="group">{t(shia ? 'Shia guides' : 'Sunni guides')}</h2>
-          {list(own)}
+          <GuideTiles files={own} />
           {other.length > 0 && <h2 class="group">{t(shia ? 'Sunni guides' : 'Shia guides')}</h2>}
-          {other.length > 0 && list(other)}
+          {other.length > 0 && <GuideTiles files={other} />}
           <label class="toggle card">
             <span>{t(shia ? 'Include Sunni guides' : 'Include Shia guides')}</span>
             <input type="checkbox" role="switch" checked={guidesOther} onChange={(e) => update({ guidesOther: (e.target as HTMLInputElement).checked })} />

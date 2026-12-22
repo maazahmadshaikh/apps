@@ -78,6 +78,31 @@ export function sunPath(start: number, end: number, latitude: number, longitude:
   return out
 }
 
+/** The altitude of the sun's centre at sunrise and sunset (refraction and the disc's radius). */
+export const HORIZON = -0.833
+
+/** When the sun itself rises and sets between `start` and `end`; null where it doesn't. The last of each, if several. */
+export function sunCrossings(start: number, end: number, latitude: number, longitude: number): { rise: number | null; set: number | null } {
+  const up = (t: number) => sunPosition(t, latitude, longitude).altitude > HORIZON
+  let rise: number | null = null
+  let set: number | null = null
+  const path = sunPath(start, end, latitude, longitude, 10)
+  for (let i = 1; i < path.length; i++) {
+    let a = path[i - 1]!.date
+    let b = path[i]!.date
+    const before = up(a)
+    if (before === up(b)) continue
+    while (b - a > 1) {
+      const mid = (a + b) / 2
+      if (up(mid) === before) a = mid
+      else b = mid
+    }
+    if (before) set = b
+    else rise = b
+  }
+  return { rise, set }
+}
+
 /** Solar noon (zawāl): the moment the sun is highest, found to within a few seconds. */
 export function solarNoon(start: number, end: number, latitude: number, longitude: number): SunSample {
   const path = sunPath(start, end, latitude, longitude, 10)

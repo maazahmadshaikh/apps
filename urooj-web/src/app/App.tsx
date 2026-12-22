@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'preact/hooks'
+import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks'
 import { moment } from '../core/calculator'
 import type { PrayerKind } from '../core/settings'
 import { deviceLanguage, loadLanguage, t, tf } from '../i18n'
@@ -8,7 +8,7 @@ import { type State, useNow, useStore } from '../store'
 import { Onboarding } from './Onboarding'
 import { Qibla } from './Qibla'
 import { Calendar } from './Calendar'
-import { Guides } from './Guides'
+import { BackLink, Guides } from './Guides'
 import { More } from './More'
 import { PlayerBar, Quran } from './Quran'
 import { Ramadan } from './Ramadan'
@@ -91,6 +91,21 @@ export function App() {
     addEventListener('hashchange', on)
     return () => removeEventListener('hashchange', on)
   }, [])
+  // A link opens its page at the top; Back and Forward keep the place the browser restores.
+  const followed = useRef(false)
+  useEffect(() => {
+    const on = (e: MouseEvent) => {
+      const href = (e.target as Element | null)?.closest?.('a[href^="#"]')?.getAttribute('href')
+      if (href && href !== location.hash) followed.current = true
+    }
+    addEventListener('click', on)
+    return () => removeEventListener('click', on)
+  }, [])
+  // Before the page's own effects, which may scroll to today's row or an ayah.
+  useLayoutEffect(() => {
+    if (followed.current) scrollTo(0, 0)
+    followed.current = false
+  }, [path])
   useEffect(() => { document.documentElement.dataset.sky = sky }, [sky])
 
   if (loaded === null) return null
@@ -126,6 +141,8 @@ export function App() {
         </div>
       </nav>
       <div class="app">
+        {/* The tab bar has no place for these pages, so narrow screens get a way back to More. */}
+        {IN_MORE.includes(tab) && !(tab === 'guides' && path[1]) && <div class="to-more"><BackLink href="#more" label={t(LABELS.more)} /></div>}
         <main>{tab === 'today' ? <Today /> : tab === 'qibla' ? <Qibla /> : tab === 'sun' ? <Sun /> : tab === 'tracker' ? <Tracker /> : tab === 'calendar' ? <Calendar /> : tab === 'ramadan' ? <Ramadan /> : tab === 'quran' ? <Quran surah={path[1]} ayah={path[2]} /> : tab === 'guides' ? <Guides file={path[1]} item={path[2]} /> : tab === 'more' ? <More /> : <Settings />}</main>
       </div>
       <PlayerBar />
