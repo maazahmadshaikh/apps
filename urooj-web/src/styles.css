@@ -397,3 +397,53 @@ li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
 .upcoming .away { font-size: 0.8rem; font-weight: 500; padding: 3px 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .upcoming button.link { background: none; border: 0; padding: 8px 0 0; color: var(--accent); font-weight: 600; }
 .calendar .note { text-align: center; margin-top: 12px; }
+
+/* Prayer tracker (TrackerView, MacTrackerView) and make-up prayers (MakeUpView) */
+.tracker-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.tracker-head h1 { font-size: 1.9rem; margin: 0; }
+.streak { display: flex; align-items: center; gap: 6px; margin: 0; font-weight: 600; color: var(--muted); }
+.streak.on { color: var(--gold); }
+.streak svg { width: 20px; height: 20px; fill: currentColor; }
+.stats-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.stats-row .stat { margin: 0; padding: 12px 6px; display: flex; flex-direction: column; align-items: center; text-align: center; border-radius: 16px; }
+.stats-row .stat strong { font-family: var(--rounded); font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+.stats-row .stat span { font-size: 0.78rem; color: var(--muted); }
+.card.week { margin-top: 16px; padding: 14px 12px; }
+.week-row { display: grid; grid-template-columns: minmax(4.5rem, auto) repeat(14, 1fr); align-items: center; gap: 4px; }
+.week-row + .week-row { margin-top: 6px; }
+.week-row.head span { display: flex; flex-direction: column; align-items: center; font-size: 0.78rem; }
+.week-row.head small { opacity: 0.7; font-size: 0.7rem; }
+.week-row.head .today { color: var(--gold); }
+.week-row > span { display: flex; justify-content: center; }
+.week-row .name { justify-content: flex-start; font-size: 0.95rem; }
+@media (max-width: 699px) {
+  .week-row { grid-template-columns: minmax(4.5rem, auto) repeat(7, 1fr); }
+  .week-row > span.older { display: none; }
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+}
+.status-pick { position: relative; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; color: rgba(255, 255, 255, 0.6); }
+.status-pick svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.status-pick select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; padding: 0; border: 0; }
+.status-pick select:disabled { cursor: default; }
+.status-pick:has(select:disabled) { opacity: 0.25; }
+.status-pick:focus-within { outline: 2px solid var(--accent); outline-offset: 1px; }
+.status-pick.onTime { color: var(--success); }
+.status-pick.congregation { color: var(--gold); }
+.status-pick.late { color: #ff9f0a; }
+.status-pick.missed, .status-pick.missedNotOwed { color: #ff453a; }
+.status-pick.excused { color: #b8a3f0; }
+.by-prayer { margin-top: 16px; }
+.by-prayer h2, .make-up h2 { margin: 0 0 10px; }
+.bar-row { display: grid; grid-template-columns: 5rem 1fr 3.2rem; align-items: center; gap: 10px; padding: 4px 0; }
+.bar-row bdi { text-align: end; font-variant-numeric: tabular-nums; }
+.bar { height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.18); overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--gold); }
+.make-up { margin-top: 16px; }
+.make-up h3 { font-size: 0.95rem; color: var(--accent); margin: 14px 0 4px; }
+.make-up .import { margin: 10px 0; }
+.make-up .import button { border-color: var(--accent); }
+.make-up .import p { margin: 6px 0 0; }
+.counters li.counter { display: flex; align-items: center; gap: 10px; padding: 6px 0; }
+.counters li.counter > span { flex: 1; }
+.counters button.round { width: 34px; height: 34px; padding: 0; border-radius: 50%; font-size: 1.2rem; line-height: 1; }
+.counters input { width: 5.5em; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; }
