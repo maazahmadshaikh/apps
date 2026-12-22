@@ -42,7 +42,6 @@
  "Keeps the countdown in your menu bar and your prayer alerts on schedule.": "Menü çubuğunda geri sayımın görünmesini ve namaz uyarılarınızın zamanında gelmesini sağlar.",
  "Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.": "Yanıtlar, rehberlerdeki gözden geçirilmiş metinlerden oluşur. Önce mezhebinizin görüşü gösterilir. Sorularınız bu cihazda kalır.",
  "Days with times": "Vakit girilen günler",
- "From": "Başlangıç",
  "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "%@. 48 dereceden yüksek enlemlerde yazın sabah ve yatsı vakitlerini belirleyen alacakaranlık koşulları oluşmayabilir. Yüksek enlem kuralı bu vakitleri makul sınırlar içinde tutar.",
  "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "48 dereceden yüksek enlemlerde yazın sabah ve yatsı vakitlerini belirleyen alacakaranlık koşulları oluşmayabilir. Yüksek enlem kuralı bu vakitleri makul sınırlar içinde tutar.",
  "Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.": "Caferi fıkhında namazları cemetmek caizdir. Her namazı kendi fazilet vaktinde kılmak ise daha faziletli kabul edilir.",
@@ -59,5 +58,7 @@
  "June solstice": "Haziran gün dönümü",
  "Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.": "Tilavetler mp3quran.net'ten ya da çevrim dışı dinlemek için kaydettiğiniz surelerden çalınır. mp3quran.net bu isteği herhangi bir web sitesi ziyareti gibi görür. Urooj sizinle ilgili hiçbir şey eklemez.",
  "Save for offline listening": "Çevrim dışı dinlemek için kaydet",
- "Saved for offline listening": "Çevrim dışı dinlemek için kaydedildi"
+ "Saved for offline listening": "Çevrim dışı dinlemek için kaydedildi",
+ "Starts in": "Başlangıç ayı",
+ "Prayer times through %@": "%@ yılı namaz vakitleri"
 }

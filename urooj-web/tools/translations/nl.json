@@ -16,7 +16,6 @@
  "Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.": "De datums volgen de Umm al-Qura-berekening. De ingestelde correctie in dagen is %+ld. De plaatselijke maanwaarneming kan afwijken. Pas de correctie zo nodig aan in Instellingen.",
  "%1$@ ends in %2$@ minutes": "%1$@ eindigt over %2$@ min",
  "+%lld minutes": "+%lld min",
- "%@ time": "Gebedstijd · %@",
  "Same as device": "Systeemtaal",
  "For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.": "Voor dagen van menstruatie of kraambloeding, waarop je niet bidt. Deze dagen tellen niet mee voor je gemiste gebeden en je reeks loopt door. Ze worden bewaard op dit apparaat en in de back-up ervan, als die er is.",
  "%lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.": {
@@ -27,5 +26,7 @@
  "The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.": "De gidsen tonen eerst het standpunt van jouw rechtsschool en daaronder de andere standpunten. Kies je ‘Hanafitisch’, dan wordt ook de latere Asr-tijd ingesteld. Je kunt dit altijd wijzigen in Instellingen.",
  "The next prayer with a live countdown.": "Het volgende gebed met een aftelklok.",
  "Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).": "Urooj berekent dit direct op basis van de zonnestand en de schemeringshoek van je methode (%@°). Voor de tijden van vandaag past Urooj je regel voor hoge breedtegraden toe (%@).",
- "Keeps the countdown in your menu bar and your prayer alerts on schedule.": "Houdt de aftelklok zichtbaar in je menubalk en zorgt dat je gebedsmeldingen op tijd komen."
+ "Keeps the countdown in your menu bar and your prayer alerts on schedule.": "Houdt de aftelklok zichtbaar in je menubalk en zorgt dat je gebedsmeldingen op tijd komen.",
+ "Starts in": "Beginmaand",
+ "Prayer times through %@": "Gebedstijden in %@"
 }

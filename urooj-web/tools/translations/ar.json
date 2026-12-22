@@ -13,9 +13,6 @@
  "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.": "في الأردية، تعني كلمة urooj (عروج) الذروة، أي أعلى نقطة تبلغها الشمس في مسارها اليومي. ويبدأ وقت الظهر عند الزوال، حين تتجاوز الشمس تلك القمة، ومن هنا تعبّر عبارة «عروج و زوال» (urooj-o-zawāl) عن اللحظة التي يتحدّد بها وقت الصلاة. وتعني الكلمة أيضًا الصعود، وتشترك في جذرها مع المعراج، الرحلة الليلية التي فُرضت فيها الصلوات الخمس.",
  "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.": "‏Urooj (عروج) هو الذروة، أي أعلى نقطة تبلغها الشمس في مسارها اليومي. ويبدأ وقت الظهر عند الزوال، حين تتجاوز الشمس تلك القمة، ومن هنا تعبّر عبارة «عروج و زوال» (urooj-o-zawāl) عن اللحظة التي يتحدّد بها وقت الصلاة. وتعني الكلمة أيضًا الصعود، وتشترك في جذرها مع المعراج، الرحلة الليلية التي فُرضت فيها الصلوات الخمس.",
  "The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.": "تتبع الألوان رواية حفص عن عاصم من طريق الشاطبية. ولا يُلوَّن المدّ الطبيعي. وتساعد الألوان على القراءة، لكنها لا تغني عن التعلّم على يد معلّم.",
- "From": "من",
- "%@ after": "بعد %@",
- "Starts in": "يبدأ بعد",
  "About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.": "على بُعد نحو %1$@ كم من %2$@. تختلف المذاهب في حكم قصر الصلوات وجمعها في السفر وفي كيفية كلّ منهما. فاتبع مذهبك أو اسأل إمامك.",
  "About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.": "على بُعد نحو %@ كم من المنزل. تختلف المذاهب في حكم قصر الصلوات وجمعها في السفر وفي كيفية كلّ منهما. فاتبع مذهبك أو اسأل إمامك.",
  "Mark %@ as prayed": "تسجيل أداء صلاة %@",
@@ -84,5 +81,6 @@
  "Sun %.0f degrees above the horizon. %@.": "ارتفاع الشمس فوق الأفق: %1$.0f°. %2$@.",
  "Sun %.0f degrees below the horizon. %@.": "انخفاض الشمس تحت الأفق: %1$.0f°. %2$@.",
  "Thanks. Times with several reports are hidden from others.": "شكرًا. تُخفى عن الآخرين الأوقات التي وردت بشأنها عدة بلاغات.",
- "Tonight's moon and how much of it is lit.": "قمر الليلة ونسبة الجزء المضاء منه."
+ "Tonight's moon and how much of it is lit.": "قمر الليلة ونسبة الجزء المضاء منه.",
+ "Starts in": "شهر البداية"
 }
