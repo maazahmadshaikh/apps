@@ -1,0 +1,206 @@
+[1] title: Prayer at High Latitudes
+  = Yüksek Enlemlerde Namaz
+[3] disclaimer: This guide summarises the rulings of Sayyid Ali al-Sistani, as published by his office and by I.M.A.M., on prayer and fasting where twilight, sunset or sunrise do not follow the usual pattern. The app's high-latitude settings are calculation conventions, not rulings. It is not a fatwa: Shia Muslims follow the rulings of their own marjaʿ, so please check his rulings or ask your local centre.
+  = Bu rehber, alacakaranlığın, gün batımının veya gün doğumunun alışılmış düzeni izlemediği yerlerde namaz ve oruç konusunda Seyyid Ali Sistani’nin bürosu ve I.M.A.M. tarafından yayımlanan hükümlerini özetler. Uygulamanın yüksek enlem ayarları birer hesaplama kabulüdür, hüküm değildir. Bu bir fetva değildir: Şii Müslümanlar kendi taklit merciinin hükümlerine uyar; bu yüzden lütfen onun hükümlerine bakın veya bölgenizdeki merkeze danışın.
+[4] title: Why Times Change in the North
+  = Kuzeyde Vakitler Neden Değişir
+[6] intro: Fajr is tied to true dawn, and in Sayyid al-Sistani's rulings Maghrib waits, as an obligatory precaution, for the eastern redness after sunset to pass overhead; sunrise and sunset frame the day. Far from the equator these signs behave differently in summer and winter. The figures below are approximate values derived from simple geometry and ignore atmospheric refraction.
+  = Sabah vakti fecr-i sâdıka bağlıdır; Seyyid Sistani’nin hükümlerine göre Akşam vakti, vacip ihtiyat gereği, gün batımından sonra doğudaki kızıllığın baş üstünden geçmesini bekler; gün doğumu ve gün batımı ise günü çerçeveler. Ekvatordan uzaklaştıkça bu alametler yazın ve kışın farklı davranır. Aşağıdaki rakamlar basit geometriden türetilmiş yaklaşık değerlerdir ve atmosferik kırılmayı hesaba katmaz.
+[7] title: Twilight marks Fajr
+  = Sabah vaktini alacakaranlık belirler
+[8] summary: Fajr begins at true dawn. Calculation methods express it as an angle of the sun below the horizon: PrayTimes.org lists 16° for the Leva Research Institute in Qum and 17.7° for the University of Tehran's Institute of Geophysics, and its methods range from 12° to 20°. I.M.A.M. gives 18° as the Najaf office's standard (see "The Najaf office's Fajr in the North").
+  = Sabah vakti fecr-i sâdıkla (gerçek tan) başlar. Hesaplama yöntemleri bunu güneşin ufkun altındaki açısı olarak ifade eder: PrayTimes.org, Kum’daki Leva Araştırma Enstitüsü için 16°, Tahran Üniversitesi Jeofizik Enstitüsü için 17,7° verir ve yöntemleri 12° ile 20° arasında değişir. I.M.A.M., Necef bürosunun standardı olarak 18° verir (bkz. “Kuzeyde Necef bürosunun Sabah vakti”).
+[12] title: Why twilight can last all night
+  = Alacakaranlık neden bütün gece sürebilir
+[13] summary: Because Earth's axis is tilted by about 23.44°, at the June solstice the sun at local midnight is only about (90° − latitude − 23.44°) below the horizon. So an 18° twilight does not fully end that night from about 48.6°N, and a 15° twilight from about 51.6°N; the further north, the more nights this affects.
+  = Dünya’nın ekseni yaklaşık 23,44° eğik olduğundan, Haziran gündönümünde yerel gece yarısında güneş ufkun yalnızca yaklaşık (90° − enlem − 23,44°) altındadır. Bu yüzden 18°’lik alacakaranlık yaklaşık 48,6° kuzey enleminden, 15°’lik alacakaranlık ise yaklaşık 51,6° kuzey enleminden itibaren o gece tamamen sona ermez; kuzeye gidildikçe bu durum daha fazla geceyi etkiler.
+[14] when: Around the June solstice. Edmonton, at about 53.5°N, is north of both figures.
+  = Haziran gündönümü civarında. Yaklaşık 53,5° kuzey enlemindeki Edmonton, her iki rakamın da kuzeyindedir.
+[18] title: Midnight sun and polar night
+  = Gece yarısı güneşi ve kutup gecesi
+[19] summary: North of the Arctic Circle, at about 66.56°N (66°33′), the sun stays above the horizon for at least one full day around the June solstice and below it for at least one day around the December solstice, and the closer to the pole, the longer this lasts. Inuvik and Cambridge Bay lie north of the circle; Whitehorse, Yellowknife and Iqaluit lie south of it but still have summer nights when the twilight does not disappear.
+  = Yaklaşık 66,56° kuzey enlemindeki (66°33′) Kuzey Kutup Dairesi’nin kuzeyinde güneş, Haziran gündönümü civarında en az bir tam gün ufkun üzerinde, Aralık gündönümü civarında ise en az bir gün ufkun altında kalır; kutba yaklaştıkça bu süre uzar. Inuvik ve Cambridge Bay bu dairenin kuzeyinde yer alır; Whitehorse, Yellowknife ve Iqaluit ise güneyinde kalır, ancak buralarda da alacakaranlığın kaybolmadığı yaz geceleri yaşanır.
+[24] title: The Texts the Sources Cite
+  = Kaynakların Dayandığı Metinler
+[26] intro: Sayyid al-Sistani's answers on the far north, as his office publishes them, do not quote verses or narrations. The texts below are those his office cites when it speaks of keeping the prayers in their time.
+  = Seyyid Sistani’nin, bürosunun yayımladığı şekliyle uzak kuzeye dair cevapları âyet veya rivayet aktarmaz. Aşağıdaki metinler, bürosunun namazları vaktinde kılmaktan söz ederken atıf yaptığı metinlerdir.
+[27] title: Guarding the five prayers
+  = Beş vakit namazı korumak
+[28] summary: Al-Sakuni reported from Imam Jaʿfar al-Sadiq that the Prophet ﷺ said Satan stays afraid of a believer as long as he guards the five prayers, and grows bold against him when he neglects them. Sayyid al-Sistani's Code of Practice for Muslims in the West quotes this narration in the introduction to its chapter on prayer, after Imam ʿAli's advice to his sons.
+  = Sekûnî, İmam Cafer Sadık’tan, Hz. Peygamber’in ﷺ, mümin beş vakit namazı koruduğu sürece şeytanın ondan korkmaya devam ettiğini, onları ihmal ettiğinde ise ona karşı cüret kazandığını söylediğini rivayet etmiştir. Seyyid Sistani’nin Code of Practice for Muslims in the West (Batı’daki Müslümanlar İçin Uygulama Rehberi) adlı eseri, bu rivayeti namaz bölümünün girişinde, İmam Ali’nin oğullarına öğüdünden sonra aktarır.
+[29] meaning: Satan continues to be afraid of a believing person as long as he protects his five times daily Salah (prayers), but when he loses them, Satan becomes daring, then he takes him into great sins.
+  = Mümin beş vakit namazını koruduğu sürece şeytan ondan korkmaya devam eder; fakat onları zayi ettiğinde şeytan cüret kazanır ve onu büyük günahlara sokar.
+[30] differences: The Code of Practice renders it "as long as he keeps up salat on time". In al-Kāfī the wording is "as long as he guards the five prayers"; a version in al-Ṣadūq's al-Amālī, from Imam al-Sadiq through his forefathers from Imam ʿAli, says he "prays the five prayers in accordance with their timings". Al-Majlisi grades the al-Kāfī chain weak by the well-known standard, and Thaqalayn shows no grading for the al-Amālī version.
+  = Code of Practice bunu “namazı vaktinde kıldığı sürece” şeklinde aktarır. El-Kâfî’de ifade “beş vakit namazı koruduğu sürece” şeklindedir; Şeyh Sadûk’un el-Emâlî’sindeki, İmam Sadık’tan atalarından İmam Ali’ye uzanan bir versiyon ise “beş vakit namazı vakitlerine uygun olarak kıldığı” sürece der. Meclisî el-Kâfî senedini meşhur ölçüye göre zayıf olarak derecelendirir; Thaqalayn el-Emâlî versiyonu için bir derece göstermez.
+[33] title: "He will make a way out"
+  = “Ona bir çıkış yolu açar”
+[34] summary: Asked about a worker whose prayer time falls at work and who risks losing his job, Sayyid al-Sistani's office answered that if the work is a real necessity he should still pray on time in whatever way he can, even by gestures for rukuʿ and sajdah, and that such cases are exceptional. It added that he should not accept work that makes him neglect prayer, and quoted this verse.
+  = Namaz vakti iş saatine denk gelen ve işini kaybetme riski bulunan bir işçi sorulduğunda Seyyid Sistani’nin bürosu, iş gerçek bir zaruretse yine de namazını, rükû ve secde için işaretle bile olsa, yapabildiği şekilde vaktinde kılması gerektiğini ve bu tür durumların istisnai olduğunu cevap vermiştir. Ayrıca onu namazı ihmal etmeye sevk eden bir işi kabul etmemesi gerektiğini eklemiş ve bu âyeti aktarmıştır.
+[35] meaning: And whoever is mindful of Allah, He will make a way out for them, and provide for them from sources they could never imagine.
+  = Meali: Kim Allah’tan sakınırsa, Allah ona bir çıkış yolu açar ve onu hiç ummadığı yerden rızıklandırır.
+[40] title: Rulings of Sayyid al-Sistani
+  = Seyyid Sistani’nin Hükümleri
+[42] intro: The rulings below are those of Sayyid Ali al-Sistani, from his office's website and books, with answers by I.M.A.M. scholars where they add detail. They cover three cases: the sun rises and sets but the day or night is very short; the twilight never fully ends; and the sun does not set or does not rise for days.
+  = Aşağıdaki hükümler, bürosunun internet sitesinden ve kitaplarından alınan Seyyid Ali Sistani’nin hükümleridir; ayrıntı eklediği yerlerde I.M.A.M. âlimlerinin cevapları da verilmiştir. Üç durumu kapsar: güneş doğup batar ancak gündüz veya gece çok kısadır; alacakaranlık hiç tamamen sona ermez; ve güneş günlerce batmaz veya doğmaz.
+[43] title: When the sun rises and sets, however briefly
+  = Güneş kısa da olsa doğup battığında
+[44] summary: Where day and night are marked by sunrise and sunset, the Code of Practice says to rely on them for prayer and fasting, even if prayers come more often on short days or the fast grows long when nights are short. Asked about a place in Sweden with one-hour days for six months and one-hour nights in another season, his office answered that prayer there follows the specific times of dawn, midday (zawal) and sunset.
+  = Gündüz ve gecenin gün doğumu ve gün batımıyla belirlendiği yerlerde Code of Practice, kısa günlerde namazlar daha sık gelse veya geceler kısa olduğunda oruç uzasa bile namaz ve oruç için bunlara dayanılmasını söyler. İsveç’te altı ay boyunca bir saatlik gündüzlerin, başka bir mevsimde ise bir saatlik gecelerin olduğu bir yer sorulduğunda bürosu, oradaki namazın fecir, öğle (zeval) ve gün batımının belirli vakitlerine göre kılınacağını cevap vermiştir.
+[47] title: Very short nights
+  = Çok kısa geceler
+[48] summary: Where the day lasts 23 hours, his office answered that Maghrib and Isha are prayed after sunset and Fajr just before sunrise. Where only ten minutes separate sunset and sunrise, one prays Maghrib and Isha first and then Fajr in that interval, keeping to the obligatory parts if time is short.
+  = Gündüzün 23 saat sürdüğü yerlerde bürosu, Akşam ve Yatsının gün batımından sonra, Sabah namazının ise gün doğumundan hemen önce kılınacağını cevap vermiştir. Gün batımı ile gün doğumu arasında yalnızca on dakika bulunan yerlerde kişi bu arada önce Akşam ve Yatsıyı, sonra Sabah namazını kılar; vakit darsa vaciplerle yetinir.
+[53] title: Very short days
+  = Çok kısa gündüzler
+[54] summary: Where the sun is up for only ten minutes, his office answered that there is still a zawal: Dhuhr is prayed at the midpoint between sunrise and sunset, and if there is not time for both prayers before sunset even at their shortest, Asr is prayed after Dhuhr with the intention of qurba mutlaqa (seeking nearness to Allah, without specifying whether the prayer is on time or made up). It appears sufficient to fast that day from dawn to sunset, however short.
+  = Güneşin yalnızca on dakika ufkun üstünde kaldığı yerlerde bürosu, yine de bir zeval bulunduğunu cevap vermiştir: Öğle namazı gün doğumu ile gün batımının orta noktasında kılınır; en kısa şekilleriyle bile iki namaz için gün batımından önce vakit yoksa İkindi, Öğleden sonra kurbet-i mutlaka (namazın edâ mı kaza mı olduğunu belirtmeden Allah’a yakınlık) niyetiyle kılınır. Ne kadar kısa olursa olsun o gün fecirden gün batımına kadar oruç tutmanın yeterli olduğu anlaşılmaktadır.
+[59] title: Maghrib when the redness lingers
+  = Kızıllık uzun sürdüğünde Akşam
+[60] summary: In Sayyid al-Sistani's rulings, as an obligatory precaution, Maghrib is not prayed and the fast is not broken until the redness in the eastern sky that appears after sunset has passed overhead. A questioner in northern Sweden, whose timetable from an Ahl al-Bayt website in Stockholm put Maghrib 1 hour 20 minutes after sunset, was told that waiting for the eastern redness to go is an obligatory precaution, on which one may refer to the next most learned mujtahid, and that if the redness never goes, sunset itself is the measure.
+  = Seyyid Sistani’nin hükümlerine göre vacip ihtiyat gereği, gün batımından sonra doğu ufkunda beliren kızıllık baş üstünden geçmedikçe Akşam namazı kılınmaz ve oruç açılmaz. Stockholm’deki bir Ehl-i Beyt sitesinden aldığı vakit çizelgesi Akşamı gün batımından 1 saat 20 dakika sonraya koyan kuzey İsveç’teki bir soru sahibine, doğudaki kızıllığın gitmesini beklemenin vacip ihtiyat olduğu, bu konuda bir sonraki en âlim müçtehide başvurulabileceği ve kızıllık hiç gitmiyorsa ölçünün gün batımının kendisi olduğu söylenmiştir.
+[65] title: Fajr when the night never darkens
+  = Gece hiç kararmadığında Sabah vakti
+[66] summary: Where the sky never becomes fully dark and a faint light like that of dawn lasts all night, his office answered that Fajr begins when the light starts to increase and spread across the horizon. For Fairbanks, Alaska, where Fajr and Maghrib can be minutes apart, I.M.A.M. adds that if the light stays the same from sunset until sunrise, the precaution is to take the middle point as the start of Fajr.
+  = Göğün hiçbir zaman tam kararmadığı ve fecrinkine benzer soluk bir ışığın bütün gece sürdüğü yerlerde bürosu, Sabah vaktinin ışığın artmaya ve ufka yayılmaya başladığı anda girdiğini cevap vermiştir. Sabah ile Akşam vakitleri arasında birkaç dakika olabilen Fairbanks (Alaska) için I.M.A.M., ışık gün batımından gün doğumuna kadar aynı kalıyorsa ihtiyatın orta noktayı Sabah vaktinin başlangıcı olarak almak olduğunu ekler.
+[67] differences: This middle-point precaution matches the office's English answer on fasting (25374); its Arabic answer to the same question (23759) gives a different precaution for the fast (see "Fasting where true dawn never appears").
+  = Bu orta nokta ihtiyatı, büronun oruç hakkındaki İngilizce cevabıyla (25374) örtüşür; aynı soruya verdiği Arapça cevap (23759) ise oruç için farklı bir ihtiyat verir (bkz. “Fecr-i sâdıkın hiç görünmediği yerlerde oruç”).
+[71] title: Midnight and the last third
+  = Gece yarısı ve gecenin son üçte biri
+[72] summary: Sayyid al-Sistani defines midnight as halfway between sunset and true dawn, not 12:00, and the last third of the night as the last third of the time from sunset to dawn. His office notes that the timings of sunset and true dawn differ according to place and season.
+  = Seyyid Sistani gece yarısını saat 12:00 değil, gün batımı ile fecr-i sâdıkın ortası olarak, gecenin son üçte birini ise gün batımından fecre kadar olan sürenin son üçte biri olarak tanımlar. Bürosu, gün batımı ve fecr-i sâdık vakitlerinin yere ve mevsime göre farklılık gösterdiğini belirtir.
+[77] title: Maghrib and Isha on short nights
+  = Kısa gecelerde Akşam ve Yatsı
+[78] summary: In his rulings, the time of Maghrib and Isha runs from Maghrib to midnight: the first part belongs to Maghrib alone, the last part to Isha alone, and the time between is shared. The preferred time of Maghrib, for someone not travelling, lasts until the western redness disappears, and that of Isha from then until one-third of the night.
+  = Hükümlerine göre Akşam ve Yatsının vakti Akşamdan gece yarısına kadardır: ilk kısım yalnızca Akşama, son kısım yalnızca Yatsıya aittir, aradaki vakit ise ortaktır. Yolcu olmayan kişi için Akşamın fazilet vakti batıdaki kızıllık kaybolana kadar, Yatsınınki ise o andan gecenin üçte birine kadar sürer.
+[79] differences: For someone kept from praying by sleep, forgetfulness or the like, the time extends to true dawn. Someone who delays them deliberately past midnight should, as an obligatory precaution, pray them before dawn without the intention of either on time or make-up.
+  = Uyku, unutma veya benzeri bir sebeple namaz kılamayan kişi için vakit fecr-i sâdıka kadar uzar. Bunları kasten gece yarısından sonraya bırakan kişi, vacip ihtiyat gereği bunları fecirden önce, edâ veya kaza niyeti olmadan kılmalıdır.
+[83] title: When the sun does not set or rise
+  = Güneş batmadığında veya doğmadığında
+[84] summary: Where the sun does not set, or does not rise, for days or months, Sayyid al-Sistani's ruling, as an obligatory precaution, is to follow the timings of the closest place that has a night and a day within 24 hours, even if short, and to pray the five prayers by its times with the intention of qurba mutlaqa (seeking nearness to Allah, without specifying whether the prayer is on time or made up).
+  = Güneşin günlerce veya aylarca batmadığı ya da doğmadığı yerlerde Seyyid Sistani’nin vacip ihtiyat gereği hükmü, kısa da olsa 24 saat içinde gecesi ve gündüzü olan en yakın yerin vakitlerine uymak ve beş vakit namazı onun vakitlerine göre kurbet-i mutlaka (namazın edâ mı kaza mı olduğunu belirtmeden Allah’a yakınlık) niyetiyle kılmaktır.
+[85] differences: None of the answers or books cited here names Makkah, a fixed latitude or "moderate lands"; they speak only of the closest place with a day and a night in 24 hours.
+  = Burada atıf yapılan cevapların veya kitapların hiçbiri Mekke’yi, sabit bir enlemi veya “mutedil bölgeleri” anmaz; yalnızca 24 saat içinde gündüzü ve gecesi olan en yakın yerden söz ederler.
+[90] title: Relying on timetables
+  = Vakit çizelgelerine güvenmek
+[91] summary: Sayyid al-Sistani's office allows relying on calendars and observatories, including non-Muslim ones, when they give confidence. It also warns that there are differences in determining true dawn in some cities of Europe (the English edition adds northern Europe and Canada), so one should make sure a timetable follows the proper view.
+  = Seyyid Sistani’nin bürosu, güven verdiklerinde, gayrimüslimlere ait olanlar da dahil, takvimlere ve rasathanelere güvenmeye izin verir. Ayrıca Avrupa’nın bazı şehirlerinde fecr-i sâdıkın belirlenmesinde farklılıklar bulunduğu konusunda uyarır (İngilizce baskı kuzey Avrupa’yı ve Kanada’yı da ekler); bu yüzden kişi bir vakit çizelgesinin doğru görüşü izlediğinden emin olmalıdır.
+[92] differences: Asked about a 13-minute precautionary delay of Fajr printed in a calendar issued for Sayyid al-Sistani, his office answered that it need not be observed if one is confident in the table, which agrees with the view well known among experts. I.M.A.M. told a questioner in the Nordic countries, whose mosque added 30 minutes to the calculated Fajr in summer, that a prayer offered with certainty or confidence that the time had come is valid.
+  = Seyyid Sistani için yayımlanan bir takvimde basılı olan, Sabah vaktinin 13 dakikalık ihtiyati gecikmesi sorulduğunda bürosu, uzmanlar arasında bilinen görüşle uyuşan çizelgeye güveniliyorsa buna uyulmasının gerekmediğini cevap vermiştir. I.M.A.M., camisi yazın hesaplanan Sabah vaktine 30 dakika ekleyen Nordik ülkelerdeki bir soru sahibine, vaktin girdiğine dair kesinlik veya güvenle kılınan namazın geçerli olduğunu söylemiştir.
+[97] title: The Najaf office's Fajr in the North
+  = Kuzeyde Necef bürosunun Sabah vakti
+[98] summary: I.M.A.M. follows the prayer timings of the Marjaʿiyya office in Najaf, which sets the beginning of dawn at the sun 18° below the horizon; those who wish to take precaution may delay Fajr by about 15 minutes, which is closer to a 16° calculation. Its Arabic text adds that in cities in the far north, and with long summer days, the time from Fajr to sunrise naturally grows longer. Around the June solstice the sun does not reach 18° below the horizon north of about 48.6°N (see "Why twilight can last all night"), so an 18° time cannot be calculated there; the I.M.A.M. pages do not say what to do on those nights.
+  = I.M.A.M., fecrin başlangıcını güneşin ufkun 18° altında olduğu an olarak belirleyen Necef’teki Merceiyyet bürosunun namaz vakitlerini izler; ihtiyat etmek isteyenler Sabah namazını yaklaşık 15 dakika geciktirebilir; bu da 16°’lik bir hesaplamaya daha yakındır. Arapça metni ayrıca uzak kuzeydeki şehirlerde ve uzun yaz günlerinde Sabah vaktinden gün doğumuna kadar olan sürenin doğal olarak uzadığını ekler. Haziran gündönümü civarında yaklaşık 48,6° kuzey enleminin kuzeyinde güneş ufkun 18° altına inmez (bkz. “Alacakaranlık neden bütün gece sürebilir”), bu yüzden orada 18°’lik bir vakit hesaplanamaz; I.M.A.M. sayfaları o gecelerde ne yapılacağını söylemez.
+[103] title: Urooj's High-Latitude Settings
+  = Urooj’un Yüksek Enlem Ayarları
+[105] intro: Settings › High-latitude rule decides what the app shows when the twilight-based Fajr or Isha time is missing or falls far into the night. These are calculation conventions; they do not decide which scholarly position you follow.
+  = Ayarlar › Yüksek enlem kuralı, alacakaranlığa dayalı Sabah veya Yatsı vakti bulunmadığında ya da gecenin çok içine düştüğünde uygulamanın ne göstereceğini belirler. Bunlar hesaplama kabulleridir; hangi ilmî görüşe uyacağınızı belirlemez.
+[106] title: How the rule is applied
+  = Kural nasıl uygulanır
+[107] summary: The night here means the time from the day's sunset to the next sunrise; the same length is used for that day's Fajr. In every setting the rule acts as a limit: if the twilight-based Fajr would fall earlier than the limit, or does not occur, the app uses the limit, and likewise if Isha would fall later. When the rule moves Fajr, it also moves Imsak, the Islamic midnight and the thirds of the night, because they are worked out from the computed Fajr. In Shia mode, however, a Maghrib worked out by the method's angle is not pulled back to sunset by the rule; only where the sun never gets that far below the horizon, as from about 62°N around the June solstice for a 4.5° angle, does the app show Maghrib at sunset, in line with Sayyid al-Sistani's office's answer that if the redness never goes, sunset is the measure (see "Maghrib when the redness lingers"). On a day with no sunset or no sunrise, or when the next morning has no sunrise, the night cannot be measured. The app then follows the setting "When the sun doesn't rise or set": by default it shows the times at the nearest latitude, on the same longitude, where that day has a sunrise and a sunset, and marks them as estimated. It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
+  = Burada gece, o günün gün batımından ertesi gün doğumuna kadar geçen süre demektir; o günün Sabah vakti için de aynı uzunluk kullanılır. Her ayarda kural bir sınır işlevi görür: Alacakaranlığa dayalı Sabah vakti bu sınırdan daha erken olacaksa veya hiç oluşmuyorsa uygulama sınırı kullanır; Yatsı daha geç olacaksa da aynı şekilde. Kural Sabah vaktini kaydırdığında, hesaplanan Sabah vaktinden türetildikleri için ihtiyati imsakı, şer’î gece yarısını ve gecenin üçte birlik dilimlerini de kaydırır. Ancak Şii modunda, yöntemin açısıyla hesaplanan Akşam vakti kural tarafından gün batımına geri çekilmez; uygulama Akşamı yalnızca güneşin ufkun o kadar altına hiç inmediği yerlerde, örneğin 4,5°’lik bir açı için Haziran gündönümü civarında yaklaşık 62° kuzey enleminden itibaren, gün batımında gösterir; bu, Seyyid Sistani’nin bürosunun kızıllık hiç gitmiyorsa ölçünün gün batımı olduğu cevabıyla uyumludur (bkz. “Kızıllık uzun sürdüğünde Akşam”). Güneşin doğmadığı veya batmadığı bir günde ya da ertesi sabah güneş doğmadığında gecenin süresi belirlenemez. Uygulama bu durumda “Güneş doğmadığında veya batmadığında” ayarını esas alır: varsayılan olarak aynı boylam üzerinde, o gün güneşin doğup battığı en yakın enlemdeki namaz vakitlerini gösterir ve bunları tahmini olarak işaretler. Bunun yerine güneşin doğup battığı en yakın günün vakitlerini kullanabilir veya hiç vakit göstermeyebilir. İkinci durumda başka bir namaz vakti çizelgesine ihtiyaç vardır.
+[113] title: Automatic
+  = Otomatik
+[114] summary: Uses one-seventh of the night north of 48°N and the middle of the night elsewhere, including the far south, following the default built into the calculation library.
+  = Hesaplama kütüphanesine yerleşik varsayılanı izleyerek 48° kuzey enleminin kuzeyinde gecenin yedide birini, uzak güney dahil diğer her yerde gecenin ortasını kullanır.
+[118] title: One-seventh of the night
+  = Gecenin yedide biri
+[119] summary: Fajr is no earlier than the start of the last seventh of the night, and Isha no later than the end of the first seventh.
+  = Sabah vakti gecenin son yedide birinin başlangıcından önce, Yatsı vakti de ilk yedide birinin bitişinden sonra olmaz.
+[124] title: Middle of the night
+  = Gecenin ortası
+[125] summary: Fajr and Isha never cross the midpoint of the night: on nights when the limit applies, both are shown at the midpoint. This is a calculation limit measured from sunset to sunrise; it is not the Islamic midnight that Urooj shows on Today.
+  = Sabah ve Yatsı vakitleri hiçbir zaman gecenin orta noktasını geçmez: Sınırın uygulandığı gecelerde ikisi de orta noktada gösterilir. Bu, gün batımından gün doğumuna kadar ölçülen bir hesaplama sınırıdır; Urooj’un Bugün ekranında gösterdiği şer’î gece yarısı değildir.
+[129] title: Twilight angle
+  = Alacakaranlık açısı
+[130] summary: The share of the night is the twilight angle divided by 60: with 18° the limit is 0.3 of the night, and with 15° one-quarter. PrayTimes.org describes this as an intermediate solution used by some recent prayer-time calculators; we did not find a scholarly body that prescribes it.
+  = Gecenin payı, alacakaranlık açısının 60’a bölünmesiyle bulunur: 18° ile sınır gecenin 0,3’ü, 15° ile de dörtte biridir. PrayTimes.org bunu bazı yeni namaz vakti hesaplayıcılarının kullandığı ara bir çözüm olarak tanımlar; bunu öngören ilmî bir kurum bulamadık.
+[135] title: Fasting at High Latitudes
+  = Yüksek Enlemlerde Oruç
+[137] intro: In Sayyid al-Sistani's rulings the fast runs from true dawn until night, however long the day, for anyone who can bear it. The questions in the North are what to do when it becomes too hard, when there is no true dawn, and when there is no sunset at all.
+  = Seyyid Sistani’nin hükümlerine göre, buna dayanabilen herkes için oruç, gündüz ne kadar uzun olursa olsun fecr-i sâdıktan geceye kadar sürer. Kuzeydeki sorular, oruç çok zorlaştığında, fecr-i sâdık olmadığında ve hiç gün batımı olmadığında ne yapılacağıdır.
+[138] title: Long summer fasts
+  = Uzun yaz oruçları
+[139] summary: Where there is a sunrise and a sunset, fasting is obligatory however long the day, unless it causes severe hardship that is not normally bearable; one may also travel the sharʿi distance, break the fast there and make it up later. The Code of Practice applies this even to a day of 23 hours and a night of one hour: if one cannot fast, the duty that month falls away, the fast is made up later, and fidya is paid if even that is impossible.
+  = Gün doğumu ve gün batımının bulunduğu yerlerde, normalde katlanılamayacak ağır bir zorluğa yol açmadıkça, gündüz ne kadar uzun olursa olsun oruç vaciptir; kişi ayrıca şer’î mesafe kadar yolculuk edip orada orucunu açabilir ve sonra kaza edebilir. Code of Practice bunu 23 saatlik bir gündüz ve bir saatlik bir gece için bile uygular: oruç tutamayan kişi için o ayki yükümlülük düşer, oruç sonra kaza edilir ve bu da mümkün değilse fidye ödenir.
+[144] title: When the fast becomes too hard
+  = Oruç çok zorlaştığında
+[145] summary: Someone who expects severe hardship still intends the fast at dawn; if it becomes unbearable during the day, he may eat or drink, and as an obligatory precaution he takes only what is necessary and refrains for the rest of the day, then makes the day up later with no kaffarah. If fasting would harm him, he is treated like a sick person: the fast is waived and made up later, or replaced by fidya if it cannot be made up.
+  = Ağır bir zorluk bekleyen kişi yine de fecirde oruca niyet eder; gün içinde dayanılmaz hâle gelirse yiyip içebilir; vacip ihtiyat gereği yalnızca zorunlu olanı alır ve günün geri kalanında kendini tutar, sonra o günü keffaretsiz olarak kaza eder. Oruç ona zarar verecekse hasta gibi değerlendirilir: oruç düşer ve sonra kaza edilir, kaza edilemiyorsa yerine fidye verilir.
+[146] differences: His office allows breaking the fast, as an obligatory precaution taking only what is necessary, when fasting leaves someone unable to do the work he needs for his living and he has no alternative. It allowed a nine-year-old girl in Sweden with 23-hour days to break her fast if she feared harm, or a weakness that reaches unbearable hardship.
+  = Bürosu, oruç kişiyi geçimi için gereken işi yapamaz hâle getiriyorsa ve başka çaresi yoksa, vacip ihtiyat gereği yalnızca zorunlu olanı almak şartıyla orucu açmaya izin verir. İsveç’te 23 saatlik günlerde dokuz yaşındaki bir kız çocuğuna, zarar görmekten veya dayanılmaz zorluk derecesine varan bir zayıflıktan korkarsa orucunu açmasına izin vermiştir.
+[150] title: Imsak on light summer nights
+  = Aydınlık yaz gecelerinde imsak
+[151] summary: A follower in Sweden found his centre's Imsak time very early. Sayyid al-Sistani's office answered that the time to stop eating is true dawn, which each person should establish for where he lives; once he has a definite time, he need not stop earlier as a precaution, even if dawn might have come sooner.
+  = İsveç’teki bir mukallit, merkezinin imsak vaktini çok erken bulmuştur. Seyyid Sistani’nin bürosu, yemeyi bırakma vaktinin fecr-i sâdık olduğunu ve herkesin bunu yaşadığı yer için tespit etmesi gerektiğini cevap vermiştir; kesin bir vakte sahip olduğunda, fecir daha önce gelmiş olabilse bile ihtiyaten daha erken bırakması gerekmez.
+[155] title: Fasting where true dawn never appears
+  = Fecr-i sâdıkın hiç görünmediği yerlerde oruç
+[156] summary: Where the sun sets and rises but the light never fully goes, Sayyid al-Sistani's office answered that if the light fades after sunset and then begins to grow again, even two or three hours later, the fast begins when it starts to grow.
+  = Güneşin batıp doğduğu ancak ışığın hiç tamamen kaybolmadığı yerlerde Seyyid Sistani’nin bürosu, ışık gün batımından sonra azalıp iki üç saat sonra bile yeniden artmaya başlıyorsa orucun ışığın artmaya başladığı anda başladığını cevap vermiştir.
+[157] differences: Where the light does not change at all between sunset and sunrise, the office's Arabic answer (23759) says that, as an obligatory precaution, one fasts from sunrise to sunset in the hope that it is required and makes the day up later. Its English answer to the same question (25374) says instead that the precaution is to take the middle point as the start of the fast. Both say one can avoid this precaution by moving to a place where dawn appears, or by travelling and making the fast up later. Because the two answers differ, ask Sayyid al-Sistani's office or your local centre before relying on either.
+  = Işığın gün batımı ile gün doğumu arasında hiç değişmediği yerlerde büronun Arapça cevabı (23759), vacip ihtiyat gereği kişinin vacip olma ümidiyle gün doğumundan gün batımına kadar oruç tutacağını ve o günü sonra kaza edeceğini söyler. Aynı soruya verdiği İngilizce cevap (25374) ise ihtiyatın orta noktayı orucun başlangıcı olarak almak olduğunu söyler. Her ikisi de bu ihtiyattan, fecrin göründüğü bir yere taşınarak veya yolculuk edip orucu sonra kaza ederek kaçınılabileceğini söyler. İki cevap birbirinden farklı olduğu için, ikisinden birine dayanmadan önce Seyyid Sistani’nin bürosuna veya bölgenizdeki merkeze danışın.
+[160] title: Fasting where the sun does not set
+  = Güneşin batmadığı yerlerde oruç
+[161] summary: Where there is no day and night within 24 hours, Sayyid al-Sistani's office answers that fasting is not possible there: one moves to a place where one can fast, during Ramadan or afterwards to make it up. If moving is impossible, one pays fidya instead, one mudd of food to a poor person for each day, which the Code of Practice gives as 750 grams of food such as rice or flour.
+  = 24 saat içinde gündüz ve gecenin olmadığı yerlerde Seyyid Sistani’nin bürosu, orada oruç tutmanın mümkün olmadığını cevap verir: kişi Ramazan’da veya sonra kaza etmek için oruç tutabileceği bir yere gider. Gitmek imkânsızsa bunun yerine fidye öder: her gün için bir yoksula bir müd yiyecek; Code of Practice bunu pirinç veya un gibi 750 gram yiyecek olarak verir.
+[166] title: Muslim Life in the North
+  = Kuzeyde Müslüman Hayatı
+[168] intro: Muslim communities across the Arctic and sub-Arctic have had to choose a timetable in practice.
+  = Arktik ve Arktik altı bölgelerdeki Müslüman topluluklar, uygulamada bir vakit çizelgesi seçmek zorunda kalmıştır.
+[169] title: The Midnight Sun Mosque, Inuvik
+  = Gece Yarısı Güneşi Camii, Inuvik
+[170] summary: Inuvik's mosque was prefabricated in Winnipeg, trucked through Edmonton to Hay River and carried by barge across Great Slave Lake and along the Mackenzie River, a journey of over 4,000 km. It opened on 10 November 2010 and is described as the only mosque in North America above the Arctic Circle.
+  = Inuvik’in camii Winnipeg’de prefabrik olarak üretilmiş, kamyonla Edmonton üzerinden Hay River’a taşınmış, ardından mavnayla Büyük Esir Gölü (Great Slave Lake) üzerinden ve Mackenzie Nehri boyunca götürülmüştür; bu yolculuk 4.000 km’yi aşmıştır. 10 Kasım 2010’da açılmıştır ve Kuzey Amerika’da Kuzey Kutup Dairesi’nin kuzeyindeki tek cami olarak tanımlanır.
+[171] differences: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
+  = Wikipedia, Rusya’nın Norilsk şehrindeki Nord Kamal Camii’nin daha kuzeyde olduğunu belirtir.
+[175] title: Ramadan in Iqaluit
+  = Iqaluit’te Ramazan
+[176] summary: In Iqaluit the community followed Ottawa's times, while some members said they would follow Makkah's and others that they would fast the full local day of about 21.5 hours.
+  = Iqaluit’te topluluk Ottawa’nın vakitlerine uymuş; bazı üyeler Mekke’nin vakitlerine uyacaklarını, bazıları ise yaklaşık 21,5 saat süren yerel günün tamamında oruç tutacaklarını söylemiştir.
+[177] differences: In Sayyid al-Sistani's rulings summarised above, where the sun rises and sets the local times are followed (see "Long summer fasts").
+  = Yukarıda özetlenen Seyyid Sistani’nin hükümlerine göre, güneşin doğup battığı yerlerde yerel vakitlere uyulur (bkz. “Uzun yaz oruçları”).
+[181] title: Places In and Near the Arctic
+  = Arktik’te ve Yakınındaki Yerler
+[183] intro: For each place, the app works out today whether the sun sets and rises and whether the Fajr and Isha twilight disappears. Edmonton is included for comparison.
+  = Uygulama her yer için bugün güneşin batıp batmadığını ve doğup doğmadığını, Sabah ve Yatsı alacakaranlığının kaybolup kaybolmadığını hesaplar. Karşılaştırma için Edmonton da eklenmiştir.
+[185] region: Alberta, Canada
+  = Alberta, Kanada
+[186] note: In 2016 Inuvik's Muslim community voted to use Edmonton's sunrise and sunset for the Ramadan fast.
+  = 2016’da Inuvik’in Müslüman topluluğu, Ramazan orucu için Edmonton’un gün doğumu ve gün batımı vakitlerini kullanmaya oylamayla karar verdi.
+[188] region: Yukon, Canada
+  = Yukon, Kanada
+[190] region: Northwest Territories, Canada
+  = Kuzeybatı Toprakları, Kanada
+[192] region: Nunavut, Canada
+  = Nunavut, Kanada
+[194] region: Nunavut, Canada
+  = Nunavut, Kanada
+[195] note: In 2016 the community followed Ottawa's times for Ramadan; some members said they would follow Makkah's.
+  = 2016’da topluluk Ramazan’da Ottawa’nın vakitlerine uydu; bazı üyeler ise Mekke’nin vakitlerine uyacaklarını söyledi.
+[197] region: Alaska, United States
+  = Alaska, Amerika Birleşik Devletleri
+[199] region: Iceland
+  = İzlanda
+[201] region: Greenland
+  = Grönland
+[203] region: Lapland, Finland
+  = Laponya, Finlandiya
+[204] note: The city centre is about 6 km south of the Arctic Circle.
+  = Şehir merkezi, Kuzey Kutup Dairesi’nin yaklaşık 6 km güneyindedir.
+[206] region: Northwest Territories, Canada
+  = Kuzeybatı Toprakları, Kanada
+[207] note: Home of the Midnight Sun Mosque, opened in November 2010.
+  = Kasım 2010’da açılan Gece Yarısı Güneşi Camii buradadır.
+[209] region: Murmansk Oblast, Russia
+  = Murmansk Oblastı, Rusya
+[211] region: Nunavut, Canada
+  = Nunavut, Kanada
+[213] region: Krasnoyarsk Krai, Russia
+  = Krasnoyarsk Krayı, Rusya
+[214] note: Home of the Nord Kamal Mosque, inaugurated in 1998.
+  = 1998’de açılan Nord Kamal Camii buradadır.
+[216] region: Norway
+  = Norveç
+[218] region: Alaska, United States
+  = Alaska, Amerika Birleşik Devletleri
+[220] region: Svalbard, Norway
+  = Svalbard, Norveç

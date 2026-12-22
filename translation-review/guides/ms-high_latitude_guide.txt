@@ -1,0 +1,216 @@
+[1] title: Prayer at High Latitudes
+  = Solat di Latitud Tinggi
+[2] disclaimer: This guide summarises how scholars and fiqh councils have addressed prayer and fasting where twilight, sunset or sunrise do not follow the usual pattern. The councils and schools differ, and their positions are described without choosing between them. The app's high-latitude settings are calculation conventions, not rulings. It is not a fatwa: for rulings that apply to you, please consult a qualified scholar or your local imam.
+  = Panduan ini meringkaskan cara para ulama dan majlis-majlis fiqh menangani solat dan puasa di tempat yang cahaya fajar dan senja, terbenam matahari atau terbit mataharinya tidak mengikut pola biasa. Majlis-majlis dan mazhab-mazhab berbeza pendapat, dan pendapat mereka dihuraikan tanpa memilih antara satu sama lain. Seting latitud tinggi dalam aplikasi ini ialah konvensyen pengiraan, bukan hukum. Panduan ini bukan fatwa: untuk hukum yang terpakai kepada anda, sila rujuk ulama yang berkelayakan atau imam tempatan anda.
+[3] title: Why Times Change in the North
+  = Mengapa Waktu Berubah di Utara
+[5] intro: Fajr and Isha are tied to twilight, and Maghrib and the start of the day to sunset and sunrise. Far from the equator these signs behave differently in summer and winter. The figures below are approximate values derived from simple geometry and ignore atmospheric refraction.
+  = Subuh dan Isyak terikat pada cahaya fajar dan senja, manakala Maghrib dan permulaan hari terikat pada terbenam dan terbit matahari. Jauh dari khatulistiwa, tanda-tanda ini berubah dengan cara yang berbeza pada musim panas dan musim sejuk. Angka-angka di bawah ialah nilai anggaran yang diperoleh daripada geometri mudah dan tidak mengambil kira pembiasan atmosfera.
+[6] title: Twilight marks Fajr and Isha
+  = Cahaya fajar dan senja menandakan Subuh dan Isyak
+[7] summary: Fajr begins at true dawn and Isha when the evening twilight has disappeared. Calculation methods express these signs as angles of the sun below the horizon: the Muslim World League method uses 18° for Fajr and 17° for Isha, ISNA uses 15° for both, and the methods listed by PrayTimes.org range from 12° to 20°.
+  = Subuh bermula pada fajar sadiq dan Isyak apabila cahaya senja (syafak) telah hilang. Kaedah pengiraan menyatakan tanda-tanda ini sebagai sudut matahari di bawah ufuk: kaedah Muslim World League menggunakan 18° bagi Subuh dan 17° bagi Isyak, ISNA menggunakan 15° bagi kedua-duanya, dan kaedah-kaedah yang disenaraikan oleh PrayTimes.org berjulat antara 12° hingga 20°.
+[12] title: Why twilight can last all night
+  = Mengapa cahaya senja boleh berterusan sepanjang malam
+[13] summary: Because Earth's axis is tilted by about 23.44°, at the June solstice the sun at local midnight is only about (90° − latitude − 23.44°) below the horizon. So an 18° twilight does not fully end that night from about 48.6°N, and a 15° twilight from about 51.6°N; the further north, the more nights this affects.
+  = Oleh sebab paksi Bumi condong kira-kira 23.44°, pada solstis Jun matahari pada tengah malam tempatan hanya berada kira-kira (90° − latitud − 23.44°) di bawah ufuk. Maka cahaya senja 18° tidak hilang sepenuhnya pada malam itu mulai kira-kira 48.6°U, dan cahaya senja 15° mulai kira-kira 51.6°U; semakin ke utara, semakin banyak malam yang terjejas.
+[14] when: Around the June solstice. Edmonton, at about 53.5°N, is north of both figures.
+  = Sekitar solstis Jun. Edmonton, pada kira-kira 53.5°U, terletak di utara kedua-dua angka itu.
+[18] title: Midnight sun and polar night
+  = Matahari tengah malam dan malam kutub
+[19] summary: North of the Arctic Circle, at about 66.56°N (66°33′), the sun stays above the horizon for at least one full day around the June solstice and below it for at least one day around the December solstice, and the closer to the pole, the longer this lasts. Inuvik and Cambridge Bay lie north of the circle; Whitehorse, Yellowknife and Iqaluit lie south of it but still have summer nights when the twilight does not disappear.
+  = Di utara Bulatan Artik, pada kira-kira 66.56°U (66°33′), matahari kekal di atas ufuk sekurang-kurangnya satu hari penuh sekitar solstis Jun dan di bawahnya sekurang-kurangnya satu hari sekitar solstis Disember, dan semakin dekat dengan kutub, semakin lama keadaan ini berlanjutan. Inuvik dan Cambridge Bay terletak di utara bulatan itu; Whitehorse, Yellowknife dan Iqaluit terletak di selatannya tetapi masih mengalami malam musim panas yang cahaya senjanya tidak hilang.
+[24] title: The Texts Scholars Cite
+  = Teks-teks yang Dirujuk oleh Ulama
+[26] intro: Councils and scholars who address high latitudes base their answers mainly on the obligation of five daily prayers, the hadith of the Dajjal's long days, and the texts on removing hardship.
+  = Majlis-majlis dan ulama yang membincangkan latitud tinggi mendasarkan jawapan mereka terutamanya pada kewajipan solat lima waktu sehari, hadis tentang hari-hari panjang Dajjal, dan teks-teks tentang menghilangkan kesukaran.
+[27] title: Five prayers in a day and night
+  = Lima solat dalam sehari semalam
+[28] summary: In the hadith of Talhah ibn ʿUbaydullah, the Prophet ﷺ said that five prayers are required in a day and night, and the Qur'an describes prayer as a duty on the believers at appointed times. These texts are cited to show that the five prayers remain due in every 24 hours even where the usual signs fail.
+  = Dalam hadis Talhah bin Ubaidullah, Nabi ﷺ bersabda bahawa lima solat diwajibkan dalam sehari semalam, dan al-Quran menyifatkan solat sebagai kewajipan ke atas orang beriman pada waktu-waktu yang ditentukan. Teks-teks ini dipetik untuk menunjukkan bahawa lima solat tetap wajib dalam setiap 24 jam walaupun di tempat tanda-tanda biasanya tidak muncul.
+[33] title: "Make an estimate of its extent"
+  = "Anggarkanlah kadarnya"
+[34] summary: The Prophet ﷺ said the Dajjal would remain forty days: one like a year, one like a month, one like a week, and the rest like ordinary days. When asked whether one day's prayers would suffice in the day like a year, he replied that they would not, and that they must estimate its extent.
+  = Nabi ﷺ bersabda bahawa Dajjal akan tinggal selama empat puluh hari: satu hari seperti setahun, satu hari seperti sebulan, satu hari seperti seminggu, dan hari-hari selebihnya seperti hari biasa. Apabila ditanya sama ada solat sehari akan mencukupi pada hari yang seperti setahun itu, baginda menjawab tidak, dan bahawa mereka mesti menganggarkan kadarnya.
+[35] meaning: No, you must make an estimate of its extent.
+  = Tidak, kamu mesti menganggarkan kadarnya.
+[36] differences: The Saudi Council of Senior Scholars, the Islamic Fiqh Council of the Muslim World League and Dar al-Ifta al-Misriyyah all cite this hadith as the basis for estimating times where the signs do not appear, but they differ on what to estimate by (see below). IslamQA cites the same hadith from Sahih Muslim (no. 2937).
+  = Majlis Ulama Besar Arab Saudi, Majma' Fiqh Islami Rabitah al-Alam al-Islami dan Dar al-Ifta al-Misriyyah semuanya memetik hadis ini sebagai asas untuk menganggarkan waktu di tempat tanda-tandanya tidak muncul, tetapi mereka berbeza tentang apa yang dijadikan ukuran anggaran (lihat di bawah). IslamQA memetik hadis yang sama daripada Sahih Muslim (no. 2937).
+[41] title: Combining to remove hardship
+  = Menjamak untuk menghilangkan kesukaran
+[42] summary: Ibn ʿAbbas reported that the Prophet ﷺ combined Dhuhr with Asr and Maghrib with Isha in Madinah when there was neither fear nor rain, so that there would be no hardship on his Ummah. Councils cite this hadith when discussing whether Maghrib and Isha may be combined on short summer nights.
+  = Ibnu Abbas meriwayatkan bahawa Nabi ﷺ menjamak Zohor dengan Asar dan Maghrib dengan Isyak di Madinah ketika tidak ada ketakutan mahupun hujan, supaya tidak memberatkan umatnya. Majlis-majlis memetik hadis ini apabila membincangkan sama ada Maghrib dan Isyak boleh dijamak pada malam musim panas yang pendek.
+[43] differences: The councils and scholars cited here that allow combining tie it to real hardship, and the European Council for Fatwa and Research also warns against making it a constant habit. An article in Alukah reports the view of the majority, the Saudi Council of Senior Scholars and the Permanent Committee that combining requires a legitimate excuse, and IslamQA, quoting Ibn Baz, holds that the hadith of Ibn ʿAbbas does not allow combining without an excuse.
+  = Majlis-majlis dan ulama yang dipetik di sini yang membenarkan jamak mengaitkannya dengan kesukaran yang sebenar, dan Majlis Fatwa dan Penyelidikan Eropah juga memberi amaran agar tidak menjadikannya kebiasaan yang berterusan. Sebuah artikel Alukah melaporkan pendapat jumhur ulama, Majlis Ulama Besar Arab Saudi dan al-Lajnah al-Daimah bahawa jamak memerlukan uzur yang sah, dan IslamQA, dengan memetik Ibnu Baz, berpendapat bahawa hadis Ibnu Abbas tidak membenarkan jamak tanpa uzur.
+[44] view: Citing the hadith of Ibn ʿAbbas, al-Qaradawi permits combining Maghrib and Isha in Europe in summer, when Isha is delayed until midnight or later and people must go to work early in the morning. He adds that combining is also permitted there in winter, because the day is very short and working people find it hard to pray each prayer in its time without hardship.
+  = Dengan memetik hadis Ibnu Abbas, al-Qaradawi membenarkan jamak Maghrib dan Isyak di Eropah pada musim panas, apabila Isyak tertangguh hingga tengah malam atau lebih lewat dan orang ramai perlu pergi bekerja awal pagi. Beliau menambah bahawa jamak juga dibenarkan di sana pada musim sejuk, kerana siang sangat pendek dan orang yang bekerja merasa sukar untuk menunaikan setiap solat dalam waktunya tanpa menanggung kesukaran.
+[46] view: Where the twilight disappears with enough time left to pray Isha, people wait for it unless waiting would cause them hardship, in which case they may combine Isha with Maghrib in Maghrib's time to remove the hardship, citing the hadith of Ibn ʿAbbas.
+  = Di tempat cahaya senja hilang dengan masa yang cukup untuk menunaikan Isyak, penduduk menunggunya kecuali jika menunggu itu menyebabkan kesukaran kepada mereka; dalam keadaan itu mereka boleh menjamak Isyak dengan Maghrib dalam waktu Maghrib untuk menghilangkan kesukaran, dengan memetik hadis Ibnu Abbas.
+[47] view: In a decision quoted by IslamOnline, the Council permits combining Dhuhr and Asr in European countries in winter, when the day is very short and employees find it hard to pray each prayer in its time. It warns against combining without real need and against making it a constant habit.
+  = Dalam satu keputusan yang dipetik oleh IslamOnline, Majlis itu membenarkan jamak Zohor dan Asar di negara-negara Eropah pada musim sejuk, apabila siang sangat pendek dan kakitangan merasa sukar untuk menunaikan setiap solat dalam waktunya. Majlis itu memberi amaran agar tidak menjamak tanpa keperluan yang sebenar dan agar tidak menjadikannya kebiasaan yang berterusan.
+[48] view: Answering a questioner in Britain whose mosque combined Maghrib and Isha because the time between Isha and Fajr left too little rest, IslamQA held that the hadith of Ibn ʿAbbas does not allow combining without an excuse such as illness, travel or rain, quoting Ibn Baz's explanation that the Prophet ﷺ combined because of a particular difficulty on that day, such as widespread illness, severe cold or mud. In another answer (89695) it allows combining Isha with Maghrib when Isha is very late and Fajr early, so that praying Isha on time would cause hardship.
+  = Ketika menjawab seorang penanya di Britain yang masjidnya menjamak Maghrib dan Isyak kerana tempoh antara Isyak dan Subuh terlalu singkat untuk berehat, IslamQA berpendapat bahawa hadis Ibnu Abbas tidak membenarkan jamak tanpa uzur seperti sakit, musafir atau hujan, dengan memetik penjelasan Ibnu Baz bahawa Nabi ﷺ menjamak kerana suatu kesukaran khusus pada hari itu, seperti penyakit yang berleluasa, cuaca yang sangat sejuk atau lumpur. Dalam satu lagi jawapan (89695), IslamQA membenarkan jamak Isyak dengan Maghrib apabila Isyak masuk sangat lewat dan Subuh awal, sehingga menunaikan Isyak pada waktunya akan menyebabkan kesukaran.
+[52] title: Scholarly Positions and Council Resolutions
+  = Pendapat Ulama dan Resolusi Majlis
+[54] intro: The main cases are: day and night are distinct but very uneven; the evening twilight never disappears before dawn; and the sun does not set or does not rise. Several bodies have issued more than one resolution over the years, and these are given as reported by the sources linked.
+  = Kes-kes utama ialah: siang dan malam dapat dibezakan tetapi sangat tidak seimbang; cahaya senja tidak pernah hilang sebelum fajar; dan matahari tidak terbenam atau tidak terbit. Beberapa badan telah mengeluarkan lebih daripada satu resolusi selama bertahun-tahun, dan resolusi-resolusi ini dikemukakan sebagaimana dilaporkan oleh sumber-sumber yang dipautkan.
+[55] title: When day and night are distinct, however short
+  = Apabila siang dan malam dapat dibezakan, walau sependek mana pun
+[56] summary: Where the sun rises and sets within each 24 hours and the signs of each prayer appear, several councils hold that the prayers are prayed at their own local times even when the night is very short. Dar al-Ifta al-Misriyyah holds that times may be estimated once the day becomes extremely long.
+  = Di tempat matahari terbit dan terbenam dalam setiap 24 jam dan tanda-tanda setiap solat muncul, beberapa majlis berpendapat bahawa solat ditunaikan pada waktu tempatannya sendiri walaupun malam sangat pendek. Dar al-Ifta al-Misriyyah berpendapat bahawa waktu boleh dianggarkan apabila siang menjadi terlalu panjang.
+[57] view: In resolution no. 61 (12/4/1398 AH), the Council held that people in lands where dawn and sunset are distinct pray the five prayers at their known times and fast from dawn to sunset, however long the day.
+  = Dalam resolusi no. 61 (12/4/1398H), Majlis berpendapat bahawa penduduk di negeri yang fajar dan terbenam mataharinya dapat dibezakan menunaikan solat lima waktu pada waktu-waktunya yang diketahui dan berpuasa dari fajar hingga terbenam matahari, walau sepanjang mana pun siangnya.
+[58] view: A resolution of the Council states that where day and night are distinct and total 24 hours, people fast from dawn to sunset in their own land, and may eat only in their night even if it is short. An Alukah article reports that the Council, with the Saudi bodies, holds that each prayer is prayed in its time and combining needs a valid excuse.
+  = Satu resolusi Majma' menyatakan bahawa di tempat siang dan malam dapat dibezakan dan jumlahnya 24 jam, penduduk berpuasa dari fajar hingga terbenam matahari di negeri mereka sendiri, dan boleh makan hanya pada waktu malam mereka walaupun malam itu pendek. Sebuah artikel Alukah melaporkan bahawa Majma', bersama badan-badan Arab Saudi, berpendapat bahawa setiap solat ditunaikan dalam waktunya dan jamak memerlukan uzur yang sah.
+[59] view: Fatwa no. 2347 (2013) treats 6 to 18 hours of daylight as the normal range, in which local times are followed. On days with more than 18 hours of daylight it advises beginning the fast at local dawn and completing the number of hours fasted in Makkah that day, with the prayers after Fajr spaced by Makkah's intervals.
+  = Fatwa no. 2347 (2013) menganggap 6 hingga 18 jam siang sebagai julat biasa, yang dalamnya waktu tempatan diikuti. Pada hari yang siangnya melebihi 18 jam, fatwa itu menasihatkan agar puasa dimulakan pada fajar tempatan dan disempurnakan mengikut bilangan jam berpuasa di Makkah pada hari itu, dengan solat-solat selepas Subuh dijarakkan mengikut selang waktu di Makkah.
+[63] title: When Isha's twilight never disappears
+  = Apabila cahaya senja Isyak tidak pernah hilang
+[64] summary: On some summer nights from roughly 48° latitude northward, the evening twilight runs into the morning twilight, so the usual signs for Isha and Fajr do not appear. Fiqh councils have answered this in more than one way.
+  = Pada sesetengah malam musim panas mulai kira-kira latitud 48° ke utara, cahaya senja bersambung terus dengan cahaya fajar, maka tanda-tanda biasa bagi Isyak dan Subuh tidak muncul. Majlis-majlis fiqh telah menjawabnya dengan lebih daripada satu cara.
+[65] view: Where the evening twilight does not disappear before dawn, Isha and the start of the fast are estimated from the last period in which the two twilights were distinct. A Riyadh research centre dates this resolution to 1402 AH (1982).
+  = Di tempat cahaya senja tidak hilang sebelum fajar, waktu Isyak dan permulaan puasa dianggarkan berdasarkan tempoh terakhir yang kedua-dua cahaya itu dapat dibezakan. Sebuah pusat penyelidikan di Riyadh menyatakan resolusi ini bertarikh 1402H (1982).
+[66] view: For lands between 48° and 66°, Isha and Fajr are set by proportion to their times in the night of the nearest place where their signs are distinct, and the Council proposed latitude 45° as that place. For example, if Isha begins after one-third of the night at 45°, it begins after one-third of the local night.
+  = Bagi negeri-negeri antara 48° dan 66°, Isyak dan Subuh ditetapkan secara nisbah kepada waktunya pada malam di tempat terdekat yang tanda-tandanya dapat dibezakan, dan Majma' mencadangkan latitud 45° sebagai tempat itu. Contohnya, jika Isyak bermula selepas satu pertiga malam pada latitud 45°, ia bermula selepas satu pertiga malam tempatan.
+[67] view: The Council clarified that proportional estimation applies when the signs are absent. Where the signs appear but Isha comes very late, Isha is prayed in its time, and those for whom waiting is a hardship, such as students, employees and workers on their working days, may combine, without combining becoming the rule for everyone.
+  = Majma' menjelaskan bahawa anggaran secara nisbah terpakai apabila tanda-tandanya tiada. Di tempat tanda-tandanya muncul tetapi Isyak masuk sangat lewat, Isyak ditunaikan dalam waktunya, dan mereka yang merasa sukar untuk menunggu, seperti pelajar, kakitangan dan pekerja pada hari bekerja mereka, boleh menjamak, tanpa menjadikan jamak sebagai peraturan bagi semua orang.
+[68] view: The Council endorsed the Fiqh Council's zone-based resolution. In its resolution 3/3 and later decisions it permitted combining Maghrib and Isha in summer when Isha's sign is missing or Isha is delayed until midnight or later, to ease hardship.
+  = Majlis itu menyokong resolusi Majma' Fiqh yang berasaskan zon. Dalam resolusinya 3/3 dan keputusan-keputusan kemudian, Majlis membenarkan jamak Maghrib dan Isyak pada musim panas apabila tanda Isyak tiada atau Isyak tertangguh hingga tengah malam atau lebih lewat, untuk meringankan kesukaran.
+[69] view: Fatwa no. 2259 (2012) holds that prayer is in principle at its time, and that combining is permitted when this causes hardship, including in congregation at mosques. Once the hardship ends, for example when the signs become regular again, the normal rule of praying each prayer in its time returns.
+  = Fatwa no. 2259 (2012) berpendapat bahawa pada asasnya solat ditunaikan pada waktunya, dan jamak dibenarkan apabila hal ini menyebabkan kesukaran, termasuk secara berjemaah di masjid. Apabila kesukaran itu berakhir, contohnya apabila tanda-tanda kembali teratur, hukum asal iaitu menunaikan setiap solat dalam waktunya kembali terpakai.
+[71] view: If the evening twilight lasts until dawn, or disappears too close to dawn to pray Isha, people take the ruling of those who have no Isha time and estimate it by the nearest country where there is enough time; basing it on the times of Makkah was also suggested.
+  = Jika cahaya senja berterusan hingga fajar, atau hilang terlalu hampir dengan fajar untuk menunaikan Isyak, penduduk mengambil hukum mereka yang tiada waktu Isyak dan menganggarkannya berdasarkan negeri terdekat yang mempunyai masa yang mencukupi; menyandarkannya pada waktu Makkah juga pernah dicadangkan.
+[75] title: The classical schools on a missing Isha
+  = Mazhab-mazhab klasik tentang ketiadaan Isyak
+[76] summary: Long before modern calculation, jurists of the schools discussed lands where Isha's time does not come, and they record more than one view.
+  = Lama sebelum adanya pengiraan moden, fuqaha mazhab-mazhab telah membincangkan negeri-negeri yang waktu Isyaknya tidak masuk, dan mereka mencatatkan lebih daripada satu pendapat.
+[78] view: Hanafi jurists differed: some, such as al-Shurunbulali and al-Haskafi, held that Isha is not required when its time never comes, while Ibn al-Humam and others held that it remains obligatory and its time is estimated. SeekersGuidance states that the later Hanafi school concluded that Isha remains binding.
+  = Fuqaha Hanafi berbeza pendapat: sebahagian, seperti al-Syurunbulali dan al-Haskafi, berpendapat bahawa Isyak tidak diwajibkan apabila waktunya tidak pernah masuk, manakala Ibnu al-Humam dan lain-lain berpendapat bahawa ia tetap wajib dan waktunya dianggarkan. SeekersGuidance menyatakan bahawa ulama Hanafi terkemudian menyimpulkan bahawa Isyak tetap wajib.
+[80] view: Zakariyya al-Ansari wrote that those who have no Isha, because their twilight does not set, estimate its time by the nearest land to them. A SeekersGuidance answer citing Reliance of the Traveller likewise says to follow the nearest city that has true times.
+  = Zakariyya al-Ansari menulis bahawa mereka yang tiada waktu Isyak, kerana cahaya senja mereka tidak hilang, menganggarkan waktunya berdasarkan negeri yang terdekat dengan mereka. Satu jawapan SeekersGuidance yang memetik Reliance of the Traveller juga menyatakan supaya mengikut bandar terdekat yang mempunyai waktu yang sebenar.
+[84] title: An old question: the land of the Bulghar
+  = Persoalan lama: negeri Bulghar
+[85] summary: Under the heading "the ruling of prayer and fasting in the land of the Bulghar", Siddiq Hasan Khan reviews the Hanafi debate over people who never find Isha's time, sides with Ibn al-Humam that it remains obligatory, and rejects the view that it falls away. Bolghar, the Muslim centre of Volga Bulgaria, lies on the Volga at about 55°N, close to Edmonton's latitude.
+  = Di bawah tajuk "hukum solat dan puasa di negeri Bulghar", Siddiq Hasan Khan meninjau perdebatan mazhab Hanafi tentang orang yang tidak pernah mendapati waktu Isyak, menyebelahi Ibnu al-Humam bahawa ia tetap wajib, dan menolak pendapat bahawa ia gugur. Bolghar, pusat Muslim Bulgaria Volga, terletak di tepi Sungai Volga pada kira-kira 55°U, hampir dengan latitud Edmonton.
+[86] differences: He also discusses a report, transmitted by al-Zahidi, of an exchange involving al-Hulwani and al-Baqqali, and questions which al-Baqqali is meant, since the one usually named lived too late to have met al-Hulwani and several scholars bore that name.
+  = Beliau juga membincangkan satu riwayat, yang dinukilkan oleh al-Zahidi, tentang satu pertukaran kata yang melibatkan al-Hulwani dan al-Baqqali, dan mempersoalkan al-Baqqali yang mana satu dimaksudkan, kerana al-Baqqali yang biasa disebut hidup terlalu lewat untuk bertemu al-Hulwani dan beberapa ulama memakai nama itu.
+[90] title: When the sun does not set or rise
+  = Apabila matahari tidak terbenam atau tidak terbit
+[91] summary: Above the Arctic Circle some days have no sunset or no sunrise. The bodies cited here hold that the five prayers are still due in every 24 hours and that their times are estimated, most of them citing the hadith of the Dajjal; they differ on what to estimate by.
+  = Di atas Bulatan Artik, sesetengah hari tiada terbenam matahari atau tiada terbit matahari. Badan-badan yang dipetik di sini berpendapat bahawa lima solat tetap wajib dalam setiap 24 jam dan waktunya dianggarkan, kebanyakannya dengan memetik hadis Dajjal; mereka berbeza tentang apa yang dijadikan ukuran anggaran.
+[92] view: Resolution no. 61 holds that people there pray the five prayers in every 24 hours, estimating their times by the nearest land where the prayer times are distinct, and that fasting is estimated the same way.
+  = Resolusi no. 61 berpendapat bahawa penduduk di sana menunaikan lima solat dalam setiap 24 jam, dengan menganggarkan waktunya berdasarkan negeri terdekat yang waktu-waktu solatnya dapat dibezakan, dan puasa juga dianggarkan dengan cara yang sama.
+[93] view: Its 5th-session resolution (1402 AH, as reported by Alukah) estimates the times by the nearest places with a distinct day and night within 24 hours. Its 9th-session resolution sets all the times above 66° by proportion to their times at latitude 45°.
+  = Resolusi sesi ke-5 Majma' (1402H, sebagaimana dilaporkan oleh Alukah) menganggarkan waktu berdasarkan tempat-tempat terdekat yang siang dan malamnya dapat dibezakan dalam tempoh 24 jam. Resolusi sesi ke-9 pula menetapkan semua waktu di atas 66° secara nisbah kepada waktunya pada latitud 45°.
+[94] view: AMJA describes estimating by the nearest location as the view most Muslims have adopted, and prefers it. It also records the view of estimating by temperate regions such as Makkah and Madinah, and calls the matter one of ijtihad for local religious authorities.
+  = AMJA menyifatkan anggaran berdasarkan lokasi terdekat sebagai pendapat yang diterima pakai oleh kebanyakan umat Islam, dan lebih memilihnya. AMJA juga mencatatkan pendapat yang menganggarkan berdasarkan kawasan beriklim sederhana seperti Makkah dan Madinah, dan menyifatkan perkara ini sebagai perkara ijtihad bagi pihak berkuasa agama tempatan.
+[95] view: Fatwa no. 2347 estimates by Makkah, which it calls the mother of towns, and regards estimating by the nearest moderate country as very unstable in practice.
+  = Fatwa no. 2347 menganggarkan berdasarkan Makkah, yang disebutnya sebagai ibu segala kota, dan menganggap anggaran berdasarkan negara beriklim sederhana yang terdekat sangat tidak stabil dari segi amalan.
+[100] title: Ways of estimating, at a glance
+  = Cara-cara menganggar secara ringkas
+[101] summary: The methods found in the sources are: the nearest place where the times are distinct (aqrab al-bilad); the last day when they were distinct (aqrab al-ayyam); a fixed share of the night, either half (nisf al-layl) or one-seventh (subʿ al-layl); the times or fasting hours of Makkah or Madinah; and proportion to a reference latitude such as 45°.
+  = Kaedah-kaedah yang terdapat dalam sumber-sumber ialah: tempat terdekat yang waktunya dapat dibezakan (aqrab al-bilad); hari terakhir waktunya dapat dibezakan (aqrab al-ayyam); bahagian malam yang tetap, sama ada separuh (nisf al-layl) atau satu pertujuh (subʿ al-layl); waktu atau jam berpuasa di Makkah atau Madinah; dan nisbah kepada latitud rujukan seperti 45°.
+[102] differences: SeekersGuidance lists the first two and the two fractions of the night, citing al-Nawawi's al-Majmuʿ and Ibn ʿAbidin's Radd al-Muhtar after the last of them, and advises keeping to one unless there is undue difficulty.
+  = SeekersGuidance menyenaraikan dua kaedah yang pertama dan dua pecahan malam itu, dengan memetik al-Majmu' karya al-Nawawi dan Radd al-Muhtar karya Ibnu Abidin selepas kaedah yang terakhir, dan menasihatkan agar berpegang pada satu kaedah kecuali jika terdapat kesukaran yang melampau.
+[107] title: Urooj's High-Latitude Settings
+  = Seting Latitud Tinggi Urooj
+[109] intro: Settings › High-latitude rule decides what the app shows when the twilight-based Fajr or Isha time is missing or falls far into the night. These are calculation conventions; they do not decide which scholarly position you follow.
+  = Seting › Peraturan latitud tinggi menentukan apa yang dipaparkan oleh aplikasi apabila waktu Subuh atau Isyak yang berdasarkan cahaya fajar dan senja tiada atau jatuh jauh ke dalam malam. Ini ialah konvensyen pengiraan; ia tidak menentukan pendapat ulama yang mana anda ikuti.
+[110] title: How the rule is applied
+  = Cara peraturan ini digunakan
+[111] summary: The night here means the time from the day's sunset to the next sunrise; the same length is used for that day's Fajr. In every setting the rule acts as a limit: if the twilight-based Fajr would fall earlier than the limit, or does not occur, the app uses the limit, and likewise if Isha would fall later. On a day with no sunset or no sunrise, or when the next morning has no sunrise, the night cannot be measured. The app then follows the setting "When the sun doesn't rise or set": by default it shows the times at the nearest latitude, on the same longitude, where that day has a sunrise and a sunset, and marks them as estimated. It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
+  = Malam di sini bermaksud tempoh dari terbenam matahari pada hari itu hingga terbit matahari keesokannya; panjang yang sama digunakan bagi Subuh pada hari itu. Dalam setiap seting, peraturan ini bertindak sebagai had: jika Subuh yang berdasarkan cahaya fajar jatuh lebih awal daripada had itu, atau tidak berlaku, aplikasi menggunakan had tersebut, dan begitu juga jika Isyak jatuh lebih lewat. Pada hari apabila matahari tidak terbenam atau tidak terbit, atau apabila matahari tidak terbit pada keesokan paginya, tempoh malam tidak dapat ditentukan. Aplikasi kemudian mengikut tetapan "Apabila matahari tidak terbit atau tidak terbenam": secara lalai, aplikasi memaparkan waktu solat pada latitud terdekat di longitud yang sama, di tempat matahari terbit dan terbenam pada hari tersebut, serta menandakan waktu itu sebagai anggaran. Sebagai pilihan lain, aplikasi boleh menggunakan waktu solat daripada hari terdekat apabila matahari terbit dan terbenam, atau tidak memaparkan sebarang waktu solat. Jika waktu solat tidak dipaparkan, jadual waktu lain diperlukan.
+[112] differences: With the Moonsighting Committee method, the library ignores this setting and uses that method's own seasonal adjustment; at 55° and above it also starts from one-seventh of the night. With the Umm al-Qura and Qatar methods, Isha is always a fixed 90 minutes after Maghrib, so the setting only limits Fajr.
+  = Dengan kaedah Moonsighting Committee, pustaka pengiraan mengabaikan seting ini dan menggunakan pelarasan bermusim kaedah itu sendiri; pada 55° ke atas ia juga bermula daripada satu pertujuh malam. Dengan kaedah Umm al-Qura dan Qatar, Isyak sentiasa tetap 90 minit selepas Maghrib, maka seting ini hanya mengehadkan Subuh.
+[117] title: Automatic
+  = Automatik
+[118] summary: Uses one-seventh of the night north of 48°N and the middle of the night elsewhere, including the far south, following the default built into the calculation library. The 48° figure is also where the Muslim World League's Fiqh Council began its zone of missing Isha and Fajr signs, although the library does not give that as its reason.
+  = Menggunakan satu pertujuh malam di utara 48°U dan tengah malam di tempat lain, termasuk di kawasan jauh di selatan, mengikut tetapan lalai yang terbina dalam pustaka pengiraan. Angka 48° juga merupakan titik permulaan zon ketiadaan tanda Isyak dan Subuh yang ditetapkan oleh Majma' Fiqh Islami Rabitah al-Alam al-Islami (Muslim World League), walaupun pustaka itu tidak menyatakannya sebagai alasan.
+[122] title: One-seventh of the night
+  = Satu pertujuh malam
+[123] summary: Fajr is no earlier than the start of the last seventh of the night, and Isha no later than the end of the first seventh. Dividing the night into seven parts (subʿ al-layl) is one of the estimation methods SeekersGuidance lists from the fiqh literature.
+  = Subuh tidak lebih awal daripada permulaan satu pertujuh malam yang terakhir, dan Isyak tidak lewat daripada penghujung satu pertujuh malam yang pertama. Membahagikan malam kepada tujuh bahagian (subʿ al-layl) ialah salah satu kaedah anggaran yang disenaraikan oleh SeekersGuidance daripada literatur fiqh.
+[128] title: Middle of the night
+  = Tengah malam
+[129] summary: Fajr and Isha never cross the midpoint of the night: on nights when the limit applies, both are shown at the midpoint. In the method of dividing the night in half (nisf al-layl) that SeekersGuidance describes, the midpoint is where Isha's time ends and Fajr's begins, so Isha would be prayed before it.
+  = Subuh dan Isyak tidak sekali-kali melepasi titik tengah malam: pada malam-malam yang had itu terpakai, kedua-duanya dipaparkan pada titik tengah malam. Dalam kaedah membahagikan malam kepada dua (nisf al-layl) yang dihuraikan oleh SeekersGuidance, titik tengah malam ialah tempat waktu Isyak berakhir dan waktu Subuh bermula, maka Isyak akan ditunaikan sebelumnya.
+[133] title: Twilight angle
+  = Sudut senja
+[134] summary: The share of the night is the twilight angle divided by 60: with 18° the limit is 0.3 of the night, and with 15° one-quarter. PrayTimes.org describes this as an intermediate solution used by some recent prayer-time calculators; we did not find a scholarly body that prescribes it.
+  = Bahagian malam ialah sudut senja dibahagi dengan 60: dengan 18° hadnya ialah 0.3 malam, dan dengan 15° satu perempat malam. PrayTimes.org menyifatkan ini sebagai penyelesaian pertengahan yang digunakan oleh sesetengah pengira waktu solat terkini; kami tidak menemui mana-mana badan ulama yang menetapkannya.
+[139] title: Fasting at High Latitudes
+  = Puasa di Latitud Tinggi
+[141] intro: The Qur'an sets the fast from dawn until nightfall. The questions in the North are how to apply this when the day is very long, and what to do when there is no sunset at all.
+  = Al-Quran menetapkan puasa dari fajar hingga malam. Persoalan di Utara ialah cara melaksanakannya apabila siang sangat panjang, dan apa yang perlu dilakukan apabila tiada terbenam matahari langsung.
+[142] title: Long summer fasts
+  = Puasa panjang pada musim panas
+[143] summary: Where dawn and sunset both occur, the councils cited here hold that the fast runs from local dawn to local sunset, however long. Someone who cannot complete a fast because of its length, or fears serious harm, may break it and make it up later.
+  = Di tempat fajar dan terbenam matahari kedua-duanya berlaku, majlis-majlis yang dipetik di sini berpendapat bahawa puasa berlangsung dari fajar tempatan hingga terbenam matahari tempatan, walau sepanjang mana pun. Seseorang yang tidak mampu menyempurnakan puasa kerana panjangnya, atau bimbang akan mudarat yang serius, boleh berbuka dan menggantikannya kemudian.
+[144] view: People fast from dawn to sunset in their own land as long as day and night are distinct and total 24 hours. Whoever cannot complete a day's fast because of its length, or fears serious illness, breaks it and makes it up in any month they can.
+  = Penduduk berpuasa dari fajar hingga terbenam matahari di negeri mereka sendiri selagi siang dan malam dapat dibezakan dan jumlahnya 24 jam. Sesiapa yang tidak mampu menyempurnakan puasa sehari kerana panjangnya, atau bimbang akan penyakit yang serius, berbuka dan menggantikannya pada mana-mana bulan yang dia mampu.
+[145] view: Those whose day and night fall within 24 hours fast the day whether it is short or long. Those who cannot complete a long fast, on medical advice or clear signs of harm, may break it and make it up later.
+  = Mereka yang siang dan malamnya berlaku dalam tempoh 24 jam berpuasa pada siang hari sama ada siang itu pendek atau panjang. Mereka yang tidak mampu menyempurnakan puasa yang panjang, berdasarkan nasihat perubatan atau tanda-tanda mudarat yang jelas, boleh berbuka dan menggantikannya kemudian.
+[146] view: On days with more than 18 hours of daylight, the fast begins at local dawn and lasts as many hours as the fast in Makkah that day. Between 6 and 18 hours, local dawn and sunset are followed, and someone for whom this is too hard may break the fast and make it up later.
+  = Pada hari yang siangnya melebihi 18 jam, puasa bermula pada fajar tempatan dan berlangsung selama bilangan jam yang sama dengan puasa di Makkah pada hari itu. Antara 6 hingga 18 jam, fajar dan terbenam matahari tempatan diikuti, dan seseorang yang merasa hal ini terlalu sukar boleh berbuka dan menggantikannya kemudian.
+[151] title: Fasting where the sun does not set
+  = Berpuasa di tempat matahari tidak terbenam
+[152] summary: Where there is no sunset or no sunrise within 24 hours, the bodies cited here do not follow the sun alone, and they differ on what replaces it.
+  = Di tempat tiada terbenam matahari atau tiada terbit matahari dalam tempoh 24 jam, badan-badan yang dipetik di sini tidak mengikut matahari semata-mata, dan mereka berbeza tentang apa yang menggantikannya.
+[153] view: The start and end of Ramadan and the daily times of starting and breaking the fast are set by the nearest land where night and day are distinct, so that each day totals 24 hours.
+  = Permulaan dan penghujung Ramadan serta waktu harian memulakan dan berbuka puasa ditetapkan berdasarkan negeri terdekat yang malam dan siangnya dapat dibezakan, supaya setiap hari berjumlah 24 jam.
+[154] view: AMJA allows estimating the fast by the nearest location or by the fast of Makkah, and reports that the Egyptian fatwa council permitted following Makkah, Madinah or the nearest temperate country.
+  = AMJA membenarkan anggaran puasa berdasarkan lokasi terdekat atau berdasarkan puasa di Makkah, dan melaporkan bahawa majlis fatwa Mesir membenarkan mengikut Makkah, Madinah atau negara beriklim sederhana yang terdekat.
+[159] title: Muslim Life in the North
+  = Kehidupan Muslim di Utara
+[161] intro: Muslim communities across the Arctic and sub-Arctic have had to choose a timetable in practice.
+  = Komuniti Muslim di seluruh kawasan Artik dan sub-Artik terpaksa memilih jadual waktu dalam amalan.
+[162] title: The Midnight Sun Mosque, Inuvik
+  = Masjid Midnight Sun, Inuvik
+[163] summary: Inuvik's mosque was prefabricated in Winnipeg, trucked through Edmonton to Hay River and carried by barge across Great Slave Lake and along the Mackenzie River, a journey of over 4,000 km. It opened on 10 November 2010 and is described as the only mosque in North America above the Arctic Circle.
+  = Masjid Inuvik dibina secara pasang siap di Winnipeg, diangkut dengan trak melalui Edmonton ke Hay River dan dibawa dengan tongkang merentasi Great Slave Lake dan menyusuri Sungai Mackenzie, satu perjalanan melebihi 4,000 km. Ia dibuka pada 10 November 2010 dan disifatkan sebagai satu-satunya masjid di Amerika Utara yang terletak di atas Bulatan Artik.
+[164] differences: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
+  = Wikipedia mencatatkan bahawa Masjid Nord Kamal di Norilsk, Rusia, terletak lebih jauh ke utara.
+[168] title: Ramadan in Inuvik and Iqaluit
+  = Ramadan di Inuvik dan Iqaluit
+[169] summary: In 2016, Radio Canada International reported that Inuvik's Muslims had first followed Makkah's times, then Winnipeg's on the advice of the Council of Canadian Imams, and then voted to use Edmonton's sunrise and sunset. In Iqaluit the community followed Ottawa's times, while some members said they would follow Makkah's and others that they would fast the full local day of about 21.5 hours.
+  = Pada tahun 2016, Radio Canada International melaporkan bahawa umat Islam Inuvik pada mulanya mengikut waktu Makkah, kemudian waktu Winnipeg atas nasihat Majlis Imam Kanada, dan kemudian mengundi untuk menggunakan waktu terbit dan terbenam matahari Edmonton. Di Iqaluit, komuniti itu mengikut waktu Ottawa, manakala sebahagian ahli berkata mereka akan mengikut waktu Makkah dan yang lain berkata mereka akan berpuasa sepanjang siang tempatan selama kira-kira 21.5 jam.
+[174] title: Choosing a timetable
+  = Memilih jadual waktu
+[175] summary: Scholars cited here advise following one method consistently, and suggest that the simplest course is to pray and fast by a local mosque's timetable. AMJA leaves the choice between valid opinions to local religious authorities.
+  = Para ulama yang dipetik di sini menasihatkan agar mengikut satu kaedah secara konsisten, dan mencadangkan bahawa cara yang paling mudah ialah solat dan berpuasa mengikut jadual waktu masjid tempatan. AMJA menyerahkan pilihan antara pendapat-pendapat yang sah kepada pihak berkuasa agama tempatan.
+[179] title: Places In and Near the Arctic
+  = Tempat-tempat di dalam dan berhampiran Artik
+[181] intro: For each place, the app works out today whether the sun sets and rises and whether the Fajr and Isha twilight disappears. Edmonton is included for comparison.
+  = Bagi setiap tempat, aplikasi mengira untuk hari ini sama ada matahari terbenam dan terbit serta sama ada cahaya fajar dan senja bagi Subuh dan Isyak hilang. Edmonton disertakan sebagai perbandingan.
+[183] region: Alberta, Canada
+  = Alberta, Kanada
+[184] note: In 2016 Inuvik's Muslim community voted to use Edmonton's sunrise and sunset for the Ramadan fast.
+  = Pada tahun 2016, komuniti Muslim Inuvik mengundi untuk menggunakan waktu terbit dan terbenam matahari Edmonton bagi puasa Ramadan.
+[186] region: Yukon, Canada
+  = Yukon, Kanada
+[188] region: Northwest Territories, Canada
+  = Wilayah Barat Laut, Kanada
+[190] region: Nunavut, Canada
+  = Nunavut, Kanada
+[192] region: Nunavut, Canada
+  = Nunavut, Kanada
+[193] note: In 2016 the community followed Ottawa's times for Ramadan; some members said they would follow Makkah's.
+  = Pada tahun 2016, komuniti di sini mengikut waktu Ottawa bagi Ramadan; sebahagian ahli berkata mereka akan mengikut waktu Makkah.
+[195] region: Alaska, United States
+  = Alaska, Amerika Syarikat
+[202] note: The city centre is about 6 km south of the Arctic Circle.
+  = Pusat bandar terletak kira-kira 6 km di selatan Bulatan Artik.
+[204] region: Northwest Territories, Canada
+  = Wilayah Barat Laut, Kanada
+[205] note: Home of the Midnight Sun Mosque, opened in November 2010.
+  = Lokasi Masjid Midnight Sun, yang dibuka pada November 2010.
+[207] region: Murmansk Oblast, Russia
+  = Wilayah Murmansk, Rusia
+[209] region: Nunavut, Canada
+  = Nunavut, Kanada
+[211] region: Krasnoyarsk Krai, Russia
+  = Wilayah Krasnoyarsk, Rusia
+[212] note: Home of the Nord Kamal Mosque, inaugurated in 1998.
+  = Lokasi Masjid Nord Kamal, yang dirasmikan pada tahun 1998.
+[216] region: Alaska, United States
+  = Alaska, Amerika Syarikat

@@ -1,0 +1,206 @@
+[1] title: Prayer at High Latitudes
+  = 高纬度地区的礼拜
+[3] disclaimer: This guide summarises the rulings of Sayyid Ali al-Sistani, as published by his office and by I.M.A.M., on prayer and fasting where twilight, sunset or sunrise do not follow the usual pattern. The app's high-latitude settings are calculation conventions, not rulings. It is not a fatwa: Shia Muslims follow the rulings of their own marjaʿ, so please check his rulings or ask your local centre.
+  = 本指南概述赛义德·阿里·西斯塔尼办公室和 I.M.A.M. 所发布的他的裁定，涉及在曙暮光、日落或日出不按通常规律出现之处的礼拜和斋戒。本应用的高纬度设置是计算惯例，而不是教法裁定。本指南并非教法裁决（法特瓦）：什叶派穆斯林遵循自己所效仿的马尔贾（效仿源泉）的裁定，因此请查阅他的裁定，或请教当地的伊斯兰中心。
+[4] title: Why Times Change in the North
+  = 为什么北方的时间会变化
+[6] intro: Fajr is tied to true dawn, and in Sayyid al-Sistani's rulings Maghrib waits, as an obligatory precaution, for the eastern redness after sunset to pass overhead; sunrise and sunset frame the day. Far from the equator these signs behave differently in summer and winter. The figures below are approximate values derived from simple geometry and ignore atmospheric refraction.
+  = 晨礼与真正的黎明相关；按照赛义德·西斯塔尼的裁定，作为义务性谨慎，昏礼要等到日落后东方天空的红霞越过头顶；日出和日落构成一天的框架。在远离赤道的地方，这些标志在夏季和冬季的表现有所不同。以下数字是根据简单几何推算的近似值，未考虑大气折射。
+[7] title: Twilight marks Fajr
+  = 曙暮光标志着晨礼
+[8] summary: Fajr begins at true dawn. Calculation methods express it as an angle of the sun below the horizon: PrayTimes.org lists 16° for the Leva Research Institute in Qum and 17.7° for the University of Tehran's Institute of Geophysics, and its methods range from 12° to 20°. I.M.A.M. gives 18° as the Najaf office's standard (see "The Najaf office's Fajr in the North").
+  = 晨礼始于真正的黎明。计算方法将其表示为太阳在地平线以下的角度：PrayTimes.org 列出库姆莱瓦研究所为 16°，德黑兰大学地球物理研究所为 17.7°，其所列各方法在 12° 至 20° 之间。I.M.A.M. 给出纳杰夫办公室的标准为 18°（见“纳杰夫办公室在北方的晨礼”）。
+[12] title: Why twilight can last all night
+  = 为什么曙暮光可以持续整夜
+[13] summary: Because Earth's axis is tilted by about 23.44°, at the June solstice the sun at local midnight is only about (90° − latitude − 23.44°) below the horizon. So an 18° twilight does not fully end that night from about 48.6°N, and a 15° twilight from about 51.6°N; the further north, the more nights this affects.
+  = 由于地轴倾斜约 23.44°，在六月至日，当地午夜时太阳仅位于地平线以下约（90° − 纬度 − 23.44°）。因此，从约北纬 48.6° 起，18° 的曙暮光在那一夜不会完全结束；从约北纬 51.6° 起，15° 的曙暮光也是如此；越往北，受影响的夜晚越多。
+[14] when: Around the June solstice. Edmonton, at about 53.5°N, is north of both figures.
+  = 六月至日前后。埃德蒙顿位于约北纬 53.5°，在这两个纬度以北。
+[18] title: Midnight sun and polar night
+  = 极昼与极夜
+[19] summary: North of the Arctic Circle, at about 66.56°N (66°33′), the sun stays above the horizon for at least one full day around the June solstice and below it for at least one day around the December solstice, and the closer to the pole, the longer this lasts. Inuvik and Cambridge Bay lie north of the circle; Whitehorse, Yellowknife and Iqaluit lie south of it but still have summer nights when the twilight does not disappear.
+  = 在北极圈以北，即约北纬 66.56°（66°33′）以北，六月至日前后太阳至少有一整天停留在地平线以上，十二月至日前后至少有一天停留在地平线以下；越靠近极点，持续时间越长。伊努维克和剑桥湾位于北极圈以北；怀特霍斯、耶洛奈夫和伊卡卢伊特位于北极圈以南，但夏季仍有曙暮光不消失的夜晚。
+[24] title: The Texts the Sources Cite
+  = 出处所引用的经训
+[26] intro: Sayyid al-Sistani's answers on the far north, as his office publishes them, do not quote verses or narrations. The texts below are those his office cites when it speaks of keeping the prayers in their time.
+  = 赛义德·西斯塔尼办公室所发布的、他关于极北地区的答复，并没有引用经文或传述。以下经训是他的办公室在谈到按时守护礼拜时所引用的。
+[27] title: Guarding the five prayers
+  = 守护五番礼拜
+[28] summary: Al-Sakuni reported from Imam Jaʿfar al-Sadiq that the Prophet ﷺ said Satan stays afraid of a believer as long as he guards the five prayers, and grows bold against him when he neglects them. Sayyid al-Sistani's Code of Practice for Muslims in the West quotes this narration in the introduction to its chapter on prayer, after Imam ʿAli's advice to his sons.
+  = 萨库尼传述伊玛目贾法尔·萨迪克的话说，先知ﷺ说，只要信士守护五番礼拜，恶魔就一直畏惧他；当他疏忽这些礼拜时，恶魔就对他胆大起来。赛义德·西斯塔尼的《Code of Practice for Muslims in the West》在礼拜一章的引言中，在伊玛目阿里对其儿子们的忠告之后引用了这段传述。
+[29] meaning: Satan continues to be afraid of a believing person as long as he protects his five times daily Salah (prayers), but when he loses them, Satan becomes daring, then he takes him into great sins.
+  = 只要信士守护每日五次的萨拉（礼拜），恶魔就一直畏惧他；但当他失去这些礼拜时，恶魔就胆大起来，把他引入大罪。
+[30] differences: The Code of Practice renders it "as long as he keeps up salat on time". In al-Kāfī the wording is "as long as he guards the five prayers"; a version in al-Ṣadūq's al-Amālī, from Imam al-Sadiq through his forefathers from Imam ʿAli, says he "prays the five prayers in accordance with their timings". Al-Majlisi grades the al-Kāfī chain weak by the well-known standard, and Thaqalayn shows no grading for the al-Amālī version.
+  = 《Code of Practice》将其译为“只要他按时坚持礼拜”。在《卡菲》中，措辞是“只要他守护五番礼拜”；萨杜格的《Amālī》中有一个版本，经伊玛目萨迪克及其先辈传自伊玛目阿里，说他“按照其时间礼五番礼拜”。麦吉利西按照公认的标准将《卡菲》的传述系统评为弱，Thaqalayn 对《Amālī》的版本没有显示评级。
+[33] title: "He will make a way out"
+  = “他将为他开辟出路”
+[34] summary: Asked about a worker whose prayer time falls at work and who risks losing his job, Sayyid al-Sistani's office answered that if the work is a real necessity he should still pray on time in whatever way he can, even by gestures for rukuʿ and sajdah, and that such cases are exceptional. It added that he should not accept work that makes him neglect prayer, and quoted this verse.
+  = 被问及一位礼拜时间正值工作时间、并有失业之虞的工人时，赛义德·西斯塔尼办公室答复说，如果这份工作确实是必需的，他仍应以力所能及的方式按时礼拜，即使以示意代替鞠躬和叩头，并说这类情况属于例外。办公室还补充说，他不应接受会使他疏忽礼拜的工作，并引用了这节经文。
+[35] meaning: And whoever is mindful of Allah, He will make a way out for them, and provide for them from sources they could never imagine.
+  = 其意为：谁敬畏真主，他将为谁开辟出路，并从他意想不到的地方供给他。
+[40] title: Rulings of Sayyid al-Sistani
+  = 赛义德·西斯塔尼的裁定
+[42] intro: The rulings below are those of Sayyid Ali al-Sistani, from his office's website and books, with answers by I.M.A.M. scholars where they add detail. They cover three cases: the sun rises and sets but the day or night is very short; the twilight never fully ends; and the sun does not set or does not rise for days.
+  = 以下裁定出自赛义德·阿里·西斯塔尼，取自其办公室的网站和书籍；在 I.M.A.M. 学者的答复能补充细节之处，也一并列出。它们涉及三种情况：太阳有升有落，但白昼或黑夜非常短；曙暮光始终没有完全结束；以及太阳连续多日不落或不升。
+[43] title: When the sun rises and sets, however briefly
+  = 太阳有升有落，哪怕时间很短
+[44] summary: Where day and night are marked by sunrise and sunset, the Code of Practice says to rely on them for prayer and fasting, even if prayers come more often on short days or the fast grows long when nights are short. Asked about a place in Sweden with one-hour days for six months and one-hour nights in another season, his office answered that prayer there follows the specific times of dawn, midday (zawal) and sunset.
+  = 在昼夜以日出和日落为界的地方，《Code of Practice》说礼拜和斋戒都依据日出和日落，即使白昼短时礼拜来得更频繁，或黑夜短时斋戒变得很长。被问及瑞典某地有六个月白昼仅一小时、另一季节黑夜仅一小时时，他的办公室答复说，那里的礼拜依据黎明、正午（扎瓦勒）和日落的具体时间。
+[47] title: Very short nights
+  = 很短的黑夜
+[48] summary: Where the day lasts 23 hours, his office answered that Maghrib and Isha are prayed after sunset and Fajr just before sunrise. Where only ten minutes separate sunset and sunrise, one prays Maghrib and Isha first and then Fajr in that interval, keeping to the obligatory parts if time is short.
+  = 对于白昼长达 23 小时的地方，他的办公室答复说，昏礼和宵礼在日落后礼，晨礼在日出前不久礼。在日落与日出之间只相隔十分钟的地方，就在这段间隔内先礼昏礼和宵礼，然后礼晨礼；如果时间不够，就只礼必须的部分。
+[53] title: Very short days
+  = 很短的白昼
+[54] summary: Where the sun is up for only ten minutes, his office answered that there is still a zawal: Dhuhr is prayed at the midpoint between sunrise and sunset, and if there is not time for both prayers before sunset even at their shortest, Asr is prayed after Dhuhr with the intention of qurba mutlaqa (seeking nearness to Allah, without specifying whether the prayer is on time or made up). It appears sufficient to fast that day from dawn to sunset, however short.
+  = 对于太阳只出现十分钟的地方，他的办公室答复说，那里仍有日偏：晌礼在日出与日落的中点礼；如果即使礼得最短，日落前也没有时间礼两番拜，就在晌礼之后，怀着绝对接近真主（qurba mutlaqa，即寻求接近真主，而不指明是按时礼还是补礼）的举意礼晡礼。那一天无论多短，从黎明封斋到日落似乎就足够了。
+[59] title: Maghrib when the redness lingers
+  = 红霞迟迟不散时的昏礼
+[60] summary: In Sayyid al-Sistani's rulings, as an obligatory precaution, Maghrib is not prayed and the fast is not broken until the redness in the eastern sky that appears after sunset has passed overhead. A questioner in northern Sweden, whose timetable from an Ahl al-Bayt website in Stockholm put Maghrib 1 hour 20 minutes after sunset, was told that waiting for the eastern redness to go is an obligatory precaution, on which one may refer to the next most learned mujtahid, and that if the redness never goes, sunset itself is the measure.
+  = 按照赛义德·西斯塔尼的裁定，作为义务性谨慎，在日落后东方天空出现的红霞越过头顶之前，不礼昏礼，也不开斋。瑞典北部的一位提问者所用的时间表来自斯德哥尔摩的一个圣裔网站，其中昏礼定在日落后 1 小时 20 分钟；他得到的答复是：等待东方红霞消失是义务性谨慎，在这一点上可以参照学识次高的穆智台希德；如果红霞始终不消失，就以日落本身为准。
+[65] title: Fajr when the night never darkens
+  = 夜晚始终不黑时的晨礼
+[66] summary: Where the sky never becomes fully dark and a faint light like that of dawn lasts all night, his office answered that Fajr begins when the light starts to increase and spread across the horizon. For Fairbanks, Alaska, where Fajr and Maghrib can be minutes apart, I.M.A.M. adds that if the light stays the same from sunset until sunrise, the precaution is to take the middle point as the start of Fajr.
+  = 在天空始终不会完全变黑、整夜都有如黎明般微光的地方，他的办公室答复说，晨礼始于光亮开始增强并在地平线上扩散之时。对于晨礼和昏礼可能只相隔几分钟的阿拉斯加费尔班克斯，I.M.A.M. 补充说，如果从日落到日出光亮保持不变，谨慎的做法是以其中点作为晨礼的开始。
+[67] differences: This middle-point precaution matches the office's English answer on fasting (25374); its Arabic answer to the same question (23759) gives a different precaution for the fast (see "Fasting where true dawn never appears").
+  = 这一以中点为准的谨慎做法与办公室关于斋戒的英文答复（25374）一致；它对同一问题的阿拉伯文答复（23759）则为斋戒给出了不同的谨慎做法（见“真正黎明从不出现之处的斋戒”）。
+[71] title: Midnight and the last third
+  = 午夜和夜间最后三分之一
+[72] summary: Sayyid al-Sistani defines midnight as halfway between sunset and true dawn, not 12:00, and the last third of the night as the last third of the time from sunset to dawn. His office notes that the timings of sunset and true dawn differ according to place and season.
+  = 赛义德·西斯塔尼把午夜定义为日落与真正黎明之间的中点，而不是 12:00；把夜间最后三分之一定义为从日落到黎明这段时间的最后三分之一。他的办公室指出，日落和真正黎明的时间因地点和季节而异。
+[77] title: Maghrib and Isha on short nights
+  = 短夜里的昏礼和宵礼
+[78] summary: In his rulings, the time of Maghrib and Isha runs from Maghrib to midnight: the first part belongs to Maghrib alone, the last part to Isha alone, and the time between is shared. The preferred time of Maghrib, for someone not travelling, lasts until the western redness disappears, and that of Isha from then until one-third of the night.
+  = 按照他的裁定，昏礼和宵礼的时间从昏礼开始到午夜：开头部分只属于昏礼，最后部分只属于宵礼，其间的时间是共享的。对于不在旅途中的人，昏礼的优选时间持续到西方的红霞消失，宵礼的优选时间则从那时起到夜间的三分之一。
+[79] differences: For someone kept from praying by sleep, forgetfulness or the like, the time extends to true dawn. Someone who delays them deliberately past midnight should, as an obligatory precaution, pray them before dawn without the intention of either on time or make-up.
+  = 对于因睡眠、遗忘或类似原因而未能礼拜的人，时间延长到真正的黎明。故意把它们拖延到午夜之后的人，按照义务性谨慎，应在黎明前礼这两番拜，既不举意为按时礼，也不举意为补礼。
+[83] title: When the sun does not set or rise
+  = 太阳不落或不升时
+[84] summary: Where the sun does not set, or does not rise, for days or months, Sayyid al-Sistani's ruling, as an obligatory precaution, is to follow the timings of the closest place that has a night and a day within 24 hours, even if short, and to pray the five prayers by its times with the intention of qurba mutlaqa (seeking nearness to Allah, without specifying whether the prayer is on time or made up).
+  = 在太阳连续数日或数月不落或不升的地方，赛义德·西斯塔尼的裁定是，作为义务性谨慎，遵循 24 小时内有昼有夜（哪怕很短）的最近地点的时间，并按照其时间、怀着绝对接近真主（qurba mutlaqa，即寻求接近真主，而不指明是按时礼还是补礼）的举意礼五番拜。
+[85] differences: None of the answers or books cited here names Makkah, a fixed latitude or "moderate lands"; they speak only of the closest place with a day and a night in 24 hours.
+  = 这里所引用的答复和书籍都没有提到麦加、某个固定的纬度或“温和地区”；它们只提到 24 小时内有昼有夜的最近地点。
+[90] title: Relying on timetables
+  = 依靠时间表
+[91] summary: Sayyid al-Sistani's office allows relying on calendars and observatories, including non-Muslim ones, when they give confidence. It also warns that there are differences in determining true dawn in some cities of Europe (the English edition adds northern Europe and Canada), so one should make sure a timetable follows the proper view.
+  = 赛义德·西斯塔尼办公室允许依靠能令人确信的历书和天文台，包括非穆斯林的。办公室也提醒说，在欧洲的一些城市，确定真正黎明的方式存在差异（英文版补充了北欧和加拿大），因此应确认时间表遵循的是正确的观点。
+[92] differences: Asked about a 13-minute precautionary delay of Fajr printed in a calendar issued for Sayyid al-Sistani, his office answered that it need not be observed if one is confident in the table, which agrees with the view well known among experts. I.M.A.M. told a questioner in the Nordic countries, whose mosque added 30 minutes to the calculated Fajr in summer, that a prayer offered with certainty or confidence that the time had come is valid.
+  = 被问及一份为赛义德·西斯塔尼发行的历书中所印的晨礼 13 分钟谨慎延迟时，他的办公室答复说，如果对该表有信心，就不必遵守这一延迟，并说该表与专家中公认的观点一致。I.M.A.M. 告诉北欧国家的一位提问者（其清真寺在夏季给计算出的晨礼时间加上 30 分钟）：确信或有把握时间已到而礼的拜是有效的。
+[97] title: The Najaf office's Fajr in the North
+  = 纳杰夫办公室在北方的晨礼
+[98] summary: I.M.A.M. follows the prayer timings of the Marjaʿiyya office in Najaf, which sets the beginning of dawn at the sun 18° below the horizon; those who wish to take precaution may delay Fajr by about 15 minutes, which is closer to a 16° calculation. Its Arabic text adds that in cities in the far north, and with long summer days, the time from Fajr to sunrise naturally grows longer. Around the June solstice the sun does not reach 18° below the horizon north of about 48.6°N (see "Why twilight can last all night"), so an 18° time cannot be calculated there; the I.M.A.M. pages do not say what to do on those nights.
+  = I.M.A.M. 遵循纳杰夫马尔贾机构办公室的礼拜时间，该办公室把黎明的开始定在太阳位于地平线以下 18° 之时；愿意谨慎的人可以将晨礼推迟约 15 分钟，这更接近 16° 的计算。其阿拉伯文文本补充说，在极北的城市，以及在夏季白昼很长时，从晨礼到日出的时间自然会变长。在六月至日前后，北纬约 48.6° 以北太阳不会到达地平线以下 18°（见“为什么曙暮光可以持续整夜”），因此那里无法计算 18° 的时间；I.M.A.M. 的页面没有说明在这样的夜晚该怎么办。
+[103] title: Urooj's High-Latitude Settings
+  = Urooj 的高纬度设置
+[105] intro: Settings › High-latitude rule decides what the app shows when the twilight-based Fajr or Isha time is missing or falls far into the night. These are calculation conventions; they do not decide which scholarly position you follow.
+  = “设置 › 高纬度规则”决定当基于曙暮光的晨礼或宵礼时间缺失或落在深夜时，本应用显示什么。这些是计算惯例；它们并不决定你遵循哪种学者观点。
+[106] title: How the rule is applied
+  = 规则如何应用
+[107] summary: The night here means the time from the day's sunset to the next sunrise; the same length is used for that day's Fajr. In every setting the rule acts as a limit: if the twilight-based Fajr would fall earlier than the limit, or does not occur, the app uses the limit, and likewise if Isha would fall later. When the rule moves Fajr, it also moves Imsak, the Islamic midnight and the thirds of the night, because they are worked out from the computed Fajr. In Shia mode, however, a Maghrib worked out by the method's angle is not pulled back to sunset by the rule; only where the sun never gets that far below the horizon, as from about 62°N around the June solstice for a 4.5° angle, does the app show Maghrib at sunset, in line with Sayyid al-Sistani's office's answer that if the redness never goes, sunset is the measure (see "Maghrib when the redness lingers"). On a day with no sunset or no sunrise, or when the next morning has no sunrise, the night cannot be measured. The app then follows the setting "When the sun doesn't rise or set": by default it shows the times at the nearest latitude, on the same longitude, where that day has a sunrise and a sunset, and marks them as estimated. It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
+  = 这里的夜晚是指从当天日落到次日日出的时间；当天的晨礼也使用同样的长度。在每种设置中，规则都起到界限的作用：如果基于曙暮光的晨礼会早于该界限，或根本不出现，本应用就采用该界限；宵礼如果会晚于界限，也同样处理。当规则移动晨礼时，止食时间、教法午夜和夜间三分之一的划分也随之移动，因为它们都是根据计算出的晨礼推算的。不过，在教派设为“什叶派（贾法里派）”时，按该方法的角度算出的昏礼不会被规则拉回到日落；只有在太阳始终不会降到地平线以下那么深的地方，例如对于 4.5° 的角度，在六月至日前后约北纬 62° 起，本应用才把昏礼显示在日落时，这与赛义德·西斯塔尼办公室的答复一致：如果红霞始终不消失，就以日落为准（见“红霞迟迟不散时的昏礼”）。在没有日落或没有日出的日子里，或次日早晨没有日出时，无法测定夜晚的长度。此时本应用遵循“太阳不升起或不落下时”的设置：默认显示同一经度上当天有日出和日落的最近纬度的礼拜时间，并标为估算时间。也可以改用有日出和日落的最近一天的礼拜时间，或不显示时间。如果选择不显示时间，则需要使用另一份礼拜时间表。
+[113] title: Automatic
+  = 自动
+[114] summary: Uses one-seventh of the night north of 48°N and the middle of the night elsewhere, including the far south, following the default built into the calculation library.
+  = 在北纬 48° 以北采用夜间七分之一，在其他地区（包括远南地区）采用夜半，这是计算库内置的默认规则。
+[118] title: One-seventh of the night
+  = 夜间七分之一
+[119] summary: Fajr is no earlier than the start of the last seventh of the night, and Isha no later than the end of the first seventh.
+  = 晨礼不早于夜间最后七分之一的开始，宵礼不晚于夜间最初七分之一的结束。
+[124] title: Middle of the night
+  = 夜半
+[125] summary: Fajr and Isha never cross the midpoint of the night: on nights when the limit applies, both are shown at the midpoint. This is a calculation limit measured from sunset to sunrise; it is not the Islamic midnight that Urooj shows on Today.
+  = 晨礼和宵礼永远不会越过夜晚的中点：在适用该界限的夜晚，两者都显示在中点。这是从日落到日出测量的计算界限，并不是 Urooj 在“今天”中显示的教法午夜。
+[129] title: Twilight angle
+  = 曙暮光角度
+[130] summary: The share of the night is the twilight angle divided by 60: with 18° the limit is 0.3 of the night, and with 15° one-quarter. PrayTimes.org describes this as an intermediate solution used by some recent prayer-time calculators; we did not find a scholarly body that prescribes it.
+  = 夜间比例为曙暮光角度除以 60：采用 18° 时，界限为夜晚的 0.3；采用 15° 时，为四分之一。PrayTimes.org 将此描述为一些较新的礼拜时间计算工具所使用的折中方案；我们没有找到规定这一方法的学术机构。
+[135] title: Fasting at High Latitudes
+  = 高纬度地区的斋戒
+[137] intro: In Sayyid al-Sistani's rulings the fast runs from true dawn until night, however long the day, for anyone who can bear it. The questions in the North are what to do when it becomes too hard, when there is no true dawn, and when there is no sunset at all.
+  = 按照赛义德·西斯塔尼的裁定，对于能够承受的人，无论白昼多长，斋戒都从真正的黎明持续到夜晚。北方的问题是：当斋戒变得过于艰难时、当没有真正的黎明时，以及根本没有日落时，该怎么办。
+[138] title: Long summer fasts
+  = 夏季的长时间斋戒
+[139] summary: Where there is a sunrise and a sunset, fasting is obligatory however long the day, unless it causes severe hardship that is not normally bearable; one may also travel the sharʿi distance, break the fast there and make it up later. The Code of Practice applies this even to a day of 23 hours and a night of one hour: if one cannot fast, the duty that month falls away, the fast is made up later, and fidya is paid if even that is impossible.
+  = 在有日出和日落的地方，无论白昼多长，斋戒都是必须的，除非它造成通常难以承受的严重困难；也可以旅行达到教法规定的旅行距离，在那里开斋，日后补斋。《Code of Practice》甚至把这一点适用于白昼 23 小时、黑夜一小时的情况：如果无法封斋，那个月的义务就免除，斋戒日后补；如果连补斋也不可能，就交赎金（菲德亚）。
+[144] title: When the fast becomes too hard
+  = 当斋戒变得过于艰难时
+[145] summary: Someone who expects severe hardship still intends the fast at dawn; if it becomes unbearable during the day, he may eat or drink, and as an obligatory precaution he takes only what is necessary and refrains for the rest of the day, then makes the day up later with no kaffarah. If fasting would harm him, he is treated like a sick person: the fast is waived and made up later, or replaced by fidya if it cannot be made up.
+  = 预料会有严重困难的人，黎明时仍要举意封斋；如果白天变得无法承受，他可以吃喝，并按照义务性谨慎只吃喝必需的分量，当天其余时间仍要节制，之后补这一天的斋，不需交罚赎（卡法拉）。如果斋戒会伤害他，他就按病人对待：斋戒免除，日后补斋；如果无法补斋，就以赎金代替。
+[146] differences: His office allows breaking the fast, as an obligatory precaution taking only what is necessary, when fasting leaves someone unable to do the work he needs for his living and he has no alternative. It allowed a nine-year-old girl in Sweden with 23-hour days to break her fast if she feared harm, or a weakness that reaches unbearable hardship.
+  = 他的办公室允许在斋戒使人无法从事谋生所需的工作且别无选择时开斋，按照义务性谨慎只取必需的分量。办公室还允许瑞典一位白昼长达 23 小时的九岁女孩，在担心受到伤害、或担心虚弱到难以承受的困难时开斋。
+[150] title: Imsak on light summer nights
+  = 明亮夏夜的止食时间
+[151] summary: A follower in Sweden found his centre's Imsak time very early. Sayyid al-Sistani's office answered that the time to stop eating is true dawn, which each person should establish for where he lives; once he has a definite time, he need not stop earlier as a precaution, even if dawn might have come sooner.
+  = 瑞典的一位追随者发现他所在中心的止食时间非常早。赛义德·西斯塔尼办公室答复说，停止进食的时间是真正的黎明，每个人都应为自己居住的地方确定这一时间；一旦有了确定的时间，即使黎明可能更早到来，他也不必出于谨慎而更早停止进食。
+[155] title: Fasting where true dawn never appears
+  = 真正黎明从不出现之处的斋戒
+[156] summary: Where the sun sets and rises but the light never fully goes, Sayyid al-Sistani's office answered that if the light fades after sunset and then begins to grow again, even two or three hours later, the fast begins when it starts to grow.
+  = 在太阳有落有升、但光亮始终不完全消失的地方，赛义德·西斯塔尼办公室答复说，如果日落后光亮减弱，然后又开始增强，即使是在两三个小时之后，斋戒就从光亮开始增强时开始。
+[157] differences: Where the light does not change at all between sunset and sunrise, the office's Arabic answer (23759) says that, as an obligatory precaution, one fasts from sunrise to sunset in the hope that it is required and makes the day up later. Its English answer to the same question (25374) says instead that the precaution is to take the middle point as the start of the fast. Both say one can avoid this precaution by moving to a place where dawn appears, or by travelling and making the fast up later. Because the two answers differ, ask Sayyid al-Sistani's office or your local centre before relying on either.
+  = 在日落与日出之间光亮完全不变的地方，办公室的阿拉伯文答复（23759）说，作为义务性谨慎，要怀着这是所要求之事的希望，从日出封斋到日落，并在日后补这一天的斋。它对同一问题的英文答复（25374）则说，谨慎的做法是以中点作为斋戒的开始。两者都说，可以通过迁往黎明会出现的地方，或通过旅行并在日后补斋，来避免这一谨慎做法。由于两个答复不同，在依靠其中任何一个之前，请询问赛义德·西斯塔尼办公室或当地的伊斯兰中心。
+[160] title: Fasting where the sun does not set
+  = 太阳不落之处的斋戒
+[161] summary: Where there is no day and night within 24 hours, Sayyid al-Sistani's office answers that fasting is not possible there: one moves to a place where one can fast, during Ramadan or afterwards to make it up. If moving is impossible, one pays fidya instead, one mudd of food to a poor person for each day, which the Code of Practice gives as 750 grams of food such as rice or flour.
+  = 在 24 小时内没有昼夜之分的地方，赛义德·西斯塔尼办公室答复说，在那里无法斋戒：要在斋月期间迁往能够斋戒的地方，或在斋月之后迁往那里补斋。如果无法迁移，就改交赎金：每天给一位穷人一穆德食物，《Code of Practice》给出的是 750 克大米或面粉等食物。
+[166] title: Muslim Life in the North
+  = 北方的穆斯林生活
+[168] intro: Muslim communities across the Arctic and sub-Arctic have had to choose a timetable in practice.
+  = 北极和亚北极各地的穆斯林社区，在实践中不得不选择一份时间表。
+[169] title: The Midnight Sun Mosque, Inuvik
+  = 伊努维克的午夜太阳清真寺
+[170] summary: Inuvik's mosque was prefabricated in Winnipeg, trucked through Edmonton to Hay River and carried by barge across Great Slave Lake and along the Mackenzie River, a journey of over 4,000 km. It opened on 10 November 2010 and is described as the only mosque in North America above the Arctic Circle.
+  = 伊努维克的清真寺在温尼伯预制，用卡车经埃德蒙顿运到海里弗，再用驳船横渡大奴湖、沿马更些河运送，全程超过 4,000 公里。它于 2010 年 11 月 10 日启用，被称为北美唯一一座位于北极圈以北的清真寺。
+[171] differences: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
+  = 维基百科指出，俄罗斯诺里尔斯克的北卡迈勒清真寺（Nord Kamal）位置更靠北。
+[175] title: Ramadan in Iqaluit
+  = 伊卡卢伊特的斋月
+[176] summary: In Iqaluit the community followed Ottawa's times, while some members said they would follow Makkah's and others that they would fast the full local day of about 21.5 hours.
+  = 在伊卡卢伊特，社区遵循渥太华的时间，而一些成员表示他们将遵循麦加的时间，另一些则表示将按当地完整的白昼封斋，约 21.5 小时。
+[177] differences: In Sayyid al-Sistani's rulings summarised above, where the sun rises and sets the local times are followed (see "Long summer fasts").
+  = 按照上文概述的赛义德·西斯塔尼的裁定，在太阳有升有落的地方，遵循当地的时间（见“夏季的长时间斋戒”）。
+[181] title: Places In and Near the Arctic
+  = 北极及其附近的地方
+[183] intro: For each place, the app works out today whether the sun sets and rises and whether the Fajr and Isha twilight disappears. Edmonton is included for comparison.
+  = 对于每个地方，本应用都会计算今天太阳是否落下和升起，以及晨礼和宵礼的曙暮光是否消失。列入埃德蒙顿以作比较。
+[185] region: Alberta, Canada
+  = 加拿大阿尔伯塔省
+[186] note: In 2016 Inuvik's Muslim community voted to use Edmonton's sunrise and sunset for the Ramadan fast.
+  = 2016 年，伊努维克的穆斯林社区投票决定在斋月封斋时采用埃德蒙顿的日出和日落时间。
+[188] region: Yukon, Canada
+  = 加拿大育空地区
+[190] region: Northwest Territories, Canada
+  = 加拿大西北地区
+[192] region: Nunavut, Canada
+  = 加拿大努纳武特地区
+[194] region: Nunavut, Canada
+  = 加拿大努纳武特地区
+[195] note: In 2016 the community followed Ottawa's times for Ramadan; some members said they would follow Makkah's.
+  = 2016 年斋月期间，当地社区遵循渥太华的时间，部分成员则表示将遵循麦加的时间。
+[197] region: Alaska, United States
+  = 美国阿拉斯加州
+[199] region: Iceland
+  = 冰岛
+[201] region: Greenland
+  = 格陵兰
+[203] region: Lapland, Finland
+  = 芬兰拉普兰
+[204] note: The city centre is about 6 km south of the Arctic Circle.
+  = 市中心位于北极圈以南约 6 公里处。
+[206] region: Northwest Territories, Canada
+  = 加拿大西北地区
+[207] note: Home of the Midnight Sun Mosque, opened in November 2010.
+  = 午夜太阳清真寺所在地，该清真寺于 2010 年 11 月启用。
+[209] region: Murmansk Oblast, Russia
+  = 俄罗斯摩尔曼斯克州
+[211] region: Nunavut, Canada
+  = 加拿大努纳武特地区
+[213] region: Krasnoyarsk Krai, Russia
+  = 俄罗斯克拉斯诺亚尔斯克边疆区
+[214] note: Home of the Nord Kamal Mosque, inaugurated in 1998.
+  = 北卡迈勒清真寺所在地，该清真寺于 1998 年落成。
+[216] region: Norway
+  = 挪威
+[218] region: Alaska, United States
+  = 美国阿拉斯加州
+[220] region: Svalbard, Norway
+  = 挪威斯瓦尔巴群岛

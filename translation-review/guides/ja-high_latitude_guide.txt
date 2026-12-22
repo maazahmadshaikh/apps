@@ -1,0 +1,226 @@
+[1] title: Prayer at High Latitudes
+  = 高緯度地域での礼拝
+[2] disclaimer: This guide summarises how scholars and fiqh councils have addressed prayer and fasting where twilight, sunset or sunrise do not follow the usual pattern. The councils and schools differ, and their positions are described without choosing between them. The app's high-latitude settings are calculation conventions, not rulings. It is not a fatwa: for rulings that apply to you, please consult a qualified scholar or your local imam.
+  = このガイドは、薄明、日没、日の出が通常のパターンに従わない地域での礼拝と断食について、学者や法学評議会がどのように扱ってきたかをまとめたものです。評議会や法学派の見解は異なり、どれか一つを選ぶことなく紹介しています。アプリの高緯度設定は計算上の取り決めであり、法的判断ではありません。これはファトワーではありません。ご自身に当てはまる法的判断については、資格のある学者または地元のイマームにご相談ください。
+[3] title: Why Times Change in the North
+  = 北方で時刻が変わる理由
+[5] intro: Fajr and Isha are tied to twilight, and Maghrib and the start of the day to sunset and sunrise. Far from the equator these signs behave differently in summer and winter. The figures below are approximate values derived from simple geometry and ignore atmospheric refraction.
+  = ファジュルとイシャーは薄明に、マグリブと1日の始まりは日没と日の出に結びついています。赤道から遠く離れると、これらのしるしは夏と冬で異なる振る舞いをします。以下の数値は単純な幾何学から導いた概算値で、大気による屈折は考慮していません。
+[6] title: Twilight marks Fajr and Isha
+  = 薄明がファジュルとイシャーを示す
+[7] summary: Fajr begins at true dawn and Isha when the evening twilight has disappeared. Calculation methods express these signs as angles of the sun below the horizon: the Muslim World League method uses 18° for Fajr and 17° for Isha, ISNA uses 15° for both, and the methods listed by PrayTimes.org range from 12° to 20°.
+  = ファジュルは真の暁に始まり、イシャーは夕方の薄明が消えたときに始まります。計算方法はこれらのしるしを地平線下の太陽の角度として表します。Muslim World Leagueの方式はファジュルに18°、イシャーに17°を用い、ISNAはどちらにも15°を用い、PrayTimes.orgに掲載されている方式は12°から20°までの幅があります。
+[12] title: Why twilight can last all night
+  = 薄明が一晩中続く理由
+[13] summary: Because Earth's axis is tilted by about 23.44°, at the June solstice the sun at local midnight is only about (90° − latitude − 23.44°) below the horizon. So an 18° twilight does not fully end that night from about 48.6°N, and a 15° twilight from about 51.6°N; the further north, the more nights this affects.
+  = 地球の自転軸は約23.44°傾いているため、6月の夏至には、現地の真夜中の太陽は地平線下わずか約（90° − 緯度 − 23.44°）の位置にしかありません。そのため、18°の薄明はおよそ北緯48.6°から、15°の薄明はおよそ北緯51.6°から、その夜には完全には終わりません。北へ行くほど、影響を受ける夜が多くなります。
+[14] when: Around the June solstice. Edmonton, at about 53.5°N, is north of both figures.
+  = 6月の夏至の前後。約北緯53.5°のエドモントンは、どちらの数値よりも北にあります。
+[18] title: Midnight sun and polar night
+  = 白夜と極夜
+[19] summary: North of the Arctic Circle, at about 66.56°N (66°33′), the sun stays above the horizon for at least one full day around the June solstice and below it for at least one day around the December solstice, and the closer to the pole, the longer this lasts. Inuvik and Cambridge Bay lie north of the circle; Whitehorse, Yellowknife and Iqaluit lie south of it but still have summer nights when the twilight does not disappear.
+  = 約北緯66.56°（66°33′）の北極線より北では、6月の夏至の前後に少なくとも丸1日、太陽が地平線上にとどまり、12月の冬至の前後には少なくとも1日、地平線下にとどまります。極に近いほど、この期間は長くなります。イヌヴィクとケンブリッジ・ベイは北極線より北にあり、ホワイトホース、イエローナイフ、イカルイトはその南にありますが、それでも薄明が消えない夏の夜があります。
+[24] title: The Texts Scholars Cite
+  = 学者が引用する典拠
+[26] intro: Councils and scholars who address high latitudes base their answers mainly on the obligation of five daily prayers, the hadith of the Dajjal's long days, and the texts on removing hardship.
+  = 高緯度の問題を扱う評議会や学者は、主に、1日5回の礼拝の義務、ダッジャールの長い日々についてのハディース、そして困難を取り除くことに関する典拠に基づいて回答しています。
+[27] title: Five prayers in a day and night
+  = 一昼夜に5回の礼拝
+[28] summary: In the hadith of Talhah ibn ʿUbaydullah, the Prophet ﷺ said that five prayers are required in a day and night, and the Qur'an describes prayer as a duty on the believers at appointed times. These texts are cited to show that the five prayers remain due in every 24 hours even where the usual signs fail.
+  = タルハ・イブン・ウバイドゥッラーのハディースで、預言者ﷺは一昼夜に5回の礼拝が課されていると述べました。またクルアーンは、礼拝を、定められた時刻に信仰者に課された義務として述べています。これらの典拠は、通常のしるしが現れない場所でも、24時間ごとに5回の礼拝が引き続き課されることを示すために引用されます。
+[33] title: "Make an estimate of its extent"
+  = 「その長さを見積もりなさい」
+[34] summary: The Prophet ﷺ said the Dajjal would remain forty days: one like a year, one like a month, one like a week, and the rest like ordinary days. When asked whether one day's prayers would suffice in the day like a year, he replied that they would not, and that they must estimate its extent.
+  = 預言者ﷺは、ダッジャールは40日間とどまり、そのうち1日は1年のよう、1日は1か月のよう、1日は1週間のようで、残りは普通の日のようであると述べました。1年のような日には1日分の礼拝で足りるかと尋ねられると、彼は足りないと答え、その長さを見積もらなければならないと述べました。
+[35] meaning: No, you must make an estimate of its extent.
+  = いいえ、その長さを見積もらなければなりません。
+[36] differences: The Saudi Council of Senior Scholars, the Islamic Fiqh Council of the Muslim World League and Dar al-Ifta al-Misriyyah all cite this hadith as the basis for estimating times where the signs do not appear, but they differ on what to estimate by (see below). IslamQA cites the same hadith from Sahih Muslim (no. 2937).
+  = サウジアラビアの上級ウラマー評議会、イスラーム世界連盟のイスラーム法学評議会、エジプト・ファトワー庁（ダール・アル＝イフター・アル＝ミスリーヤ）はいずれも、しるしが現れない場所で時刻を見積もる根拠としてこのハディースを引用していますが、何を基準に見積もるかについては見解が異なります（下記参照）。IslamQAは、同じハディースを『サヒーフ・ムスリム』（第2937番）から引用しています。
+[41] title: Combining to remove hardship
+  = 困難を取り除くためのまとめ
+[42] summary: Ibn ʿAbbas reported that the Prophet ﷺ combined Dhuhr with Asr and Maghrib with Isha in Madinah when there was neither fear nor rain, so that there would be no hardship on his Ummah. Councils cite this hadith when discussing whether Maghrib and Isha may be combined on short summer nights.
+  = イブン・アッバースは、預言者ﷺが、恐れも雨もないときにマディーナでズフルとアスル、マグリブとイシャーをまとめて礼拝したと伝えています。それはウンマに困難がないようにするためでした。評議会は、短い夏の夜にマグリブとイシャーをまとめてよいかどうかを論じる際に、このハディースを引用しています。
+[43] differences: The councils and scholars cited here that allow combining tie it to real hardship, and the European Council for Fatwa and Research also warns against making it a constant habit. An article in Alukah reports the view of the majority, the Saudi Council of Senior Scholars and the Permanent Committee that combining requires a legitimate excuse, and IslamQA, quoting Ibn Baz, holds that the hadith of Ibn ʿAbbas does not allow combining without an excuse.
+  = ここで引用している、まとめることを認める評議会や学者は、それを実際の困難と結びつけており、欧州ファトワー・研究評議会は、それを恒常的な習慣にすることに対しても警告しています。Alukahのある記事は、まとめるには正当な理由が必要であるとする多数派、サウジアラビアの上級ウラマー評議会、常任委員会の見解を伝えており、IslamQAはイブン・バーズを引用して、イブン・アッバースのハディースは理由なくまとめることを認めていないとしています。
+[44] view: Citing the hadith of Ibn ʿAbbas, al-Qaradawi permits combining Maghrib and Isha in Europe in summer, when Isha is delayed until midnight or later and people must go to work early in the morning. He adds that combining is also permitted there in winter, because the day is very short and working people find it hard to pray each prayer in its time without hardship.
+  = カラダーウィーはイブン・アッバースのハディースを引用し、夏のヨーロッパで、イシャーが真夜中かそれ以降まで遅れ、人々が朝早く仕事に行かなければならない場合に、マグリブとイシャーをまとめることを認めています。さらに、冬にも、日が非常に短く、働く人々が困難なしに各礼拝をその時間に行うことが難しいため、そこでまとめることが許されると付け加えています。
+[46] view: Where the twilight disappears with enough time left to pray Isha, people wait for it unless waiting would cause them hardship, in which case they may combine Isha with Maghrib in Maghrib's time to remove the hardship, citing the hadith of Ibn ʿAbbas.
+  = イシャーを礼拝するのに十分な時間を残して薄明が消える場所では、待つことが困難をもたらさない限り、人々は薄明が消えるのを待ちます。困難をもたらす場合には、その困難を取り除くため、マグリブの時間にイシャーをマグリブとまとめてよいとし、イブン・アッバースのハディースを根拠に挙げています。
+[47] view: In a decision quoted by IslamOnline, the Council permits combining Dhuhr and Asr in European countries in winter, when the day is very short and employees find it hard to pray each prayer in its time. It warns against combining without real need and against making it a constant habit.
+  = IslamOnlineが引用する決定において、同評議会は、冬のヨーロッパ諸国で、日が非常に短く、従業員が各礼拝をその時間に行うことが難しい場合に、ズフルとアスルをまとめることを認めています。また、真の必要なしにまとめることや、それを恒常的な習慣にすることに対して警告しています。
+[48] view: Answering a questioner in Britain whose mosque combined Maghrib and Isha because the time between Isha and Fajr left too little rest, IslamQA held that the hadith of Ibn ʿAbbas does not allow combining without an excuse such as illness, travel or rain, quoting Ibn Baz's explanation that the Prophet ﷺ combined because of a particular difficulty on that day, such as widespread illness, severe cold or mud. In another answer (89695) it allows combining Isha with Maghrib when Isha is very late and Fajr early, so that praying Isha on time would cause hardship.
+  = イシャーとファジュルの間の時間では休息が少なすぎるとしてモスクがマグリブとイシャーをまとめていた、英国の質問者に答えて、IslamQAは、イブン・アッバースのハディースは病気、旅、雨などの理由なくまとめることを認めていないとし、預言者ﷺがまとめたのは、広まった病気、厳しい寒さ、ぬかるみなど、その日に特有の困難があったためだというイブン・バーズの説明を引用しました。別の回答（89695）では、イシャーが非常に遅くファジュルが早いため、イシャーを時間どおりに礼拝すると困難が生じる場合に、イシャーをマグリブとまとめることを認めています。
+[52] title: Scholarly Positions and Council Resolutions
+  = 学者の見解と評議会の決議
+[54] intro: The main cases are: day and night are distinct but very uneven; the evening twilight never disappears before dawn; and the sun does not set or does not rise. Several bodies have issued more than one resolution over the years, and these are given as reported by the sources linked.
+  = 主なケースは次のとおりです。昼と夜は区別されるが非常に不均等である場合、夕方の薄明が暁の前に消えない場合、そして太陽が沈まない、または昇らない場合です。いくつかの機関は長年の間に複数の決議を出しており、ここではリンク先の出典が伝えるとおりに記しています。
+[55] title: When day and night are distinct, however short
+  = 昼と夜が区別される場合（夜がどれほど短くても）
+[56] summary: Where the sun rises and sets within each 24 hours and the signs of each prayer appear, several councils hold that the prayers are prayed at their own local times even when the night is very short. Dar al-Ifta al-Misriyyah holds that times may be estimated once the day becomes extremely long.
+  = 太陽が24時間ごとに昇って沈み、各礼拝のしるしが現れる場所では、夜が非常に短くても、各礼拝はその土地の時刻に行うとする評議会がいくつかあります。エジプト・ファトワー庁は、昼が極端に長くなった場合には時刻を見積もってよいとしています。
+[57] view: In resolution no. 61 (12/4/1398 AH), the Council held that people in lands where dawn and sunset are distinct pray the five prayers at their known times and fast from dawn to sunset, however long the day.
+  = 第61号決議（ヒジュラ暦12/4/1398）で、同評議会は、暁と日没が区別される土地の人々は、昼がどれほど長くても、既知の時刻に5回の礼拝を行い、暁から日没まで断食するとしました。
+[58] view: A resolution of the Council states that where day and night are distinct and total 24 hours, people fast from dawn to sunset in their own land, and may eat only in their night even if it is short. An Alukah article reports that the Council, with the Saudi bodies, holds that each prayer is prayed in its time and combining needs a valid excuse.
+  = 同評議会のある決議は、昼と夜が区別され、合わせて24時間となる場所では、人々は自分の土地で暁から日没まで断食し、夜が短くても、食べてよいのはその夜の間だけであるとしています。Alukahのある記事は、同評議会がサウジアラビアの諸機関とともに、各礼拝はその時間に行い、まとめるには正当な理由が必要であるとしていると伝えています。
+[59] view: Fatwa no. 2347 (2013) treats 6 to 18 hours of daylight as the normal range, in which local times are followed. On days with more than 18 hours of daylight it advises beginning the fast at local dawn and completing the number of hours fasted in Makkah that day, with the prayers after Fajr spaced by Makkah's intervals.
+  = 第2347号ファトワー（2013年）は、日照時間6〜18時間を通常の範囲とし、その範囲では現地の時刻に従うとしています。日照が18時間を超える日には、現地の暁に断食を始め、その日のマッカでの断食時間と同じ時間数を満たすこと、そしてファジュル以降の礼拝はマッカの間隔に合わせて配置することを勧めています。
+[63] title: When Isha's twilight never disappears
+  = イシャーの薄明が消えない場合
+[64] summary: On some summer nights from roughly 48° latitude northward, the evening twilight runs into the morning twilight, so the usual signs for Isha and Fajr do not appear. Fiqh councils have answered this in more than one way.
+  = おおよそ緯度48°以北では、夏の一部の夜に夕方の薄明が朝の薄明とつながってしまい、イシャーとファジュルの通常のしるしが現れません。法学評議会はこれに対して複数の形で回答してきました。
+[65] view: Where the evening twilight does not disappear before dawn, Isha and the start of the fast are estimated from the last period in which the two twilights were distinct. A Riyadh research centre dates this resolution to 1402 AH (1982).
+  = 夕方の薄明が暁の前に消えない場所では、イシャーと断食の開始は、二つの薄明が区別されていた最後の期間に基づいて見積もります。リヤドのある研究センターは、この決議をヒジュラ暦1402年（西暦1982年）のものとしています。
+[66] view: For lands between 48° and 66°, Isha and Fajr are set by proportion to their times in the night of the nearest place where their signs are distinct, and the Council proposed latitude 45° as that place. For example, if Isha begins after one-third of the night at 45°, it begins after one-third of the local night.
+  = 緯度48°から66°の間の土地では、イシャーとファジュルは、それらのしるしが区別される最も近い場所の夜におけるそれらの時刻に比例して定められ、同評議会はその場所として緯度45°を提案しました。例えば、緯度45°でイシャーが夜の3分の1が過ぎた後に始まるなら、現地でも夜の3分の1が過ぎた後に始まります。
+[67] view: The Council clarified that proportional estimation applies when the signs are absent. Where the signs appear but Isha comes very late, Isha is prayed in its time, and those for whom waiting is a hardship, such as students, employees and workers on their working days, may combine, without combining becoming the rule for everyone.
+  = 同評議会は、比例による見積もりはしるしが現れない場合に適用されると明確にしました。しるしは現れるがイシャーが非常に遅くなる場合は、イシャーはその時間に礼拝します。学生、会社員、勤務日の労働者など、待つことが困難な人は、まとめることが全員にとっての原則とならない形で、まとめて礼拝してもよいとしました。
+[68] view: The Council endorsed the Fiqh Council's zone-based resolution. In its resolution 3/3 and later decisions it permitted combining Maghrib and Isha in summer when Isha's sign is missing or Isha is delayed until midnight or later, to ease hardship.
+  = 同評議会は、イスラーム法学評議会の緯度帯に基づく決議を支持しました。決議3/3およびその後の決定において、困難を軽減するため、夏にイシャーのしるしがない場合、またはイシャーが真夜中かそれ以降まで遅れる場合には、マグリブとイシャーをまとめることを認めました。
+[69] view: Fatwa no. 2259 (2012) holds that prayer is in principle at its time, and that combining is permitted when this causes hardship, including in congregation at mosques. Once the hardship ends, for example when the signs become regular again, the normal rule of praying each prayer in its time returns.
+  = 第2259号ファトワー（2012年）は、礼拝は原則としてその時間に行うものであり、それが困難をもたらす場合には、モスクでの集団礼拝を含め、まとめることが許されるとしています。しるしが再び規則的になるなどして困難がなくなれば、各礼拝をその時間に行うという通常の規定に戻ります。
+[71] view: If the evening twilight lasts until dawn, or disappears too close to dawn to pray Isha, people take the ruling of those who have no Isha time and estimate it by the nearest country where there is enough time; basing it on the times of Makkah was also suggested.
+  = 夕方の薄明が暁まで続く場合、またはイシャーを礼拝するには暁に近すぎる時刻に消える場合、人々はイシャーの時間がない人々の規定に従い、十分な時間がある最も近い国に基づいてその時刻を見積もります。マッカの時刻に基づくことも提案されています。
+[75] title: The classical schools on a missing Isha
+  = イシャーがない場合についての古典的な法学派の見解
+[76] summary: Long before modern calculation, jurists of the schools discussed lands where Isha's time does not come, and they record more than one view.
+  = 各法学派の法学者たちは、現代の計算よりずっと以前から、イシャーの時間が来ない土地について論じており、複数の見解を記録しています。
+[78] view: Hanafi jurists differed: some, such as al-Shurunbulali and al-Haskafi, held that Isha is not required when its time never comes, while Ibn al-Humam and others held that it remains obligatory and its time is estimated. SeekersGuidance states that the later Hanafi school concluded that Isha remains binding.
+  = ハナフィー派の法学者の見解は分かれました。シュルンブラーリーやハスカフィーなど一部の学者は、イシャーの時間が決して来ないのであればイシャーは課されないとし、一方、イブン・アル＝フマームらは、イシャーは引き続き義務であり、その時刻は見積もるとしました。SeekersGuidanceは、後代のハナフィー派はイシャーが引き続き課されるという結論に達したと述べています。
+[80] view: Zakariyya al-Ansari wrote that those who have no Isha, because their twilight does not set, estimate its time by the nearest land to them. A SeekersGuidance answer citing Reliance of the Traveller likewise says to follow the nearest city that has true times.
+  = ザカリーヤー・アンサーリーは、薄明が沈まないためにイシャーのない人々は、自分たちに最も近い土地に基づいてその時刻を見積もると書きました。『Reliance of the Traveller』を引用するSeekersGuidanceのある回答も同様に、本来の時刻がある最も近い都市に従うよう述べています。
+[84] title: An old question: the land of the Bulghar
+  = 古くからの問い：ブルガールの地
+[85] summary: Under the heading "the ruling of prayer and fasting in the land of the Bulghar", Siddiq Hasan Khan reviews the Hanafi debate over people who never find Isha's time, sides with Ibn al-Humam that it remains obligatory, and rejects the view that it falls away. Bolghar, the Muslim centre of Volga Bulgaria, lies on the Volga at about 55°N, close to Edmonton's latitude.
+  = スィッディーク・ハサン・ハーンは、「ブルガールの地における礼拝と断食の規定」という見出しのもとで、イシャーの時間を決して見いださない人々をめぐるハナフィー派の議論を検討し、イシャーは引き続き義務であるとするイブン・アル＝フマームの側に立ち、それが免除されるという見解を退けています。ヴォルガ・ブルガールのムスリムの中心地であったボルガルは、ヴォルガ川沿いの約北緯55°にあり、エドモントンの緯度に近い位置にあります。
+[86] differences: He also discusses a report, transmitted by al-Zahidi, of an exchange involving al-Hulwani and al-Baqqali, and questions which al-Baqqali is meant, since the one usually named lived too late to have met al-Hulwani and several scholars bore that name.
+  = 彼はまた、ザーヒディーが伝える、フルワーニーとバッカーリーが関わったやりとりについての報告を論じ、通常名前が挙げられるバッカーリーはフルワーニーに会うには時代が遅すぎ、またその名を持つ学者が何人もいたことから、どのバッカーリーを指しているのかを疑問視しています。
+[90] title: When the sun does not set or rise
+  = 太陽が沈まない、または昇らない場合
+[91] summary: Above the Arctic Circle some days have no sunset or no sunrise. The bodies cited here hold that the five prayers are still due in every 24 hours and that their times are estimated, most of them citing the hadith of the Dajjal; they differ on what to estimate by.
+  = 北極線より北では、日没のない日や日の出のない日があります。ここで引用している機関は、5回の礼拝は24時間ごとに引き続き課され、その時刻は見積もるものだとしており、その多くはダッジャールのハディースを引用していますが、何を基準に見積もるかについては見解が異なります。
+[92] view: Resolution no. 61 holds that people there pray the five prayers in every 24 hours, estimating their times by the nearest land where the prayer times are distinct, and that fasting is estimated the same way.
+  = 第61号決議は、そこの人々は24時間ごとに5回の礼拝を行い、その時刻は礼拝時刻が区別される最も近い土地に基づいて見積もり、断食も同じように見積もるとしています。
+[93] view: Its 5th-session resolution (1402 AH, as reported by Alukah) estimates the times by the nearest places with a distinct day and night within 24 hours. Its 9th-session resolution sets all the times above 66° by proportion to their times at latitude 45°.
+  = 同評議会の第5回会期の決議（Alukahによればヒジュラ暦1402年）は、24時間の中で昼と夜が区別される最も近い場所に基づいて時刻を見積もるとしています。第9回会期の決議は、66°を超える地域のすべての時刻を、緯度45°でのそれらの時刻に比例して定めています。
+[94] view: AMJA describes estimating by the nearest location as the view most Muslims have adopted, and prefers it. It also records the view of estimating by temperate regions such as Makkah and Madinah, and calls the matter one of ijtihad for local religious authorities.
+  = AMJAは、最も近い場所に基づいて見積もることを、ほとんどのムスリムが採用してきた見解と説明し、それを優先しています。また、マッカやマディーナのような温暖な地域に基づいて見積もる見解も記録しており、この問題を、現地の宗教的権威によるイジュティハードの問題としています。
+[95] view: Fatwa no. 2347 estimates by Makkah, which it calls the mother of towns, and regards estimating by the nearest moderate country as very unstable in practice.
+  = 第2347号ファトワーは、「町々の母」と呼ぶマッカに基づいて見積もり、最も近い穏やかな気候の国に基づいて見積もることは、実際には非常に不安定であるとしています。
+[100] title: Ways of estimating, at a glance
+  = 見積もりの方法の一覧
+[101] summary: The methods found in the sources are: the nearest place where the times are distinct (aqrab al-bilad); the last day when they were distinct (aqrab al-ayyam); a fixed share of the night, either half (nisf al-layl) or one-seventh (subʿ al-layl); the times or fasting hours of Makkah or Madinah; and proportion to a reference latitude such as 45°.
+  = 出典に見られる方法は次のとおりです。時刻が区別される最も近い場所（アクラブ・アル＝ビラード）、時刻が区別されていた最後の日（アクラブ・アル＝アイヤーム）、夜の一定の割合、すなわち半分（ニスフ・アル＝ライル）または7分の1（スブウ・アル＝ライル）、マッカまたはマディーナの時刻や断食時間、そして緯度45°などの基準緯度に対する比例です。
+[102] differences: SeekersGuidance lists the first two and the two fractions of the night, citing al-Nawawi's al-Majmuʿ and Ibn ʿAbidin's Radd al-Muhtar after the last of them, and advises keeping to one unless there is undue difficulty.
+  = SeekersGuidanceは、最初の二つと夜の二つの分割法を挙げ、最後のものの後にナワウィーの『マジュムーウ』とイブン・アービディーンの『ラッド・アル＝ムフタール』を引用し、過度の困難がない限り一つの方法を守るよう助言しています。
+[107] title: Urooj's High-Latitude Settings
+  = Uroojの高緯度設定
+[109] intro: Settings › High-latitude rule decides what the app shows when the twilight-based Fajr or Isha time is missing or falls far into the night. These are calculation conventions; they do not decide which scholarly position you follow.
+  = 「設定」›「高緯度ルール」では、薄明に基づくファジュルまたはイシャーの時刻が存在しない場合や、夜のかなり遅い時間にずれ込む場合に、アプリが何を表示するかを決めます。これらは計算上の取り決めであり、あなたがどの学術的見解に従うかを決めるものではありません。
+[110] title: How the rule is applied
+  = ルールの適用方法
+[111] summary: The night here means the time from the day's sunset to the next sunrise; the same length is used for that day's Fajr. In every setting the rule acts as a limit: if the twilight-based Fajr would fall earlier than the limit, or does not occur, the app uses the limit, and likewise if Isha would fall later. On a day with no sunset or no sunrise, or when the next morning has no sunrise, the night cannot be measured. The app then follows the setting "When the sun doesn't rise or set": by default it shows the times at the nearest latitude, on the same longitude, where that day has a sunrise and a sunset, and marks them as estimated. It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
+  = ここでいう夜とは、その日の日没から翌日の日の出までの時間を指し、その日のファジュルにも同じ長さが使われます。どの設定でも、ルールは限度として働きます。薄明に基づくファジュルがその限度より早くなる場合、または発生しない場合、アプリは限度の時刻を使い、イシャーが限度より遅くなる場合も同様です。日没や日の出のない日、または翌朝に日の出がない場合は、夜の長さを測れません。その場合、アプリは「太陽が昇らない・沈まないとき」の設定に従います。初期設定では、同じ経度上で、その日に日の出と日没がある最も近い緯度の礼拝時刻を表示し、推定時刻であることを示します。代わりに、日の出と日没がある最も近い日の礼拝時刻を使うことも、時刻を表示しないこともできます。時刻を表示しない場合は、別の礼拝時刻表が必要になります。
+[112] differences: With the Moonsighting Committee method, the library ignores this setting and uses that method's own seasonal adjustment; at 55° and above it also starts from one-seventh of the night. With the Umm al-Qura and Qatar methods, Isha is always a fixed 90 minutes after Maghrib, so the setting only limits Fajr.
+  = Moonsighting Committeeの計算方法では、ライブラリはこの設定を無視し、その方法独自の季節補正を使います。また、55°以上では夜の7分の1から計算を始めます。Umm al-Quraとカタールの計算方法では、イシャーは常にマグリブの90分後に固定されているため、この設定はファジュルだけを制限します。
+[117] title: Automatic
+  = 自動
+[118] summary: Uses one-seventh of the night north of 48°N and the middle of the night elsewhere, including the far south, following the default built into the calculation library. The 48° figure is also where the Muslim World League's Fiqh Council began its zone of missing Isha and Fajr signs, although the library does not give that as its reason.
+  = 計算ライブラリに組み込まれた既定値に従い、北緯48°より北では夜の7分の1を、はるか南の地域を含むそれ以外の場所では夜の中間点を使います。48°という数値は、イスラーム世界連盟のイスラーム法学評議会がイシャーとファジュルのしるしが現れない地帯の始まりとした緯度でもありますが、ライブラリはそれを理由として挙げてはいません。
+[122] title: One-seventh of the night
+  = 夜の7分の1
+[123] summary: Fajr is no earlier than the start of the last seventh of the night, and Isha no later than the end of the first seventh. Dividing the night into seven parts (subʿ al-layl) is one of the estimation methods SeekersGuidance lists from the fiqh literature.
+  = ファジュルは夜の最後の7分の1の始まりより早くならず、イシャーは最初の7分の1の終わりより遅くなりません。夜を7つに分けること（スブウ・アル＝ライル）は、SeekersGuidanceがフィクフの文献から挙げている見積もりの方法の一つです。
+[128] title: Middle of the night
+  = 夜の中間点
+[129] summary: Fajr and Isha never cross the midpoint of the night: on nights when the limit applies, both are shown at the midpoint. In the method of dividing the night in half (nisf al-layl) that SeekersGuidance describes, the midpoint is where Isha's time ends and Fajr's begins, so Isha would be prayed before it.
+  = ファジュルとイシャーが夜の中間点を越えることはありません。限度が適用される夜には、どちらも中間点に表示されます。SeekersGuidanceが説明する、夜を半分に分ける方法（ニスフ・アル＝ライル）では、中間点はイシャーの時間が終わりファジュルの時間が始まる点であるため、イシャーはそれより前に礼拝することになります。
+[133] title: Twilight angle
+  = 薄明の角度
+[134] summary: The share of the night is the twilight angle divided by 60: with 18° the limit is 0.3 of the night, and with 15° one-quarter. PrayTimes.org describes this as an intermediate solution used by some recent prayer-time calculators; we did not find a scholarly body that prescribes it.
+  = 夜の割合は、薄明の角度を60で割ったものです。18°なら限度は夜の0.3、15°なら4分の1です。PrayTimes.orgはこれを、最近のいくつかの礼拝時刻計算ツールで使われている中間的な解決策と説明しています。私たちは、これを定めている学術機関を見つけることはできませんでした。
+[139] title: Fasting at High Latitudes
+  = 高緯度地域での断食
+[141] intro: The Qur'an sets the fast from dawn until nightfall. The questions in the North are how to apply this when the day is very long, and what to do when there is no sunset at all.
+  = クルアーンは、断食を暁から夜の訪れまでと定めています。北方での問題は、昼が非常に長い場合にこれをどう適用するか、そして日没がまったくない場合にどうするかです。
+[142] title: Long summer fasts
+  = 夏の長い断食
+[143] summary: Where dawn and sunset both occur, the councils cited here hold that the fast runs from local dawn to local sunset, however long. Someone who cannot complete a fast because of its length, or fears serious harm, may break it and make it up later.
+  = 暁と日没の両方がある場所では、ここで引用している評議会は、どれほど長くても、断食は現地の暁から現地の日没までであるとしています。長さのために断食を完了できない人、または深刻な害を恐れる人は、断食を破って後で補うことができます。
+[144] view: People fast from dawn to sunset in their own land as long as day and night are distinct and total 24 hours. Whoever cannot complete a day's fast because of its length, or fears serious illness, breaks it and makes it up in any month they can.
+  = 昼と夜が区別され、合わせて24時間である限り、人々は自分の土地で暁から日没まで断食します。その長さのために1日の断食を完了できない人、または重い病気を恐れる人は、断食を破り、可能な月にそれを補います。
+[145] view: Those whose day and night fall within 24 hours fast the day whether it is short or long. Those who cannot complete a long fast, on medical advice or clear signs of harm, may break it and make it up later.
+  = 昼と夜が24時間の中に収まる人々は、昼が短くても長くてもその日を断食します。医師の助言や明らかな害の兆候により、長い断食を完了できない人は、断食を破って後で補うことができます。
+[146] view: On days with more than 18 hours of daylight, the fast begins at local dawn and lasts as many hours as the fast in Makkah that day. Between 6 and 18 hours, local dawn and sunset are followed, and someone for whom this is too hard may break the fast and make it up later.
+  = 日照が18時間を超える日には、断食は現地の暁に始まり、その日のマッカでの断食と同じ時間数だけ続きます。6〜18時間の間では現地の暁と日没に従い、それがあまりに困難な人は断食を破って後で補うことができます。
+[151] title: Fasting where the sun does not set
+  = 太陽が沈まない場所での断食
+[152] summary: Where there is no sunset or no sunrise within 24 hours, the bodies cited here do not follow the sun alone, and they differ on what replaces it.
+  = 24時間の中で日没や日の出がない場所について、ここで引用している機関は太陽だけに従うことはせず、何でそれを置き換えるかについて見解が異なります。
+[153] view: The start and end of Ramadan and the daily times of starting and breaking the fast are set by the nearest land where night and day are distinct, so that each day totals 24 hours.
+  = ラマダーンの始まりと終わり、そして毎日の断食の開始と終了の時刻は、夜と昼が区別される最も近い土地に基づいて定め、各日が合計24時間となるようにします。
+[154] view: AMJA allows estimating the fast by the nearest location or by the fast of Makkah, and reports that the Egyptian fatwa council permitted following Makkah, Madinah or the nearest temperate country.
+  = AMJAは、最も近い場所、またはマッカの断食に基づいて断食を見積もることを認めており、エジプトのファトワー評議会がマッカ、マディーナ、または最も近い温暖な国に従うことを許したと伝えています。
+[159] title: Muslim Life in the North
+  = 北方でのムスリムの暮らし
+[161] intro: Muslim communities across the Arctic and sub-Arctic have had to choose a timetable in practice.
+  = 北極圏と亜北極圏の各地のムスリム・コミュニティは、実際にどの時刻表に従うかを選ばなければなりませんでした。
+[162] title: The Midnight Sun Mosque, Inuvik
+  = イヌヴィクのミッドナイト・サン・モスク
+[163] summary: Inuvik's mosque was prefabricated in Winnipeg, trucked through Edmonton to Hay River and carried by barge across Great Slave Lake and along the Mackenzie River, a journey of over 4,000 km. It opened on 10 November 2010 and is described as the only mosque in North America above the Arctic Circle.
+  = イヌヴィクのモスクはウィニペグでプレハブとして作られ、トラックでエドモントンを経由してヘイリバーまで運ばれ、さらにはしけでグレートスレーブ湖を渡り、マッケンジー川沿いに運ばれました。その行程は4,000 kmを超えます。2010年11月10日に開所し、北米で北極線より北にある唯一のモスクとされています。
+[164] differences: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
+  = ウィキペディアは、ロシアのノリリスクにあるノルド・カマル・モスクの方がさらに北にあると記しています。
+[168] title: Ramadan in Inuvik and Iqaluit
+  = イヌヴィクとイカルイトのラマダーン
+[169] summary: In 2016, Radio Canada International reported that Inuvik's Muslims had first followed Makkah's times, then Winnipeg's on the advice of the Council of Canadian Imams, and then voted to use Edmonton's sunrise and sunset. In Iqaluit the community followed Ottawa's times, while some members said they would follow Makkah's and others that they would fast the full local day of about 21.5 hours.
+  = 2016年、ラジオ・カナダ・インターナショナルは、イヌヴィクのムスリムが最初はマッカの時刻に従い、次にカナダ・イマーム評議会の助言によりウィニペグの時刻に従い、その後、投票によってエドモントンの日の出と日没を使うことにしたと報じました。イカルイトでは、コミュニティはオタワの時刻に従いましたが、一部のメンバーはマッカの時刻に従うと述べ、また約21.5時間の現地の昼を丸ごと断食すると述べたメンバーもいました。
+[174] title: Choosing a timetable
+  = 時刻表を選ぶ
+[175] summary: Scholars cited here advise following one method consistently, and suggest that the simplest course is to pray and fast by a local mosque's timetable. AMJA leaves the choice between valid opinions to local religious authorities.
+  = ここで引用している学者たちは、一つの方法に一貫して従うよう助言しており、最も簡単なのは地元のモスクの時刻表に従って礼拝し断食することだと提案しています。AMJAは、有効な見解の中からの選択を現地の宗教的権威に委ねています。
+[179] title: Places In and Near the Arctic
+  = 北極圏とその周辺の場所
+[181] intro: For each place, the app works out today whether the sun sets and rises and whether the Fajr and Isha twilight disappears. Edmonton is included for comparison.
+  = アプリは各場所について、今日、太陽が沈んで昇るかどうか、そしてファジュルとイシャーの薄明が消えるかどうかを算出します。比較のためにエドモントンも含めています。
+[183] region: Alberta, Canada
+  = カナダ、アルバータ州
+[184] note: In 2016 Inuvik's Muslim community voted to use Edmonton's sunrise and sunset for the Ramadan fast.
+  = 2016年、イヌヴィクのムスリム・コミュニティは、ラマダーンの断食にエドモントンの日の出と日没を使うことを投票で決めました。
+[186] region: Yukon, Canada
+  = カナダ、ユーコン準州
+[188] region: Northwest Territories, Canada
+  = カナダ、ノースウェスト準州
+[190] region: Nunavut, Canada
+  = カナダ、ヌナブト準州
+[192] region: Nunavut, Canada
+  = カナダ、ヌナブト準州
+[193] note: In 2016 the community followed Ottawa's times for Ramadan; some members said they would follow Makkah's.
+  = 2016年、コミュニティはラマダーンにオタワの時刻に従い、一部のメンバーはマッカの時刻に従うと述べました。
+[195] region: Alaska, United States
+  = アメリカ合衆国、アラスカ州
+[197] region: Iceland
+  = アイスランド
+[199] region: Greenland
+  = グリーンランド
+[201] region: Lapland, Finland
+  = フィンランド、ラップランド
+[202] note: The city centre is about 6 km south of the Arctic Circle.
+  = 市の中心部は北極線の約6 km南にあります。
+[204] region: Northwest Territories, Canada
+  = カナダ、ノースウェスト準州
+[205] note: Home of the Midnight Sun Mosque, opened in November 2010.
+  = 2010年11月に開所したミッドナイト・サン・モスクがあります。
+[207] region: Murmansk Oblast, Russia
+  = ロシア、ムルマンスク州
+[209] region: Nunavut, Canada
+  = カナダ、ヌナブト準州
+[211] region: Krasnoyarsk Krai, Russia
+  = ロシア、クラスノヤルスク地方
+[212] note: Home of the Nord Kamal Mosque, inaugurated in 1998.
+  = 1998年に開所したノルド・カマル・モスクがあります。
+[214] region: Norway
+  = ノルウェー
+[216] region: Alaska, United States
+  = アメリカ合衆国、アラスカ州
+[218] region: Svalbard, Norway
+  = ノルウェー、スヴァールバル諸島

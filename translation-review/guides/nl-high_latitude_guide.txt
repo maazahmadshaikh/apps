@@ -1,0 +1,214 @@
+[1] title: Prayer at High Latitudes
+  = Bidden op hoge breedtegraden
+[2] disclaimer: This guide summarises how scholars and fiqh councils have addressed prayer and fasting where twilight, sunset or sunrise do not follow the usual pattern. The councils and schools differ, and their positions are described without choosing between them. The app's high-latitude settings are calculation conventions, not rulings. It is not a fatwa: for rulings that apply to you, please consult a qualified scholar or your local imam.
+  = Deze gids vat samen hoe geleerden en fiqh-raden het gebed en het vasten hebben behandeld op plaatsen waar de schemering, zonsondergang of zonsopgang niet het gebruikelijke patroon volgen. De raden en rechtsscholen verschillen van mening, en hun standpunten worden beschreven zonder tussen hen te kiezen. De instellingen van de app voor hoge breedtegraden zijn rekenconventies, geen religieuze uitspraken. Dit is geen fatwa: raadpleeg voor regels die op jou van toepassing zijn een bevoegde geleerde of je plaatselijke imam.
+[3] title: Why Times Change in the North
+  = Waarom de tijden in het noorden veranderen
+[5] intro: Fajr and Isha are tied to twilight, and Maghrib and the start of the day to sunset and sunrise. Far from the equator these signs behave differently in summer and winter. The figures below are approximate values derived from simple geometry and ignore atmospheric refraction.
+  = Fajr en Isha zijn gebonden aan de schemering, en Maghrib en het begin van de dag aan zonsondergang en zonsopgang. Ver van de evenaar gedragen deze tekenen zich in de zomer en de winter anders. De onderstaande getallen zijn benaderingen, afgeleid uit eenvoudige meetkunde, en houden geen rekening met atmosferische refractie.
+[6] title: Twilight marks Fajr and Isha
+  = De schemering markeert Fajr en Isha
+[7] summary: Fajr begins at true dawn and Isha when the evening twilight has disappeared. Calculation methods express these signs as angles of the sun below the horizon: the Muslim World League method uses 18° for Fajr and 17° for Isha, ISNA uses 15° for both, and the methods listed by PrayTimes.org range from 12° to 20°.
+  = Fajr begint bij de ware dageraad en Isha wanneer de avondschemering is verdwenen. Rekenmethoden drukken deze tekenen uit als hoeken van de zon onder de horizon: de methode van de Muslim World League gebruikt 18° voor Fajr en 17° voor Isha, ISNA gebruikt 15° voor beide, en de methoden die PrayTimes.org opsomt, lopen uiteen van 12° tot 20°.
+[12] title: Why twilight can last all night
+  = Waarom de schemering de hele nacht kan duren
+[13] summary: Because Earth's axis is tilted by about 23.44°, at the June solstice the sun at local midnight is only about (90° − latitude − 23.44°) below the horizon. So an 18° twilight does not fully end that night from about 48.6°N, and a 15° twilight from about 51.6°N; the further north, the more nights this affects.
+  = Omdat de aardas ongeveer 23,44° helt, staat de zon op de zonnewende van juni om plaatselijke middernacht slechts ongeveer (90° − breedtegraad − 23,44°) onder de horizon. Een schemering van 18° eindigt die nacht dus niet volledig vanaf ongeveer 48,6° NB, en een schemering van 15° vanaf ongeveer 51,6° NB; hoe noordelijker, hoe meer nachten dit betreft.
+[14] when: Around the June solstice. Edmonton, at about 53.5°N, is north of both figures.
+  = Rond de zonnewende van juni. Edmonton, op ongeveer 53,5° NB, ligt ten noorden van beide waarden.
+[18] title: Midnight sun and polar night
+  = Middernachtszon en poolnacht
+[19] summary: North of the Arctic Circle, at about 66.56°N (66°33′), the sun stays above the horizon for at least one full day around the June solstice and below it for at least one day around the December solstice, and the closer to the pole, the longer this lasts. Inuvik and Cambridge Bay lie north of the circle; Whitehorse, Yellowknife and Iqaluit lie south of it but still have summer nights when the twilight does not disappear.
+  = Ten noorden van de noordpoolcirkel, op ongeveer 66,56° NB (66°33′), blijft de zon rond de zonnewende van juni minstens één volle dag boven de horizon en rond de zonnewende van december minstens één dag eronder, en hoe dichter bij de pool, hoe langer dit duurt. Inuvik en Cambridge Bay liggen ten noorden van de poolcirkel; Whitehorse, Yellowknife en Iqaluit liggen ten zuiden ervan, maar hebben toch zomernachten waarin de schemering niet verdwijnt.
+[24] title: The Texts Scholars Cite
+  = De teksten die geleerden aanhalen
+[26] intro: Councils and scholars who address high latitudes base their answers mainly on the obligation of five daily prayers, the hadith of the Dajjal's long days, and the texts on removing hardship.
+  = Raden en geleerden die hoge breedtegraden behandelen, baseren hun antwoorden vooral op de verplichting van vijf dagelijkse gebeden, de hadith over de lange dagen van de Dadjaal, en de teksten over het wegnemen van moeilijkheid.
+[27] title: Five prayers in a day and night
+  = Vijf gebeden in een dag en een nacht
+[28] summary: In the hadith of Talhah ibn ʿUbaydullah, the Prophet ﷺ said that five prayers are required in a day and night, and the Qur'an describes prayer as a duty on the believers at appointed times. These texts are cited to show that the five prayers remain due in every 24 hours even where the usual signs fail.
+  = In de hadith van Talha ibn 'Oebaydoellah zei de Profeet ﷺ dat in een dag en een nacht vijf gebeden verplicht zijn, en de Koran beschrijft het gebed als een plicht voor de gelovigen op vastgestelde tijden. Deze teksten worden aangehaald om te laten zien dat de vijf gebeden in elke 24 uur verplicht blijven, ook waar de gebruikelijke tekenen ontbreken.
+[33] title: "Make an estimate of its extent"
+  = "Schat de duur ervan"
+[34] summary: The Prophet ﷺ said the Dajjal would remain forty days: one like a year, one like a month, one like a week, and the rest like ordinary days. When asked whether one day's prayers would suffice in the day like a year, he replied that they would not, and that they must estimate its extent.
+  = De Profeet ﷺ zei dat de Dadjaal veertig dagen zou blijven: één dag als een jaar, één als een maand, één als een week, en de rest als gewone dagen. Toen hem werd gevraagd of de gebeden van één dag zouden volstaan op de dag die als een jaar is, antwoordde hij dat dat niet zo was, en dat ze de duur ervan moesten schatten.
+[35] meaning: No, you must make an estimate of its extent.
+  = Nee, jullie moeten de duur ervan schatten.
+[36] differences: The Saudi Council of Senior Scholars, the Islamic Fiqh Council of the Muslim World League and Dar al-Ifta al-Misriyyah all cite this hadith as the basis for estimating times where the signs do not appear, but they differ on what to estimate by (see below). IslamQA cites the same hadith from Sahih Muslim (no. 2937).
+  = De Saoedische Raad van Hoge Geleerden, de Islamitische Fiqh-raad van de Muslim World League en Dar al-Ifta al-Misriyya halen allemaal deze hadith aan als basis voor het schatten van de tijden waar de tekenen niet verschijnen, maar ze verschillen over waarnaar geschat moet worden (zie hieronder). IslamQA haalt dezelfde hadith aan uit Sahih Muslim (nr. 2937).
+[41] title: Combining to remove hardship
+  = Samenvoegen om moeilijkheid weg te nemen
+[42] summary: Ibn ʿAbbas reported that the Prophet ﷺ combined Dhuhr with Asr and Maghrib with Isha in Madinah when there was neither fear nor rain, so that there would be no hardship on his Ummah. Councils cite this hadith when discussing whether Maghrib and Isha may be combined on short summer nights.
+  = Ibn 'Abbas overleverde dat de Profeet ﷺ in Medina Dhoehr met Asr en Maghrib met Isha samenvoegde terwijl er geen vrees en geen regen was, opdat er voor zijn oemma geen moeilijkheid zou zijn. Raden halen deze hadith aan wanneer ze bespreken of Maghrib en Isha op korte zomernachten mogen worden samengevoegd.
+[43] differences: The councils and scholars cited here that allow combining tie it to real hardship, and the European Council for Fatwa and Research also warns against making it a constant habit. An article in Alukah reports the view of the majority, the Saudi Council of Senior Scholars and the Permanent Committee that combining requires a legitimate excuse, and IslamQA, quoting Ibn Baz, holds that the hadith of Ibn ʿAbbas does not allow combining without an excuse.
+  = De hier aangehaalde raden en geleerden die samenvoegen toestaan, verbinden het aan werkelijke moeilijkheid, en de Europese Raad voor Fatwa en Onderzoek waarschuwt bovendien tegen er een vaste gewoonte van te maken. Een artikel op Alukah vermeldt het standpunt van de meerderheid, de Saoedische Raad van Hoge Geleerden en het Permanent Comité dat samenvoegen een geldige reden vereist, en IslamQA, dat Ibn Baz aanhaalt, is van mening dat de hadith van Ibn 'Abbas samenvoegen zonder reden niet toestaat.
+[44] view: Citing the hadith of Ibn ʿAbbas, al-Qaradawi permits combining Maghrib and Isha in Europe in summer, when Isha is delayed until midnight or later and people must go to work early in the morning. He adds that combining is also permitted there in winter, because the day is very short and working people find it hard to pray each prayer in its time without hardship.
+  = Met verwijzing naar de hadith van Ibn 'Abbas staat al-Qaradawi toe Maghrib en Isha in Europa in de zomer samen te voegen, wanneer Isha wordt uitgesteld tot middernacht of later en mensen 's ochtends vroeg naar hun werk moeten. Hij voegt eraan toe dat samenvoegen daar ook in de winter is toegestaan, omdat de dag zeer kort is en werkende mensen het moeilijk vinden elk gebed zonder moeilijkheid in zijn tijd te bidden.
+[46] view: Where the twilight disappears with enough time left to pray Isha, people wait for it unless waiting would cause them hardship, in which case they may combine Isha with Maghrib in Maghrib's time to remove the hardship, citing the hadith of Ibn ʿAbbas.
+  = Waar de schemering verdwijnt met nog genoeg tijd om Isha te bidden, wachten mensen erop, tenzij het wachten hun moeilijkheid zou bezorgen; in dat geval mogen zij Isha met Maghrib samenvoegen in de tijd van Maghrib om de moeilijkheid weg te nemen, met verwijzing naar de hadith van Ibn 'Abbas.
+[47] view: In a decision quoted by IslamOnline, the Council permits combining Dhuhr and Asr in European countries in winter, when the day is very short and employees find it hard to pray each prayer in its time. It warns against combining without real need and against making it a constant habit.
+  = In een besluit dat IslamOnline aanhaalt, staat de Raad toe Dhoehr en Asr in Europese landen in de winter samen te voegen, wanneer de dag zeer kort is en werknemers het moeilijk vinden elk gebed in zijn tijd te bidden. Hij waarschuwt tegen samenvoegen zonder werkelijke behoefte en tegen er een vaste gewoonte van te maken.
+[48] view: Answering a questioner in Britain whose mosque combined Maghrib and Isha because the time between Isha and Fajr left too little rest, IslamQA held that the hadith of Ibn ʿAbbas does not allow combining without an excuse such as illness, travel or rain, quoting Ibn Baz's explanation that the Prophet ﷺ combined because of a particular difficulty on that day, such as widespread illness, severe cold or mud. In another answer (89695) it allows combining Isha with Maghrib when Isha is very late and Fajr early, so that praying Isha on time would cause hardship.
+  = In antwoord op een vraagsteller in Groot-Brittannië wiens moskee Maghrib en Isha samenvoegde omdat de tijd tussen Isha en Fajr te weinig rust liet, stelde IslamQA dat de hadith van Ibn 'Abbas samenvoegen niet toestaat zonder een reden zoals ziekte, reizen of regen, en haalde het daarbij de uitleg van Ibn Baz aan dat de Profeet ﷺ samenvoegde vanwege een bijzondere moeilijkheid op die dag, zoals wijdverbreide ziekte, strenge kou of modder. In een ander antwoord (89695) staat het toe Isha met Maghrib samen te voegen wanneer Isha zeer laat en Fajr vroeg valt, zodat het op tijd bidden van Isha moeilijkheid zou veroorzaken.
+[52] title: Scholarly Positions and Council Resolutions
+  = Standpunten van geleerden en resoluties van raden
+[54] intro: The main cases are: day and night are distinct but very uneven; the evening twilight never disappears before dawn; and the sun does not set or does not rise. Several bodies have issued more than one resolution over the years, and these are given as reported by the sources linked.
+  = De belangrijkste gevallen zijn: dag en nacht zijn te onderscheiden maar zeer ongelijk; de avondschemering verdwijnt niet vóór de dageraad; en de zon gaat niet onder of komt niet op. Verschillende instanties hebben in de loop der jaren meer dan één resolutie uitgevaardigd, en deze worden weergegeven zoals de gelinkte bronnen ze vermelden.
+[55] title: When day and night are distinct, however short
+  = Wanneer dag en nacht te onderscheiden zijn, hoe kort ook
+[56] summary: Where the sun rises and sets within each 24 hours and the signs of each prayer appear, several councils hold that the prayers are prayed at their own local times even when the night is very short. Dar al-Ifta al-Misriyyah holds that times may be estimated once the day becomes extremely long.
+  = Waar de zon binnen elke 24 uur opkomt en ondergaat en de tekenen van elk gebed verschijnen, zijn verschillende raden van mening dat de gebeden op hun eigen plaatselijke tijden worden gebeden, ook als de nacht zeer kort is. Dar al-Ifta al-Misriyya is van mening dat de tijden mogen worden geschat zodra de dag extreem lang wordt.
+[57] view: In resolution no. 61 (12/4/1398 AH), the Council held that people in lands where dawn and sunset are distinct pray the five prayers at their known times and fast from dawn to sunset, however long the day.
+  = In resolutie nr. 61 (12/4/1398 AH) stelde de Raad dat mensen in landen waar dageraad en zonsondergang te onderscheiden zijn, de vijf gebeden op hun bekende tijden bidden en vasten van dageraad tot zonsondergang, hoe lang de dag ook is.
+[58] view: A resolution of the Council states that where day and night are distinct and total 24 hours, people fast from dawn to sunset in their own land, and may eat only in their night even if it is short. An Alukah article reports that the Council, with the Saudi bodies, holds that each prayer is prayed in its time and combining needs a valid excuse.
+  = Een resolutie van de Raad stelt dat mensen, waar dag en nacht te onderscheiden zijn en samen 24 uur duren, in hun eigen land vasten van dageraad tot zonsondergang, en alleen tijdens hun nacht mogen eten, ook als die kort is. Een artikel op Alukah vermeldt dat de Raad, samen met de Saoedische instanties, van mening is dat elk gebed in zijn tijd wordt gebeden en dat samenvoegen een geldige reden vereist.
+[59] view: Fatwa no. 2347 (2013) treats 6 to 18 hours of daylight as the normal range, in which local times are followed. On days with more than 18 hours of daylight it advises beginning the fast at local dawn and completing the number of hours fasted in Makkah that day, with the prayers after Fajr spaced by Makkah's intervals.
+  = Fatwa nr. 2347 (2013) beschouwt 6 tot 18 uur daglicht als het normale bereik, waarin de plaatselijke tijden worden gevolgd. Op dagen met meer dan 18 uur daglicht raadt de fatwa aan het vasten te beginnen bij de plaatselijke dageraad en het aantal uren vol te maken dat die dag in Mekka wordt gevast, waarbij de gebeden na Fajr worden verdeeld volgens de tussenpozen van Mekka.
+[63] title: When Isha's twilight never disappears
+  = Wanneer de schemering van Isha nooit verdwijnt
+[64] summary: On some summer nights from roughly 48° latitude northward, the evening twilight runs into the morning twilight, so the usual signs for Isha and Fajr do not appear. Fiqh councils have answered this in more than one way.
+  = Op sommige zomernachten loopt vanaf ongeveer 48° breedtegraad noordwaarts de avondschemering over in de ochtendschemering, zodat de gebruikelijke tekenen voor Isha en Fajr niet verschijnen. Fiqh-raden hebben hier op meer dan één manier op geantwoord.
+[65] view: Where the evening twilight does not disappear before dawn, Isha and the start of the fast are estimated from the last period in which the two twilights were distinct. A Riyadh research centre dates this resolution to 1402 AH (1982).
+  = Waar de avondschemering niet vóór de dageraad verdwijnt, worden Isha en het begin van het vasten geschat op basis van de laatste periode waarin de twee schemeringen te onderscheiden waren. Een onderzoekscentrum in Riyad dateert deze resolutie op 1402 AH (1982).
+[66] view: For lands between 48° and 66°, Isha and Fajr are set by proportion to their times in the night of the nearest place where their signs are distinct, and the Council proposed latitude 45° as that place. For example, if Isha begins after one-third of the night at 45°, it begins after one-third of the local night.
+  = Voor landen tussen 48° en 66° worden Isha en Fajr vastgesteld naar verhouding van hun tijden in de nacht van de dichtstbijzijnde plaats waar hun tekenen te onderscheiden zijn, en de Raad stelde breedtegraad 45° voor als die plaats. Als Isha bijvoorbeeld op 45° na een derde van de nacht begint, begint het na een derde van de plaatselijke nacht.
+[67] view: The Council clarified that proportional estimation applies when the signs are absent. Where the signs appear but Isha comes very late, Isha is prayed in its time, and those for whom waiting is a hardship, such as students, employees and workers on their working days, may combine, without combining becoming the rule for everyone.
+  = De Raad verduidelijkte dat schatting naar verhouding geldt wanneer de tekenen ontbreken. Waar de tekenen wel verschijnen maar Isha zeer laat valt, wordt Isha in zijn tijd gebeden, en zij voor wie het wachten een moeilijkheid is, zoals studenten, werknemers en arbeiders op hun werkdagen, mogen samenvoegen, zonder dat samenvoegen de regel voor iedereen wordt.
+[68] view: The Council endorsed the Fiqh Council's zone-based resolution. In its resolution 3/3 and later decisions it permitted combining Maghrib and Isha in summer when Isha's sign is missing or Isha is delayed until midnight or later, to ease hardship.
+  = De Raad onderschreef de op zones gebaseerde resolutie van de Fiqh-raad. In zijn resolutie 3/3 en latere besluiten stond hij toe Maghrib en Isha in de zomer samen te voegen wanneer het teken van Isha ontbreekt of Isha wordt uitgesteld tot middernacht of later, om moeilijkheid te verlichten.
+[69] view: Fatwa no. 2259 (2012) holds that prayer is in principle at its time, and that combining is permitted when this causes hardship, including in congregation at mosques. Once the hardship ends, for example when the signs become regular again, the normal rule of praying each prayer in its time returns.
+  = Fatwa nr. 2259 (2012) stelt dat het gebed in principe op zijn tijd wordt verricht, en dat samenvoegen is toegestaan wanneer dit tot moeilijkheid leidt, ook in gemeenschap in moskeeën. Zodra de moeilijkheid voorbij is, bijvoorbeeld wanneer de tekenen weer regelmatig worden, geldt weer de normale regel dat elk gebed in zijn tijd wordt gebeden.
+[71] view: If the evening twilight lasts until dawn, or disappears too close to dawn to pray Isha, people take the ruling of those who have no Isha time and estimate it by the nearest country where there is enough time; basing it on the times of Makkah was also suggested.
+  = Als de avondschemering tot de dageraad duurt, of te kort vóór de dageraad verdwijnt om Isha te bidden, nemen de mensen de regel over van wie geen tijd voor Isha heeft en schatten zij die naar het dichtstbijzijnde land waar genoeg tijd is; ook werd voorgesteld dit te baseren op de tijden van Mekka.
+[75] title: The classical schools on a missing Isha
+  = De klassieke rechtsscholen over een ontbrekende Isha
+[76] summary: Long before modern calculation, jurists of the schools discussed lands where Isha's time does not come, and they record more than one view.
+  = Juristen van de rechtsscholen bespraken, lang vóór de moderne berekening, landen waar de tijd van Isha niet aanbreekt, en ze vermelden meer dan één standpunt.
+[78] view: Hanafi jurists differed: some, such as al-Shurunbulali and al-Haskafi, held that Isha is not required when its time never comes, while Ibn al-Humam and others held that it remains obligatory and its time is estimated. SeekersGuidance states that the later Hanafi school concluded that Isha remains binding.
+  = Hanafitische juristen verschilden van mening: sommigen, zoals asj-Sjoeroenboelali en al-Haskafi, waren van mening dat Isha niet vereist is wanneer de tijd ervan nooit aanbreekt, terwijl Ibn al-Hoemam en anderen van mening waren dat het verplicht blijft en dat de tijd ervan wordt geschat. SeekersGuidance stelt dat de latere hanafitische school concludeerde dat Isha bindend blijft.
+[80] view: Zakariyya al-Ansari wrote that those who have no Isha, because their twilight does not set, estimate its time by the nearest land to them. A SeekersGuidance answer citing Reliance of the Traveller likewise says to follow the nearest city that has true times.
+  = Zakariyya al-Ansari schreef dat wie geen Isha heeft, omdat hun schemering niet verdwijnt, de tijd ervan schat naar het land dat het dichtst bij hen ligt. Een antwoord van SeekersGuidance dat Reliance of the Traveller aanhaalt, zegt eveneens de dichtstbijzijnde stad te volgen die echte tijden heeft.
+[84] title: An old question: the land of the Bulghar
+  = Een oude vraag: het land van de Bulghar
+[85] summary: Under the heading "the ruling of prayer and fasting in the land of the Bulghar", Siddiq Hasan Khan reviews the Hanafi debate over people who never find Isha's time, sides with Ibn al-Humam that it remains obligatory, and rejects the view that it falls away. Bolghar, the Muslim centre of Volga Bulgaria, lies on the Volga at about 55°N, close to Edmonton's latitude.
+  = Onder het kopje "de regel voor gebed en vasten in het land van de Bulghar" bespreekt Siddiq Hasan Khan het hanafitische debat over mensen die de tijd van Isha nooit meemaken, kiest hij de kant van Ibn al-Hoemam dat het verplicht blijft, en verwerpt hij het standpunt dat het vervalt. Bolgar, het islamitische centrum van Wolga-Bulgarije, ligt aan de Wolga op ongeveer 55° NB, dicht bij de breedtegraad van Edmonton.
+[86] differences: He also discusses a report, transmitted by al-Zahidi, of an exchange involving al-Hulwani and al-Baqqali, and questions which al-Baqqali is meant, since the one usually named lived too late to have met al-Hulwani and several scholars bore that name.
+  = Hij bespreekt ook een verslag, overgeleverd door az-Zahidi, van een gesprek waarbij al-Hoelwani en al-Baqqali betrokken waren, en stelt de vraag welke al-Baqqali wordt bedoeld, omdat degene die gewoonlijk wordt genoemd te laat leefde om al-Hoelwani te hebben ontmoet en verschillende geleerden die naam droegen.
+[90] title: When the sun does not set or rise
+  = Wanneer de zon niet ondergaat of opkomt
+[91] summary: Above the Arctic Circle some days have no sunset or no sunrise. The bodies cited here hold that the five prayers are still due in every 24 hours and that their times are estimated, most of them citing the hadith of the Dajjal; they differ on what to estimate by.
+  = Boven de noordpoolcirkel hebben sommige dagen geen zonsondergang of geen zonsopgang. De hier aangehaalde instanties zijn van mening dat de vijf gebeden in elke 24 uur verplicht blijven en dat hun tijden worden geschat, waarbij de meeste van hen de hadith over de Dadjaal aanhalen; ze verschillen over waarnaar geschat moet worden.
+[92] view: Resolution no. 61 holds that people there pray the five prayers in every 24 hours, estimating their times by the nearest land where the prayer times are distinct, and that fasting is estimated the same way.
+  = Resolutie nr. 61 stelt dat de mensen daar de vijf gebeden in elke 24 uur bidden, waarbij ze de tijden schatten naar het dichtstbijzijnde land waar de gebedstijden te onderscheiden zijn, en dat het vasten op dezelfde manier wordt geschat.
+[93] view: Its 5th-session resolution (1402 AH, as reported by Alukah) estimates the times by the nearest places with a distinct day and night within 24 hours. Its 9th-session resolution sets all the times above 66° by proportion to their times at latitude 45°.
+  = De resolutie van de 5e zitting (1402 AH, volgens Alukah) schat de tijden naar de dichtstbijzijnde plaatsen met een te onderscheiden dag en nacht binnen 24 uur. De resolutie van de 9e zitting stelt alle tijden boven 66° vast naar verhouding van hun tijden op breedtegraad 45°.
+[94] view: AMJA describes estimating by the nearest location as the view most Muslims have adopted, and prefers it. It also records the view of estimating by temperate regions such as Makkah and Madinah, and calls the matter one of ijtihad for local religious authorities.
+  = AMJA beschrijft het schatten naar de dichtstbijzijnde locatie als het standpunt dat de meeste moslims hebben aangenomen, en geeft er de voorkeur aan. Het vermeldt ook het standpunt van schatten naar gematigde streken zoals Mekka en Medina, en noemt de kwestie een zaak van idjtihad voor de plaatselijke religieuze autoriteiten.
+[95] view: Fatwa no. 2347 estimates by Makkah, which it calls the mother of towns, and regards estimating by the nearest moderate country as very unstable in practice.
+  = Fatwa nr. 2347 schat naar Mekka, dat zij de moeder der steden noemt, en beschouwt schatten naar het dichtstbijzijnde gematigde land als in de praktijk zeer onstabiel.
+[100] title: Ways of estimating, at a glance
+  = Manieren van schatten in één oogopslag
+[101] summary: The methods found in the sources are: the nearest place where the times are distinct (aqrab al-bilad); the last day when they were distinct (aqrab al-ayyam); a fixed share of the night, either half (nisf al-layl) or one-seventh (subʿ al-layl); the times or fasting hours of Makkah or Madinah; and proportion to a reference latitude such as 45°.
+  = De methoden die in de bronnen voorkomen, zijn: de dichtstbijzijnde plaats waar de tijden te onderscheiden zijn (aqrab al-bilaad); de laatste dag waarop ze te onderscheiden waren (aqrab al-ayyaam); een vast deel van de nacht, ofwel de helft (nisf al-layl) ofwel een zevende (soeb' al-layl); de tijden of vastenuren van Mekka of Medina; en verhouding tot een referentiebreedtegraad zoals 45°.
+[102] differences: SeekersGuidance lists the first two and the two fractions of the night, citing al-Nawawi's al-Majmuʿ and Ibn ʿAbidin's Radd al-Muhtar after the last of them, and advises keeping to one unless there is undue difficulty.
+  = SeekersGuidance noemt de eerste twee en de twee delen van de nacht, met na de laatste daarvan een verwijzing naar al-Madjmoe' van an-Nawawi en Radd al-Moehtaar van Ibn 'Abidien, en raadt aan bij één methode te blijven, tenzij er sprake is van buitensporige moeilijkheid.
+[107] title: Urooj's High-Latitude Settings
+  = De instellingen van Urooj voor hoge breedtegraden
+[109] intro: Settings › High-latitude rule decides what the app shows when the twilight-based Fajr or Isha time is missing or falls far into the night. These are calculation conventions; they do not decide which scholarly position you follow.
+  = Instellingen › Regel voor hoge breedtegraden bepaalt wat de app toont wanneer de op de schemering gebaseerde tijd van Fajr of Isha ontbreekt of ver in de nacht valt. Dit zijn rekenconventies; ze bepalen niet welk standpunt van geleerden je volgt.
+[110] title: How the rule is applied
+  = Hoe de regel wordt toegepast
+[111] summary: The night here means the time from the day's sunset to the next sunrise; the same length is used for that day's Fajr. In every setting the rule acts as a limit: if the twilight-based Fajr would fall earlier than the limit, or does not occur, the app uses the limit, and likewise if Isha would fall later. On a day with no sunset or no sunrise, or when the next morning has no sunrise, the night cannot be measured. The app then follows the setting "When the sun doesn't rise or set": by default it shows the times at the nearest latitude, on the same longitude, where that day has a sunrise and a sunset, and marks them as estimated. It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
+  = De nacht betekent hier de tijd van de zonsondergang van die dag tot de volgende zonsopgang; dezelfde lengte wordt gebruikt voor Fajr van die dag. Bij elke instelling werkt de regel als een grens: als de op de schemering gebaseerde Fajr vroeger zou vallen dan de grens, of niet voorkomt, gebruikt de app de grens, en evenzo als Isha later zou vallen. Op een dag zonder zonsondergang of zonsopgang, of wanneer de zon de volgende ochtend niet opkomt, kan de duur van de nacht niet worden bepaald. De app volgt dan de instelling ‘Als de zon niet opkomt of niet ondergaat’: standaard toont de app de tijden op de dichtstbijzijnde breedtegraad, op dezelfde lengtegraad, waar de zon die dag opkomt en ondergaat, en geeft deze als geschatte tijden aan. De app kan in plaats daarvan de dichtstbijzijnde dag met zonsopgang en zonsondergang gebruiken of geen tijden tonen; in dat laatste geval is een ander gebedsrooster nodig.
+[112] differences: With the Moonsighting Committee method, the library ignores this setting and uses that method's own seasonal adjustment; at 55° and above it also starts from one-seventh of the night. With the Umm al-Qura and Qatar methods, Isha is always a fixed 90 minutes after Maghrib, so the setting only limits Fajr.
+  = Bij de methode Moonsighting Committee negeert de rekenbibliotheek deze instelling en gebruikt ze de eigen seizoenscorrectie van die methode; op 55° en hoger gaat ze bovendien uit van een zevende van de nacht. Bij de methoden Umm al-Qura en Qatar valt Isha altijd vast 90 minuten na Maghrib, zodat de instelling alleen Fajr begrenst.
+[117] title: Automatic
+  = Automatisch
+[118] summary: Uses one-seventh of the night north of 48°N and the middle of the night elsewhere, including the far south, following the default built into the calculation library. The 48° figure is also where the Muslim World League's Fiqh Council began its zone of missing Isha and Fajr signs, although the library does not give that as its reason.
+  = Gebruikt een zevende van de nacht ten noorden van 48° NB en het midden van de nacht elders, ook in het verre zuiden, volgens de standaardinstelling die in de rekenbibliotheek is ingebouwd. De waarde van 48° is ook waar de Fiqh-raad van de Muslim World League zijn zone met ontbrekende tekenen van Isha en Fajr liet beginnen, hoewel de bibliotheek dat niet als reden opgeeft.
+[122] title: One-seventh of the night
+  = Een zevende van de nacht
+[123] summary: Fajr is no earlier than the start of the last seventh of the night, and Isha no later than the end of the first seventh. Dividing the night into seven parts (subʿ al-layl) is one of the estimation methods SeekersGuidance lists from the fiqh literature.
+  = Fajr valt niet vroeger dan het begin van het laatste zevende deel van de nacht, en Isha niet later dan het einde van het eerste zevende deel. Het verdelen van de nacht in zeven delen (soeb' al-layl) is een van de schattingsmethoden uit de fiqh-literatuur die SeekersGuidance noemt.
+[128] title: Middle of the night
+  = Midden van de nacht
+[129] summary: Fajr and Isha never cross the midpoint of the night: on nights when the limit applies, both are shown at the midpoint. In the method of dividing the night in half (nisf al-layl) that SeekersGuidance describes, the midpoint is where Isha's time ends and Fajr's begins, so Isha would be prayed before it.
+  = Fajr en Isha komen nooit voorbij het midden van de nacht: op nachten waarin de grens geldt, worden beide op het middelpunt getoond. Bij de methode van het halveren van de nacht (nisf al-layl) die SeekersGuidance beschrijft, is het middelpunt waar de tijd van Isha eindigt en die van Fajr begint, zodat Isha daarvóór zou worden gebeden.
+[133] title: Twilight angle
+  = Schemeringshoek
+[134] summary: The share of the night is the twilight angle divided by 60: with 18° the limit is 0.3 of the night, and with 15° one-quarter. PrayTimes.org describes this as an intermediate solution used by some recent prayer-time calculators; we did not find a scholarly body that prescribes it.
+  = Het deel van de nacht is de schemeringshoek gedeeld door 60: bij 18° is de grens 0,3 van de nacht, en bij 15° een kwart. PrayTimes.org beschrijft dit als een tussenoplossing die door sommige recente gebedstijdcalculators wordt gebruikt; we hebben geen instantie van geleerden gevonden die dit voorschrijft.
+[139] title: Fasting at High Latitudes
+  = Vasten op hoge breedtegraden
+[141] intro: The Qur'an sets the fast from dawn until nightfall. The questions in the North are how to apply this when the day is very long, and what to do when there is no sunset at all.
+  = De Koran stelt het vasten vast van de dageraad tot het vallen van de nacht. De vragen in het noorden zijn hoe dit toe te passen wanneer de dag zeer lang is, en wat te doen wanneer er helemaal geen zonsondergang is.
+[142] title: Long summer fasts
+  = Lange vastendagen in de zomer
+[143] summary: Where dawn and sunset both occur, the councils cited here hold that the fast runs from local dawn to local sunset, however long. Someone who cannot complete a fast because of its length, or fears serious harm, may break it and make it up later.
+  = Waar zowel de dageraad als de zonsondergang voorkomen, zijn de hier aangehaalde raden van mening dat het vasten loopt van de plaatselijke dageraad tot de plaatselijke zonsondergang, hoe lang ook. Wie een vastendag vanwege de lengte niet kan voltooien, of ernstige schade vreest, mag het vasten verbreken en later inhalen.
+[144] view: People fast from dawn to sunset in their own land as long as day and night are distinct and total 24 hours. Whoever cannot complete a day's fast because of its length, or fears serious illness, breaks it and makes it up in any month they can.
+  = Mensen vasten in hun eigen land van dageraad tot zonsondergang zolang dag en nacht te onderscheiden zijn en samen 24 uur duren. Wie een vastendag vanwege de lengte niet kan voltooien, of ernstige ziekte vreest, verbreekt het vasten en haalt het in in een maand waarin dat mogelijk is.
+[145] view: Those whose day and night fall within 24 hours fast the day whether it is short or long. Those who cannot complete a long fast, on medical advice or clear signs of harm, may break it and make it up later.
+  = Wie dag en nacht binnen 24 uur heeft, vast overdag, of de dag nu kort of lang is. Wie een lange vastendag niet kan voltooien, op medisch advies of bij duidelijke tekenen van schade, mag het vasten verbreken en later inhalen.
+[146] view: On days with more than 18 hours of daylight, the fast begins at local dawn and lasts as many hours as the fast in Makkah that day. Between 6 and 18 hours, local dawn and sunset are followed, and someone for whom this is too hard may break the fast and make it up later.
+  = Op dagen met meer dan 18 uur daglicht begint het vasten bij de plaatselijke dageraad en duurt het evenveel uren als het vasten in Mekka die dag. Bij 6 tot 18 uur worden de plaatselijke dageraad en zonsondergang gevolgd, en wie dit te zwaar valt, mag het vasten verbreken en later inhalen.
+[151] title: Fasting where the sun does not set
+  = Vasten waar de zon niet ondergaat
+[152] summary: Where there is no sunset or no sunrise within 24 hours, the bodies cited here do not follow the sun alone, and they differ on what replaces it.
+  = Waar er binnen 24 uur geen zonsondergang of geen zonsopgang is, volgen de hier aangehaalde instanties niet alleen de zon, en ze verschillen over wat daarvoor in de plaats komt.
+[153] view: The start and end of Ramadan and the daily times of starting and breaking the fast are set by the nearest land where night and day are distinct, so that each day totals 24 hours.
+  = Het begin en einde van de Ramadan en de dagelijkse tijden van het beginnen en verbreken van het vasten worden vastgesteld naar het dichtstbijzijnde land waar nacht en dag te onderscheiden zijn, zodat elke dag in totaal 24 uur telt.
+[154] view: AMJA allows estimating the fast by the nearest location or by the fast of Makkah, and reports that the Egyptian fatwa council permitted following Makkah, Madinah or the nearest temperate country.
+  = AMJA staat toe het vasten te schatten naar de dichtstbijzijnde locatie of naar het vasten van Mekka, en vermeldt dat de Egyptische fatwaraad toestond Mekka, Medina of het dichtstbijzijnde gematigde land te volgen.
+[159] title: Muslim Life in the North
+  = Moslimleven in het noorden
+[161] intro: Muslim communities across the Arctic and sub-Arctic have had to choose a timetable in practice.
+  = Moslimgemeenschappen in het hele arctische en subarctische gebied hebben in de praktijk een gebedsrooster moeten kiezen.
+[162] title: The Midnight Sun Mosque, Inuvik
+  = De Midnight Sun Mosque, Inuvik
+[163] summary: Inuvik's mosque was prefabricated in Winnipeg, trucked through Edmonton to Hay River and carried by barge across Great Slave Lake and along the Mackenzie River, a journey of over 4,000 km. It opened on 10 November 2010 and is described as the only mosque in North America above the Arctic Circle.
+  = De moskee van Inuvik werd geprefabriceerd in Winnipeg, per vrachtwagen via Edmonton naar Hay River vervoerd en per aak over het Groot Slavenmeer en langs de Mackenzie-rivier verscheept, een reis van meer dan 4.000 km. Ze werd geopend op 10 november 2010 en wordt beschreven als de enige moskee in Noord-Amerika boven de noordpoolcirkel.
+[164] differences: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
+  = Wikipedia vermeldt dat de Nord Kamal-moskee in Norilsk, Rusland, noordelijker ligt.
+[168] title: Ramadan in Inuvik and Iqaluit
+  = Ramadan in Inuvik en Iqaluit
+[169] summary: In 2016, Radio Canada International reported that Inuvik's Muslims had first followed Makkah's times, then Winnipeg's on the advice of the Council of Canadian Imams, and then voted to use Edmonton's sunrise and sunset. In Iqaluit the community followed Ottawa's times, while some members said they would follow Makkah's and others that they would fast the full local day of about 21.5 hours.
+  = In 2016 meldde Radio Canada International dat de moslims van Inuvik eerst de tijden van Mekka hadden gevolgd, daarna die van Winnipeg op advies van de Raad van Canadese Imams, en vervolgens hadden gestemd om de zonsopgang en zonsondergang van Edmonton te gebruiken. In Iqaluit volgde de gemeenschap de tijden van Ottawa, terwijl sommige leden zeiden dat zij die van Mekka zouden volgen en anderen dat zij de volledige plaatselijke dag van ongeveer 21,5 uur zouden vasten.
+[174] title: Choosing a timetable
+  = Een gebedsrooster kiezen
+[175] summary: Scholars cited here advise following one method consistently, and suggest that the simplest course is to pray and fast by a local mosque's timetable. AMJA leaves the choice between valid opinions to local religious authorities.
+  = De hier aangehaalde geleerden raden aan één methode consequent te volgen, en geven aan dat de eenvoudigste weg is te bidden en te vasten volgens het gebedsrooster van een plaatselijke moskee. AMJA laat de keuze tussen geldige meningen over aan de plaatselijke religieuze autoriteiten.
+[179] title: Places In and Near the Arctic
+  = Plaatsen in en nabij het noordpoolgebied
+[181] intro: For each place, the app works out today whether the sun sets and rises and whether the Fajr and Isha twilight disappears. Edmonton is included for comparison.
+  = Voor elke plaats berekent de app voor vandaag of de zon ondergaat en opkomt en of de schemering van Fajr en Isha verdwijnt. Edmonton is ter vergelijking opgenomen.
+[184] note: In 2016 Inuvik's Muslim community voted to use Edmonton's sunrise and sunset for the Ramadan fast.
+  = In 2016 stemde de moslimgemeenschap van Inuvik ervoor de zonsopgang en zonsondergang van Edmonton te gebruiken voor het vasten in de Ramadan.
+[188] region: Northwest Territories, Canada
+  = Noordwestelijke Territoria, Canada
+[193] note: In 2016 the community followed Ottawa's times for Ramadan; some members said they would follow Makkah's.
+  = In 2016 volgde de gemeenschap voor de Ramadan de tijden van Ottawa; sommige leden zeiden dat ze die van Mekka zouden volgen.
+[195] region: Alaska, United States
+  = Alaska, Verenigde Staten
+[197] region: Iceland
+  = IJsland
+[199] region: Greenland
+  = Groenland
+[202] note: The city centre is about 6 km south of the Arctic Circle.
+  = Het stadscentrum ligt ongeveer 6 km ten zuiden van de noordpoolcirkel.
+[204] region: Northwest Territories, Canada
+  = Noordwestelijke Territoria, Canada
+[205] note: Home of the Midnight Sun Mosque, opened in November 2010.
+  = Hier staat de Midnight Sun Mosque, geopend in november 2010.
+[207] region: Murmansk Oblast, Russia
+  = Oblast Moermansk, Rusland
+[211] region: Krasnoyarsk Krai, Russia
+  = Kraj Krasnojarsk, Rusland
+[212] note: Home of the Nord Kamal Mosque, inaugurated in 1998.
+  = Hier staat de Nord Kamal-moskee, ingewijd in 1998.
+[214] region: Norway
+  = Noorwegen
+[216] region: Alaska, United States
+  = Alaska, Verenigde Staten
+[218] region: Svalbard, Norway
+  = Spitsbergen, Noorwegen

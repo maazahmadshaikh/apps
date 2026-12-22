@@ -1,0 +1,976 @@
+[682] Imported timetable
+  = 匯入的時間表
+[683] Importing your own adhan recording is available on the iPhone.
+  = 可在 iPhone 上匯入你自己的宣禮錄音。
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = 在烏爾都語中，urooj 指太陽在一天中達到的最高點。晌禮始於 zawāl，即太陽越過最高點之時，因此 urooj-o-zawāl 指的正是確定晌禮開始時間的那一刻。urooj 也有「上升」之意，與 Miʿrāj（登霄）同根。每日五番禮拜正是在那次夜行登霄中被定為主命的。
+[685] In the Arabic text
+  = 在阿拉伯原文中
+[686] In the translation
+  = 在譯文中
+[687] IndoPak
+  = 印巴體（IndoPak）
+[688] Iqamah
+  = 成拜
+[689] Iqamah %@
+  = 成拜 %@
+[690] Iqamah at %1$@ is at %2$@.
+  = %1$@的成拜在 %2$@。
+[691] Iqamah for the whole period
+  = 整個時段的成拜時間
+[692] Iqamah times
+  = 成拜時間
+[693] Iqamah times at %@
+  = %@的成拜時間
+[694] Iqlab
+  = 變讀 (Iqlab)
+[695] Isha begins after Maghrib, which today is at %@.
+  = 宵禮在昏禮之後開始，今天的昏禮在 %@。
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = 宵禮在昏禮之後開始，今天的昏禮在 %1$@。%2$@的成拜在 %3$@。
+[697] Isha begins at %@.
+  = 宵禮於 %@ 開始。
+[698] Isha ends at
+  = 宵禮結束於
+[699] Islamic midnight is at %@.
+  = 教法午夜為 %@。
+[700] It is time for %@ · %@
+  = %1$@時間到了 · %2$@
+[701] It is time for %@ · %@ · Iqamah at %@ %@
+  = %1$@時間到了 · %2$@ · %3$@成拜 %4$@
+[702] It isn't time for %@ yet.
+  = 還未到%@時間。
+[703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
+  = 《提爾米濟聖訓集》第 2035 號，評定為優良（哈桑）（Darussalam 版）
+[704] Jamāʿah
+  = 集體禮
+[705] Journey time
+  = 路程時間
+[706] Journey time sets the “leave by” reminder before each iqamah.
+  = 路程時間決定每次成拜前的「出發」提醒。
+[707] Jumuʿah %@
+  = 主麻 %@
+[708] Jumuʿah %lld
+  = 主麻 %lld
+[709] Jumuʿah and Asr
+  = 主麻和晡禮
+[710] June solstice
+  = 六月至點
+[711] Keep while excused
+  = 免禮期間保留
+[712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
+  = 讓選單列中的倒數計時和禮拜提醒按時執行。
+[713] La hawla wa la quwwata illa billah
+  = 倆豪拉·瓦倆·古瓦台·印倆·比拉
+[714] La ilaha illallah
+  = 倆伊倆海·印安拉
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = 倆伊倆海·印安拉乎·瓦哈達胡·倆舍里克·倆胡，倆胡勒·穆勒庫·瓦·倆胡勒·哈姆德，瓦·胡瓦·阿拉·庫利·舍伊因·格迪爾
+[716] Large
+  = 大
+[717] Larger
+  = 更大
+[718] Larger Arabic text
+  = 放大阿拉伯文
+[719] Largest
+  = 最大
+[720] Last day
+  = 最後一天
+[721] Late
+  = 補禮
+[722] Leave a tip
+  = 小額贊助
+[723] Leave for %@
+  = 前往清真寺參加%@
+[724] Left %lld°
+  = 左 %lld°
+[725] Lifetime Family
+  = 終身家庭版
+[726] Lifetime Supporter
+  = 終身支持者
+[727] Living Sky
+  = 動態天空
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = 採用當地鐘錶時間，因此曲線會在日光節約時間切換時跳變。在緯度 %@° 處，高緯度規則可使夏季的晨禮和宵禮時間保持在可行範圍內。
+[729] Locating…
+  = 正在定位…
+[730] Location access is off. You can turn it on in Settings, or choose a city instead.
+  = 位置取用權限已關閉。你可以在「設定」中開啟，或改為選擇城市。
+[731] Lock Screen countdown
+  = 鎖定畫面倒數計時
+[732] Log prayer
+  = 記錄禮拜
+[733] Logs one of today's prayers as prayed on time.
+  = 將今天的某次禮拜記錄為按時完成。
+[734] Logs the current prayer as prayed on time.
+  = 將目前的禮拜記錄為按時完成。
+[735] Logs the current prayer in Urooj.
+  = 在 Urooj 中記錄目前禮拜。
+[736] Looking for shared times…
+  = 正在查詢其他人分享的時間…
+[737] Madani pages
+  = 麥地那版經本頁面
+[738] Madd before a hamza
+  = 海姆則前的長音
+[739] Madd before a stop
+  = 停頓前的長音
+[740] Madd with a small letter
+  = 帶小字母的長音
+[741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
+  = 由加拿大艾德蒙頓的 Maaz Ahmad Shaikh 製作。
+[742] Made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada.
+  = 由加拿大艾德蒙頓的獨立開發者 Maaz Ahmad Shaikh 製作。
+[743] Maghrib and Isha
+  = 昏禮和宵禮
+[744] Makkah
+  = 麥加
+[745] Manage subscription
+  = 管理訂閱
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = 許多禮拜 App 靠廣告或收集資料來維持營運。Urooj 兩者都沒有：它免費、無需帳號，並將你的禮拜時間和紀錄儲存在你的裝置上。它服務遜尼派和什葉派穆斯林，提供 32 種語言，其指南均註明出處。支持者讓它得以延續。
+[747] Mark Current Prayer as Prayed
+  = 將目前禮拜標記為已禮
+[748] Mark Prayed
+  = 標記為已禮
+[749] Mark Prayer as Prayed
+  = 將禮拜標記為已禮
+[750] Mark as prayed
+  = 標記為已禮
+[751] Mark prayed
+  = 標記為已禮
+[752] Mark your prayers in the tracker and your statistics will appear here.
+  = 在紀錄中標記你的禮拜後，統計資料會顯示在這裡。
+[753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
+  = 在「今天」或紀錄中標記你的禮拜後，統計資料會顯示在這裡。
+[754] Marked %@ as prayed.
+  = 已將%@標記為已禮。
+[755] Marked %@ as prayed. May Allah accept it.
+  = 已將%@標記為已禮。願真主接受。
+[756] Masjid
+  = 清真寺
+[757] Masjid calendar link
+  = 清真寺行事曆連結
+[758] Masjid data provided by Masjidbox
+  = 清真寺資料由 Masjidbox 提供
+[759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
+  = 清真寺位置來自 Apple Maps。可透過掃描時間表或訂閱行事曆連結來新增各清真寺的時間。
+[760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
+  = 清真寺位置來自 Apple Maps。時間來自清真寺的時間表或行事曆連結，或來自分享時間的其他 Urooj 使用者。
+[761] Masjid name or city
+  = 清真寺名稱或城市
+[762] Masjids
+  = 清真寺
+[763] May Allah reward you with good
+  = 願真主賜你善報
+[764] Meaning given in summary; see the reference for a full translation.
+  = 此處僅為大意；完整譯文請參閱出處。
+[765] Merged into the next letter with a nasal sound.
+  = 併入下一個字母，帶鼻音。
+[766] Merged into the next letter with no nasal sound.
+  = 併入下一個字母，不帶鼻音。
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = 各方法用於晨禮和昏禮的角度不同。請遵循你的效仿源泉（馬爾賈）或當地伊斯蘭中心。
+[768] Middle of the night in %@ minutes
+  = %@ 分鐘後到夜半
+[769] Minimal
+  = 簡約
+[770] Minutes after adhan
+  = 宣禮後的分鐘數
+[771] Minutes after start
+  = 時間開始後的分鐘數
+[772] Moon
+  = 月亮
+[773] Moon %lld%%
+  = 月亮 %lld%%
+[774] Moon Phase
+  = 月相
+[775] More %@
+  = 增加%@
+[776] More of the sun
+  = 更多太陽內容
+[777] Most Muslims in North America face north-east, along the shortest path over the globe. A minority face east or south-east, following a constant compass direction (rhumb line) as on a flat map. Urooj shows the shortest path by default.
+  = 北美大多數穆斯林朝向東北，即沿地球上的最短路徑。少數人朝向東或東南，即像在平面地圖上一樣遵循恆定的羅盤方向（等角航線）。Urooj 預設顯示最短路徑。
+[778] Move more slowly
+  = 請移動得慢一些
+[779] Move your iPhone slowly to start
+  = 緩慢移動 iPhone 以開始
+[780] Move your phone in a figure-eight to calibrate the compass.
+  = 將手機按「8」字形移動以校準指南針。
+[781] Moved to 5 minutes before sunrise
+  = 已移至日出前 5 分鐘
+[782] Moved to 5 minutes before sunrise.
+  = 已移至日出前 5 分鐘。
+[783] Moved to the start of Fajr.
+  = 已移至晨禮開始時。
+[784] Moved to when Fajr begins
+  = 已移至晨禮開始時
+[785] Mushaf style
+  = 經本樣式
+[786] My Fajr adhan recording
+  = 我的晨禮宣禮錄音
+[787] My adhan recording
+  = 我的宣禮錄音
+[788] My masjids
+  = 我的清真寺
+[789] NEXT
+  = 下一次
+[790] Nafilah after
+  = 之後的副功拜
+[791] Nafilah before
+  = 之前的副功拜
+[792] Najaf
+  = 納傑夫
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = 納傑夫、萊瓦或德黑蘭方法，紅霞消失後的昏禮，午夜與止食時間
+[794] Name
+  = 名稱
+[795] Nearby
+  = 附近
+[796] Necessary madd
+  = 必要長音 (Madd lazim)
+[797] New day begins at Maghrib
+  = 新的一天從昏禮開始
+[798] Next Prayer
+  = 下一次禮拜
+[799] Next iqamah
+  = 下次成拜
+[800] Next page
+  = 下一頁
+[801] Next phrase
+  = 下一個詞句
+[802] Night Crescent
+  = 夜空新月
+[803] No Supporter purchases were found for this account.
+  = 未找到此帳號的支持者購買紀錄。
+[804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
+  = 未找到日期數字，因此各列依序視為當月第 1、2、3 … 天。
+[805] No make-up
+  = 無需補禮
+[806] No masjids found nearby on Apple Maps.
+  = 在 Apple Maps 上未找到附近的清真寺。
+[807] No masjids found.
+  = 未找到清真寺。
+[808] No one has shared this masjid's times yet. Add its timetable and share it to help others.
+  = 尚無人分享這座清真寺的時間。新增其時間表並分享出來，以幫助他人。
+[809] No places found. Try adding the province or country.
+  = 未找到地點。請嘗試加上縣市或國家。
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = 未辨識到禮拜時間。請嘗試拍攝一張更清晰、包含整張表格的照片。
+[811] No prayers logged yet
+  = 尚未記錄任何禮拜
+[812] No purchases were found for this Google account.
+  = 未找到此 Google 帳號的購買紀錄。
+[813] No text was found. Try a sharper, well-lit photo of the whole table.
+  = 未辨識到文字。請嘗試拍攝一張更清晰、光線充足且包含整張表格的照片。
+[814] No times entered yet
+  = 尚未輸入時間
+[815] None
+  = 無
+[816] Noon
+  = 正午
+[817] Not now
+  = 以後再說
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = 這句作證詞不屬於宣禮詞或成拜詞。提倡在念完第二句作證詞後，舉意親近真主，念誦此句（西斯塔尼，《Islamic Laws》第 905 條，《Minhaj al-Salihin》）。
+[819] Not pronounced
+  = 不發音
+[820] Not set
+  = 未設定
+[821] Not used
+  = 未使用
+[822] Not yet time
+  = 時間未到
+[823] Notifications
+  = 通知
+[824] Notifications are off for Urooj. Open Settings
+  = Urooj 的通知已關閉。開啟「設定」
+[825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
+  = Urooj 的通知已關閉。請在「系統設定」›「通知」›「Urooj」中開啟。
+[826] Now
+  = 現在
+[827] Number
+  = 數量
+[828] Nun or tanwin read as a mim before ba, with a nasal sound.
+  = 努恩或鼻音符在巴之前讀作米目，帶鼻音。
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = 主啊，求你賜福穆罕默德和穆罕默德的家屬
+[830] OK
+  = 好
+[831] Off
+  = 關閉
+[832] On
+  = 開啟
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = 每逢週五，第一個主麻時間將取代晌禮的成拜時間。
+[834] On the day
+  = 當天
+[835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = 在此 iOS 版本上，喚醒鬧鐘是一條通知，手機靜音時不會響鈴。
+[836] On time
+  = 按時
+[837] One set of iqamah times
+  = 一組成拜時間
+[838] Ongoing
+  = 進行中
+[839] Open Urooj
+  = 開啟 Urooj
+[840] Open Urooj on your iPhone to sync your location and settings.
+  = 在 iPhone 上開啟 Urooj 以同步你的位置和設定。
+[841] Open Urooj to set your location
+  = 開啟 Urooj 以設定你的位置
+[842] Open Urooj to set your location first.
+  = 請先開啟 Urooj 設定你的位置。
+[843] Open Urooj to set your location.
+  = 開啟 Urooj 以設定你的位置。
+[844] Open Urooj when I log in
+  = 登入時開啟 Urooj
+[845] Open in Calendar
+  = 在「行事曆」中開啟
+[846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
+  = 開啟該檔案即可將時間新增到「行事曆」。提示：將其匯入一個新行事曆，以便日後一併隱藏或刪除。
+[847] Opens Ask the guides, to find what Urooj's guides say about a question.
+  = 開啟「問問指南」，查看 Urooj 指南對某個問題怎麼說。
+[848] Opens the tasbeeh counter.
+  = 開啟念珠計數器。
+[849] Options
+  = 選項
+[850] Other Urooj users who add %@ get these times automatically. Your name isn't shared.
+  = 新增%@的其他 Urooj 使用者會自動獲得這些時間。你的姓名不會被分享。
+[851] Out of date
+  = 已過時
+[852] Page %lld
+  = 第 %lld 頁
+[853] Page colour
+  = 頁面顏色
+[854] Paste image or table
+  = 貼上圖片或表格
+[855] Pause prayer alerts while excused
+  = 免禮期間暫停禮拜提醒
+[856] Period
+  = 時段
+[857] Phrase
+  = 詞句
+[858] Phrase %lld of %lld
+  = 第 %lld 個詞句，共 %lld 個
+[859] Pick a date
+  = 選擇日期
+[860] Pick a date…
+  = 選擇日期…
+[861] Play from %@
+  = 從 %@ 開始播放
+[862] Play from here
+  = 從這裡播放
+[863] Play surah from the start
+  = 從頭播放本章
+[864] Playback position
+  = 播放位置
+[865] Playback speed
+  = 播放速度
+[866] Point at something with more detail, then at the sky
+  = 先對準細節較多的物體，再對準天空
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = 極夜：太陽不升起，正午僅有曙暮光
+[868] Pray before Maghrib (%@).
+  = 請在昏禮（%@）前禮拜。
+[869] Prayed
+  = 已禮
+[870] Prayed together
+  = 已合併禮拜
+[871] Prayer
+  = 禮拜
+[872] Prayer Countdown
+  = 禮拜倒數計時
+[873] Prayer Time
+  = 禮拜時間
+[874] Prayer Time Ring
+  = 禮拜時間圓環
+[875] Prayer times by the four schools' methods
+  = 按四大教法學派方法計算的禮拜時間
+[876] Prayer times could not be calculated for this place and date.
+  = 無法計算此地點和日期的禮拜時間。
+[877] Prayer times provided by Masjidbox
+  = 禮拜時間由 Masjidbox 提供
+[878] Prayer times through %@
+  = 截至 %@ 的禮拜時間
+[879] Prayer times – %@
+  = 禮拜時間 – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = 禮拜時間、太陽軌跡和朝向，均在你的 Mac 上計算。
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = 紀錄中標為「錯過（無需補禮）」的禮拜不會新增到這裡。
+[882] Prayers on these days are not counted as missed.
+  = 這些日子的禮拜不計為錯過。
+[883] Preset
+  = 預設
+[884] Preview Urooj chime
+  = 試聽 Urooj 提示音
+[885] Previous page
+  = 上一頁
+[886] Previous phrase
+  = 上一個詞句
+[887] Prices couldn't be loaded right now. Check your connection, then try again.
+  = 目前無法載入價格。請檢查網路連線，然後再試一次。
+[888] Purchases couldn't be restored. Please try again.
+  = 無法回復購買項目。請再試一次。
+[889] Purchases need the Google Play Store.
+  = 購買需要 Google Play 商店。
+[890] Qalqalah
+  = 顫音 (Qalqalah)
+[891] Qibla · Makkah
+  = 朝向 · 麥加
+[892] Quit
+  = 退出
+[893] Ramadan · this month
+  = 齋戒月 · 本月
+[894] Reading options
+  = 閱讀選項
+[895] Reading timetable…
+  = 正在讀取時間表…
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = 誦讀錄音來自 mp3quran.net，也可以播放你已儲存在裝置上的各章錄音。mp3quran.net 收到的請求與造訪一般網站相同，Urooj 不會附加任何關於你的資訊。
+[897] Reciters and saved surahs
+  = 誦讀者和已儲存的章
+[898] Reminder before
+  = 提前提醒
+[899] Reminders
+  = 提醒
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = 晌禮時一併提醒晌禮和晡禮，昏禮時一併提醒昏禮和宵禮。
+[901] Remove
+  = 移除
+[902] Remove masjid
+  = 移除清真寺
+[903] Remove timetable
+  = 移除時間表
+[904] Replace recording…
+  = 替換錄音…
+[905] Report a problem
+  = 回報問題
+[906] Report an error
+  = 回報錯誤
+[907] Reset
+  = 重設
+[908] Reset all
+  = 全部重設
+[909] Reset the count?
+  = 重設計數？
+[910] Reset the counter?
+  = 重設計數器？
+[911] Restore purchases
+  = 回復購買
+[912] Results
+  = 結果
+[913] Rhumb line: %@
+  = 等角航線：%@
+[914] Right %lld°
+  = 右 %lld°
+[915] Rings even when your phone is on silent.
+  = 即使手機靜音也會響鈴。
+[916] Rounds: %@
+  = 輪數：%@
+[917] Rounds: %lld
+  = 輪數：%lld
+[918] Salat al-Layl
+  = 夜間拜
+[919] Save
+  = 儲存
+[920] Save for offline listening
+  = 儲存以便離線收聽
+[921] Saved for offline listening
+  = 已儲存，可離線收聽
+[922] Saved surahs: %lld
+  = 已儲存的章：%lld
+[923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
+  = 掃描或拍攝清真寺的每月時間表，或選擇其 PDF 或截圖。Urooj 會在你的裝置上讀取，並填入每天的宣禮和成拜時間供你核對。
+[924] Scan with camera
+  = 用相機掃描
+[925] Scanned timetable
+  = 掃描的時間表
+[926] Searching Apple Maps…
+  = 正在搜尋 Apple Maps…
+[927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
+  = 在帶有逐詞時間的誦讀中，每個詞誦讀時都會醒目標示，點一下某個詞即可從該處播放。所有誦讀和逐節醒目標示對所有人免費。
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = 透過相機檢視太陽軌跡，檢視一年中的任意一天，並瞭解禮拜時間全年如何變化。今天的太陽圓盤對所有人免費。
+[929] Selected
+  = 已選擇
+[930] Separate alert for %@
+  = %@單獨提醒
+[931] Set %@ as home
+  = 將%@設為家
+[932] Set regular times
+  = 設定常規時間
+[933] Settings…
+  = 設定…
+[934] Shadow
+  = 影長
+[935] Share with others at this masjid
+  = 與這座清真寺的其他人分享
+[936] Shared by the community
+  = 由社群分享
+[937] Shared times need their iCloud indexes set up (see README, Community-shared masjid times).
+  = 分享時間需要設定 iCloud 索引（請參閱 README 中的「Community-shared masjid times」）。
+[938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
+  = 可將任一時間前後調整最多 30 分鐘，例如以符合你所在清真寺的時間表。
+[939] Show beyond
+  = 超過此距離時顯示
+[940] Show translation
+  = 顯示譯文
+[941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
+  = 顯示在紀錄中五番禮拜的下方。資料儲存在此裝置上；如有備份，也會包含在備份中。
+[942] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island each time you open Urooj. To start it automatically, add “Start Prayer Countdown” to a Shortcuts automation.
+  = 每次開啟 Urooj 時，在鎖定畫面和動態島上顯示距下一次禮拜的倒數計時。若要自動開始，請將「開始禮拜倒數計時」新增到「捷徑」自動化中。
+[943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
+  = 在鎖定畫面和動態島上顯示距下一次禮拜的倒數計時。
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = 當你遠離家時，在「今天」中顯示提示。Urooj 不對短禮或並禮作出教法裁定。
+[945] Sign in to iCloud in Settings to share times.
+  = 在「設定」中登入 iCloud 以分享時間。
+[946] Since %@
+  = 自 %@ 起
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = 西斯塔尼的美國辦公室（I.M.A.M.）表示，願意者可出於謹慎將晨禮推遲約 15 分鐘。
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = 西斯塔尼，《Islamic Laws》第 904 條 (https://www.sistani.org/english/book/48/2228/) 及《Minhaj al-Salihin》第 1 卷 (https://www.sistani.org/arabic/book/23720/4637/)
+[949] Sky
+  = 天空
+[950] Sky, Minimal and Calligraphic designs for the widgets.
+  = 適用於小工具的「天空」「簡約」和「書法」設計。
+[951] Smaller Arabic text
+  = 縮小阿拉伯文
+[952] Snooze 5 min
+  = 5 分鐘後再響
+[953] Some
+  = 部分
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = 有些清真寺會以可訂閱的行事曆發布禮拜時間；使用 MasjidBox 的清真寺可在其管理後台建立行事曆。請向你的清真寺索取連結。Urooj 每天檢查兩次，以取得新時間。
+[955] Sound
+  = 聲音
+[956] Start
+  = 開始
+[957] Start Prayer Countdown
+  = 開始禮拜倒數計時
+[958] Start counting
+  = 開始計數
+[959] Start excused days
+  = 開始免禮日
+[960] Starts in
+  = 距開始還有
+[961] Startup
+  = 啟動
+[962] Statistics
+  = 統計
+[963] Stop
+  = 停止
+[964] Stop following the calendar link
+  = 取消訂閱此行事曆
+[965] SubhanAllah
+  = 蘇布哈奈拉
+[966] SubhanAllahi wa bihamdihi
+  = 蘇布哈奈拉希·瓦·比哈姆迪希
+[967] SubhanAllahil-ʿAzim
+  = 蘇布哈奈拉希勒·阿齊姆
+[968] Subscribe
+  = 訂閱
+[969] Subscribe to the masjid's calendar link
+  = 訂閱清真寺的行事曆連結
+[970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
+  = 訂閱將每年自動續訂，直至取消。你可以隨時在 App Store 帳號設定中取消。
+[971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
+  = 訂閱將每年自動續訂，直至取消。你可以隨時在 Google Play 帳號設定中取消。
+[972] Suggest this topic
+  = 建議這個主題
+[973] Sun Height
+  = 太陽高度
+[974] Sun at noon
+  = 正午太陽
+[975] Sun data unavailable
+  = 太陽資料無法使用
+[976] Sun down
+  = 太陽已落
+[977] Sun now
+  = 目前太陽
+[978] Sun path · %@
+  = 太陽軌跡 · %@
+[979] Sun up
+  = 太陽已升
+[980] Sun's angle below the horizon
+  = 太陽在地平線下的角度
+[981] Sun's path, hourly
+  = 太陽軌跡（逐小時）
+[982] Sunnah prayers
+  = 聖行拜
+[983] Sunrise is at %@.
+  = 日出時間為 %@。
+[984] Sunrise · %@
+  = 日出 · %@
+[985] Sunset is at %@.
+  = 日落時間為 %@。
+[986] Support Urooj
+  = 支持 Urooj
+[987] Supporter
+  = 支持者
+[988] Supporter Family · yearly
+  = 支持者家庭版 · 按年
+[989] Supporter extras
+  = 支持者額外內容
+[990] Supporter · yearly
+  = 支持者 · 按年
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = 支持者可以檢視一年中的任意一天，並瞭解禮拜時間全年如何變化。
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = 支持者可以透過相機檢視太陽軌跡，檢視一年中的任意一天，並瞭解禮拜時間全年如何變化。
+[993] Switch
+  = 切換
+[994] Switch to %@ defaults?
+  = 切換為%@預設設定？
+[995] Sync to Apple Watch now
+  = 立即同步到 Apple Watch
+[996] System default
+  = 系統預設
+[997] Tahajjud and Witr
+  = 泰哈朱德拜和威特爾拜
+[998] Tajweed colour key
+  = 誦讀規則 (Tajweed) 顏色圖例
+[999] Tajweed colours
+  = 誦讀規則 (Tajweed) 顏色
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = 點一下圓圈以標記禮拜，按住可選擇集體禮拜、補禮或錯過。禮拜紀錄會與 Apple Watch 同步。
+[1001] Tap an extra to try it for 30 seconds.
+  = 點一下一項額外內容，即可試用 30 秒。
+[1002] Tap anywhere to count
+  = 點一下任意位置計數
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = 特拉威哈拜錄音以同樣方式從 QuranicAudio.com (Quran Foundation) 播放。
+[1004] Target
+  = 目標
+[1005] Tasbeeh
+  = 念珠
+[1006] Tasbeeh · %lld
+  = 念珠 · %lld
+[1007] Tasbih al-Zahraʾ
+  = 扎赫拉讚詞
+[1008] Tells you the next prayer and how long until it.
+  = 告訴你下一番禮拜是哪一番，還有多久開始。
+[1009] Tells you today's time for a prayer.
+  = 告訴你今天某次禮拜的時間。
+[1010] Terms of Use
+  = 使用條款
+[1011] Text size
+  = 文字大小
+[1012] Thank you for supporting Urooj.
+  = 感謝你支持 Urooj。
+[1013] Thank you. Your timetable is now shared with others at this masjid.
+  = 謝謝。你的時間表已與這座清真寺的其他人分享。
+[1014] Thanks for confirming.
+  = 感謝確認。
+[1015] Thanks. Times with several reports are hidden from others.
+  = 謝謝。被多次回報的時間將對他人隱藏。
+[1016] That audio file is empty.
+  = 該音訊檔為空。
+[1017] That calendar isn't available over a secure (https) connection, which Apple requires.
+  = 此行事曆無法透過安全（https）連線取得，而 Apple 要求使用安全連線。
+[1018] That doesn't look like a calendar link. It should start with webcal:// or https://.
+  = 這似乎不是行事曆連結。連結應以 webcal:// 或 https:// 開頭。
+[1019] That file could not be read as audio. Try an MP3, M4A, WAV or AIFF file.
+  = 無法將該檔案讀取為音訊。請嘗試 MP3、M4A、WAV 或 AIFF 檔案。
+[1020] That file couldn't be opened as an image or PDF.
+  = 無法將該檔案作為圖片或 PDF 開啟。
+[1021] That link didn't return a calendar.
+  = 該連結未傳回行事曆。
+[1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
+  = 目前無法連線至 App Store，因此無法顯示方案。以上即為支持所包含的全部內容。
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = IndoPak（印巴體）經文由 Ayman Siddiqui 和 R. Siddiqua 整理，來自 Quranic Universal Library (Tarteel)。其字型 AlQuran IndoPak by QuranWBW 由 Ayman Siddiqui 以 Al Qalam 字型為基礎製作。Urooj 對兩者均原樣顯示，所有人均可免費使用。
+[1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
+  = 麥地那版經本頁面來自法赫德國王古蘭經印刷廠（King Fahd Glorious Qur'an Printing Complex），該機構允許任何人免費使用。
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = 先知ﷺ說，誰受了別人的恩惠，並對施恩者說「願真主賜你善報」，誰就已對他作了最完滿的稱頌。
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = 古蘭經原文和譯文完全按照出版原樣顯示，Urooj 不作任何改動。
+[1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
+  = 「今天」頁面的天空會隨你所在地太陽的實際高度逐分鐘變化。
+[1028] The ayah timings couldn't be loaded.
+  = 無法載入逐節時間資訊。
+[1029] The calendar has no prayer times Urooj could recognise.
+  = 此行事曆中沒有 Urooj 能辨識的禮拜時間。
+[1030] The camera view stopped: %@
+  = 相機畫面已停止：%@
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = 顏色依據哈夫斯傳自阿綏姆的讀法，經由沙推比亞 (ash-Shatibiyyah) 傳系。一般的長母音不著色。顏色是閱讀輔助，不能代替跟隨老師學習。
+[1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
+  = 沿地球表面通往天房的最短路徑的方向。
+[1033] The evening before
+  = 前一天晚上
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = 綠線是地球表面上的最短路徑，因此在平面地圖上呈彎曲狀。你的 Mac 沒有指南針，請將此方位角配合指南針使用，或使用 iPhone 或手錶上 Urooj 的朝向頁面。
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = 指南會先顯示你所屬學派的觀點，其他觀點列在下方。選擇哈乃斐還會採用較晚的晡禮時間。你可以隨時在「設定」中更改。
+[1036] The last third of the night has begun.
+  = 夜間最後三分之一已經開始。
+[1037] The middle of the night is at %@.
+  = 夜半為 %@。
+[1038] The next iqamah at your masjid, from Masjidbox.
+  = 你的清真寺下次成拜的時間，由 Masjidbox 提供。
+[1039] The next prayer with a live countdown.
+  = 下一次禮拜及即時倒數計時。
+[1040] The purchase couldn't be completed. Please try again.
+  = 無法完成購買。請再試一次。
+[1041] The purchase didn't go through. Please try again.
+  = 購買未成功。請再試一次。
+[1042] The sun's path in the sky
+  = 太陽在天空中的軌跡
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = 誦讀規則顏色來自 quran-tajweed (CC BY 4.0)，由 Urooj 依本經文文字調整，並作了少量更正。
+[1044] The text could not be loaded.
+  = 無法載入文字。
+[1045] The timetable has run out. Add the new month's.
+  = 時間表已到期。請新增新月份的時間表。
+[1046] The translation couldn't be saved on this device.
+  = 無法將譯文儲存到此裝置。
+[1047] Then %@ at %@
+  = 接下來：%1$@ %2$@
+[1048] There is no god but Allah
+  = 萬物非主，唯有真主
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = 萬物非主，唯有真主，獨一無二，無有夥伴。國權歸他，讚頌歸他，他對萬事是全能的。
+[1050] There is no god but Allah.
+  = 萬物非主，唯有真主。
+[1051] There is no power and no strength except through Allah
+  = 無法無力，唯憑真主
+[1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
+  = 剪貼簿上沒有圖片或表格。請先從網頁或截圖中複製時間表。
+[1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
+  = 這些日期已經過去或在兩個月之後，因此不會保留。請核對月份和年份。
+[1054] These may not answer your question exactly; the guides may not cover it yet.
+  = 這些結果可能並不完全回答你的問題；指南可能暫未涉及。
+[1055] They're right
+  = 時間正確
+[1056] Third testimony
+  = 第三句作證詞
+[1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
+  = 這會更改計算方法和顯示的時間。你的分鐘調整將保留。
+[1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
+  = 這會更改計算方法和顯示的時間。你的時間調整將保留。
+[1059] This device can't show the camera view.
+  = 此裝置無法顯示相機畫面。
+[1060] This guide doesn't record a %@ position on this.
+  = 本指南未記載%@學派對此的觀點。
+[1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
+  = 你可以自願贈送一份禮物，感謝開發者的付出。這不是施捨，也不是天課。
+[1062] This is an optional gift to the developer for his work. It is not zakat.
+  = 你可以自願贈送一份禮物，感謝開發者的付出。這不是天課。
+[1063] This is my masjid
+  = 這是我的清真寺
+[1064] This masjid is no longer on Masjidbox.
+  = 此清真寺已不在 Masjidbox 上。
+[1065] This month
+  = 本月
+[1066] This translation couldn't be verified, so it isn't shown.
+  = 無法驗證此譯文，因此不予顯示。
+[1067] This year
+  = 今年
+[1068] Three more designs for the Home Screen widgets.
+  = 主畫面小工具的另外三種設計。
+[1069] Time
+  = 時間
+[1070] Time for Fajr
+  = 晨禮時間到了
+[1071] Times are wrong
+  = 時間有誤
+[1072] Times from Masjidbox
+  = 時間來自 Masjidbox
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = 其他 Urooj 使用者為這座清真寺分享的時間。你自己的時間表始終優先。你可以確認或回報這些時間，幫助保持準確。
+[1074] Times shared
+  = 已分享時間
+[1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
+  = 此版本開啟社群分享後，其他 Urooj 使用者分享的時間會顯示在這裡。
+[1076] Times unavailable
+  = 時間無法使用
+[1077] Times until
+  = 時間截至
+[1078] Times: Masjidbox
+  = 時間：Masjidbox
+[1079] Timetable until %@
+  = 時間表截至 %@
+[1080] Tips unlock nothing; they are simply thanks.
+  = 贊助不會解鎖任何內容，只是一份謝意。
+[1081] To make up
+  = 待補
+[1082] Today's Prayers
+  = 今日禮拜
+[1083] Today's date in the Islamic calendar.
+  = 今天的伊斯蘭曆日期。
+[1084] Today's sky follows the real sun where you are, minute by minute.
+  = 「今天」的天空會逐分鐘跟隨你所在地的真實太陽變化。
+[1085] Today's total is kept.
+  = 今天的總數將保留。
+[1086] Today, %@
+  = 今天，%@
+[1087] Today: %@
+  = 今天：%@
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = 今天：%@（晨禮 %@，日出 %@）
+[1089] Today: %lld
+  = 今天：%lld
+[1090] Tomorrow is an excused day, so the alarm won't ring.
+  = 明天是免禮日，因此鬧鐘不會響。
+[1091] Tomorrow, %@
+  = 明天，%@
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = 明天：%@（晨禮 %@，日出 %@）
+[1093] Tonight's moon and how much of it is lit.
+  = 今晚的月亮及其被照亮的比例。
+[1094] Top: adhan · bottom: iqamah.
+  = 上：宣禮 · 下：成拜。
+[1095] Total
+  = 總計
+[1096] Tracking is limited
+  = 追蹤受限
+[1097] Traditional (rhumb line)
+  = 傳統（等角航線）
+[1098] Translator's notes
+  = 譯者註
+[1099] Travel
+  = 旅行
+[1100] Travel notice
+  = 旅行提示
+[1101] Turn left %lld°
+  = 向左轉 %lld°
+[1102] Turn right %lld°
+  = 向右轉 %lld°
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = 用你自己的話輸入問題，Urooj 會找出指南中回答該問題的條目，並把你所屬學派的觀點排在最前。指南本身對所有人免費。
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = 用你自己的話輸入問題，例如「睡覺會壞小淨嗎？」，Urooj 會找出指南中回答該問題的條目，並把你所屬學派的觀點排在最前。
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = 在允許鬧鐘之前，喚醒鬧鐘是一條通知，手機靜音時不會響鈴。
+[1106] Urooj chime
+  = Urooj 提示音
+[1107] Urooj guides: topic suggestion
+  = Urooj 指南：主題建議
+[1108] Urooj is free, with no ads, ever, and everything that helps you pray stays free. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj 免費且永無廣告，所有幫助你禮拜的功能都將始終免費。如果它對你有幫助，你可以支持它的開發，並獲得一些額外內容作為謝意。
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj 免費且永無廣告。禮拜所需的一切，包括完整的指南和古蘭經，對所有人始終免費。如果它對你有幫助，你可以支持它的開發，並獲得一些額外內容作為謝意。
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Urooj 指太陽在一天中達到的最高點。晌禮始於 zawāl，即太陽越過最高點之時，因此 urooj-o-zawāl 指的正是確定晌禮開始時間的那一刻。Urooj 也有「上升」之意，與 Miʿrāj（登霄）同根。每日五番禮拜正是在那次夜行登霄中被定為主命的。
+[1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
+  = Urooj 透過與計算時間比對，將每一欄對應到一番禮拜。如有不正確的地方，請更改。
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Urooj 使用此清真寺時間表中列出的宣禮時間，並自行計算其餘時間。時間表中與計算時間相差較大的時間不會被採用。
+[1113] Urooj · zawāl %@
+  = Urooj · zawāl %@
+[1114] Use
+  = 使用
+[1115] Use My Location
+  = 使用我的位置
+[1116] Use my current location
+  = 使用我的目前位置
+[1117] Use this masjid's adhan times  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = 使用此清真寺的宣禮時間
+[1118] Use times
+  = 使用這些時間
+[1119] Use watch location
+  = 使用手錶位置
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = 當晨禮設為「我的宣禮錄音」時，用於晨禮。如果你未匯入，則使用通用錄音。
+[1121] Used on days the timetable doesn't cover.
+  = 用於時間表未涵蓋的日期。
+[1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.
+  = 由於無法取得位置，正在使用磁北；方向可能偏差幾度。
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = 採用最近地點的禮拜時間，是沙烏地資深學者委員會、AMJA 和賽義德·西斯塔尼等所持的觀點。高緯度指南列出了支持各個方法的學者和機構。
+[1124] Uthmani
+  = 奧斯曼體
+[1125] Uthmani with tajweed
+  = 奧斯曼體（誦讀規則顏色）
+[1126] Version
+  = 版本
+[1127] Wake me
+  = 叫醒我
+[1128] Wake-up alarm
+  = 喚醒鬧鐘
+[1129] What supporting includes
+  = 支持後可獲得
+[1130] When the sun doesn't rise or set
+  = 太陽不升起或不落下時
+[1131] Where do you pray?
+  = 你在哪裡禮拜？
+[1132] White
+  = 白色
+[1133] Why another prayer app?
+  = 為什麼要再做一款禮拜 App？
+[1134] Why “Urooj”?
+  = 為什麼叫「Urooj」？
+[1135] Widget designs
+  = 小工具設計
+[1136] Widget style
+  = 小工具樣式
+[1137] Widgets & Apple Watch
+  = 小工具與 Apple Watch
+[1138] Widgets & complications
+  = 小工具與複雜功能
+[1139] Word-by-word highlighting
+  = 逐詞醒目標示
+[1140] Word-by-word highlighting is a Supporter extra.
+  = 逐詞醒目標示是支持者專屬功能。
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = 根據太陽位置即時計算，採用你所選方法的曙暮光角度 %@°。今天的時間採用你的高緯度規則（%@）。
+[1142] Written, but not pronounced when you read on.
+  = 寫出，但連續往下讀時不發音。
+[1143] Wrong masjid
+  = 清真寺有誤
+[1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
+  = 亞西爾·多薩里在伊曆 1425 年的特拉威哈拜錄音也以同樣方式從 yaldosry.com 的伺服器（media.altilawat.com）播放。
+[1145] Year
+  = 年份
+[1146] Year overview
+  = 年度概覽
+[1147] You can choose your own adhan recording in Settings › Notifications.
+  = 你可以在「設定」›「通知」中選擇自己的宣禮錄音。
+[1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
+  = 可在 %@ 後標記這次禮拜
+[1149] You can suggest it as a topic for a future update.
+  = 你可以建議在今後的更新中加入這個主題。
+[1150] You're a Supporter
+  = 你已成為支持者
+[1151] You're travelling
+  = 你正在旅行
+[1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
+  = 啟動器可能需要片刻才能顯示新圖示。如果 Urooj 從主畫面上消失，請從 App 列表中重新加入。
+[1153] Your location
+  = 你的位置
+[1154] Your location could not be found right now. Try again, or choose a city.
+  = 目前無法確定你的位置。請再試一次，或選擇城市。
+[1155] Your purchase is pending. The extras unlock as soon as it's complete.
+  = 你的購買正在處理中。完成後，額外內容會立即解鎖。
+[1156] Your purchase is waiting for approval. The extras unlock as soon as it's approved.
+  = 你的購買正在等待核准。獲得核准後，額外內容會立即解鎖。
+[1157] Your purchases have been restored.
+  = 已回復你的購買項目。
+[1158] Zenith today %.0f°
+  = 今日最高 %.0f°
+[1159] e.g. women's entrance, parking
+  = 例如：女性入口、停車
+[1160] from %@
+  = %@起
+[1161] full darkness %@
+  = 完全黑暗 %@
+[1162] of %@
+  = / %@
+[1163] of %lld
+  = / %lld
+[1164] twilight never ends
+  = 曙暮光徹夜不消
+[1165] webcal:// or https:// link
+  = webcal:// 或 https:// 連結
+[1166] ×%@
+  = ×%@
+[1167] ×%lld
+  = ×%lld
+[1168] “Leave for the masjid” reminders
+  = 「前往清真寺」提醒
+[1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
+  = ★ 標記你的清真寺：其成拜時間會顯示在「今天」中，並用於「出發」提醒。

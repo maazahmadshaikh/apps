@@ -1,0 +1,400 @@
+[1] disclaimer: This guide summarises authentic hadith on the Prophet's ﷺ prayer for general learning. The schools of Islamic law (madhhabs) differ on some details, and where they do, the main positions are described without choosing between them. It is not a fatwa: for rulings that apply to you, please consult a qualified scholar or your local imam.
+  = এই গাইডে সাধারণ জ্ঞানার্জনের উদ্দেশ্যে নবী ﷺ-এর নামাজ সম্পর্কিত সহিহ হাদিসগুলোর সারসংক্ষেপ দেওয়া হয়েছে। ইসলামি ফিকহের মাজহাবগুলোর মধ্যে কিছু খুঁটিনাটি বিষয়ে মতভেদ আছে, এবং যেখানে মতভেদ আছে, সেখানে কোনো একটি মত বেছে না নিয়ে প্রধান মতগুলো বর্ণনা করা হয়েছে। এটি কোনো ফতোয়া নয়: আপনার ক্ষেত্রে প্রযোজ্য বিধানের জন্য অনুগ্রহ করে একজন যোগ্য আলেম বা আপনার স্থানীয় ইমামের পরামর্শ নিন।
+[2] title: Rak'ahs of Each Prayer
+  = প্রত্যেক নামাজের রাকাত সংখ্যা
+[3] intro: The number of obligatory (fard) rak'ahs in each prayer is agreed upon by all Muslims. The voluntary sunnah prayers attached to them are strongly encouraged, although the schools describe their exact number and emphasis in slightly different ways.
+  = প্রত্যেক নামাজের ফরজ রাকাতের সংখ্যার বিষয়ে সকল মুসলমান একমত। এগুলোর সাথে সংশ্লিষ্ট ঐচ্ছিক সুন্নত নামাজগুলোর প্রতি জোরালোভাবে উৎসাহিত করা হয়েছে, যদিও এগুলোর সঠিক সংখ্যা ও গুরুত্ব মাজহাবগুলো কিছুটা ভিন্নভাবে বর্ণনা করে।
+[4] sunnahBefore: 2
+  = ২
+[5] notes: The two rak'ahs before Fajr are the most emphasised of all the regular sunnah prayers; the Prophet ﷺ was most consistent in keeping them.
+  = ফজরের আগের দুই রাকাত সব নিয়মিত সুন্নত নামাজের মধ্যে সবচেয়ে বেশি গুরুত্বপূর্ণ; নবী ﷺ এগুলো সবচেয়ে বেশি নিয়মিতভাবে আদায় করতেন।
+[6] sunnahBefore: 2 or 4
+  = ২ বা ৪
+[7] sunnahAfter: 2
+  = ২
+[8] notes: Ibn Umar's report mentions 2 before Dhuhr; the reports of Umm Habibah and Aisha mention 4. Schools differ on which is the regular practice; some pray 4 before, and some also add 2 more after.
+  = ইবনে উমরের বর্ণনায় যোহরের আগে ২ রাকাতের উল্লেখ আছে; উম্মে হাবিবা ও আয়েশার বর্ণনায় ৪ রাকাতের উল্লেখ আছে। কোনটি নিয়মিত আমল, তা নিয়ে মাজহাবগুলোর মধ্যে মতভেদ আছে; কেউ আগে ৪ রাকাত পড়েন, আবার কেউ পরে আরও ২ রাকাত যোগ করেন।
+[9] sunnahBefore: 4 (optional, not among the regular 10/12)
+  = ৪ (ঐচ্ছিক, নিয়মিত ১০/১২ রাকাতের অন্তর্ভুক্ত নয়)
+[10] notes: No regular sunnah is fixed for Asr, but praying 4 before it is encouraged in a hadith graded hasan. Many scholars hold that no voluntary prayer is offered after the Asr prayer until sunset, with some exceptions discussed by the schools.
+  = আসরের জন্য কোনো নিয়মিত সুন্নত নির্ধারিত নেই, তবে হাসান মানের একটি হাদিসে আসরের আগে ৪ রাকাত পড়তে উৎসাহিত করা হয়েছে। অনেক আলেমের মতে আসরের নামাজের পর সূর্যাস্ত পর্যন্ত কোনো নফল নামাজ পড়া হয় না, তবে কিছু ব্যতিক্রম আছে, যা নিয়ে মাজহাবগুলো আলোচনা করেছে।
+[11] sunnahBefore: 2 (optional)
+  = ২ (ঐচ্ছিক)
+[12] sunnahAfter: 2
+  = ২
+[13] notes: The 2 after Maghrib are part of the regular sunnah and the Prophet ﷺ prayed them at home. A short optional prayer before Maghrib is also reported, left to personal choice.
+  = মাগরিবের পরের ২ রাকাত নিয়মিত সুন্নতের অন্তর্ভুক্ত, এবং নবী ﷺ এগুলো ঘরে পড়তেন। মাগরিবের আগে একটি সংক্ষিপ্ত ঐচ্ছিক নামাজের কথাও বর্ণিত আছে, যা ব্যক্তির নিজের ইচ্ছার ওপর ছেড়ে দেওয়া হয়েছে।
+[14] sunnahAfter: 2
+  = ২
+[15] notes: The 2 after Isha are part of the regular sunnah and were prayed at home. Witr is prayed after Isha (see Witr).
+  = এশার পরের ২ রাকাত নিয়মিত সুন্নতের অন্তর্ভুক্ত এবং এগুলো ঘরে পড়া হতো। বিতর এশার পরে পড়া হয় (বিতর দেখুন)।
+[16] sunnahAfter: 2 or 4
+  = ২ বা ৪
+[17] notes: The Friday prayer is 2 rak'ahs, preceded by the khutbah, and replaces Dhuhr for those who attend it. Ibn Umar reported 2 rak'ahs after Jumu'ah prayed at home; scholars differ on whether 2, 4 or more are prayed after it, and whether there is a fixed sunnah before it (the Hanafi school, for example, recommends 4 before and 4 after).
+  = জুমার নামাজ ২ রাকাত, এর আগে খুতবা হয়, এবং যাঁরা এতে উপস্থিত হন তাঁদের জন্য এটি যোহরের স্থলাভিষিক্ত। ইবনে উমর জুমার পর ঘরে ২ রাকাত পড়ার কথা বর্ণনা করেছেন; জুমার পর ২, ৪ নাকি এর বেশি রাকাত পড়া হবে, এবং এর আগে কোনো নির্ধারিত সুন্নত আছে কি না, তা নিয়ে আলেমদের মধ্যে মতভেদ আছে (যেমন, হানাফি মাজহাব আগে ৪ ও পরে ৪ রাকাত পড়ার পরামর্শ দেয়)।
+[18] notes: Witr is an odd-numbered prayer (most commonly 1 or 3 rak'ahs, and up to 11 with night prayer) prayed after Isha and before Fajr. The Hanafi school regards it as wajib (necessary) and prays 3 rak'ahs with one taslim; the other schools regard it as a strongly emphasised sunnah. Practice also differs on how 3 rak'ahs are joined and on qunut.
+  = বিতর বেজোড় সংখ্যার নামাজ (সাধারণত ১ বা ৩ রাকাত, এবং রাতের নামাজসহ ১১ রাকাত পর্যন্ত), যা এশার পরে ও ফজরের আগে পড়া হয়। হানাফি মাজহাব একে ওয়াজিব (আবশ্যক) মনে করে এবং এক সালামে ৩ রাকাত পড়ে; অন্য মাজহাবগুলো একে সুন্নতে মুয়াক্কাদা (অত্যন্ত গুরুত্বপূর্ণ সুন্নত) মনে করে। ৩ রাকাত কীভাবে একসাথে পড়া হবে এবং কুনুত নিয়েও আমলে পার্থক্য আছে।
+[19] title: How the obligatory rak'ahs were set
+  = ফরজ রাকাতের সংখ্যা যেভাবে নির্ধারিত হয়েছিল
+[20] summary: Aisha reported that the prayers were first prescribed as two rak'ahs each, both at home and on journeys. The number was later increased for those who are resident, while the traveller's prayer remained at two.
+  = আয়েশা বর্ণনা করেছেন যে প্রথমে প্রতিটি নামাজ দুই রাকাত করে ফরজ করা হয়েছিল, নিজ বাড়িতে থাকা অবস্থায় এবং সফরে উভয় ক্ষেত্রেই। পরে মুকিমদের (নিজ এলাকায় অবস্থানকারীদের) জন্য রাকাত সংখ্যা বাড়ানো হয়, আর মুসাফিরের নামাজ দুই রাকাতই থেকে যায়।
+[21] differences: Shortening the four-rak'ah prayers while travelling is agreed upon in principle; the schools differ on whether it is obligatory or recommended and on the minimum distance and duration of travel.
+  = সফরে চার রাকাতবিশিষ্ট নামাজ কসর করার বিষয়ে মূলনীতিগতভাবে ঐকমত্য আছে; তবে তা আবশ্যক নাকি মুস্তাহাব, এবং সফরের ন্যূনতম দূরত্ব ও মেয়াদ কত, তা নিয়ে মাজহাবগুলোর মধ্যে মতভেদ আছে।
+[25] title: Twelve rak'ahs a day
+  = দিনে বারো রাকাত
+[26] summary: The Prophet ﷺ said that whoever prays twelve voluntary rak'ahs in a day and night will have a house built for them in Paradise. A version in Tirmidhi lists them as 4 before Dhuhr, 2 after Dhuhr, 2 after Maghrib, 2 after Isha and 2 before Fajr.
+  = নবী ﷺ বলেছেন, যে ব্যক্তি দিনে ও রাতে বারো রাকাত নফল নামাজ পড়ে, তার জন্য জান্নাতে একটি ঘর নির্মাণ করা হবে। তিরমিযির একটি বর্ণনায় এগুলোর তালিকা এভাবে এসেছে: যোহরের আগে ৪, যোহরের পরে ২, মাগরিবের পরে ২, এশার পরে ২ এবং ফজরের আগে ২ রাকাত।
+[27] when: Spread across the day with the obligatory prayers
+  = ফরজ নামাজগুলোর সাথে সারা দিনে ছড়িয়ে
+[28] differences: Some scholars follow this count of 4 before Dhuhr, while others follow Ibn Umar's count of 2; both are authentically reported.
+  = কিছু আলেম যোহরের আগে ৪ রাকাতের এই হিসাব অনুসরণ করেন, আর অন্যরা ইবনে উমরের ২ রাকাতের হিসাব অনুসরণ করেন; দুটিই সহিহভাবে বর্ণিত।
+[33] title: Ten rak'ahs remembered by Ibn Umar
+  = ইবনে উমরের মনে রাখা দশ রাকাত
+[34] summary: Ibn Umar said he memorised ten rak'ahs from the Prophet ﷺ: 2 before and 2 after Dhuhr, 2 after Maghrib at home, 2 after Isha at home, and 2 before Fajr.
+  = ইবনে উমর বলেছেন, তিনি নবী ﷺ থেকে দশ রাকাত মুখস্থ করেছিলেন: যোহরের আগে ২ ও পরে ২, মাগরিবের পরে ঘরে ২, এশার পরে ঘরে ২ এবং ফজরের আগে ২ রাকাত।
+[38] title: Sunnah prayers with Dhuhr and Jumu'ah
+  = যোহর ও জুমার সাথে সুন্নত নামাজ
+[39] summary: Ibn Umar reported praying two rak'ahs with the Prophet ﷺ before and after Dhuhr, after Jumu'ah, after Maghrib and after Isha.
+  = ইবনে উমর বর্ণনা করেছেন যে তিনি নবী ﷺ-এর সাথে যোহরের আগে ও পরে, জুমার পরে, মাগরিবের পরে এবং এশার পরে দুই রাকাত করে নামাজ পড়েছেন।
+[40] differences: Scholars differ on the number of rak'ahs after Jumu'ah (2, 4 or 6) and on whether a fixed sunnah precedes it.
+  = জুমার পরে কত রাকাত (২, ৪ নাকি ৬) এবং এর আগে কোনো নির্ধারিত সুন্নত আছে কি না, তা নিয়ে আলেমদের মধ্যে মতভেদ আছে।
+[44] title: The two rak'ahs before Fajr
+  = ফজরের আগের দুই রাকাত
+[45] summary: The Prophet ﷺ described the two rak'ahs before Fajr as better than the world and everything in it, and he was more consistent with them than with any other voluntary prayer.
+  = নবী ﷺ ফজরের আগের দুই রাকাতকে দুনিয়া ও এর মধ্যে যা কিছু আছে তার চেয়ে উত্তম বলে বর্ণনা করেছেন, এবং অন্য যেকোনো নফল নামাজের চেয়ে এগুলো তিনি বেশি নিয়মিতভাবে আদায় করতেন।
+[46] when: After dawn begins, before the Fajr prayer
+  = সুবহে সাদিক হওয়ার পর, ফজরের নামাজের আগে
+[50] title: Optional prayers before Asr and Maghrib
+  = আসর ও মাগরিবের আগে ঐচ্ছিক নামাজ
+[51] summary: The Prophet ﷺ prayed for mercy on whoever prays four rak'ahs before Asr. He also encouraged praying before Maghrib, adding "for whoever wishes" so that people would not treat it as a fixed obligation.
+  = যে ব্যক্তি আসরের আগে চার রাকাত পড়ে, নবী ﷺ তার জন্য রহমতের দোয়া করেছেন। তিনি মাগরিবের আগেও নামাজ পড়তে উৎসাহিত করেছেন এবং “যে চায়” কথাটি যোগ করেছেন, যাতে লোকেরা একে নির্ধারিত আবশ্যক কাজ মনে না করে।
+[52] differences: These are generally treated as recommended rather than among the regularly maintained sunnah prayers.
+  = এগুলোকে সাধারণত নিয়মিত সুন্নত নামাজের অন্তর্ভুক্ত না ধরে মুস্তাহাব হিসেবে গণ্য করা হয়।
+[57] title: Witr: an odd number to close the night
+  = বিতর: বেজোড় দিয়ে রাতের সমাপ্তি
+[58] summary: Night prayer is offered two rak'ahs at a time, and one who fears dawn approaching closes with a single rak'ah to make it odd. The Prophet ﷺ told his followers to make witr the last of their night prayer, and advised praying it early if one fears not waking, or late in the night if one expects to wake.
+  = রাতের নামাজ দুই রাকাত দুই রাকাত করে পড়া হয়, আর যে ব্যক্তি ফজর ঘনিয়ে আসার আশঙ্কা করে, সে এক রাকাত দিয়ে শেষ করে একে বেজোড় করে নেয়। নবী ﷺ তাঁর অনুসারীদের বিতরকে রাতের নামাজের শেষ নামাজ বানাতে বলেছেন, এবং পরামর্শ দিয়েছেন: জাগতে না পারার আশঙ্কা থাকলে আগেভাগে পড়ে নিতে, আর জাগার আশা থাকলে শেষ রাতে পড়তে।
+[59] when: Between Isha and Fajr
+  = এশা ও ফজরের মধ্যবর্তী সময়ে
+[60] differences: The Hanafi school holds witr to be wajib and prays it as 3 rak'ahs with one taslim; the Maliki, Shafi'i and Hanbali schools hold it to be a strongly emphasised sunnah that may be 1, 3 or more odd rak'ahs. The schools also differ on qunut (whether it is said, when in the year, and before or after ruku').
+  = হানাফি মাজহাব বিতরকে ওয়াজিব মনে করে এবং এক সালামে ৩ রাকাত পড়ে; মালিকি, শাফেয়ি ও হাম্বলি মাজহাব একে সুন্নতে মুয়াক্কাদা মনে করে, যা ১, ৩ বা এর বেশি বেজোড় রাকাত হতে পারে। কুনুত নিয়েও মাজহাবগুলোর মধ্যে মতভেদ আছে (তা পড়া হবে কি না, বছরের কোন সময়ে, এবং রুকুর আগে নাকি পরে)।
+[64] title: How the Prophet ﷺ Prayed
+  = নবী ﷺ যেভাবে নামাজ পড়তেন
+[65] intro: A step-by-step outline of the prayer based on authentic descriptions of the Prophet's ﷺ own prayer. Details of some steps differ between the schools of law; these differences are noted without preferring one view.
+  = নবী ﷺ-এর নিজের নামাজের সহিহ বর্ণনাগুলোর ভিত্তিতে নামাজের ধাপে ধাপে একটি রূপরেখা। কিছু ধাপের খুঁটিনাটি নিয়ে মাজহাবগুলোর মধ্যে পার্থক্য আছে; কোনো মতকে প্রাধান্য না দিয়ে এই পার্থক্যগুলো উল্লেখ করা হয়েছে।
+[66] title: "Pray as you have seen me pray"
+  = “তোমরা সেভাবে নামাজ পড়ো, যেভাবে আমাকে নামাজ পড়তে দেখেছ”
+[67] summary: When sending a group of young companions home to teach their families, the Prophet ﷺ told them to pray as they had seen him praying. This is the basis for learning the prayer from his example.
+  = একদল তরুণ সাহাবিকে তাঁদের পরিবারকে শিক্ষা দেওয়ার জন্য বাড়ি পাঠানোর সময় নবী ﷺ তাঁদের বলেছিলেন, তাঁরা যেভাবে তাঁকে নামাজ পড়তে দেখেছেন, সেভাবে নামাজ পড়তে। তাঁর দৃষ্টান্ত থেকে নামাজ শেখার ভিত্তি এটিই।
+[71] title: Intention and the opening takbir
+  = নিয়ত ও তাকবিরে তাহরিমা
+[72] summary: Every act is judged by its intention, so the prayer begins with the intention in the heart for the specific prayer. The prayer is entered with the opening takbir (Allahu akbar) and exited with the taslim.
+  = প্রত্যেক কাজের বিচার হয় তার নিয়ত অনুযায়ী, তাই নামাজ শুরু হয় নির্দিষ্ট নামাজের জন্য অন্তরে নিয়ত করার মাধ্যমে। তাকবিরে তাহরিমা (আল্লাহু আকবার) দিয়ে নামাজে প্রবেশ করা হয় এবং সালামের মাধ্যমে নামাজ থেকে বের হওয়া হয়।
+[73] meaning: Allah is the Greatest
+  = আল্লাহ সর্বশ্রেষ্ঠ
+[74] differences: Scholars agree the intention is in the heart; they differ on whether saying it aloud is recommended, allowed or discouraged.
+  = আলেমরা একমত যে নিয়ত অন্তরের বিষয়; তবে তা মুখে উচ্চারণ করা মুস্তাহাব, জায়েজ নাকি অপছন্দনীয়, তা নিয়ে তাঁদের মধ্যে মতভেদ আছে।
+[79] title: The man who prayed hastily
+  = যে ব্যক্তি তাড়াহুড়া করে নামাজ পড়েছিল
+[80] summary: A man prayed hurriedly three times and was told each time to repeat his prayer. The Prophet ﷺ then taught him: say the takbir, recite what you can of the Qur'an, bow until at rest, stand fully upright, prostrate until at rest, sit until at rest, and do this throughout the prayer. Calmness (tuma'ninah) in each position is therefore essential.
+  = এক ব্যক্তি তিনবার তাড়াহুড়া করে নামাজ পড়ল, এবং প্রতিবার তাকে নামাজ আবার পড়তে বলা হলো। এরপর নবী ﷺ তাকে শেখালেন: তাকবির বলো, কুরআন থেকে যা পারো তিলাওয়াত করো, স্থির না হওয়া পর্যন্ত রুকু করো, পুরোপুরি সোজা হয়ে দাঁড়াও, স্থির না হওয়া পর্যন্ত সিজদা করো, স্থির না হওয়া পর্যন্ত বসো, এবং পুরো নামাজে এভাবেই করো। তাই প্রতিটি অবস্থানে ধীরস্থিরতা (তুমানিনা) অপরিহার্য।
+[81] differences: The majority hold that stillness in each position is a pillar of the prayer; the Hanafi school counts it as wajib (necessary) rather than a pillar.
+  = অধিকাংশ আলেমের মতে প্রতিটি অবস্থানে স্থিরতা নামাজের একটি রুকন; হানাফি মাজহাব একে রুকন নয়, বরং ওয়াজিব (আবশ্যক) গণ্য করে।
+[85] title: Raising the hands
+  = হাত তোলা
+[86] summary: Ibn Umar reported that the Prophet ﷺ raised his hands to shoulder level when opening the prayer, when going into ruku', and when rising from it, but not in the prostrations.
+  = ইবনে উমর বর্ণনা করেছেন যে নবী ﷺ নামাজ শুরু করার সময়, রুকুতে যাওয়ার সময় এবং রুকু থেকে ওঠার সময় কাঁধ বরাবর হাত তুলতেন, তবে সিজদাগুলোতে তুলতেন না।
+[87] differences: The Shafi'i and Hanbali schools raise the hands at the opening takbir, before ruku' and after rising from it. The Hanafi school, and the well-known Maliki position, raise the hands only at the opening takbir. Schools also differ on whether the hands are raised to the shoulders or to the earlobes.
+  = শাফেয়ি ও হাম্বলি মাজহাবে তাকবিরে তাহরিমার সময়, রুকুর আগে এবং রুকু থেকে ওঠার পর হাত তোলা হয়। হানাফি মাজহাব এবং প্রসিদ্ধ মালিকি মত অনুযায়ী শুধু তাকবিরে তাহরিমার সময় হাত তোলা হয়। হাত কাঁধ পর্যন্ত নাকি কানের লতি পর্যন্ত তোলা হবে, তা নিয়েও মাজহাবগুলোর মধ্যে মতভেদ আছে।
+[92] title: Placing the right hand over the left
+  = ডান হাত বাম হাতের ওপর রাখা
+[93] summary: Sahl ibn Sa'd reported that people were instructed to place the right hand on the left forearm while standing in prayer.
+  = সাহল ইবনে সাদ বর্ণনা করেছেন যে লোকদের নির্দেশ দেওয়া হতো, তারা যেন নামাজে দাঁড়ানো অবস্থায় ডান হাত বাম হাতের কনুইয়ের নিচের অংশের ওপর রাখে।
+[94] differences: Where the hands are placed differs: below the navel (Hanafi), on the chest or between chest and navel (Shafi'i and other views), or below the navel in a well-known Hanbali view. The well-known Maliki position is to let the arms hang by the sides in obligatory prayers, although some Malikis hold the hands.
+  = হাত কোথায় রাখা হবে তা নিয়ে ভিন্নতা আছে: নাভির নিচে (হানাফি), বুকের ওপর বা বুক ও নাভির মাঝখানে (শাফেয়ি ও অন্যান্য মত), অথবা একটি প্রসিদ্ধ হাম্বলি মত অনুযায়ী নাভির নিচে। প্রসিদ্ধ মালিকি মত হলো ফরজ নামাজে হাত দুই পাশে ঝুলিয়ে রাখা, যদিও কিছু মালিকি হাত বাঁধেন।
+[98] title: Reciting al-Fatiha
+  = সূরা ফাতিহা পাঠ
+[99] summary: The Prophet ﷺ said there is no prayer for one who does not recite the Opening of the Book (al-Fatiha). It is recited in every rak'ah, followed in the first two rak'ahs by further Qur'an.
+  = নবী ﷺ বলেছেন, যে ব্যক্তি ফাতিহাতুল কিতাব (সূরা ফাতিহা) পাঠ করে না, তার নামাজ হয় না। এটি প্রতি রাকাতে পাঠ করা হয়, আর প্রথম দুই রাকাতে এর পর কুরআনের আরও অংশ পড়া হয়।
+[100] meaning: There is no prayer for anyone who does not recite the Opening Chapter of the Book.
+  = যে ব্যক্তি কিতাবের সূচনা-সূরা পাঠ করে না, তার কোনো নামাজ নেই।
+[101] differences: The Shafi'i school requires al-Fatiha of everyone, including those praying behind an imam. The Maliki and Hanbali schools require it of the imam and the person praying alone, and differ on the follower in audible prayers. The Hanafi school treats it as wajib rather than a pillar and holds that the follower listens silently.
+  = শাফেয়ি মাজহাবে ইমামের পেছনে নামাজ আদায়কারীসহ সবার জন্য সূরা ফাতিহা পড়া আবশ্যক। মালিকি ও হাম্বলি মাজহাবে ইমাম ও একাকী নামাজ আদায়কারীর জন্য তা আবশ্যক, আর উচ্চস্বরে কিরাতের নামাজে মুক্তাদির বিষয়ে তাঁদের মধ্যে ভিন্ন মত আছে। হানাফি মাজহাব একে রুকন নয়, বরং ওয়াজিব গণ্য করে এবং মনে করে যে মুক্তাদি চুপ করে শুনবে।
+[106] title: Ruku' (bowing)
+  = রুকু (ঝুঁকে যাওয়া)
+[107] summary: In ruku', the Prophet ﷺ placed his hands on his knees and kept his back straight, with his head level. In ruku' he glorified his Lord, saying "Subhana rabbiya l-'azim".
+  = রুকুতে নবী ﷺ দুই হাত হাঁটুর ওপর রাখতেন এবং পিঠ সোজা রাখতেন, মাথা পিঠের সমান্তরালে থাকত। রুকুতে তিনি তাঁর রবের পবিত্রতা ঘোষণা করে বলতেন “সুবহানা রাব্বিয়াল আযীম”।
+[108] meaning: Glory be to my Lord, the Most Great.
+  = আমার মহান রবের পবিত্রতা ঘোষণা করছি।
+[109] differences: Many scholars recommend saying it at least three times; the schools differ on whether this glorification is a sunnah or wajib.
+  = অনেক আলেম কমপক্ষে তিনবার বলার পরামর্শ দেন; এই তাসবিহ সুন্নত নাকি ওয়াজিব, তা নিয়ে মাজহাবগুলোর মধ্যে মতভেদ আছে।
+[114] title: Rising from ruku'
+  = রুকু থেকে ওঠা
+[115] summary: The Prophet ﷺ said takbir at each movement down and up, except when rising from ruku', where he said "Sami'a Allahu liman hamidah" and then, standing upright, "Rabbana wa laka l-hamd". He stood fully straight before going down.
+  = নবী ﷺ প্রতিবার নিচে যাওয়া ও ওঠার সময় তাকবির বলতেন, তবে রুকু থেকে ওঠার সময় ছাড়া; তখন তিনি বলতেন “সামিআল্লাহু লিমান হামিদাহ”, এরপর সোজা হয়ে দাঁড়িয়ে বলতেন “রাব্বানা ওয়া লাকাল হামদ”। নিচে যাওয়ার আগে তিনি পুরোপুরি সোজা হয়ে দাঁড়াতেন।
+[116] meaning: Allah hears the one who praises Him. Our Lord, and to You belongs all praise.
+  = আল্লাহ তাঁর প্রশংসাকারীর কথা শোনেন। হে আমাদের রব, আর সমস্ত প্রশংসা আপনারই।
+[117] differences: Several authentic wordings exist (with or without "wa", with or without "Allahumma"). Schools differ on whether a follower says both phrases or only the second.
+  = এর কয়েকটি সহিহ শব্দরূপ বর্ণিত আছে (“ওয়া” সহ বা ছাড়া, “আল্লাহুম্মা” সহ বা ছাড়া)। মুক্তাদি দুটি বাক্যই বলবে নাকি শুধু দ্বিতীয়টি, তা নিয়ে মাজহাবগুলোর মধ্যে মতভেদ আছে।
+[122] title: Sujud (prostration) on seven parts
+  = সাত অঙ্গে সিজদা
+[123] summary: The Prophet ﷺ was commanded to prostrate on seven bones: the forehead together with the nose, both hands, both knees and the toes of both feet. He kept his forearms off the ground and away from his sides, with his toes facing the qiblah, and said "Subhana rabbiya l-a'la".
+  = নবী ﷺ-কে সাতটি হাড়ের ওপর সিজদা করার নির্দেশ দেওয়া হয়েছিল: নাকসহ কপাল, দুই হাত, দুই হাঁটু এবং দুই পায়ের আঙুল। তিনি দুই বাহু মাটি থেকে উঁচু ও পাঁজর থেকে দূরে রাখতেন, পায়ের আঙুল কিবলার দিকে রাখতেন, এবং বলতেন “সুবহানা রাব্বিয়াল আ'লা”।
+[124] meaning: Glory be to my Lord, the Most High.
+  = আমার সর্বোচ্চ রবের পবিত্রতা ঘোষণা করছি।
+[125] differences: Many scholars recommend saying it at least three times. Schools differ on which of the seven parts must touch the ground for the prostration to be valid, and on whether the knees or the hands go down first.
+  = অনেক আলেম কমপক্ষে তিনবার বলার পরামর্শ দেন। সিজদা সহিহ হওয়ার জন্য সাত অঙ্গের কোনগুলো মাটিতে লাগা আবশ্যক, এবং আগে হাঁটু নাকি হাত মাটিতে রাখা হবে, তা নিয়ে মাজহাবগুলোর মধ্যে মতভেদ আছে।
+[130] title: Sitting between the two prostrations
+  = দুই সিজদার মাঝে বসা
+[131] summary: The Prophet ﷺ sat upright and at rest between the two prostrations, and asked his Lord for forgiveness there.
+  = নবী ﷺ দুই সিজদার মাঝে সোজা ও স্থির হয়ে বসতেন এবং সেখানে তাঁর রবের কাছে ক্ষমা চাইতেন।
+[132] meaning: My Lord, forgive me; my Lord, forgive me.
+  = হে আমার রব, আমাকে ক্ষমা করুন; হে আমার রব, আমাকে ক্ষমা করুন।
+[136] title: The tashahhud of Ibn Mas'ud
+  = ইবনে মাসউদের তাশাহহুদ
+[137] summary: The Prophet ﷺ taught the tashahhud in place of the greetings the companions used to say in prayer, and said that its greeting of peace reaches every righteous servant of Allah in the heavens and on earth. It is recited after every two rak'ahs and in the final sitting.
+  = সাহাবিরা নামাজে যেসব সালাম (অভিবাদন) জানাতেন, তার পরিবর্তে নবী ﷺ তাশাহহুদ শিক্ষা দিয়েছেন, এবং বলেছেন যে এর সালাম আসমান ও জমিনে আল্লাহর প্রত্যেক নেক বান্দার কাছে পৌঁছে যায়। এটি প্রতি দুই রাকাত পর এবং শেষ বৈঠকে পড়া হয়।
+[138] meaning: All greetings, prayers and good things belong to Allah. Peace be on you, O Prophet, with Allah's mercy and blessings. Peace be on us and on Allah's righteous servants. I testify that there is no god but Allah, and that Muhammad is His servant and Messenger.
+  = সকল অভিবাদন, সকল নামাজ ও সকল উত্তম বিষয় আল্লাহর জন্য। হে নবী, আপনার প্রতি সালাম এবং আল্লাহর রহমত ও বরকত। আমাদের প্রতি এবং আল্লাহর নেক বান্দাদের প্রতি সালাম। আমি সাক্ষ্য দিচ্ছি যে আল্লাহ ছাড়া কোনো ইলাহ নেই, এবং সাক্ষ্য দিচ্ছি যে মুহাম্মাদ তাঁর বান্দা ও রাসূল।
+[139] differences: The Hanafi and Hanbali schools prefer this wording of Ibn Mas'ud; the Shafi'i school prefers that of Ibn Abbas and the Maliki school that of Umar, all of which are authentic. The schools also differ on whether the first tashahhud is wajib or sunnah, and on sitting postures (Abu Humayd describes sitting on the left foot in the middle sitting and with the left foot extended in the final sitting).
+  = হানাফি ও হাম্বলি মাজহাব ইবনে মাসউদের এই শব্দরূপকে প্রাধান্য দেয়; শাফেয়ি মাজহাব ইবনে আব্বাসের এবং মালিকি মাজহাব উমরের শব্দরূপকে প্রাধান্য দেয়, এবং এগুলোর সবই সহিহ। প্রথম তাশাহহুদ ওয়াজিব নাকি সুন্নত, এবং বসার পদ্ধতি নিয়েও মাজহাবগুলোর মধ্যে মতভেদ আছে (আবু হুমাইদ বর্ণনা করেছেন যে মাঝের বৈঠকে বাম পায়ের ওপর বসা হয় এবং শেষ বৈঠকে বাম পা বের করে দিয়ে বসা হয়)।
+[143] title: Sending blessings on the Prophet ﷺ (as-salat al-Ibrahimiyyah)
+  = নবী ﷺ-এর ওপর দরুদ পাঠ (দরুদে ইবরাহিম)
+[144] summary: When the companions asked how to send blessings on the Prophet ﷺ and his family, he taught them this wording, likening it to the blessings on Ibrahim and his family. It is said in the final sitting after the tashahhud.
+  = সাহাবিরা যখন জিজ্ঞেস করলেন কীভাবে নবী ﷺ ও তাঁর পরিবারের ওপর দরুদ পাঠ করবেন, তখন তিনি তাঁদের এই শব্দগুলো শিক্ষা দিলেন এবং একে ইবরাহিম ও তাঁর পরিবারের ওপর বর্ষিত রহমতের সাথে তুলনা করলেন। এটি শেষ বৈঠকে তাশাহহুদের পর পড়া হয়।
+[145] meaning: O Allah, send Your grace upon Muhammad and his family as You did upon Ibrahim and his family; You are Praiseworthy and Glorious. O Allah, bless Muhammad and his family as You blessed Ibrahim and his family; You are Praiseworthy and Glorious.
+  = হে আল্লাহ, মুহাম্মাদ ও তাঁর পরিবারের ওপর আপনার অনুগ্রহ বর্ষণ করুন, যেমন আপনি ইবরাহিম ও তাঁর পরিবারের ওপর বর্ষণ করেছেন; আপনি প্রশংসিত, মহিমান্বিত। হে আল্লাহ, মুহাম্মাদ ও তাঁর পরিবারের ওপর বরকত দান করুন, যেমন আপনি ইবরাহিম ও তাঁর পরিবারের ওপর বরকত দান করেছেন; আপনি প্রশংসিত, মহিমান্বিত।
+[146] differences: The Shafi'i and Hanbali schools hold that sending blessings on the Prophet ﷺ in the final tashahhud is obligatory; the Hanafi and Maliki schools hold it to be sunnah.
+  = শাফেয়ি ও হাম্বলি মাজহাবের মতে শেষ তাশাহহুদে নবী ﷺ-এর ওপর দরুদ পাঠ আবশ্যক; হানাফি ও মালিকি মাজহাবের মতে এটি সুন্নত।
+[150] title: Ending with the taslim
+  = সালামের মাধ্যমে নামাজ শেষ করা
+[151] summary: The prayer is closed with the taslim. The Prophet ﷺ turned his face to the right and to the left when giving salam, until the whiteness of his cheek could be seen.
+  = সালামের মাধ্যমে নামাজ শেষ করা হয়। সালাম ফেরানোর সময় নবী ﷺ তাঁর মুখ ডানে ও বামে এতটা ফেরাতেন যে তাঁর গালের শুভ্রতা দেখা যেত।
+[152] meaning: Peace be upon you, and the mercy of Allah.
+  = আপনাদের ওপর শান্তি ও আল্লাহর রহমত বর্ষিত হোক।
+[153] differences: Most scholars hold that the first taslim is required to end the prayer and the second is sunnah, while others (including the well-known Hanbali view) require both. The Hanafi school holds the wording of the salam to be wajib rather than a pillar.
+  = অধিকাংশ আলেমের মতে নামাজ শেষ করার জন্য প্রথম সালাম আবশ্যক এবং দ্বিতীয়টি সুন্নত, অন্যদিকে কেউ কেউ (প্রসিদ্ধ হাম্বলি মতসহ) দুটিকেই আবশ্যক মনে করেন। হানাফি মাজহাবের মতে “সালাম” শব্দ বলা রুকন নয়, বরং ওয়াজিব।
+[158] title: Remembrance After the Obligatory Prayer
+  = ফরজ নামাজের পরের জিকির
+[159] intro: Short adhkar the Prophet ﷺ said or taught after finishing the obligatory prayers. They can be said in the order shown.
+  = ফরজ নামাজ শেষ করার পর নবী ﷺ যেসব সংক্ষিপ্ত জিকির পড়তেন বা শিক্ষা দিয়েছেন। এগুলো এখানে দেখানো ক্রম অনুযায়ী পড়া যায়।
+[160] title: Seeking forgiveness, then "Allahumma anta s-salam"
+  = ইস্তিগফার, এরপর “আল্লাহুম্মা আনতাস সালাম”
+[161] summary: On finishing his prayer, the Prophet ﷺ sought Allah's forgiveness three times and then praised Allah as the source of peace. A narrator explained the istighfar as saying "Astaghfiru llah".
+  = নামাজ শেষ করে নবী ﷺ তিনবার আল্লাহর কাছে ক্ষমা চাইতেন, এরপর শান্তির উৎস হিসেবে আল্লাহর প্রশংসা করতেন। একজন বর্ণনাকারী ব্যাখ্যা করেছেন যে ইস্তিগফার হলো “আস্তাগফিরুল্লাহ” বলা।
+[162] meaning: I ask Allah's forgiveness. O Allah, You are Peace and from You comes peace; blessed are You, Possessor of majesty and honour.
+  = আমি আল্লাহর কাছে ক্ষমা চাই। হে আল্লাহ, আপনিই শান্তি এবং আপনার কাছ থেকেই শান্তি আসে; আপনি বরকতময়, হে মহিমা ও সম্মানের অধিকারী।
+[163] when: Immediately after the taslim of each obligatory prayer (istighfar three times, then the du'a once)
+  = প্রতিটি ফরজ নামাজের সালামের পরপরই (তিনবার ইস্তিগফার, এরপর একবার দোয়াটি)
+[167] title: "La ilaha illa Allah wahdahu..." and "none can withhold"
+  = “লা ইলাহা ইল্লাল্লাহু ওয়াহদাহু...” এবং “কেউ আটকাতে পারে না”
+[168] summary: The Prophet ﷺ used to say this after every obligatory prayer, affirming Allah's oneness and that no one can withhold what He gives or give what He withholds.
+  = নবী ﷺ প্রতিটি ফরজ নামাজের পর এটি বলতেন, যাতে আল্লাহর একত্বের স্বীকৃতি রয়েছে, এবং এই ঘোষণা যে তিনি যা দেন তা কেউ আটকাতে পারে না, আর তিনি যা আটকে রাখেন তা কেউ দিতে পারে না।
+[169] meaning: There is no god but Allah alone, with no partner; His is the dominion and His is the praise, and He has power over all things. O Allah, none can hold back what You give, none can give what You hold back, and no one's wealth or status benefits them against You.
+  = আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি একক, তাঁর কোনো শরিক নেই; রাজত্ব তাঁরই এবং প্রশংসা তাঁরই, এবং তিনি সব কিছুর ওপর ক্ষমতাবান। হে আল্লাহ, আপনি যা দেন তা কেউ আটকাতে পারে না, আপনি যা আটকে রাখেন তা কেউ দিতে পারে না, এবং কারও ধন বা মর্যাদা আপনার বিপরীতে তার কোনো উপকারে আসে না।
+[170] when: After each obligatory prayer
+  = প্রতিটি ফরজ নামাজের পর
+[174] title: Subhan Allah, al-hamdu lillah, Allahu akbar: 33 each
+  = সুবহানাল্লাহ, আলহামদুলিল্লাহ, আল্লাহু আকবার: প্রতিটি ৩৩ বার
+[175] summary: Whoever glorifies Allah 33 times, praises Him 33 times and declares His greatness 33 times after each prayer, then completes a hundred with the declaration of His oneness, has their sins forgiven even if they are like the foam of the sea.
+  = যে ব্যক্তি প্রতিটি নামাজের পর ৩৩ বার আল্লাহর পবিত্রতা ঘোষণা করে, ৩৩ বার তাঁর প্রশংসা করে এবং ৩৩ বার তাঁর শ্রেষ্ঠত্ব ঘোষণা করে, এরপর তাঁর একত্বের ঘোষণা দিয়ে একশো পূর্ণ করে, তার গুনাহ সমুদ্রের ফেনার মতো হলেও ক্ষমা করে দেওয়া হয়।
+[176] meaning: Glory be to Allah; all praise is for Allah; Allah is the Greatest. Then: There is no god but Allah alone, with no partner; His is the dominion and the praise, and He has power over all things.
+  = আল্লাহ পবিত্র; সমস্ত প্রশংসা আল্লাহর; আল্লাহ সর্বশ্রেষ্ঠ। এরপর: আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি একক, তাঁর কোনো শরিক নেই; রাজত্ব ও প্রশংসা তাঁরই, এবং তিনি সব কিছুর ওপর ক্ষমতাবান।
+[177] when: After each obligatory prayer; the Arabic shown is the closing phrase said once to complete 100
+  = প্রতিটি ফরজ নামাজের পর; এখানে দেখানো আরবি অংশটি হলো ১০০ পূর্ণ করতে একবার বলা সমাপনী বাক্য
+[182] title: Reciting al-Mu'awwidhat
+  = মুআউওয়িযাত পাঠ
+[183] summary: The Prophet ﷺ instructed Uqbah ibn Amir to recite the mu'awwidhat (the closing surahs of protection) after every prayer.
+  = নবী ﷺ উকবা ইবনে আমেরকে প্রতিটি নামাজের পর মুআউওয়িযাত (আশ্রয় প্রার্থনার শেষ সূরাগুলো) পাঠ করার নির্দেশ দিয়েছিলেন।
+[184] when: After each obligatory prayer
+  = প্রতিটি ফরজ নামাজের পর
+[185] differences: Scholars differ on whether "al-mu'awwidhat" here means only al-Falaq and an-Nas or also includes al-Ikhlas.
+  = এখানে “মুআউওয়িযাত” বলতে শুধু সূরা ফালাক ও সূরা নাস বোঝানো হয়েছে, নাকি সূরা ইখলাসও এর অন্তর্ভুক্ত, তা নিয়ে আলেমদের মধ্যে মতভেদ আছে।
+[189] title: "O Allah, help me remember You"
+  = “হে আল্লাহ, আপনাকে স্মরণ করতে আমাকে সাহায্য করুন”
+[190] summary: The Prophet ﷺ told Mu'adh ibn Jabal that he loved him and advised him never to leave this du'a at the end of every prayer.
+  = নবী ﷺ মুয়াজ ইবনে জাবালকে বলেছিলেন যে তিনি তাঁকে ভালোবাসেন, এবং তাঁকে উপদেশ দিয়েছিলেন যেন প্রতিটি নামাজের শেষে এই দোয়াটি কখনো না ছাড়েন।
+[191] meaning: O Allah, help me to remember You, to thank You, and to worship You well.
+  = হে আল্লাহ, আপনাকে স্মরণ করতে, আপনার শুকরিয়া আদায় করতে এবং সুন্দরভাবে আপনার ইবাদত করতে আমাকে সাহায্য করুন।
+[192] when: At the end of each prayer
+  = প্রতিটি নামাজের শেষে
+[193] differences: Scholars differ on whether "at the end of the prayer" means before the taslim or after it.
+  = “নামাজের শেষে” বলতে সালামের আগে নাকি পরে বোঝানো হয়েছে, তা নিয়ে আলেমদের মধ্যে মতভেদ আছে।
+[197] title: Morning and Evening Adhkar
+  = সকাল-সন্ধ্যার জিকির
+[198] intro: A core set of authentically reported remembrances for the morning (after Fajr until sunrise or later in the morning) and the evening (after Asr or Maghrib), according to different scholarly views of their timing.
+  = সহিহভাবে বর্ণিত কিছু মৌলিক জিকির, যা সকালে (ফজরের পর থেকে সূর্যোদয় পর্যন্ত, বা সকালের আরও পরে পর্যন্ত) এবং সন্ধ্যায় (আসর বা মাগরিবের পর) পড়া হয়; এর সময় নির্ধারণে আলেমদের বিভিন্ন মত অনুসারে।
+[199] title: Sayyid al-Istighfar (the best way to seek forgiveness)
+  = সাইয়্যিদুল ইস্তিগফার (ক্ষমা চাওয়ার শ্রেষ্ঠ দোয়া)
+[200] summary: Whoever says this with conviction during the day and dies before evening, or says it at night and dies before morning, will be among the people of Paradise.
+  = যে ব্যক্তি দৃঢ় বিশ্বাসের সাথে দিনে এটি পড়ে এবং সন্ধ্যার আগে মারা যায়, অথবা রাতে পড়ে এবং সকালের আগে মারা যায়, সে জান্নাতবাসীদের অন্তর্ভুক্ত হবে।
+[201] meaning: O Allah, You are my Lord; there is no god but You. You created me and I am Your servant, and I keep my covenant and promise to You as best I can. I seek refuge in You from the harm of what I have done. I acknowledge Your favour on me and I acknowledge my sin, so forgive me, for none forgives sins except You.
+  = হে আল্লাহ, আপনি আমার রব; আপনি ছাড়া কোনো ইলাহ নেই। আপনি আমাকে সৃষ্টি করেছেন এবং আমি আপনার বান্দা, এবং আমি যথাসাধ্য আপনার সাথে কৃত অঙ্গীকার ও প্রতিশ্রুতির ওপর আছি। আমি যা করেছি তার অনিষ্ট থেকে আপনার কাছে আশ্রয় চাই। আমার ওপর আপনার নিয়ামত আমি স্বীকার করি এবং আমার গুনাহও স্বীকার করি; সুতরাং আমাকে ক্ষমা করুন, কারণ আপনি ছাড়া কেউ গুনাহ ক্ষমা করে না।
+[202] when: Morning and evening
+  = সকাল ও সন্ধ্যা
+[206] title: Subhan Allah wa bihamdihi, one hundred times
+  = সুবহানাল্লাহি ওয়া বিহামদিহি, একশো বার
+[207] summary: Whoever says this one hundred times in the morning and in the evening, no one will bring anything better on the Day of Resurrection than what he brings, except someone who said the same or more.
+  = যে ব্যক্তি সকালে ও সন্ধ্যায় একশো বার এটি বলে, কিয়ামতের দিন সে যা নিয়ে আসবে, তার চেয়ে উত্তম কিছু কেউ নিয়ে আসবে না, তবে সে ছাড়া, যে একই পরিমাণ বা এর চেয়ে বেশি বলেছে।
+[208] meaning: Glory be to Allah, and all praise is His.
+  = আল্লাহ পবিত্র, এবং সমস্ত প্রশংসা তাঁরই।
+[209] when: Morning and evening
+  = সকাল ও সন্ধ্যা
+[213] title: La ilaha illa Allah wahdahu..., one hundred times a day
+  = লা ইলাহা ইল্লাল্লাহু ওয়াহদাহু..., দিনে একশো বার
+[214] summary: Saying this a hundred times in a day earns the reward of freeing ten slaves, a hundred good deeds recorded, a hundred misdeeds erased, and protection from Satan for the rest of that day until evening.
+  = দিনে একশো বার এটি বললে দশজন দাস মুক্ত করার সওয়াব পাওয়া যায়, একশোটি নেকি লেখা হয়, একশোটি গুনাহ মুছে ফেলা হয়, এবং সেদিন সন্ধ্যা পর্যন্ত বাকি সময় শয়তান থেকে সুরক্ষা লাভ হয়।
+[215] meaning: There is no god but Allah alone, with no partner; His is the dominion and His is the praise, and He has power over all things.
+  = আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি একক, তাঁর কোনো শরিক নেই; রাজত্ব তাঁরই এবং প্রশংসা তাঁরই, এবং তিনি সব কিছুর ওপর ক্ষমতাবান।
+[216] when: During the day (commonly in the morning)
+  = দিনের বেলা (সাধারণত সকালে)
+[220] title: "We have reached the evening..."
+  = “আমরা সন্ধ্যায় উপনীত হয়েছি...”
+[221] summary: The Prophet ﷺ said this in the evening, affirming that all dominion belongs to Allah, asking for the good of the night and seeking refuge from its harm, from laziness, the ills of old age, and punishment in the Fire and the grave. In the morning he said the same, beginning "Asbahna wa asbaha l-mulku lillah" and referring to "this day".
+  = নবী ﷺ সন্ধ্যায় এটি বলতেন, যাতে তিনি স্বীকার করতেন যে সমস্ত রাজত্ব আল্লাহর, রাতের কল্যাণ চাইতেন, এবং এর অনিষ্ট থেকে, অলসতা থেকে, বার্ধক্যের কষ্ট থেকে, এবং জাহান্নাম ও কবরের শাস্তি থেকে আশ্রয় চাইতেন। সকালে তিনি একই কথা বলতেন, “আসবাহনা ওয়া আসবাহাল মুলকু লিল্লাহ” দিয়ে শুরু করে এবং “এই দিন” উল্লেখ করে।
+[222] meaning: We have reached the evening and all dominion has reached it belonging to Allah; praise is for Allah. There is no god but Allah alone, with no partner; His is the dominion and the praise, and He has power over all things. My Lord, I ask You for the good of this night and what follows it, and I seek refuge in You from the harm of this night and what follows it. My Lord, I seek refuge in You from laziness and the hardships of old age. My Lord, I seek refuge in You from punishment in the Fire and in the grave.
+  = আমরা সন্ধ্যায় উপনীত হয়েছি, এবং সমস্ত রাজত্বও আল্লাহর জন্য সন্ধ্যায় উপনীত হয়েছে; সমস্ত প্রশংসা আল্লাহর। আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি একক, তাঁর কোনো শরিক নেই; রাজত্ব ও প্রশংসা তাঁরই, এবং তিনি সব কিছুর ওপর ক্ষমতাবান। হে আমার রব, আমি আপনার কাছে এই রাতের কল্যাণ এবং এর পরবর্তী সময়ের কল্যাণ চাই, এবং এই রাতের অনিষ্ট ও এর পরবর্তী সময়ের অনিষ্ট থেকে আপনার কাছে আশ্রয় চাই। হে আমার রব, আমি অলসতা ও বার্ধক্যের কষ্ট থেকে আপনার কাছে আশ্রয় চাই। হে আমার রব, আমি জাহান্নামের শাস্তি ও কবরের শাস্তি থেকে আপনার কাছে আশ্রয় চাই।
+[223] when: Evening (morning version: "asbahna wa asbaha l-mulku lillah" and "this day")
+  = সন্ধ্যা (সকালের সংস্করণ: “আসবাহনা ওয়া আসবাহাল মুলকু লিল্লাহ” এবং “এই দিন”)
+[228] title: "In the name of Allah, with whose name nothing can harm"
+  = “আল্লাহর নামে, যাঁর নামের সাথে কোনো কিছুই ক্ষতি করতে পারে না”
+[229] summary: Whoever says this three times in the morning or evening will not be struck by sudden calamity until the next evening or morning.
+  = যে ব্যক্তি সকালে বা সন্ধ্যায় তিনবার এটি বলে, পরবর্তী সন্ধ্যা বা সকাল পর্যন্ত কোনো আকস্মিক বিপদ তাকে আক্রান্ত করবে না।
+[230] meaning: In the name of Allah, with whose name nothing on earth or in the heavens can cause harm; He is the All-Hearing, the All-Knowing.
+  = আল্লাহর নামে, যাঁর নামের সাথে জমিনে বা আসমানে কোনো কিছুই ক্ষতি করতে পারে না; তিনি সর্বশ্রোতা, সর্বজ্ঞ।
+[231] when: Morning and evening
+  = সকাল ও সন্ধ্যা
+[235] title: Al-Ikhlas, al-Falaq and an-Nas, three times
+  = সূরা ইখলাস, ফালাক ও নাস, তিনবার
+[236] summary: The Prophet ﷺ told Abdullah ibn Khubayb to recite Qul huwa Allahu ahad and the two mu'awwidhat three times in the evening and morning, and that they would suffice him against everything.
+  = নবী ﷺ আবদুল্লাহ ইবনে খুবাইবকে সন্ধ্যায় ও সকালে তিনবার করে “কুল হুওয়াল্লাহু আহাদ” এবং দুই মুআউওয়িযাত পাঠ করতে বলেছিলেন, এবং বলেছিলেন যে এগুলো সব কিছুর বিপরীতে তাঁর জন্য যথেষ্ট হবে।
+[237] when: Morning and evening
+  = সকাল ও সন্ধ্যা
+[242] title: Seeking refuge in Allah's perfect words
+  = আল্লাহর পরিপূর্ণ কালিমাসমূহের আশ্রয় চাওয়া
+[243] summary: Whoever stops at a place, or reaches the evening, and says this will not be harmed by anything until leaving that place.
+  = যে ব্যক্তি কোনো স্থানে যাত্রাবিরতি করে, অথবা সন্ধ্যায় উপনীত হয়, এবং এটি বলে, ওই স্থান ত্যাগ করা পর্যন্ত কোনো কিছু তার ক্ষতি করবে না।
+[244] meaning: I seek refuge in Allah's perfect words from the harm of what He has created.
+  = আল্লাহ যা সৃষ্টি করেছেন তার অনিষ্ট থেকে আমি আল্লাহর পরিপূর্ণ কালিমাসমূহের আশ্রয় চাই।
+[245] when: Evening, and when stopping at a place
+  = সন্ধ্যায়, এবং কোনো স্থানে যাত্রাবিরতি করার সময়
+[250] title: "O Allah, by You we enter the morning..."
+  = “হে আল্লাহ, আপনার দ্বারাই আমরা সকালে উপনীত হই...”
+[251] summary: The Prophet ﷺ would say this in the morning and a matching version in the evening, acknowledging that life, death and resurrection are all by Allah's will.
+  = নবী ﷺ সকালে এটি এবং সন্ধ্যায় এর অনুরূপ একটি সংস্করণ বলতেন, যাতে স্বীকার করা হয় যে জীবন, মৃত্যু ও পুনরুত্থান সবই আল্লাহর ইচ্ছায়।
+[252] meaning: O Allah, by You we enter the morning and by You we enter the evening; by You we live and by You we die, and to You is the resurrection. (The evening version begins: by You we enter the evening...)
+  = হে আল্লাহ, আপনার দ্বারাই আমরা সকালে উপনীত হই এবং আপনার দ্বারাই সন্ধ্যায় উপনীত হই; আপনার দ্বারাই আমরা বাঁচি ও আপনার দ্বারাই মরি, এবং আপনার কাছেই পুনরুত্থান। (সন্ধ্যার সংস্করণ শুরু হয়: আপনার দ্বারাই আমরা সন্ধ্যায় উপনীত হই...)
+[253] when: First line in the morning, second line in the evening
+  = প্রথম লাইন সকালে, দ্বিতীয় লাইন সন্ধ্যায়
+[257] title: Du'as Around the Prayer
+  = নামাজ-সংশ্লিষ্ট দোয়া
+[258] intro: Supplications reported for the adhan, the masjid and within the prayer itself, along with the times when du'a is especially hoped to be answered.
+  = আযান, মসজিদ এবং নামাজের ভেতরের জন্য বর্ণিত দোয়াসমূহ, সাথে সেই সময়গুলো, যখন দোয়া কবুল হওয়ার বিশেষ আশা করা যায়।
+[259] title: Responding to the adhan and the du'a after it
+  = আযানের জবাব দেওয়া এবং এর পরের দোয়া
+[260] summary: When hearing the mu'adhdhin, repeat his words, then send blessings on the Prophet ﷺ and ask Allah to grant him al-wasilah. Whoever says this du'a after the call will be granted the Prophet's intercession on the Day of Resurrection.
+  = মুয়াজ্জিনের আযান শুনলে তাঁর কথাগুলো পুনরাবৃত্তি করুন, এরপর নবী ﷺ-এর ওপর দরুদ পাঠ করুন এবং আল্লাহর কাছে তাঁর জন্য ওয়াসিলা চান। যে ব্যক্তি আযানের পর এই দোয়া পড়ে, কিয়ামতের দিন সে নবীর শাফায়াত লাভ করবে।
+[261] meaning: O Allah, Lord of this complete call and of the prayer about to be established, grant Muhammad al-wasilah and excellence, and raise him to the praised station You promised him.
+  = হে আল্লাহ, এই পরিপূর্ণ আহ্বান এবং প্রতিষ্ঠিত হতে যাওয়া নামাজের রব, মুহাম্মাদকে ওয়াসিলা ও শ্রেষ্ঠত্ব দান করুন, এবং তাঁকে সেই প্রশংসিত স্থানে উন্নীত করুন, যার প্রতিশ্রুতি আপনি তাঁকে দিয়েছেন।
+[262] when: After the adhan ends
+  = আযান শেষ হওয়ার পর
+[267] title: Du'a between the adhan and the iqamah
+  = আযান ও ইকামতের মাঝে দোয়া
+[268] summary: The Prophet ﷺ said that a supplication made between the adhan and the iqamah is not rejected.
+  = নবী ﷺ বলেছেন, আযান ও ইকামতের মাঝে করা দোয়া ফিরিয়ে দেওয়া হয় না।
+[269] when: Between the adhan and the iqamah
+  = আযান ও ইকামতের মাঝে
+[273] title: Entering and leaving the masjid
+  = মসজিদে প্রবেশ ও বের হওয়া
+[274] summary: The Prophet ﷺ taught one du'a for entering the masjid, asking for the doors of Allah's mercy to be opened, and another for leaving, asking for His bounty.
+  = নবী ﷺ মসজিদে প্রবেশের জন্য একটি দোয়া শিখিয়েছেন, যাতে আল্লাহর রহমতের দরজা খুলে দেওয়ার প্রার্থনা করা হয়, এবং বের হওয়ার জন্য আরেকটি, যাতে তাঁর অনুগ্রহ চাওয়া হয়।
+[275] meaning: Entering: O Allah, open for me the doors of Your mercy. Leaving: O Allah, I ask You of Your bounty.
+  = প্রবেশের সময়: হে আল্লাহ, আমার জন্য আপনার রহমতের দরজাগুলো খুলে দিন। বের হওয়ার সময়: হে আল্লাহ, আমি আপনার কাছে আপনার অনুগ্রহ প্রার্থনা করি।
+[276] when: First line on entering, second line on leaving
+  = প্রথম লাইন প্রবেশের সময়, দ্বিতীয় লাইন বের হওয়ার সময়
+[279] title: Opening du'a (istiftah)
+  = নামাজ শুরুর দোয়া (ইস্তিফতাহ)
+[280] summary: After the opening takbir and before reciting, the Prophet ﷺ would pause briefly and say this du'a, asking Allah to distance him from his sins and to cleanse him of them.
+  = তাকবিরে তাহরিমার পর এবং কিরাত শুরুর আগে নবী ﷺ কিছুক্ষণ থেমে এই দোয়া পড়তেন, যাতে তিনি আল্লাহর কাছে প্রার্থনা করতেন যেন তাঁকে তাঁর গুনাহ থেকে দূরে রাখা হয় এবং তা থেকে পরিচ্ছন্ন করা হয়।
+[281] meaning: O Allah, put as much distance between me and my sins as You have put between east and west. O Allah, cleanse me of sins as a white garment is cleansed of dirt. O Allah, wash away my sins with water, snow and hail.
+  = হে আল্লাহ, আমার ও আমার গুনাহগুলোর মধ্যে এমন দূরত্ব সৃষ্টি করে দিন, যেমন দূরত্ব আপনি পূর্ব ও পশ্চিমের মধ্যে সৃষ্টি করেছেন। হে আল্লাহ, আমাকে গুনাহ থেকে এমনভাবে পরিষ্কার করুন, যেমন সাদা কাপড় ময়লা থেকে পরিষ্কার করা হয়। হে আল্লাহ, আমার গুনাহগুলো পানি, বরফ ও শিলা দিয়ে ধুয়ে দিন।
+[282] when: After the opening takbir, before al-Fatiha
+  = তাকবিরে তাহরিমার পর, সূরা ফাতিহার আগে
+[283] differences: Several opening du'as are authentically reported. The schools differ on which wording they favour, and the Maliki school does not generally recite an opening du'a in obligatory prayers.
+  = শুরুর একাধিক দোয়া সহিহভাবে বর্ণিত আছে। কোন শব্দরূপকে প্রাধান্য দেওয়া হবে, তা নিয়ে মাজহাবগুলোর মধ্যে ভিন্নতা আছে, এবং মালিকি মাজহাবে সাধারণত ফরজ নামাজে শুরুর দোয়া পড়া হয় না।
+[287] title: Du'a in prostration
+  = সিজদায় দোয়া
+[288] summary: The Prophet ﷺ said that a servant is closest to his Lord while prostrating, so increase in supplication then.
+  = নবী ﷺ বলেছেন, বান্দা সিজদারত অবস্থায় তার রবের সবচেয়ে নিকটবর্তী থাকে, তাই তখন বেশি বেশি দোয়া করো।
+[289] meaning: A servant is nearest to his Lord while in prostration, so make plenty of du'a.
+  = বান্দা সিজদারত অবস্থায় তার রবের সবচেয়ে নিকটবর্তী থাকে, সুতরাং তোমরা বেশি বেশি দোয়া করো।
+[290] when: In sujud
+  = সিজদায়
+[291] differences: Some schools, notably the Hanafi, hold that personal du'a within obligatory prayers should be in Arabic and in wording close to the Qur'an and Sunnah; others allow more latitude.
+  = কিছু মাজহাব, বিশেষত হানাফি মাজহাব, মনে করে যে ফরজ নামাজে ব্যক্তিগত দোয়া আরবিতে এবং কুরআন ও সুন্নাহর কাছাকাছি শব্দে হওয়া উচিত; অন্যরা এ বিষয়ে বেশি অবকাশ দেয়।
+[295] title: Du'a of Abu Bakr before the taslim
+  = সালামের আগে আবু বকরের দোয়া
+[296] summary: Abu Bakr asked the Prophet ﷺ for a du'a to say in his prayer, and was taught this confession of wrongdoing and request for forgiveness and mercy.
+  = আবু বকর নবী ﷺ-এর কাছে নামাজে পড়ার জন্য একটি দোয়া চেয়েছিলেন, এবং তাঁকে এই দোয়া শেখানো হয়েছিল, যাতে নিজের অন্যায়ের স্বীকারোক্তি এবং ক্ষমা ও রহমতের প্রার্থনা রয়েছে।
+[297] meaning: O Allah, I have wronged myself greatly, and none forgives sins except You; so grant me forgiveness from Yourself and have mercy on me. You are the Forgiving, the Merciful.
+  = হে আল্লাহ, আমি নিজের ওপর অনেক জুলুম করেছি, আর আপনি ছাড়া কেউ গুনাহ ক্ষমা করে না; সুতরাং আপনার পক্ষ থেকে আমাকে ক্ষমা করুন এবং আমার প্রতি রহম করুন। আপনি ক্ষমাশীল, পরম দয়ালু।
+[298] when: In the final sitting, after the tashahhud and salawat, before the taslim
+  = শেষ বৈঠকে, তাশাহহুদ ও দরুদের পর, সালামের আগে
+[302] title: Seeking refuge from four things
+  = চারটি বিষয় থেকে আশ্রয় চাওয়া
+[303] summary: The Prophet ﷺ instructed that after the tashahhud one should seek refuge in Allah from four things: the punishment of Hell, the punishment of the grave, the trials of life and death, and the evil of the trial of the False Messiah.
+  = নবী ﷺ নির্দেশ দিয়েছেন যে তাশাহহুদের পর চারটি বিষয় থেকে আল্লাহর কাছে আশ্রয় চাওয়া উচিত: জাহান্নামের শাস্তি, কবরের শাস্তি, জীবন ও মৃত্যুর ফিতনা, এবং মাসিহ দাজ্জালের ফিতনার অনিষ্ট।
+[304] meaning: O Allah, I seek refuge in You from the punishment of Hell, from the punishment of the grave, from the trials of life and death, and from the evil of the trial of the False Messiah.
+  = হে আল্লাহ, আমি আপনার কাছে আশ্রয় চাই জাহান্নামের শাস্তি থেকে, কবরের শাস্তি থেকে, জীবন ও মৃত্যুর ফিতনা থেকে, এবং মাসিহ দাজ্জালের ফিতনার অনিষ্ট থেকে।
+[305] when: After the final tashahhud, before the taslim
+  = শেষ তাশাহহুদের পর, সালামের আগে
+[306] differences: Most scholars regard this as strongly recommended; a minority held it to be obligatory.
+  = অধিকাংশ আলেম এটিকে অত্যন্ত মুস্তাহাব মনে করেন; অল্পসংখ্যক আলেম একে আবশ্যক বলেছেন।
+[311] title: Missed Prayers
+  = ছুটে যাওয়া নামাজ
+[313] intro: What the schools say about making up missed prayers, and about the prayers at the start and end of a woman's period. The views differ, so follow your school or the scholar whose fatwas you follow. The tracker can't tell why a prayer was missed, so mark what you owe by that view.
+  = ছুটে যাওয়া নামাজ কাজা করা এবং নারীর ঋতুস্রাব শুরু ও শেষ হওয়ার সময়ের নামাজ সম্পর্কে মাজহাবগুলো কী বলে। এ বিষয়ে বিভিন্ন মত রয়েছে, তাই নিজের মাজহাব অনুসরণ করুন অথবা যে আলেমের ফতোয়া মেনে চলেন, তাঁর ফতোয়া অনুযায়ী আমল করুন। ট্র্যাকার বুঝতে পারে না নামাজ কেন ছুটেছে, তাই সেই মত অনুযায়ী যেসব নামাজের কাজা আপনার ওপর আবশ্যক, সেগুলো চিহ্নিত করুন।
+[314] title: A prayer missed through sleep or forgetting
+  = ঘুম বা ভুলে যাওয়ার কারণে ছুটে যাওয়া নামাজ
+[315] summary: The Prophet ﷺ said that whoever misses a prayer through sleep or forgets it should pray it when they remember it. Every view in this section agrees that such a prayer is made up, including the scholars who hold that a prayer left on purpose is not.
+  = নবী ﷺ বলেছেন, যে ব্যক্তির ঘুমের কারণে নামাজ ছুটে যায় বা যে নামাজ পড়তে ভুলে যায়, তার যখন মনে পড়বে তখন সে তা পড়ে নেবে। এই অংশে উল্লিখিত সব মতের আলেমরা একমত যে এমন নামাজ কাজা করতে হয়। এমনকি যাঁরা মনে করেন ইচ্ছাকৃতভাবে ছেড়ে দেওয়া নামাজের কাজা নেই, তাঁরাও এ বিষয়ে একমত।
+[319] title: Making up a prayer missed on purpose
+  = ইচ্ছাকৃতভাবে ছেড়ে দেওয়া নামাজের কাজা
+[320] summary: When a prayer is left on purpose until its time has ended, the four schools hold that it must still be made up. Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that it is not made up: the person repents and prays more voluntary prayers.
+  = কোনো নামাজ ইচ্ছাকৃতভাবে ছেড়ে দিলে এবং তার সময় পার হয়ে গেলে, চার মাজহাবের মতে তবুও তা কাজা করা আবশ্যক। ইবনে তাইমিয়া, ইবনে বায ও ইবনে উসাইমিনের মত ছিল যে এর কাজা নেই: ব্যক্তি তওবা করবে এবং বেশি করে নফল নামাজ পড়বে।
+[321] differences: IslamQA also names al-Albani among those who hold that such a prayer is not made up. All of them agree that a prayer missed through sleep or forgetting is made up.
+  = IslamQA আলবানিকেও তাঁদের মধ্যে গণ্য করে যাঁরা মনে করেন এমন নামাজের কাজা নেই। তাঁরা সবাই একমত যে ঘুম বা ভুলে যাওয়ার কারণে ছুটে যাওয়া নামাজ কাজা করতে হয়।
+[326] view: It must be made up. SeekersGuidance notes that the four schools agree on this and that al-Nawawi recorded a consensus on it, which Ibn Hazm went against.
+  = এটি কাজা করা আবশ্যক। SeekersGuidance উল্লেখ করে যে চার মাজহাব এ বিষয়ে একমত এবং ইমাম নববী এ বিষয়ে ইজমা বর্ণনা করেছেন, যার বিরোধিতা করেছেন ইবনে হাজম।
+[328] view: Making up a prayer left on purpose is neither prescribed nor valid; one prays more voluntary prayers instead (al-Ikhtiyarat, p. 34).
+  = ইচ্ছাকৃতভাবে ছেড়ে দেওয়া নামাজের কাজা শরিয়তসম্মতও নয়, সহিহও নয়; এর বদলে বেশি করে নফল নামাজ পড়বে (আল-ইখতিয়ারাত, পৃ. 34)।
+[330] view: The stronger view is that it is not made up, because an act of worship with a set time, delayed without excuse until that time has ended, is not accepted (Majmuʿ Fatawa, vol. 19, question 45).
+  = অধিক শক্তিশালী মত হলো এর কাজা নেই, কারণ নির্দিষ্ট সময়ের কোনো ইবাদত বিনা ওজরে এত দেরিতে করা হলে যে তার নির্ধারিত সময় পার হয়ে যায়, তা কবুল হয় না (মাজমু আল-ফাতাওয়া, খণ্ড 19, প্রশ্ন 45)।
+[332] view: Sincere repentance is enough and there is nothing to make up; from then on one prays every prayer in its time.
+  = আন্তরিক তওবাই যথেষ্ট এবং কোনো কাজা নেই; এরপর থেকে প্রতিটি নামাজ তার সময়ে পড়তে হবে।
+[337] title: When a period starts after a prayer's time has begun
+  = নামাজের সময় শুরু হওয়ার পরে ঋতুস্রাব শুরু হলে
+[338] summary: Prayers missed during a period are not made up: ʿAʾishah said that in the Prophet's ﷺ time women were not told to make them up. The schools differ over one prayer: the one whose time had begun before the period started and that had not yet been prayed. In the tracker, mark that prayer as missed if your view counts it as owed, and leave it as excused if not.
+  = ঋতুস্রাবের সময় ছুটে যাওয়া নামাজের কাজা নেই: আয়েশা বলেছেন, নবী ﷺ-এর যুগে নারীদের সেগুলো কাজা করার নির্দেশ দেওয়া হতো না। মাজহাবগুলোর মতভেদ একটি নামাজ নিয়ে: যে নামাজের সময় ঋতুস্রাব শুরু হওয়ার আগেই শুরু হয়েছিল, কিন্তু নামাজটি তখনো পড়া হয়নি। আপনি যে মত অনুসরণ করেন, সে অনুযায়ী এর কাজা আবশ্যক হলে ট্র্যাকারে এটিকে "ছুটে গেছে" হিসেবে চিহ্নিত করুন, নইলে "ওজর" হিসেবেই রেখে দিন।
+[340] view: Not owed: what counts is her state at the end of the prayer's time. Dar al-Ifta al-Misriyyah gives this as the Hanafi view and the one it chooses for fatwa.
+  = কাজা আবশ্যক নয়: বিবেচ্য হলো নামাজের সময় শেষে তার অবস্থা। দারুল ইফতা আল-মিসরিয়া একে হানাফি মত বলে উল্লেখ করে এবং ফতোয়ার জন্য এটিই গ্রহণ করে।
+[342] view: Not owed if the period starts before the prayer's time has become short. Islamweb adds that Ibn Taymiyyah held the same.
+  = নামাজের সময় অল্প হয়ে আসার আগে ঋতুস্রাব শুরু হলে কাজা আবশ্যক নয়। ইসলামওয়েব আরও উল্লেখ করে যে ইবনে তাইমিয়ারও একই মত ছিল।
+[344] view: Owed if enough of the time had passed for her to pray it before the period started; otherwise not owed.
+  = ঋতুস্রাব শুরুর আগে নামাজটি পড়ার মতো যথেষ্ট সময় পার হয়ে থাকলে কাজা আবশ্যক; অন্যথায় আবশ্যক নয়।
+[346] view: Owed if she caught as much of the prayer's time as it takes to say the opening takbir (al-Buhuti, Kashshaf al-Qinaʿ 1/260).
+  = নামাজের সময়ের মধ্যে তাকবিরে তাহরিমা বলার পরিমাণ সময় পেয়ে থাকলে কাজা আবশ্যক (আল-বুহুতি, কাশশাফ আল-কিনা 1/260)।
+[348] view: Owed only if the period started when too little of the prayer's time was left to pray it (Majmuʿ al-Fatawa 21/101–102).
+  = কেবল তখনই কাজা আবশ্যক, যখন নামাজের সময় এত কম বাকি থাকতে ঋতুস্রাব শুরু হয় যে নামাজটি পড়া সম্ভব ছিল না (মাজমু আল-ফাতাওয়া 21/101–102)।
+[350] view: Owed if enough time for one rakʿah had passed before the period started; she makes it up as soon as she is clean. In al-Sharh al-Mumtiʿ (2/131) he calls the case for not making it up very strong, and making it up the more prudent course.
+  = ঋতুস্রাব শুরুর আগে এক রাকাত পরিমাণ সময় পার হয়ে থাকলে কাজা আবশ্যক; পবিত্র হওয়ার সঙ্গে সঙ্গে সে তা কাজা করবে। আশ-শারহুল মুমতি (2/131)-তে তিনি কাজা না করার দলিলকে খুব শক্তিশালী বলেছেন, আর কাজা করাকে বেশি সতর্কতাপূর্ণ পথ বলেছেন।
+[354] title: When a period ends before a prayer's time ends
+  = নামাজের সময় শেষ হওয়ার আগে ঋতুস্রাব শেষ হলে
+[355] summary: If a period ends while a prayer's time is still running, she prays that prayer. The views differ on how much time must remain, and on whether the earlier prayer that can be joined with it is owed too. If such a prayer was not prayed, mark it as missed in the tracker.
+  = নামাজের সময় বাকি থাকতেই ঋতুস্রাব শেষ হলে সে সেই নামাজ পড়বে। কতটা সময় বাকি থাকতে হবে এবং এর সঙ্গে একত্রে পড়া যায় এমন আগের নামাজটিও আবশ্যক কি না, এ নিয়ে মতভেদ আছে। এমন নামাজ পড়া না হলে ট্র্যাকারে তা "ছুটে গেছে" হিসেবে চিহ্নিত করুন।
+[357] view: Owed if enough time remains for ghusl, getting dressed and the opening takbir.
+  = গোসল করা, কাপড় পরা ও তাকবিরে তাহরিমা বলার মতো সময় বাকি থাকলে নামাজ আদায় করা আবশ্যক।
+[358] view: She prays that prayer and the one joined to it: Dhuhr and Asr if she is clean before sunset, Maghrib and Isha if before dawn, and Fajr if before sunrise. A report from Malik makes the earlier prayer owed only if enough time is left for five rakʿahs.
+  = সে সেই নামাজ এবং এর সঙ্গে একত্রে পড়া যায় এমন নামাজটি পড়বে: সূর্যাস্তের আগে পবিত্র হলে যোহর ও আসর, সুবহে সাদিকের আগে পবিত্র হলে মাগরিব ও এশা, আর সূর্যোদয়ের আগে পবিত্র হলে ফজর। ইমাম মালিক থেকে বর্ণিত এক মতে, পাঁচ রাকাত পরিমাণ সময় বাকি থাকলেই কেবল আগের নামাজটি আবশ্যক হয়।
+[360] view: She prays Dhuhr and Asr if she is clean before sunset, Maghrib and Isha if before dawn, and Fajr if before sunrise (Fatawa al-Lajnah al-Daʾimah 6/161).
+  = সূর্যাস্তের আগে পবিত্র হলে সে যোহর ও আসর পড়বে, সুবহে সাদিকের আগে পবিত্র হলে মাগরিব ও এশা, আর সূর্যোদয়ের আগে পবিত্র হলে ফজর (ফাতাওয়া আল-লাজনা আদ-দাইমা 6/161)।

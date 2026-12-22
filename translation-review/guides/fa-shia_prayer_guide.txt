@@ -1,0 +1,336 @@
+[1] title: The Prayer in Jaʿfari Practice
+  = نماز در فقه جعفری
+[3] disclaimer: This guide summarises the daily prayer as set out in the rulings of Sayyid Ali al-Sistani, with narrations from the Ahl al-Bayt (ʿa) and their gradings as Thaqalayn shows them, for general learning. Shia Muslims follow the rulings of their own marjaʿ, and the marājiʿ differ on some details. It is not a fatwa: please check your marjaʿ's rulings or ask your local centre.
+  = این راهنما نماز روزانه را چنان‌که در احکام سید علی سیستانی آمده است، همراه با روایاتی از اهل بیت (ع) و درجهٔ آنها آن‌گونه که Thaqalayn نشان می‌دهد، برای آموزش عمومی به‌اختصار می‌آورد. مسلمانان شیعه از احکام مرجع تقلید خود پیروی می‌کنند و مراجع در برخی جزئیات نظر متفاوتی دارند. این راهنما فتوا نیست: لطفاً احکام مرجع تقلید خود را بررسی کنید یا از مرکز محلی خود بپرسید.
+[4] title: Rakʿahs and Nāfilah of Each Prayer
+  = رکعت‌ها و نافلهٔ هر نماز
+[6] intro: Seventeen rakʿahs are obligatory each day. The daily nāfilah prayers add thirty-four, for fifty-one in all, as narrated from the Imams of the Ahl al-Bayt (ʿa). The table and the times in the notes follow the rulings of Sayyid al-Sistani.
+  = هر روز هفده رکعت واجب است. نافله‌های روزانه سی‌وچهار رکعت می‌افزایند و مجموع به پنجاه‌ویک می‌رسد، چنان‌که از امامان اهل بیت (ع) روایت شده است. جدول و اوقاتی که در یادداشت‌ها آمده بر پایهٔ احکام سید سیستانی است.
+[8] notes: Ṣubḥ is prayed from true dawn, when the whiteness spreads across the eastern sky, until sunrise. Its 2-rakʿah nāfilah comes before it; if it is delayed until the eastern sky reddens, it is better to pray Ṣubḥ first.
+  = نماز صبح از فجر صادق، هنگامی که سفیدی در افق شرقی پخش می‌شود، تا طلوع آفتاب خوانده می‌شود. نافلهٔ 2 رکعتی آن پیش از آن است؛ اگر آن‌قدر به تأخیر افتد که سرخی در افق شرقی پدید آید، بهتر است نخست نماز صبح خوانده شود.
+[10] notes: Dhuhr's time begins at zawāl, when the sun passes the meridian, and it shares its time with Asr until sunset. Its 8-rakʿah nāfilah comes before it; once an object's shadow has grown by two-sevenths of its height, it is better to pray Dhuhr first. A traveller does not pray the nāfilah of Dhuhr or Asr.
+  = وقت ظهر با زوال آغاز می‌شود، هنگامی که خورشید از نصف‌النهار می‌گذرد، و تا غروب با عصر مشترک است. نافلهٔ 8 رکعتی آن پیش از آن است؛ هنگامی که سایهٔ شاخص به اندازهٔ دوهفتم طول آن افزایش یابد، بهتر است نخست ظهر خوانده شود. مسافر نافلهٔ ظهر و عصر را نمی‌خواند.
+[12] notes: Asr is prayed after Dhuhr, within the same shared time; the last stretch before sunset, long enough to pray it, belongs to Asr alone. Its 8-rakʿah nāfilah comes before it; once the shadow has grown by four-sevenths, it is better to pray Asr first.
+  = عصر پس از ظهر و در همان وقت مشترک خوانده می‌شود؛ آخرین بخش پیش از غروب، به اندازهٔ خواندن آن، مخصوص عصر است. نافلهٔ 8 رکعتی آن پیش از آن است؛ هنگامی که سایه به اندازهٔ چهارهفتم افزایش یابد، بهتر است نخست عصر خوانده شود.
+[14] notes: In Sayyid al-Sistani's rulings, Maghrib is not prayed until the redness that appears in the eastern sky after sunset has passed overhead (obligatory precaution). Maghrib and Isha share a time that ends at midnight, halfway between sunset and dawn. The 4-rakʿah nāfilah follows Maghrib; if it is delayed until the western redness has gone, it is better to pray Isha first.
+  = در احکام سید سیستانی، مغرب تا هنگامی که سرخی پدیدآمده در آسمان شرقی پس از غروب از بالای سر نگذشته است خوانده نمی‌شود (احتیاط واجب). مغرب و عشا وقتی مشترک دارند که با نیمه‌شب، یعنی نیمهٔ میان غروب و فجر، پایان می‌یابد. نافلهٔ 4 رکعتی پس از مغرب است؛ اگر آن‌قدر به تأخیر افتد که سرخی مغربی از میان برود، بهتر است نخست عشا خوانده شود.
+[15] sunnahAfter: 2 (sitting, counted as 1)
+  = 2 (نشسته، 1 حساب می‌شود)
+[16] notes: Isha follows Maghrib and, for someone in normal circumstances, its time ends at midnight; someone who missed it through forgetfulness, oversleeping or a similar reason may pray until dawn. Its nāfilah is 2 rakʿahs prayed sitting (obligatory precaution) and counted as one; its time runs until midnight and it is better prayed straight after Isha. A traveller may pray it with the intention of rajāʾ.
+  = عشا پس از مغرب است و برای کسی که در شرایط عادی است، وقت آن با نیمه‌شب پایان می‌یابد؛ کسی که به سبب فراموشی، خواب ماندن یا مانند آن آن را از دست داده، می‌تواند تا فجر بخواند. نافلهٔ آن 2 رکعت است که نشسته خوانده می‌شود (احتیاط واجب) و یک رکعت حساب می‌شود؛ وقت آن تا نیمه‌شب است و بهتر است بلافاصله پس از عشا خوانده شود. مسافر می‌تواند آن را به قصد رجا بخواند.
+[17] sunnahBefore: 20 (Friday nāfilah)
+  = 20 (نافلهٔ روز جمعه)
+[18] notes: The Friday prayer is 2 rakʿahs with two sermons before it. In Sayyid al-Sistani's rulings it is an optional obligation (al-wājib al-takhyīrī): one may pray it, when all its conditions are met, or pray Dhuhr. On Friday, 4 rakʿahs are added to the 16 of the Dhuhr and Asr nāfilah; it is better to pray all 20 before zawāl except 2, which are better at zawāl.
+  = نماز جمعه 2 رکعت است و دو خطبه پیش از آن. در احکام سید سیستانی واجب تخییری است: می‌توان، هنگامی که همهٔ شرایطش فراهم باشد، آن را خواند یا نماز ظهر خواند. در روز جمعه 4 رکعت به 16 رکعت نافلهٔ ظهر و عصر افزوده می‌شود؛ بهتر است همهٔ 20 رکعت پیش از زوال خوانده شود جز 2 رکعت که بهتر است هنگام زوال باشد.
+[20] notes: Ṣalāt al-Layl (the night prayer, also called ṣalāt al-tahajjud) is 11 rakʿahs: 8 of the night nāfilah, 2 of shafʿ and 1 of witr. Most jurists hold that its time begins at midnight; Sayyid al-Sistani calls this the recommended precaution and better, and holds that it may also be prayed from the start of the night until dawn, best near dawn.
+  = نماز شب (که نماز تهجد نیز نامیده می‌شود) 11 رکعت است: 8 رکعت نافلهٔ شب، 2 رکعت شفع و 1 رکعت وتر. بیشتر فقها بر آن‌اند که وقت آن از نیمه‌شب آغاز می‌شود؛ سید سیستانی این را احتیاط مستحب و بهتر می‌داند، و بر آن است که از آغاز شب تا فجر نیز می‌توان آن را خواند، و بهترین وقت نزدیک فجر است.
+[21] title: Fifty-one rakʿahs a day
+  = پنجاه‌ویک رکعت در روز
+[22] summary: Imam al-Ṣādiq (ʿa) said the obligatory and nāfilah prayers are fifty-one rakʿahs: seventeen obligatory and thirty-four nāfilah, with the two rakʿahs after Isha prayed sitting and counted as one. Imam al-Riḍā (ʿa) gave the same number, and Imam al-Ṣādiq (ʿa) said the Prophet ﷺ prayed twice as many voluntary rakʿahs as obligatory ones.
+  = امام صادق (ع) فرمود نمازهای واجب و نافله پنجاه‌ویک رکعت است: هفده رکعت واجب و سی‌وچهار رکعت نافله، و دو رکعت پس از عشا نشسته خوانده می‌شود و یک رکعت حساب می‌شود. امام رضا (ع) همین شمار را فرمود، و امام صادق (ع) فرمود که پیامبر ﷺ دو برابر رکعت‌های واجب، نماز مستحب می‌خواند.
+[23] differences: Sayyid al-Sistani lists the thirty-four as 8 before Dhuhr, 8 before Asr, 4 after Maghrib, 2 after Isha (sitting, counted as one), 11 of the night prayer and 2 before Ṣubḥ, and says that, among the recommended prayers, the daily nāfilah are the more strongly recommended.
+  = سید سیستانی سی‌وچهار رکعت را چنین برمی‌شمارد: 8 پیش از ظهر، 8 پیش از عصر، 4 پس از مغرب، 2 پس از عشا (نشسته، یک رکعت حساب می‌شود)، 11 رکعت نماز شب و 2 پیش از صبح، و می‌گوید که در میان نمازهای مستحب، نافله‌های روزانه مؤکدترند.
+[28] title: Times of the five prayers
+  = اوقات نمازهای پنج‌گانه
+[29] summary: Dhuhr and Asr share a time from zawāl until sunset, and Maghrib and Isha from Maghrib until midnight. In each pair, the first stretch, long enough to pray the first prayer, belongs to it alone, the last stretch belongs to the second, and the time between is shared. Ṣubḥ runs from true dawn until sunrise.
+  = ظهر و عصر از زوال تا غروب وقت مشترک دارند، و مغرب و عشا از مغرب تا نیمه‌شب. در هر جفت، بخش نخست، به اندازهٔ خواندن نماز اول، مخصوص آن است، بخش پایانی مخصوص نماز دوم است، و میان آن دو مشترک است. وقت نماز صبح از فجر صادق تا طلوع آفتاب است.
+[30] when: Midnight here is halfway between sunset and dawn, not 12 a.m.
+  = نیمه‌شب در اینجا نیمهٔ میان غروب و فجر است، نه ساعت 12 شب.
+[31] differences: Someone who wilfully delays Maghrib and Isha past midnight must, by obligatory precaution, still pray them before dawn, without the intention of praying them on time or as qaḍāʾ.
+  = کسی که عمداً مغرب و عشا را تا پس از نیمه‌شب به تأخیر اندازد، بنابر احتیاط واجب باید آنها را پیش از فجر بخواند، بدون نیت ادا یا قضا.
+[36] title: Prime times (waqt al-faḍīlah)
+  = وقت فضیلت
+[37] summary: In the Minhāj al-Ṣāliḥīn, the prime time of Dhuhr runs from zawāl until an object's shadow grows by four-sevenths of its height, and of Asr from two-sevenths to six-sevenths. Maghrib's prime time lasts until the western redness disappears (for a traveller, until a quarter of the night), Isha's from then until a third of the night, and Ṣubḥ's from dawn until the light spreads across the sky.
+  = در منهاج الصالحین، وقت فضیلت ظهر از زوال است تا هنگامی که سایهٔ شاخص به اندازهٔ چهارهفتم طول آن افزایش یابد، و وقت فضیلت عصر از دوهفتم تا شش‌هفتم. وقت فضیلت مغرب تا از میان رفتن سرخی مغربی است (برای مسافر تا یک‌چهارم شب)، عشا از آن هنگام تا یک‌سوم شب، و صبح از فجر تا پخش شدن روشنی در آسمان.
+[38] differences: The Minhāj adds that it is better, even for someone praying the nāfilah, not to delay Dhuhr past two-sevenths or Asr past four-sevenths, and that praying early within each prime time is better. In intense heat the prime time of Dhuhr and Asr extends further.
+  = منهاج می‌افزاید که بهتر است، حتی برای کسی که نافله می‌خواند، ظهر را از دوهفتم و عصر را از چهارهفتم به تأخیر نیندازد، و زود خواندن در هر وقت فضیلت بهتر است. در گرمای شدید، وقت فضیلت ظهر و عصر بیشتر امتداد می‌یابد.
+[43] title: When each nāfilah is prayed
+  = هر نافله چه هنگام خوانده می‌شود
+[44] summary: The nāfilah of Dhuhr and Asr is prayed before each obligatory prayer, that of Maghrib and Isha after it, and that of Ṣubḥ before Ṣubḥ. Each has a point after which it is better to pray the obligatory prayer first: for Dhuhr when the shadow has grown by two-sevenths, for Asr at four-sevenths, and for Ṣubḥ when the eastern sky reddens; once the western redness has gone, Isha is better prayed before the nāfilah of Maghrib.
+  = نافلهٔ ظهر و عصر پیش از هر نماز واجب، نافلهٔ مغرب و عشا پس از آن، و نافلهٔ صبح پیش از نماز صبح خوانده می‌شود. هر کدام حدی دارد که پس از آن بهتر است نماز واجب مقدم شود: برای ظهر هنگامی که سایه دوهفتم افزایش یابد، برای عصر در چهارهفتم، و برای صبح هنگامی که سرخی در افق شرقی پدید آید؛ و چون سرخی مغربی از میان برود، بهتر است عشا پیش از نافلهٔ مغرب خوانده شود.
+[45] differences: If one rakʿah of the Dhuhr or Asr nāfilah was prayed before that point, it is better to complete the nāfilah first. On days other than Friday, the Dhuhr and Asr nāfilah may be prayed before zawāl by someone with an excuse, even an ordinary one.
+  = اگر یک رکعت از نافلهٔ ظهر یا عصر پیش از آن حد خوانده شده باشد، بهتر است نخست نافله تمام شود. در روزهای غیر جمعه، کسی که عذری دارد، حتی عذری عرفی، می‌تواند نافلهٔ ظهر و عصر را پیش از زوال بخواند.
+[50] title: Nāfilah while sitting or travelling
+  = نافلهٔ نشسته و در سفر
+[51] summary: Nāfilah prayers may be prayed sitting by choice, and two sitting rakʿahs need not then be counted as one, although standing is better, except for the nāfilah of Isha, which is prayed sitting. A traveller does not pray the nāfilah of Dhuhr and Asr, and may pray the nāfilah of Isha with the intention of rajāʾ (in the hope that it is wanted by Allah).
+  = نافله‌ها را می‌توان به اختیار نشسته خواند، و در این صورت لازم نیست دو رکعت نشسته یک رکعت حساب شود، هرچند ایستاده خواندن بهتر است، جز نافلهٔ عشا که نشسته خوانده می‌شود. مسافر نافلهٔ ظهر و عصر را نمی‌خواند، و می‌تواند نافلهٔ عشا را به قصد رجا (به امید آنکه مطلوب خداوند باشد) بخواند.
+[55] title: The Friday prayer and Friday nāfilah
+  = نماز جمعه و نافلهٔ روز جمعه
+[56] summary: The Friday prayer is two rakʿahs like Ṣubḥ, with two sermons before it, and it replaces Dhuhr for whoever prays it. Sayyid al-Sistani holds that it is an optional obligation: one may pray it, when all its conditions are met, or pray Dhuhr instead. On Friday the nāfilah of Dhuhr and Asr rises to twenty rakʿahs.
+  = نماز جمعه مانند نماز صبح دو رکعت است و دو خطبه پیش از آن دارد، و برای کسی که آن را بخواند جایگزین ظهر می‌شود. سید سیستانی آن را واجب تخییری می‌داند: می‌توان، هنگامی که همهٔ شرایطش فراهم باشد، آن را خواند یا به جای آن ظهر خواند. در روز جمعه نافلهٔ ظهر و عصر به بیست رکعت می‌رسد.
+[57] differences: The Minhāj recommends spreading the twenty: six when the sun has spread, six when it has risen, six before zawāl and two at zawāl. The Friday prayer must be held at the start of zawāl; if it is delayed beyond that, Dhuhr is prayed instead.
+  = منهاج توصیه می‌کند که این بیست رکعت پراکنده خوانده شود: شش رکعت هنگام گسترده شدن آفتاب، شش رکعت هنگام بالا آمدن آن، شش رکعت پیش از زوال و دو رکعت هنگام زوال. نماز جمعه باید در آغاز زوال برپا شود؛ اگر از آن به تأخیر افتد، به جای آن ظهر خوانده می‌شود.
+[62] title: How to Pray
+  = روش خواندن نماز
+[64] intro: An outline of the daily prayer in the rulings of Sayyid al-Sistani, with narrations from the Ahl al-Bayt (ʿa) where they are cited. Other marājiʿ differ on some details; follow the rulings of your own marjaʿ.
+  = طرحی کلی از نماز روزانه در احکام سید سیستانی، همراه با روایات اهل بیت (ع) هرجا که به آنها استناد شده است. دیگر مراجع در برخی جزئیات نظر متفاوتی دارند؛ از احکام مرجع تقلید خود پیروی کنید.
+[65] title: The eleven obligatory parts
+  = یازده واجب نماز
+[66] summary: The obligatory parts of the prayer are: intention, standing, takbīrat al-iḥrām, rukūʿ, sujūd, recitation, the dhikr of rukūʿ and sujūd, tashahhud, salām, order (tartīb) and continuity (muwālāh). Five of them are rukns, whose omission invalidates the prayer even by mistake: intention, takbīrat al-iḥrām while standing, the standing just before rukūʿ, rukūʿ, and the two sajdahs of a rakʿah.
+  = واجبات نماز عبارت‌اند از: نیت، قیام، تکبیرة الاحرام، رکوع، سجود، قرائت، ذکر رکوع و سجود، تشهد، سلام، ترتیب و موالات. پنج مورد از آنها رکن‌اند و کم شدن آنها، حتی از روی اشتباه، نماز را باطل می‌کند: نیت، تکبیرة الاحرام در حال قیام، قیام متصل به رکوع، رکوع، و دو سجدهٔ یک رکعت.
+[71] title: Intention (niyyah)
+  = نیت
+[72] summary: The prayer is performed for qurbah, in humility and obedience to the Lord of the worlds; the intention need not be spoken or passed through the heart in words. One must know which prayer one is praying, for example Dhuhr or Asr, and praying to be seen by people invalidates the prayer.
+  = نماز به قصد قربت، با فروتنی و فرمانبرداری از پروردگار جهانیان، به جا آورده می‌شود؛ لازم نیست نیت به زبان آورده شود یا با واژه‌ها از دل گذرانده شود. باید معلوم باشد که چه نمازی خوانده می‌شود، مثلاً ظهر یا عصر، و ریا یعنی نماز خواندن برای دیده شدن، نماز را باطل می‌کند.
+[77] title: Takbīrat al-iḥrām
+  = تکبیرة الاحرام
+[78] summary: The prayer begins with ‘allāhu akbar’, said in correct Arabic with the body still; a translation does not suffice. It is recommended to raise the hands up to the ears with this takbīr and the other takbīrs of the prayer.
+  = نماز با «الله اکبر» آغاز می‌شود که باید به عربی صحیح و با آرامش بدن گفته شود؛ ترجمهٔ آن کافی نیست. مستحب است با این تکبیر و دیگر تکبیرهای نماز، دست‌ها تا گوش‌ها بالا برده شود.
+[83] title: Standing, or praying seated or lying down
+  = قیام، یا نماز نشسته یا خوابیده
+[84] summary: Standing for takbīrat al-iḥrām and just before rukūʿ is a rukn. Someone unable to stand prays sitting, and someone unable to sit prays lying on the side with the front of the body facing the qibla (the right side while possible, by obligatory precaution), or else on the back with the soles of the feet towards it. Someone who fears illness or harm from standing may pray sitting.
+  = قیام در هنگام تکبیرة الاحرام و قیام متصل به رکوع رکن است. کسی که نمی‌تواند بایستد نشسته نماز می‌خواند، و کسی که نمی‌تواند بنشیند به پهلو می‌خوابد و جلوی بدنش رو به قبله باشد (تا جایی که ممکن است به پهلوی راست، بنابر احتیاط واجب)، وگرنه به پشت می‌خوابد و کف پاهایش رو به قبله باشد. کسی که از ایستادن بیم بیماری یا زیان دارد، می‌تواند نشسته نماز بخواند.
+[85] differences: Someone who prays seated at the start of the time while still hoping to stand before it ends, and is then able to stand, must repeat the prayer standing.
+  = کسی که در اول وقت نشسته نماز بخواند در حالی که امید دارد پیش از پایان وقت بتواند بایستد، و سپس توانایی ایستادن پیدا کند، باید نماز را ایستاده دوباره بخواند.
+[90] title: Recitation (qirāʾah)
+  = قرائت
+[91] summary: In the first two rakʿahs, Sūrat al-Ḥamd is recited, then a complete second surah (obligatory precaution). By obligatory precaution, men recite aloud in Ṣubḥ, Maghrib and Isha, and everyone recites quietly in Dhuhr and Asr; a woman may recite aloud or quietly in Ṣubḥ, Maghrib and Isha, but recites quietly if a non-maḥram man can hear her and it would be unlawful for her to let him hear her voice. It is recommended to seek refuge from Satan before al-Ḥamd in the first rakʿah, and to recite Sūrat al-Qadr in the first rakʿah and al-Ikhlāṣ in the second.
+  = در دو رکعت نخست، سورهٔ حمد و سپس یک سورهٔ کامل دیگر خوانده می‌شود (احتیاط واجب). بنابر احتیاط واجب، مردان در نماز صبح، مغرب و عشا قرائت را بلند می‌خوانند، و همه در ظهر و عصر آهسته می‌خوانند؛ زن می‌تواند در صبح، مغرب و عشا بلند یا آهسته بخواند، ولی اگر مرد نامحرمی صدایش را بشنود و شنواندن صدایش به او حرام باشد، آهسته می‌خواند. مستحب است پیش از حمد در رکعت اول از شیطان به خدا پناه برد، و در رکعت اول سورهٔ قدر و در رکعت دوم سورهٔ اخلاص بخواند.
+[92] meaning: I seek refuge in Allah from the outcast Satan.
+  = از شیطان رانده‌شده به خدا پناه می‌برم.
+[93] differences: Saying ‘āmīn’ after al-Ḥamd as a prescribed part of the prayer is unlawful, and for someone who is not following an imam in congregation it invalidates the prayer by obligatory precaution; saying it by mistake or in taqiyyah is no problem. Sūrat al-Ḍuḥā with al-Sharḥ, and al-Fīl with Quraysh, count as one surah (obligatory precaution).
+  = گفتن «آمین» پس از حمد به عنوان بخشی مشروع از نماز حرام است، و برای کسی که در جماعت به امام اقتدا نکرده است، بنابر احتیاط واجب نماز را باطل می‌کند؛ گفتن آن از روی اشتباه یا در حال تقیه اشکالی ندارد. سوره‌های ضحی و انشراح، و فیل و قریش، یک سوره حساب می‌شوند (احتیاط واجب).
+[98] title: The third and fourth rakʿahs
+  = رکعت سوم و چهارم
+[99] summary: In the third and fourth rakʿahs, one may recite Sūrat al-Ḥamd or say the four glorifications (al-tasbīḥāt al-arbaʿah), quietly in either case (obligatory precaution). Once is enough, and it is better to say them three times.
+  = در رکعت سوم و چهارم می‌توان سورهٔ حمد خواند یا تسبیحات اربعه گفت، در هر دو صورت آهسته (احتیاط واجب). یک بار کافی است، و بهتر است سه بار گفته شود.
+[100] meaning: I declare emphatically that Allah is free from imperfections, and all praise is for Allah, and there is no god but Allah, and Allah is greater [than what He is described as].
+  = خداوند از هر نقصی پاک است، و ستایش از آنِ خداست، و معبودی جز خدا نیست، و خدا بزرگ‌تر است [از آنکه وصف شود].
+[101] differences: Recommended afterwards: ‘astaghfirul lāha rabbī wa atūbu ilayh’ or ‘allāhummagh fir lī’.
+  = پس از آن مستحب است: «أستغفر الله ربي وأتوب إليه» یا «اللهم اغفر لي».
+[106] title: Bowing (rukūʿ)
+  = رکوع
+[107] summary: One bends until the fingertips could rest on the knees, and with the body still says the dhikr of rukūʿ; any dhikr suffices, but by obligatory precaution it must be as long as this one, and when time is short or one is compelled, one ‘subḥānal lāh’ suffices. One then stands straight before going down to sajdah, and it is recommended to say ‘samiʿal lāhu liman ḥamidah’ standing and still.
+  = آن‌قدر خم می‌شود که سر انگشتان بتواند بر زانوها قرار گیرد، و با آرامش بدن ذکر رکوع را می‌گوید؛ هر ذکری کافی است، ولی بنابر احتیاط واجب باید به اندازهٔ همین ذکر باشد، و هنگام تنگی وقت یا ناچاری یک بار «سبحان الله» کافی است. سپس پیش از رفتن به سجده راست می‌ایستد، و مستحب است ایستاده و با آرامش «سمع الله لمن حمده» بگوید.
+[108] meaning: I declare emphatically that my great Lord is free from imperfections, and I do so by praising Him.
+  = پروردگار بزرگم از هر نقصی پاک است، و این را با ستایش او می‌گویم.
+[109] differences: It is recommended to repeat the dhikr three, five, seven or more times, to keep the back flat, and to invoke ṣalawāt before or after it.
+  = مستحب است ذکر سه، پنج، هفت بار یا بیشتر تکرار شود، پشت صاف نگه داشته شود، و پیش یا پس از آن صلوات فرستاده شود.
+[113] title: Prostration (sujūd)
+  = سجده
+[114] summary: Each rakʿah has two sajdahs, which together are a rukn. The forehead, both palms, both knees and both big toes are placed on the ground, and the forehead may be no more than four closed fingers higher or lower than the knees and toes. One sits still between the two sajdahs.
+  = هر رکعت دو سجده دارد که با هم رکن‌اند. پیشانی، دو کف دست، دو زانو و دو انگشت بزرگ پا بر زمین گذاشته می‌شود، و جای پیشانی نباید بیش از چهار انگشت بسته از جای زانوها و انگشتان پا بلندتر یا پایین‌تر باشد. میان دو سجده با آرامش نشسته می‌شود.
+[115] meaning: I declare emphatically that my most high Lord is free from imperfections, and I do so by praising Him.
+  = پروردگار برترم از هر نقصی پاک است، و این را با ستایش او می‌گویم.
+[116] differences: Any dhikr suffices, but by obligatory precaution it must be as long as this one; repeating it three, five, seven or more times is recommended.
+  = هر ذکری کافی است، ولی بنابر احتیاط واجب باید به اندازهٔ همین ذکر باشد؛ تکرار آن سه، پنج، هفت بار یا بیشتر مستحب است.
+[120] title: Prostrating on earth or what grows from it
+  = سجده بر زمین یا آنچه از آن می‌روید
+[121] summary: The forehead is placed on earth, or on what grows from the earth and is neither eaten nor worn, such as wood and leaves; not on food, cotton, gold or silver. Limestone, gypsum, brick and baked clay are permitted, as is paper made from wood, grass, cotton or flax.
+  = پیشانی بر زمین گذاشته می‌شود، یا بر آنچه از زمین می‌روید و خوردنی و پوشیدنی نیست، مانند چوب و برگ؛ نه بر خوراکی، پنبه، طلا یا نقره. سنگ آهک، سنگ گچ، آجر و سفال جایز است، و نیز کاغذی که از چوب، علف، پنبه یا کتان ساخته شده باشد.
+[122] differences: Imam al-Bāqir (ʿa) was asked about prostrating on tar and said not on it, nor on cotton, wool, anything from animals, food, the fruits of the earth or clothing. Sayyid al-Sistani allows tar and asphalt only when nothing permitted is available (see below).
+  = از امام باقر (ع) دربارهٔ سجده بر قیر پرسیدند، فرمود: نه بر آن، و نه بر پنبه، پشم، هیچ چیز از حیوانات، خوراکی، میوه‌های زمین یا لباس. سید سیستانی سجده بر قیر و آسفالت را تنها هنگامی جایز می‌داند که چیزی که سجده بر آن صحیح است در دسترس نباشد (پایین‌تر را ببینید).
+[127] title: Praying on a turbah
+  = نماز بر مُهر (تربت)
+[128] summary: A turbah is a piece of earth or clay on which the forehead is placed in sajdah. In Sayyid al-Sistani's rulings, the best thing to prostrate on is the turbah of Imam al-Ḥusayn (ʿa), then earth, then stone, then grass.
+  = مُهر (تربت) تکه‌ای از خاک یا گل است که در سجده پیشانی بر آن گذاشته می‌شود. در احکام سید سیستانی بهترین چیز برای سجده تربت امام حسین (ع) است، سپس خاک، سپس سنگ، سپس گیاه.
+[129] differences: Nothing may come between the forehead and the turbah, so a turbah dirty enough to block contact invalidates the sajdah, although a change of colour does not. The part touching the forehead must be pure, and a turbah that sticks to the forehead in the first sajdah is removed for the second.
+  = چیزی نباید میان پیشانی و مُهر فاصله شود، پس مُهری که چنان چرک باشد که مانع تماس شود سجده را باطل می‌کند، ولی تغییر رنگ اشکالی ندارد. بخشی که با پیشانی تماس دارد باید پاک باشد، و مُهری که در سجدهٔ اول به پیشانی بچسبد، برای سجدهٔ دوم جدا می‌شود.
+[133] title: When nothing permitted is at hand
+  = هنگامی که چیزی که سجده بر آن جایز است در دسترس نیست
+[134] summary: If nothing permitted for sajdah is available, or extreme heat or cold prevents using it, tar or asphalt comes first; failing that, one prostrates on one's clothes or anything else, with clothes first by recommended precaution. Tissue paper is permitted only if one knows it is made from something valid for sajdah.
+  = اگر چیزی که سجده بر آن جایز است در دسترس نباشد، یا گرما یا سرمای شدید مانع استفاده از آن شود، قیر یا آسفالت مقدم است؛ اگر آن هم نباشد، بر لباس خود یا هر چیز دیگری سجده می‌شود، و بنابر احتیاط مستحب لباس مقدم است. سجده بر دستمال کاغذی تنها هنگامی جایز است که بداند از چیزی ساخته شده که سجده بر آن صحیح است.
+[135] when: For example on a plane, in hospital or outdoors without a turbah
+  = مثلاً در هواپیما، در بیمارستان یا بیرون از خانه بدون مُهر
+[140] title: Qunūt
+  = قنوت
+[141] summary: In every obligatory and recommended prayer, qunūt is recommended before the rukūʿ of the second rakʿah, with the hands raised in front of the face, palms to the sky; by obligatory precaution it is not valid without raising the hands. Any dhikr suffices, even one ‘subḥānal lāh’, and the words shown are better.
+  = در هر نماز واجب و مستحب، قنوت پیش از رکوع رکعت دوم مستحب است، با دست‌های بالا آورده در برابر صورت و کف دست‌ها رو به آسمان؛ بنابر احتیاط واجب، قنوت بدون بالا بردن دست‌ها صحیح نیست. هر ذکری کافی است، حتی یک بار «سبحان الله»، و واژه‌هایی که نشان داده شده بهتر است.
+[142] meaning: There is no god but Allah, the Forbearing, the Generous. There is no god but Allah, the High, the Great. I declare emphatically that Allah is free from imperfections, [Allah,] Lord of the seven skies and Lord of the seven earths, and all that is in them and all that is between them, and Lord of the Great Throne. And all praise is for Allah, Lord of the worlds.
+  = معبودی جز خدا نیست، که بردبار و بزرگوار است. معبودی جز خدا نیست، که والا و بزرگ است. خداوند از هر نقصی پاک است، [خدایی که] پروردگار آسمان‌های هفت‌گانه و پروردگار زمین‌های هفت‌گانه است، و آنچه در آنهاست و آنچه میان آنهاست، و پروردگار عرش بزرگ. و ستایش از آنِ خداست، پروردگار جهانیان.
+[143] differences: Imam al-Bāqir (ʿa) said qunūt is in every prayer, in the second rakʿah before rukūʿ, and Imam al-Ṣādiq (ʿa) said to say in it whatever Allah puts on one's tongue. A forgotten qunūt may be made up after rukūʿ, or after the salām if remembered in sajdah.
+  = امام باقر (ع) فرمود قنوت در هر نماز است، در رکعت دوم پیش از رکوع، و امام صادق (ع) فرمود در آن هرچه خدا بر زبانت جاری کند بگو. قنوتِ فراموش‌شده را می‌توان پس از رکوع به جا آورد، یا اگر در سجده به یاد آید، پس از سلام.
+[148] title: Tashahhud
+  = تشهد
+[149] summary: After the second sajdah of the second rakʿah, and of the last rakʿah (the third of Maghrib, the fourth of Dhuhr, Asr and Isha), one sits still and says the tashahhud. A shorter form, with the two testimonies and the blessing on the Prophet ﷺ and his family, also suffices.
+  = پس از سجدهٔ دوم رکعت دوم، و رکعت آخر (سومِ مغرب، چهارمِ ظهر، عصر و عشا)، با آرامش نشسته و تشهد خوانده می‌شود. صورتی کوتاه‌تر، با دو شهادت و صلوات بر پیامبر ﷺ و خاندانش، نیز کافی است.
+[150] meaning: I testify that there is no god but Allah, He alone, for whom there is no partner. And I testify that Muḥammad is His servant and His messenger. O Allah! Bless Muḥammad and the progeny of Muḥammad.
+  = گواهی می‌دهم که معبودی جز خدا نیست، یگانه است و شریکی ندارد. و گواهی می‌دهم که محمد بنده و فرستادهٔ اوست. خدایا! بر محمد و خاندان محمد درود فرست.
+[151] differences: It is recommended to sit on the left thigh with the right foot over the sole of the left, hands on the thighs, and to add ‘wa taqabbal shafāʿatahu war faʿ darajatah’ after the ṣalawāt.
+  = مستحب است بر ران چپ بنشیند و روی پای راست بر کف پای چپ باشد، دست‌ها بر ران‌ها باشد، و پس از صلوات «وتقبّل شفاعته وارفع درجته» را بیفزاید.
+[155] title: Salām
+  = سلام
+[156] summary: After the tashahhud of the last rakʿah it is recommended to greet the Prophet ﷺ, and then one must say ‘assalāmu ʿalaykum’, adding ‘wa raḥmatul lāhi wa barakātuh’ by recommended precaution. Alternatively one may say ‘assalāmu ʿalaynā wa ʿalā ʿibādil lāhiṣ ṣāliḥīn’, followed by ‘assalāmu ʿalaykum’ by obligatory precaution.
+  = پس از تشهد رکعت آخر، سلام بر پیامبر ﷺ مستحب است، و سپس باید «السلام علیکم» گفت و بنابر احتیاط مستحب «ورحمة الله وبرکاته» را افزود. به جای آن می‌توان «السلام علینا وعلی عباد الله الصالحین» گفت و بنابر احتیاط واجب پس از آن «السلام علیکم» را گفت.
+[157] meaning: Peace be upon you O Prophet, and Allah’s mercy and His blessings (be upon you too). Peace be upon us and upon the righteous servants of Allah. Peace be upon you all, and Allah’s mercy and His blessings (be upon you too).
+  = سلام بر تو ای پیامبر، و رحمت خدا و برکاتش (بر تو نیز باد). سلام بر ما و بر بندگان شایستهٔ خدا. سلام بر همهٔ شما، و رحمت خدا و برکاتش (بر شما نیز باد).
+[162] title: Order and continuity
+  = ترتیب و موالات
+[163] summary: The parts are performed in their order; deliberately changing it, such as reciting the second surah before al-Ḥamd or prostrating before rukūʿ, invalidates the prayer. They are also performed in close succession: a pause so long that one no longer seems to be praying invalidates it, although long rukūʿ, sujūd and surahs do not.
+  = اجزای نماز به ترتیب خود انجام می‌شوند؛ تغییر عمدی آن، مانند خواندن سوره پیش از حمد یا سجده پیش از رکوع، نماز را باطل می‌کند. همچنین پشت سر هم انجام می‌شوند: فاصله‌ای چنان طولانی که دیگر نمازگزار به نظر نیاید نماز را باطل می‌کند، ولی طولانی کردن رکوع، سجده و سوره‌ها باطل نمی‌کند.
+[167] title: Hands on the thighs, and takbīrs between movements
+  = دست‌ها بر ران‌ها، و تکبیر میان حرکات
+[168] summary: While standing, it is recommended to place the hands on the thighs with the fingers together and to look at the place of sajdah. Folding one hand over the other in humility invalidates the prayer by obligatory precaution, except by forgetfulness, need or taqiyyah. It is recommended to say a takbīr, with the hands raised, standing still before rukūʿ, before each sajdah, and when sitting up from each sajdah.
+  = در حال قیام مستحب است دست‌ها با انگشتان به هم چسبیده بر ران‌ها گذاشته شود و نگاه به جای سجده باشد. گذاشتن یک دست بر دست دیگر از روی فروتنی (تکتّف) بنابر احتیاط واجب نماز را باطل می‌کند، مگر از روی فراموشی، نیاز یا تقیه. مستحب است با دست‌های بالا برده تکبیر گفته شود: ایستاده و با آرامش پیش از رکوع، پیش از هر سجده، و هنگام نشستن پس از هر سجده.
+[173] title: After the Prayer (Taʿqībāt)
+  = پس از نماز (تعقیبات)
+[175] intro: Taʿqībāt are the dhikr, duʿāʾs and Qur'an recited after the prayer. Sayyid al-Sistani says it is better to recite them facing the qibla, before leaving one's place and while still in wuḍūʾ, and that they need not be in Arabic, although what is taught in the books of duʿāʾ is better.
+  = تعقیبات ذکرها، دعاها و قرآنی است که پس از نماز خوانده می‌شود. سید سیستانی می‌گوید بهتر است رو به قبله، پیش از ترک جای خود و با وضو خوانده شوند، و لازم نیست به عربی باشند، هرچند آنچه در کتاب‌های دعا آموخته شده بهتر است.
+[176] title: Tasbīḥ of Fāṭimah al-Zahrāʾ (ʿa)
+  = تسبیحات حضرت فاطمهٔ زهرا (س)
+[177] summary: Among the most recommended taʿqībāt: ‘allāhu akbar’ 34 times, then ‘alḥamdu lillāh’ 33 times, then ‘subḥānal lāh’ 33 times. Imam al-Ṣādiq (ʿa) said that whoever says it after an obligatory prayer, before moving from his place, is forgiven by Allah, and that one begins with the takbīr.
+  = از مستحب‌ترین تعقیبات: «الله اکبر» 34 بار، سپس «الحمد لله» 33 بار، سپس «سبحان الله» 33 بار. امام صادق (ع) فرمود هر کس آن را پس از نماز واجب، پیش از جابه‌جا شدن از جای خود بگوید، خداوند او را می‌آمرزد، و اینکه با تکبیر آغاز می‌شود.
+[178] meaning: Allah is greater [than what He is described as]; all praise is for Allah; Allah is free from imperfections.
+  = خدا بزرگ‌تر است [از آنکه وصف شود]؛ ستایش از آنِ خداست؛ خداوند از هر نقصی پاک است.
+[179] when: After each obligatory prayer, before moving from one's place
+  = پس از هر نماز واجب، پیش از جابه‌جا شدن از جای خود
+[180] differences: Sayyid al-Sistani says ‘subḥānal lāh’ may be said before ‘alḥamdu lillāh’, but after it is better. When asked, Imam al-Ṣādiq (ʿa) said it in this order, counting all hundred on his hand in one sequence.
+  = سید سیستانی می‌گوید «سبحان الله» را می‌توان پیش از «الحمد لله» گفت، ولی پس از آن بهتر است. امام صادق (ع) هنگامی که از او پرسیدند، آن را به همین ترتیب گفت و همهٔ صد بار را در یک رشته بر دستش شمرد.
+[185] title: Duʿāʾ after the obligatory prayer
+  = دعا پس از نماز واجب
+[186] summary: Imam al-Bāqir (ʿa) said duʿāʾ after an obligatory prayer is better than praying voluntary prayers, and that the least duʿāʾ that suffices after it is this. He also said not to forget, after every prayer, to ask Allah for Paradise and to seek refuge with Him from the Fire.
+  = امام باقر (ع) فرمود دعا پس از نماز واجب از خواندن نماز مستحب برتر است، و کمترین دعایی که پس از آن کافی است همین است. نیز فرمود که پس از هر نماز فراموش مکن که از خدا بهشت را بخواهی و از آتش به او پناه بری.
+[187] meaning: O Allah, I ask You of every good that Your knowledge encompasses, and I seek refuge with You from every evil that Your knowledge encompasses. O Allah, I ask You for Your well-being in all my affairs, and I seek refuge with You from disgrace in this world and punishment in the Hereafter.
+  = خدایا! از تو هر خیری را که دانش تو آن را فراگرفته است می‌خواهم، و از هر شری که دانش تو آن را فراگرفته است به تو پناه می‌برم. خدایا! از تو عافیتت را در همهٔ کارهایم می‌خواهم، و از رسوایی دنیا و عذاب آخرت به تو پناه می‌برم.
+[188] when: After each obligatory prayer
+  = پس از هر نماز واجب
+[192] title: Ten times after the morning prayer
+  = ده بار پس از نماز صبح
+[193] summary: Imam al-Bāqir (ʿa) said he knew of no fixed tasbīḥ except the tasbīḥ of Fāṭimah (ʿa) and saying this ten times after the morning prayer, and that beyond these one may glorify Allah as much as one wishes.
+  = امام باقر (ع) فرمود که هیچ تسبیح معینی نمی‌شناسد جز تسبیح فاطمه (س) و گفتن این ذکر ده بار پس از نماز صبح، و فراتر از اینها انسان هر قدر بخواهد می‌تواند خدا را تسبیح گوید.
+[194] meaning: There is no god but Allah alone, with no partner. His is the dominion and His is the praise. He gives life and causes death, and causes death and gives life. In His hand is all good, and He has power over all things.
+  = معبودی جز خدا نیست، یگانه است و شریکی ندارد. فرمانروایی از آنِ اوست و ستایش از آنِ اوست. زنده می‌کند و می‌میراند، و می‌میراند و زنده می‌کند. هر خیری به دست اوست، و او بر هر چیزی تواناست.
+[195] when: After Ṣubḥ
+  = پس از نماز صبح
+[199] title: Wiping the forehead after Maghrib
+  = کشیدن دست بر پیشانی پس از مغرب
+[200] summary: Imam al-Ṣādiq (ʿa) taught wiping the forehead and face with the right hand after Maghrib and the other prayers while saying this duʿāʾ.
+  = امام صادق (ع) آموخت که پس از مغرب و دیگر نمازها، دست راست بر پیشانی و صورت کشیده شود و این دعا خوانده شود.
+[201] meaning: In the name of Allah, besides whom there is no god, Knower of the unseen and the seen, the All-Beneficent, the Ever-Merciful. O Allah, I seek refuge with You from worry and grief, illness and want, lowliness and humiliation, and from indecencies, open and hidden.
+  = به نام خدایی که معبودی جز او نیست، دانای نهان و آشکار، بخشندهٔ مهربان. خدایا! از نگرانی و اندوه، بیماری و تنگدستی، خواری و زبونی، و از زشتی‌های آشکار و نهان به تو پناه می‌برم.
+[202] when: After Maghrib and the other prayers
+  = پس از مغرب و دیگر نمازها
+[206] title: The prostration of thanks
+  = سجدهٔ شکر
+[207] summary: A sajdah of thanks after the prayer is recommended; placing the forehead on the ground with that intention suffices. It is better to say ‘shukran lillāh’ or ‘shukran’ or ‘ʿafwan’ a hundred times, three times or once.
+  = سجدهٔ شکر پس از نماز مستحب است؛ گذاشتن پیشانی بر زمین با این نیت کافی است. بهتر است «شکراً لله» یا «شکراً» یا «عفواً» صد بار، سه بار یا یک بار گفته شود.
+[208] meaning: I am very grateful to Allah · I am very grateful (to You, O Allah) · Bestow Your pardon (on me, O Allah)
+  = خدا را بسیار سپاسگزارم · بسیار سپاسگزارم (از تو، خدایا) · (خدایا! مرا) ببخشای
+[209] when: After the prayer, and whenever a blessing comes or a hardship is averted
+  = پس از نماز، و هرگاه نعمتی برسد یا سختی‌ای دفع شود
+[214] title: Ṣalāt al-Layl (the Night Prayer)
+  = نماز شب
+[216] intro: The Qur'an tells the Prophet ﷺ to rise in part of the night with additional prayer, and praises those who seek forgiveness before dawn. The night prayer is the eleven rakʿahs of the daily nāfilah prayed at night.
+  = قرآن به پیامبر ﷺ فرمان می‌دهد که پاسی از شب را با نماز افزون برخیزد، و آمرزش‌خواهان سحرگاهان را می‌ستاید. نماز شب همان یازده رکعت از نافله‌های روزانه است که در شب خوانده می‌شود.
+[217] title: Eleven rakʿahs: night prayer, shafʿ and witr
+  = یازده رکعت: نماز شب، شفع و وتر
+[218] summary: Sayyid al-Sistani says the eleven rakʿahs are eight with the intention of the night nāfilah, two with the intention of shafʿ and one with the intention of witr; the full method is in the books of duʿāʾ. Al-Ṣadūq describes the eight as prayed in pairs, each with a salām, then the two of shafʿ with a salām, then the single witr.
+  = سید سیستانی می‌گوید یازده رکعت عبارت است از هشت رکعت به نیت نافلهٔ شب، دو رکعت به نیت شفع و یک رکعت به نیت وتر؛ روش کامل در کتاب‌های دعا آمده است. شیخ صدوق هشت رکعت را دوتا دوتا، هر دو رکعت با یک سلام، سپس دو رکعت شفع با سلام، سپس یک رکعت وتر وصف می‌کند.
+[219] differences: Imam al-Bāqir (ʿa) said the Prophet ﷺ prayed thirteen rakʿahs at night, including the witr and the two rakʿahs of Fajr, at home or on a journey. Tashahhud is said in the one-rakʿah witr, and qunūt in the shafʿ is said with the intention of rajāʾ.
+  = امام باقر (ع) فرمود پیامبر ﷺ در شب سیزده رکعت می‌خواند، از جمله وتر و دو رکعت نافلهٔ صبح، در خانه یا در سفر. در وترِ یک‌رکعتی تشهد خوانده می‌شود، و قنوت در شفع به قصد رجا خوانده می‌شود.
+[223] title: When to pray it
+  = چه هنگام خوانده شود
+[224] summary: Most jurists hold that its time begins at midnight and lasts until true dawn; Sayyid al-Sistani calls this the recommended precaution and better, while holding that it may be prayed from the start of the night. Its best time is the saḥar, the last third of the night, near the call to the morning prayer.
+  = بیشتر فقها بر آن‌اند که وقت آن از نیمه‌شب آغاز می‌شود و تا فجر صادق ادامه دارد؛ سید سیستانی این را احتیاط مستحب و بهتر می‌داند، در حالی که بر آن است که از آغاز شب نیز می‌توان آن را خواند. بهترین وقت آن سحر است، یعنی یک‌سوم پایانی شب، نزدیک اذان صبح.
+[225] differences: Someone who wakes at daybreak may still pray it, without intending it as on time or as qaḍāʾ. Imam al-Ṣādiq (ʿa) described the Prophet ﷺ sleeping after Isha, waking to pray four rakʿahs, sleeping again, praying four more, and rising near dawn for witr.
+  = کسی که هنگام دمیدن فجر بیدار شود، باز هم می‌تواند آن را بخواند، بدون آنکه نیت ادا یا قضا کند. امام صادق (ع) وصف کرد که پیامبر ﷺ پس از عشا می‌خوابید، بیدار می‌شد و چهار رکعت می‌خواند، دوباره می‌خوابید، چهار رکعت دیگر می‌خواند، و نزدیک فجر برای وتر برمی‌خاست.
+[226] when: From midnight (or, in Sayyid al-Sistani's view, from the start of the night) until dawn; best in the last third
+  = از نیمه‌شب (یا، به نظر سید سیستانی، از آغاز شب) تا فجر؛ بهترین وقت یک‌سوم پایانی شب
+[231] title: Qunūt of the witr
+  = قنوت وتر
+[232] summary: Imam al-Ṣādiq (ʿa) said to seek forgiveness seventy times in the witr, raising the left hand and counting on the right, and that the Prophet ﷺ did so and said this seven times. He also said the qunūt of witr is for seeking forgiveness.
+  = امام صادق (ع) فرمود در وتر هفتاد بار استغفار کن، دست چپ را بالا ببر و با دست راست بشمار، و پیامبر ﷺ چنین می‌کرد و این جمله را هفت بار می‌گفت. نیز فرمود قنوت وتر برای استغفار است.
+[233] meaning: This is the place of one who seeks refuge with You from the Fire.
+  = این جایگاه کسی است که از آتش به تو پناه می‌برد.
+[234] differences: Al-Majlisi's concise method (on al-Islam.org) also has the worshipper pray for forty believers and say ‘al-ʿafw’ three hundred times.
+  = در روش مختصر علامه مجلسی (در al-Islam.org) نمازگزار همچنین برای چهل مؤمن دعا می‌کند و سیصد بار «العفو» می‌گوید.
+[238] title: Other Recommended Prayers
+  = دیگر نمازهای مستحب
+[240] intro: A few recommended prayers described in Sayyid al-Sistani's rulings and in the narrations.
+  = چند نماز مستحب که در احکام سید سیستانی و در روایات آمده است.
+[241] title: Ṣalāt al-Ghufaylah
+  = نماز غفیله
+[242] summary: Two rakʿahs between Maghrib and Isha. After al-Ḥamd, the first rakʿah has Sūrat al-Anbiyāʾ 21:87–88 instead of a surah, and the second has Sūrat al-Anʿām 6:59. In qunūt one says the duʿāʾ shown, names one's needs in the blank, and says a second duʿāʾ given in the ruling.
+  = دو رکعت میان مغرب و عشا. پس از حمد، در رکعت اول به جای سوره، سورهٔ انبیاء 21:87–88 خوانده می‌شود و در رکعت دوم سورهٔ انعام 6:59. در قنوت دعایی که نشان داده شده خوانده می‌شود، در جای خالی حاجت‌ها گفته می‌شود، و دعای دومی که در مسئله آمده خوانده می‌شود.
+[243] meaning: O Allah! I ask You by the treasures of the Unseen that no one knows except You, to bless Muḥammad and the progeny of Muḥammad and to fulfil for me ___.
+  = خدایا! از تو می‌خواهم به حق کلیدهای غیب که جز تو کسی آنها را نمی‌داند، که بر محمد و خاندان محمد درود فرستی و ___ را برایم برآوری.
+[244] when: Between Maghrib and Isha
+  = میان مغرب و عشا
+[248] title: Ṣalāt Jaʿfar al-Ṭayyār
+  = نماز جعفر طیار
+[249] summary: The Prophet ﷺ taught Jaʿfar ibn Abī Ṭālib four rakʿahs, prayed as two pairs, each ending with tashahhud and salām. In each rakʿah, after the recitation, one says the four glorifications 15 times, then 10 times each in rukūʿ, on rising from it, in each sajdah, between the sajdahs and after the second sajdah: 75 in each rakʿah, 300 in all.
+  = پیامبر ﷺ به جعفر بن ابی‌طالب چهار رکعت آموخت که دو نماز دورکعتی است و هر کدام با تشهد و سلام پایان می‌یابد. در هر رکعت، پس از قرائت، تسبیحات اربعه 15 بار گفته می‌شود، سپس 10 بار در هر یک از این جاها: رکوع، برخاستن از آن، هر سجده، میان دو سجده و پس از سجدهٔ دوم: در هر رکعت 75 بار، و در مجموع 300 بار.
+[250] meaning: Allah is free from imperfections, all praise is for Allah, there is no god but Allah, and Allah is greater.
+  = خداوند از هر نقصی پاک است، ستایش از آنِ خداست، معبودی جز خدا نیست، و خدا بزرگ‌تر است.
+[251] when: Any day or night, daily, weekly, monthly or yearly; also while travelling
+  = هر روز یا شب، روزانه، هفتگی، ماهانه یا سالانه؛ در سفر نیز
+[252] differences: A narration in al-Kāfī recommends Sūrat al-Zalzalah, al-ʿĀdiyāt, al-Naṣr and al-Ikhlāṣ in the four rakʿahs. In Man Lā Yaḥḍuruhu al-Faqīh, the main narration has the first fifteen before the recitation and begins them with ‘allāhu akbar’; al-Ṣadūq then cites another narration placing them after the recitation, in the order shown here.
+  = روایتی در الکافی خواندن سوره‌های زلزال، عادیات، نصر و اخلاص را در چهار رکعت توصیه می‌کند. در من لا یحضره الفقیه، روایت اصلی پانزده تسبیح نخست را پیش از قرائت قرار می‌دهد و آنها را با «الله اکبر» آغاز می‌کند؛ سپس شیخ صدوق روایت دیگری نقل می‌کند که آنها را پس از قرائت قرار می‌دهد، به همان ترتیبی که اینجا نشان داده شده است.
+[257] title: Ṣalāt al-Waḥshah for the deceased
+  = نماز وحشت برای میت
+[258] summary: Two rakʿahs recommended on the first night after a burial: Āyat al-Kursī once after al-Ḥamd in the first rakʿah (verses 2:255–257 by obligatory precaution), and Sūrat al-Qadr ten times after al-Ḥamd in the second. After the salām one says the duʿāʾ shown with the name of the deceased in the blank.
+  = دو رکعت که در شب اول پس از دفن مستحب است: در رکعت اول پس از حمد یک بار آیة الکرسی (بنابر احتیاط واجب آیات 2:255–257)، و در رکعت دوم پس از حمد ده بار سورهٔ قدر. پس از سلام دعایی که نشان داده شده خوانده می‌شود و در جای خالی نام میت گفته می‌شود.
+[259] meaning: O Allah! Bless Muḥammad and the progeny of Muḥammad, and send the reward of this [prayer] to the grave of ___.
+  = خدایا! بر محمد و خاندان محمد درود فرست، و ثواب این [نماز] را به قبر ___ برسان.
+[260] when: Any time on the first night after burial; best early in the night after Isha
+  = هر وقتی در شب اول پس از دفن؛ بهتر است اول شب پس از عشا
+[265] title: Duʿāʾs Around the Prayer
+  = دعاهای پیرامون نماز
+[267] intro: Recommended words for the adhan and within the prayer, from Sayyid al-Sistani's rulings.
+  = واژه‌های مستحب برای اذان و در میان نماز، از احکام سید سیستانی.
+[268] title: Adhan, iqāmah and responding
+  = اذان، اقامه و حکایت آنها
+[269] summary: Adhan and then iqāmah are recommended for men and women before the daily obligatory prayers. Someone who hears an adhan is recommended to repeat quietly whatever part of it he hears.
+  = اذان و سپس اقامه برای مردان و زنان پیش از نمازهای واجب روزانه مستحب است. برای کسی که اذانی می‌شنود، مستحب است هر بخشی را که می‌شنود آهسته تکرار کند.
+[270] when: Between adhan and iqāmah it is recommended to take a step forward, sit briefly, prostrate, make dhikr or duʿāʾ, be silent briefly, or pray two rakʿahs
+  = میان اذان و اقامه مستحب است یک گام جلو رود، کمی بنشیند، سجده کند، ذکر یا دعا کند، کمی سکوت کند، یا دو رکعت نماز بخواند
+[275] title: Before takbīrat al-iḥrām
+  = پیش از تکبیرة الاحرام
+[276] summary: It is good to say this before the opening takbīr, with the intention of rajāʾ.
+  = خوب است این دعا پیش از تکبیر آغاز، به قصد رجا گفته شود.
+[277] meaning: O the Benevolent! A sinful person has come to You, and You have instructed the benevolent to overlook the sinner. You are the Benevolent and I am the sinner. By the right of Muḥammad and the progeny of Muḥammad, bless Muḥammad and the progeny of Muḥammad, and overlook my ugly acts of which You are aware.
+  = ای نیکوکار! بدکاری نزد تو آمده است، و تو نیکوکار را فرمان داده‌ای که از بدکار درگذرد. تو نیکوکاری و من بدکارم. به حق محمد و خاندان محمد، بر محمد و خاندان محمد درود فرست، و از کارهای زشتم که از آنها آگاهی درگذر.
+[278] when: Just before takbīrat al-iḥrām
+  = درست پیش از تکبیرة الاحرام
+[281] title: After al-Ḥamd and al-Ikhlāṣ
+  = پس از حمد و اخلاص
+[282] summary: After al-Ḥamd it is recommended to say ‘alḥamdu lillāhi rabbil ʿālamīn’, and after Sūrat al-Ikhlāṣ the words shown, once, twice or three times.
+  = مستحب است پس از حمد «الحمد لله رب العالمین» گفته شود، و پس از سورهٔ اخلاص واژه‌هایی که نشان داده شده، یک، دو یا سه بار.
+[283] meaning: Such is Allah my Lord.
+  = چنین است خدا، پروردگار من.
+[284] when: After reciting Sūrat al-Ikhlāṣ
+  = پس از خواندن سورهٔ اخلاص
+[288] title: In sajdah
+  = در سجده
+[289] summary: It is recommended to supplicate in sajdah, ask Allah for one's needs and recite this duʿāʾ, and to invoke ṣalawāt.
+  = مستحب است در سجده دعا کند، حاجت‌هایش را از خدا بخواهد و این دعا را بخواند، و صلوات بفرستد.
+[290] meaning: O Best of those who are asked! O Best of givers! Provide for me and provide for my family out of Your grace, for surely You possess tremendous grace.
+  = ای بهترینِ کسانی که از آنها درخواست می‌شود! ای بهترینِ بخشندگان! از فضل خود به من و خانواده‌ام روزی ده، که تو صاحب فضل بزرگی.
+[291] when: In sajdah
+  = در سجده
+[295] title: Between the two sajdahs
+  = میان دو سجده
+[296] summary: After the first sajdah, sitting with the body still, it is recommended to say this, and then ‘allāhu akbar’ before the second sajdah.
+  = پس از سجدهٔ اول، در حالی که با آرامش نشسته است، مستحب است این را بگوید و سپس پیش از سجدهٔ دوم «الله اکبر» بگوید.
+[297] meaning: I ask Allah my Lord forgiveness for my sins, and I turn to him in repentance.
+  = از خدا، پروردگارم، برای گناهانم آمرزش می‌خواهم و با توبه به سوی او بازمی‌گردم.
+[298] when: Sitting after the first sajdah
+  = نشسته پس از سجدهٔ اول
+[302] title: Rising for the next rakʿah
+  = برخاستن برای رکعت بعد
+[303] summary: This recommended sentence is said while getting up for the next rakʿah.
+  = این جملهٔ مستحب هنگام برخاستن برای رکعت بعد گفته می‌شود.
+[304] meaning: By Allah’s power and His strength I stand and sit.
+  = به نیرو و توان خدا برمی‌خیزم و می‌نشینم.
+[305] when: While rising from sitting to standing
+  = هنگام برخاستن از حالت نشسته به ایستاده
+[309] title: Before the tashahhud
+  = پیش از تشهد
+[310] summary: Before the tashahhud it is recommended to say ‘alḥamdu lillāh’, or the words shown.
+  = مستحب است پیش از تشهد «الحمد لله»، یا واژه‌هایی که نشان داده شده، گفته شود.
+[311] meaning: In the name of Allah and by Allah. All praise is for Allah, and the best names belong to Allah.
+  = به نام خدا و به یاری خدا. ستایش از آنِ خداست، و بهترین نام‌ها از آنِ خداست.
+[312] when: Sitting for the tashahhud
+  = هنگام نشستن برای تشهد
+[316] title: Missed Prayers (Qaḍāʾ)
+  = نمازهای قضا
+[318] intro: Sayyid al-Sistani's rulings on making up missed prayers, and on the prayers at the start and end of a woman's period.
+  = احکام آیت‌الله سیستانی دربارهٔ قضای نمازهای ازدست‌رفته و نمازهای هنگام آغاز و پایان حیض.
+[319] title: A prayer not prayed in its time
+  = نمازی که در وقتش خوانده نشده است
+[320] summary: Whoever does not pray a daily prayer in its time must make it up, even if they slept through the whole of its time (ruling 1355). It need not be made up at once, but must not be neglected (ruling 1357). Missed prayers need not be made up in the order they were missed, except prayers of the same day that are prayed in order, such as Dhuhr and Asr, or Maghrib and Isha (ruling 1360).
+  = هر کس نماز یومیه را در وقتش نخواند باید قضای آن را بخواند، حتی اگر در تمام وقت آن خواب بوده باشد (مسئلهٔ 1355). لازم نیست قضا را فوراً بخواند، ولی نباید در آن کوتاهی کند (مسئلهٔ 1357). لازم نیست نمازهای قضا به همان ترتیبی خوانده شوند که از دست رفته‌اند، مگر نمازهای یک روز که باید به ترتیب خوانده شوند، مانند ظهر و عصر، یا مغرب و عشا (مسئلهٔ 1360).
+[324] title: Prayers around a period
+  = نمازهای هنگام آغاز و پایان حیض
+[325] summary: A woman does not make up the prayers she missed during ḥayḍ or nifās, although she makes up the Ramadan fasts she missed during ḥayḍ (rulings 459 and 1355). If enough of a prayer's time had passed to pray it with its preparations before her period started, and she had not prayed it, she must make it up; by obligatory precaution she must also make it up if there was time to pray it with wuḍūʾ, ghusl or even tayammum, even without time for its other preparations (ruling 461). If her period ends near the end of a prayer's time and there is time for ghusl and at least one rakʿah, she must pray it, and make it up if she does not (ruling 462). If there is time only for tayammum, the obligatory precaution is to pray with tayammum, and to make it up if she does not (ruling 463). If she is unsure whether there is enough time, she must pray (ruling 464). In the tracker, mark a prayer owed in this way as missed, so that it is counted.
+  = زن نمازهایی را که در دوران حیض یا نفاس از او فوت شده قضا نمی‌کند، ولی روزه‌های ماه رمضان را که در دوران حیض نگرفته قضا می‌کند (مسائل 459 و 1355). اگر پیش از آغاز حیض به اندازهٔ خواندن نماز با مقدماتش از وقت گذشته باشد و آن را نخوانده باشد، قضای آن بر او واجب است؛ و بنا بر احتیاط واجب اگر به اندازهٔ خواندن نماز با وضو، غسل یا حتی تیمم وقت داشته، هرچند برای دیگر مقدمات وقت نبوده، نیز باید قضا کند (مسئلهٔ 461). اگر حیضش نزدیک پایان وقت نماز تمام شود و به اندازهٔ غسل و دست‌کم یک رکعت وقت باشد، باید آن نماز را بخواند و اگر نخواند، قضا کند (مسئلهٔ 462). اگر تنها برای تیمم وقت باشد، احتیاط واجب آن است که با تیمم نماز بخواند و اگر نخواند، قضا کند (مسئلهٔ 463). اگر شک کند که وقت کافی است یا نه، باید نماز بخواند (مسئلهٔ 464). در بخش پیگیری، نمازی را که این‌گونه واجب شده «ازدست‌رفته» ثبت کنید تا شمرده شود.

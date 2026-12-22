@@ -1,0 +1,346 @@
+[1] title: The Prayer in Jaʿfari Practice
+  = জাফরি রীতিতে নামাজ
+[3] disclaimer: This guide summarises the daily prayer as set out in the rulings of Sayyid Ali al-Sistani, with narrations from the Ahl al-Bayt (ʿa) and their gradings as Thaqalayn shows them, for general learning. Shia Muslims follow the rulings of their own marjaʿ, and the marājiʿ differ on some details. It is not a fatwa: please check your marjaʿ's rulings or ask your local centre.
+  = এই গাইডে সাধারণ জ্ঞানার্জনের উদ্দেশ্যে সাইয়্যেদ আলী সিস্তানির বিধান অনুযায়ী দৈনিক নামাজের সারসংক্ষেপ দেওয়া হয়েছে, আহলে বাইতের (আ.) রেওয়ায়েত এবং Thaqalayn-এ প্রদর্শিত সেগুলোর মানসহ। শিয়া মুসলমানরা নিজ নিজ মারজায়ে তাকলিদের বিধান অনুসরণ করেন, এবং কিছু খুঁটিনাটি বিষয়ে মারজাগণের মধ্যে মতভেদ আছে। এটি কোনো ফতোয়া নয়: অনুগ্রহ করে আপনার মারজার বিধান দেখে নিন অথবা আপনার স্থানীয় কেন্দ্রে জিজ্ঞাসা করুন।
+[4] title: Rakʿahs and Nāfilah of Each Prayer
+  = প্রতিটি নামাজের রাকাত ও নাফিলা
+[6] intro: Seventeen rakʿahs are obligatory each day. The daily nāfilah prayers add thirty-four, for fifty-one in all, as narrated from the Imams of the Ahl al-Bayt (ʿa). The table and the times in the notes follow the rulings of Sayyid al-Sistani.
+  = প্রতিদিন সতেরো রাকাত ওয়াজিব। দৈনিক নাফিলা (নফল) নামাজ আরও চৌত্রিশ রাকাত যোগ করে, মোট একান্ন, যেমনটি আহলে বাইতের (আ.) ইমামগণ থেকে বর্ণিত। তালিকা ও নোটে দেওয়া সময়গুলো সাইয়্যেদ সিস্তানির বিধান অনুসারে।
+[7] sunnahBefore: 2
+  = ২
+[8] notes: Ṣubḥ is prayed from true dawn, when the whiteness spreads across the eastern sky, until sunrise. Its 2-rakʿah nāfilah comes before it; if it is delayed until the eastern sky reddens, it is better to pray Ṣubḥ first.
+  = সুবহ (ফজর) পড়া হয় সুবহে সাদিক থেকে, যখন পূর্ব আকাশে শুভ্রতা ছড়িয়ে পড়ে, সূর্যোদয় পর্যন্ত। এর ২ রাকাত নাফিলা এর আগে; নাফিলা যদি এত দেরিতে পড়া হয় যে পূর্ব আকাশ লাল হয়ে যায়, তবে আগে সুবহ পড়া উত্তম।
+[9] sunnahBefore: 8
+  = ৮
+[10] notes: Dhuhr's time begins at zawāl, when the sun passes the meridian, and it shares its time with Asr until sunset. Its 8-rakʿah nāfilah comes before it; once an object's shadow has grown by two-sevenths of its height, it is better to pray Dhuhr first. A traveller does not pray the nāfilah of Dhuhr or Asr.
+  = যোহরের ওয়াক্ত শুরু হয় যাওয়ালে, যখন সূর্য মধ্যরেখা অতিক্রম করে, এবং সূর্যাস্ত পর্যন্ত এটি আসরের সাথে যৌথ। এর ৮ রাকাত নাফিলা এর আগে; কোনো বস্তুর ছায়া যখন তার উচ্চতার দুই-সপ্তমাংশ পরিমাণ বাড়ে, তখন আগে যোহর পড়া উত্তম। মুসাফির যোহর বা আসরের নাফিলা পড়ে না।
+[11] sunnahBefore: 8
+  = ৮
+[12] notes: Asr is prayed after Dhuhr, within the same shared time; the last stretch before sunset, long enough to pray it, belongs to Asr alone. Its 8-rakʿah nāfilah comes before it; once the shadow has grown by four-sevenths, it is better to pray Asr first.
+  = আসর পড়া হয় যোহরের পরে, একই যৌথ ওয়াক্তের মধ্যে; সূর্যাস্তের আগের শেষ অংশ, যাতে আসর পড়া যায়, কেবল আসরের। এর ৮ রাকাত নাফিলা এর আগে; ছায়া যখন চার-সপ্তমাংশ পরিমাণ বাড়ে, তখন আগে আসর পড়া উত্তম।
+[13] sunnahAfter: 4
+  = ৪
+[14] notes: In Sayyid al-Sistani's rulings, Maghrib is not prayed until the redness that appears in the eastern sky after sunset has passed overhead (obligatory precaution). Maghrib and Isha share a time that ends at midnight, halfway between sunset and dawn. The 4-rakʿah nāfilah follows Maghrib; if it is delayed until the western redness has gone, it is better to pray Isha first.
+  = সাইয়্যেদ সিস্তানির বিধান অনুযায়ী সূর্যাস্তের পর পূর্ব আকাশে যে লালিমা দেখা দেয় তা মাথার ওপর দিয়ে চলে না যাওয়া পর্যন্ত মাগরিব পড়া হয় না (এহতিয়াতে ওয়াজিব, অর্থাৎ আবশ্যক সতর্কতা)। মাগরিব ও এশার একটি যৌথ ওয়াক্ত আছে, যা মধ্যরাতে, অর্থাৎ সূর্যাস্ত ও সুবহে সাদিকের ঠিক মাঝখানে, শেষ হয়। ৪ রাকাত নাফিলা মাগরিবের পরে; এতে যদি এত দেরি হয় যে পশ্চিমের লালিমা চলে যায়, তবে আগে এশা পড়া উত্তম।
+[15] sunnahAfter: 2 (sitting, counted as 1)
+  = ২ (বসে, ১ হিসেবে গণ্য)
+[16] notes: Isha follows Maghrib and, for someone in normal circumstances, its time ends at midnight; someone who missed it through forgetfulness, oversleeping or a similar reason may pray until dawn. Its nāfilah is 2 rakʿahs prayed sitting (obligatory precaution) and counted as one; its time runs until midnight and it is better prayed straight after Isha. A traveller may pray it with the intention of rajāʾ.
+  = এশা মাগরিবের পরে, এবং স্বাভাবিক অবস্থার ব্যক্তির জন্য এর ওয়াক্ত মধ্যরাতে শেষ হয়; ভুলে যাওয়া, ঘুমিয়ে থেকে যাওয়া বা এ জাতীয় কারণে যার ছুটে গেছে, সে সুবহে সাদিক পর্যন্ত পড়তে পারে। এর নাফিলা ২ রাকাত, যা বসে পড়া হয় (এহতিয়াতে ওয়াজিব) এবং এক রাকাত হিসেবে গণ্য; এর ওয়াক্ত মধ্যরাত পর্যন্ত এবং এশার পরপরই পড়া উত্তম। মুসাফির এটি রাজার নিয়তে পড়তে পারে।
+[17] sunnahBefore: 20 (Friday nāfilah)
+  = ২০ (জুমার নাফিলা)
+[18] notes: The Friday prayer is 2 rakʿahs with two sermons before it. In Sayyid al-Sistani's rulings it is an optional obligation (al-wājib al-takhyīrī): one may pray it, when all its conditions are met, or pray Dhuhr. On Friday, 4 rakʿahs are added to the 16 of the Dhuhr and Asr nāfilah; it is better to pray all 20 before zawāl except 2, which are better at zawāl.
+  = জুমার নামাজ ২ রাকাত, এর আগে দুটি খুতবা হয়। সাইয়্যেদ সিস্তানির বিধান অনুযায়ী এটি ওয়াজিবে তাখয়িরি (ঐচ্ছিক ওয়াজিব): এর সব শর্ত পূরণ হলে তা পড়া যায়, অথবা যোহর পড়া যায়। জুমার দিনে যোহর ও আসরের ১৬ রাকাত নাফিলার সাথে ৪ রাকাত যোগ হয়; সব ২০ রাকাত যাওয়ালের আগে পড়া উত্তম, তবে ২ রাকাত ছাড়া, যা যাওয়ালের সময় পড়া উত্তম।
+[19] sunnahAfter: 11
+  = ১১
+[20] notes: Ṣalāt al-Layl (the night prayer, also called ṣalāt al-tahajjud) is 11 rakʿahs: 8 of the night nāfilah, 2 of shafʿ and 1 of witr. Most jurists hold that its time begins at midnight; Sayyid al-Sistani calls this the recommended precaution and better, and holds that it may also be prayed from the start of the night until dawn, best near dawn.
+  = সালাতুল লাইল (রাতের নামাজ, যাকে সালাতুত তাহাজ্জুদও বলা হয়) ১১ রাকাত: ৮ রাকাত রাতের নাফিলা, ২ রাকাত শাফা ও ১ রাকাত বিতর। অধিকাংশ ফকিহ মনে করেন এর ওয়াক্ত শুরু হয় মধ্যরাতে; সাইয়্যেদ সিস্তানি একে এহতিয়াতে মুস্তাহাব (মুস্তাহাব সতর্কতা) ও উত্তম বলেন, এবং তাঁর মতে রাতের শুরু থেকে সুবহে সাদিক পর্যন্তও এটি পড়া যায়, সুবহে সাদিকের কাছাকাছি সময়ে পড়া সর্বোত্তম।
+[21] title: Fifty-one rakʿahs a day
+  = দৈনিক একান্ন রাকাত
+[22] summary: Imam al-Ṣādiq (ʿa) said the obligatory and nāfilah prayers are fifty-one rakʿahs: seventeen obligatory and thirty-four nāfilah, with the two rakʿahs after Isha prayed sitting and counted as one. Imam al-Riḍā (ʿa) gave the same number, and Imam al-Ṣādiq (ʿa) said the Prophet ﷺ prayed twice as many voluntary rakʿahs as obligatory ones.
+  = ইমাম সাদিক (আ.) বলেছেন, ওয়াজিব ও নাফিলা নামাজ একান্ন রাকাত: সতেরো রাকাত ওয়াজিব এবং চৌত্রিশ রাকাত নাফিলা, যার মধ্যে এশার পরের দুই রাকাত বসে পড়া হয় এবং এক রাকাত হিসেবে গণ্য। ইমাম রেজা (আ.)-ও একই সংখ্যা বলেছেন, এবং ইমাম সাদিক (আ.) বলেছেন, নবী ﷺ ওয়াজিব রাকাতের দ্বিগুণ নফল রাকাত পড়তেন।
+[23] differences: Sayyid al-Sistani lists the thirty-four as 8 before Dhuhr, 8 before Asr, 4 after Maghrib, 2 after Isha (sitting, counted as one), 11 of the night prayer and 2 before Ṣubḥ, and says that, among the recommended prayers, the daily nāfilah are the more strongly recommended.
+  = সাইয়্যেদ সিস্তানি চৌত্রিশ রাকাতের বিবরণ দিয়েছেন এভাবে: যোহরের আগে ৮, আসরের আগে ৮, মাগরিবের পরে ৪, এশার পরে ২ (বসে, এক রাকাত হিসেবে গণ্য), রাতের নামাজের ১১ এবং সুবহের আগে ২, এবং বলেছেন যে মুস্তাহাব নামাজগুলোর মধ্যে দৈনিক নাফিলার তাকিদ বেশি।
+[28] title: Times of the five prayers
+  = পাঁচ ওয়াক্ত নামাজের সময়
+[29] summary: Dhuhr and Asr share a time from zawāl until sunset, and Maghrib and Isha from Maghrib until midnight. In each pair, the first stretch, long enough to pray the first prayer, belongs to it alone, the last stretch belongs to the second, and the time between is shared. Ṣubḥ runs from true dawn until sunrise.
+  = যোহর ও আসরের যৌথ ওয়াক্ত যাওয়াল থেকে সূর্যাস্ত পর্যন্ত, আর মাগরিব ও এশার মাগরিব থেকে মধ্যরাত পর্যন্ত। প্রতিটি জোড়ায় প্রথম অংশ, যাতে প্রথম নামাজটি পড়া যায়, কেবল সেটির, শেষ অংশ দ্বিতীয়টির, আর মাঝের সময় যৌথ। সুবহ সুবহে সাদিক থেকে সূর্যোদয় পর্যন্ত।
+[30] when: Midnight here is halfway between sunset and dawn, not 12 a.m.
+  = এখানে মধ্যরাত মানে সূর্যাস্ত ও সুবহে সাদিকের ঠিক মাঝখান, রাত ১২টা নয়।
+[31] differences: Someone who wilfully delays Maghrib and Isha past midnight must, by obligatory precaution, still pray them before dawn, without the intention of praying them on time or as qaḍāʾ.
+  = যে ইচ্ছাকৃতভাবে মাগরিব ও এশা মধ্যরাতের পরে পিছিয়ে দেয়, এহতিয়াতে ওয়াজিব হিসেবে তাকে তবুও সুবহে সাদিকের আগে এগুলো পড়তে হবে, আদা বা কাজার নিয়ত ছাড়া।
+[36] title: Prime times (waqt al-faḍīlah)
+  = ফজিলতের ওয়াক্ত (ওয়াক্তুল ফাজিলা)
+[37] summary: In the Minhāj al-Ṣāliḥīn, the prime time of Dhuhr runs from zawāl until an object's shadow grows by four-sevenths of its height, and of Asr from two-sevenths to six-sevenths. Maghrib's prime time lasts until the western redness disappears (for a traveller, until a quarter of the night), Isha's from then until a third of the night, and Ṣubḥ's from dawn until the light spreads across the sky.
+  = মিনহাজুস সালিহিন অনুযায়ী যোহরের ফজিলতের ওয়াক্ত যাওয়াল থেকে ততক্ষণ পর্যন্ত, যতক্ষণ না কোনো বস্তুর ছায়া তার উচ্চতার চার-সপ্তমাংশ পরিমাণ বাড়ে, আর আসরের দুই-সপ্তমাংশ থেকে ছয়-সপ্তমাংশ পর্যন্ত। মাগরিবের ফজিলতের ওয়াক্ত পশ্চিমের লালিমা মিলিয়ে যাওয়া পর্যন্ত (মুসাফিরের জন্য রাতের এক-চতুর্থাংশ পর্যন্ত), এশার তখন থেকে রাতের এক-তৃতীয়াংশ পর্যন্ত, আর সুবহের সুবহে সাদিক থেকে আকাশে আলো ছড়িয়ে পড়া পর্যন্ত।
+[38] differences: The Minhāj adds that it is better, even for someone praying the nāfilah, not to delay Dhuhr past two-sevenths or Asr past four-sevenths, and that praying early within each prime time is better. In intense heat the prime time of Dhuhr and Asr extends further.
+  = মিনহাজে আরও আছে, নাফিলা আদায়কারীর জন্যও যোহরকে দুই-সপ্তমাংশের পরে এবং আসরকে চার-সপ্তমাংশের পরে না পিছানো উত্তম, এবং প্রতিটি ফজিলতের ওয়াক্তের শুরুতে পড়া উত্তম। প্রচণ্ড গরমে যোহর ও আসরের ফজিলতের ওয়াক্ত আরও বিস্তৃত হয়।
+[43] title: When each nāfilah is prayed
+  = প্রতিটি নাফিলা কখন পড়া হয়
+[44] summary: The nāfilah of Dhuhr and Asr is prayed before each obligatory prayer, that of Maghrib and Isha after it, and that of Ṣubḥ before Ṣubḥ. Each has a point after which it is better to pray the obligatory prayer first: for Dhuhr when the shadow has grown by two-sevenths, for Asr at four-sevenths, and for Ṣubḥ when the eastern sky reddens; once the western redness has gone, Isha is better prayed before the nāfilah of Maghrib.
+  = যোহর ও আসরের নাফিলা প্রতিটি ওয়াজিব নামাজের আগে পড়া হয়, মাগরিব ও এশার নাফিলা পরে, আর সুবহের নাফিলা সুবহের আগে। প্রতিটির একটি সীমা আছে, যার পর আগে ওয়াজিব নামাজ পড়া উত্তম: যোহরের ক্ষেত্রে যখন ছায়া দুই-সপ্তমাংশ বাড়ে, আসরের ক্ষেত্রে চার-সপ্তমাংশে, আর সুবহের ক্ষেত্রে যখন পূর্ব আকাশ লাল হয়ে যায়; পশ্চিমের লালিমা চলে গেলে মাগরিবের নাফিলার আগে এশা পড়া উত্তম।
+[45] differences: If one rakʿah of the Dhuhr or Asr nāfilah was prayed before that point, it is better to complete the nāfilah first. On days other than Friday, the Dhuhr and Asr nāfilah may be prayed before zawāl by someone with an excuse, even an ordinary one.
+  = যোহর বা আসরের নাফিলার এক রাকাত যদি ওই সীমার আগে পড়া হয়ে থাকে, তবে আগে নাফিলা পূর্ণ করা উত্তম। জুমা ছাড়া অন্য দিনগুলোতে কোনো ওজর আছে এমন ব্যক্তি, ওজর সাধারণ হলেও, যোহর ও আসরের নাফিলা যাওয়ালের আগে পড়তে পারে।
+[50] title: Nāfilah while sitting or travelling
+  = বসে বা সফরে নাফিলা
+[51] summary: Nāfilah prayers may be prayed sitting by choice, and two sitting rakʿahs need not then be counted as one, although standing is better, except for the nāfilah of Isha, which is prayed sitting. A traveller does not pray the nāfilah of Dhuhr and Asr, and may pray the nāfilah of Isha with the intention of rajāʾ (in the hope that it is wanted by Allah).
+  = নাফিলা নামাজ ইচ্ছা করলে বসে পড়া যায়, এবং তখন বসে পড়া দুই রাকাতকে এক রাকাত গণ্য করা আবশ্যক নয়, যদিও দাঁড়িয়ে পড়া উত্তম, তবে এশার নাফিলা ছাড়া, যা বসে পড়া হয়। মুসাফির যোহর ও আসরের নাফিলা পড়ে না, এবং এশার নাফিলা রাজার নিয়তে (এই আশায় যে তা আল্লাহর কাছে কাম্য) পড়তে পারে।
+[55] title: The Friday prayer and Friday nāfilah
+  = জুমার নামাজ ও জুমার নাফিলা
+[56] summary: The Friday prayer is two rakʿahs like Ṣubḥ, with two sermons before it, and it replaces Dhuhr for whoever prays it. Sayyid al-Sistani holds that it is an optional obligation: one may pray it, when all its conditions are met, or pray Dhuhr instead. On Friday the nāfilah of Dhuhr and Asr rises to twenty rakʿahs.
+  = জুমার নামাজ সুবহের মতো দুই রাকাত, এর আগে দুটি খুতবা হয়, এবং যে তা পড়ে তার জন্য এটি যোহরের স্থলাভিষিক্ত। সাইয়্যেদ সিস্তানির মতে এটি ওয়াজিবে তাখয়িরি: এর সব শর্ত পূরণ হলে তা পড়া যায়, অথবা এর পরিবর্তে যোহর পড়া যায়। জুমার দিনে যোহর ও আসরের নাফিলা বেড়ে বিশ রাকাত হয়।
+[57] differences: The Minhāj recommends spreading the twenty: six when the sun has spread, six when it has risen, six before zawāl and two at zawāl. The Friday prayer must be held at the start of zawāl; if it is delayed beyond that, Dhuhr is prayed instead.
+  = মিনহাজ বিশ রাকাতকে এভাবে ভাগ করা মুস্তাহাব বলেছে: রোদ ছড়িয়ে পড়লে ছয়, সূর্য ওপরে উঠলে ছয়, যাওয়ালের আগে ছয় এবং যাওয়ালের সময় দুই। জুমার নামাজ যাওয়ালের শুরুতেই কায়েম করতে হবে; এর চেয়ে দেরি হলে এর পরিবর্তে যোহর পড়া হবে।
+[62] title: How to Pray
+  = নামাজের পদ্ধতি
+[64] intro: An outline of the daily prayer in the rulings of Sayyid al-Sistani, with narrations from the Ahl al-Bayt (ʿa) where they are cited. Other marājiʿ differ on some details; follow the rulings of your own marjaʿ.
+  = সাইয়্যেদ সিস্তানির বিধান অনুযায়ী দৈনিক নামাজের একটি রূপরেখা, আর যেখানে উদ্ধৃত হয়েছে, সেখানে আহলে বাইতের (আ.) রেওয়ায়েত। কিছু খুঁটিনাটি বিষয়ে অন্যান্য মারজার মত ভিন্ন; নিজের মারজার বিধান অনুসরণ করুন।
+[65] title: The eleven obligatory parts
+  = এগারোটি ওয়াজিব অংশ
+[66] summary: The obligatory parts of the prayer are: intention, standing, takbīrat al-iḥrām, rukūʿ, sujūd, recitation, the dhikr of rukūʿ and sujūd, tashahhud, salām, order (tartīb) and continuity (muwālāh). Five of them are rukns, whose omission invalidates the prayer even by mistake: intention, takbīrat al-iḥrām while standing, the standing just before rukūʿ, rukūʿ, and the two sajdahs of a rakʿah.
+  = নামাজের ওয়াজিব অংশগুলো হলো: নিয়ত, কিয়াম (দাঁড়ানো), তাকবিরাতুল ইহরাম, রুকু, সুজুদ, কিরাআত, রুকু ও সুজুদের যিকির, তাশাহহুদ, সালাম, তারতিব (ক্রম) ও মুওয়ালাত (ধারাবাহিকতা)। এর পাঁচটি রুকন, যা ভুলবশত বাদ পড়লেও নামাজ বাতিল হয়ে যায়: নিয়ত, দাঁড়ানো অবস্থায় তাকবিরাতুল ইহরাম, রুকুর ঠিক আগের কিয়াম, রুকু, এবং এক রাকাতের দুটি সিজদা।
+[71] title: Intention (niyyah)
+  = নিয়ত
+[72] summary: The prayer is performed for qurbah, in humility and obedience to the Lord of the worlds; the intention need not be spoken or passed through the heart in words. One must know which prayer one is praying, for example Dhuhr or Asr, and praying to be seen by people invalidates the prayer.
+  = নামাজ আদায় করা হয় কুরবতের জন্য, বিনয়ের সাথে এবং রাব্বুল আলামিনের আনুগত্যে; নিয়ত মুখে উচ্চারণ করা বা মনে মনে শব্দে আওড়ানো আবশ্যক নয়। কোন নামাজ পড়া হচ্ছে, যেমন যোহর নাকি আসর, তা জানতে হবে, আর লোক দেখানোর জন্য নামাজ পড়লে নামাজ বাতিল হয়ে যায়।
+[77] title: Takbīrat al-iḥrām
+  = তাকবিরাতুল ইহরাম
+[78] summary: The prayer begins with ‘allāhu akbar’, said in correct Arabic with the body still; a translation does not suffice. It is recommended to raise the hands up to the ears with this takbīr and the other takbīrs of the prayer.
+  = নামাজ শুরু হয় ‘আল্লাহু আকবার’ দিয়ে, যা শুদ্ধ আরবিতে, শরীর স্থির রেখে বলতে হয়; এর অনুবাদ যথেষ্ট নয়। এই তাকবির ও নামাজের অন্যান্য তাকবিরের সাথে কান পর্যন্ত হাত তোলা মুস্তাহাব।
+[83] title: Standing, or praying seated or lying down
+  = দাঁড়িয়ে, বা বসে বা শুয়ে নামাজ
+[84] summary: Standing for takbīrat al-iḥrām and just before rukūʿ is a rukn. Someone unable to stand prays sitting, and someone unable to sit prays lying on the side with the front of the body facing the qibla (the right side while possible, by obligatory precaution), or else on the back with the soles of the feet towards it. Someone who fears illness or harm from standing may pray sitting.
+  = তাকবিরাতুল ইহরামের জন্য এবং রুকুর ঠিক আগে দাঁড়ানো রুকন। যে দাঁড়াতে পারে না, সে বসে পড়বে, আর যে বসতে পারে না, সে কাত হয়ে শুয়ে পড়বে, শরীরের সামনের দিক কিবলামুখী রেখে (যতক্ষণ সম্ভব ডান কাত, এহতিয়াতে ওয়াজিব হিসেবে), অন্যথায় চিত হয়ে, পায়ের তালু কিবলার দিকে রেখে। দাঁড়ালে অসুস্থতা বা ক্ষতির আশঙ্কা থাকলে বসে পড়া যায়।
+[85] differences: Someone who prays seated at the start of the time while still hoping to stand before it ends, and is then able to stand, must repeat the prayer standing.
+  = যে ওয়াক্তের শুরুতে বসে নামাজ পড়ে, অথচ তখনও আশা করে যে ওয়াক্ত শেষ হওয়ার আগে দাঁড়াতে পারবে, এবং পরে দাঁড়াতে সক্ষম হয়, তাকে দাঁড়িয়ে নামাজটি আবার পড়তে হবে।
+[90] title: Recitation (qirāʾah)
+  = কিরাআত
+[91] summary: In the first two rakʿahs, Sūrat al-Ḥamd is recited, then a complete second surah (obligatory precaution). By obligatory precaution, men recite aloud in Ṣubḥ, Maghrib and Isha, and everyone recites quietly in Dhuhr and Asr; a woman may recite aloud or quietly in Ṣubḥ, Maghrib and Isha, but recites quietly if a non-maḥram man can hear her and it would be unlawful for her to let him hear her voice. It is recommended to seek refuge from Satan before al-Ḥamd in the first rakʿah, and to recite Sūrat al-Qadr in the first rakʿah and al-Ikhlāṣ in the second.
+  = প্রথম দুই রাকাতে সূরা হামদ পড়া হয়, তারপর আরেকটি পূর্ণ সূরা (এহতিয়াতে ওয়াজিব)। এহতিয়াতে ওয়াজিব হিসেবে পুরুষরা সুবহ, মাগরিব ও এশায় উচ্চস্বরে পড়বে, এবং সবাই যোহর ও আসরে নিচুস্বরে পড়বে; নারী সুবহ, মাগরিব ও এশায় উচ্চস্বরে বা নিচুস্বরে পড়তে পারে, তবে কোনো গায়রে মাহরাম পুরুষ যদি তার কণ্ঠ শুনতে পায় এবং তাকে নিজের কণ্ঠ শোনানো তার জন্য হারাম হয়, তবে নিচুস্বরে পড়বে। প্রথম রাকাতে হামদের আগে শয়তান থেকে আশ্রয় চাওয়া, এবং প্রথম রাকাতে সূরা কদর ও দ্বিতীয় রাকাতে সূরা ইখলাস পড়া মুস্তাহাব।
+[92] meaning: I seek refuge in Allah from the outcast Satan.
+  = আমি বিতাড়িত শয়তান থেকে আল্লাহর আশ্রয় চাই।
+[93] differences: Saying ‘āmīn’ after al-Ḥamd as a prescribed part of the prayer is unlawful, and for someone who is not following an imam in congregation it invalidates the prayer by obligatory precaution; saying it by mistake or in taqiyyah is no problem. Sūrat al-Ḍuḥā with al-Sharḥ, and al-Fīl with Quraysh, count as one surah (obligatory precaution).
+  = হামদের পর নামাজের নির্ধারিত অংশ হিসেবে ‘আমিন’ বলা হারাম, এবং যে জামাতে কোনো ইমামের ইকতিদা করছে না, এহতিয়াতে ওয়াজিব হিসেবে এতে তার নামাজ বাতিল হয়ে যায়; ভুলবশত বা তাকিয়্যা অবস্থায় বললে কোনো সমস্যা নেই। সূরা দুহা ও সূরা শারহ, এবং সূরা ফিল ও সূরা কুরাইশ, এক সূরা হিসেবে গণ্য (এহতিয়াতে ওয়াজিব)।
+[98] title: The third and fourth rakʿahs
+  = তৃতীয় ও চতুর্থ রাকাত
+[99] summary: In the third and fourth rakʿahs, one may recite Sūrat al-Ḥamd or say the four glorifications (al-tasbīḥāt al-arbaʿah), quietly in either case (obligatory precaution). Once is enough, and it is better to say them three times.
+  = তৃতীয় ও চতুর্থ রাকাতে সূরা হামদ পড়া যায় অথবা চার তাসবিহ (আত-তাসবিহাতুল আরবাআ) বলা যায়, উভয় ক্ষেত্রে নিচুস্বরে (এহতিয়াতে ওয়াজিব)। একবারই যথেষ্ট, আর তিনবার বলা উত্তম।
+[100] meaning: I declare emphatically that Allah is free from imperfections, and all praise is for Allah, and there is no god but Allah, and Allah is greater [than what He is described as].
+  = আমি দৃঢ়ভাবে ঘোষণা করছি যে আল্লাহ সব অপূর্ণতা থেকে পবিত্র, সমস্ত প্রশংসা আল্লাহর, আল্লাহ ছাড়া কোনো উপাস্য নেই, এবং আল্লাহ মহান [তাঁর সম্পর্কে যা বর্ণনা করা হয় তার চেয়েও]।
+[101] differences: Recommended afterwards: ‘astaghfirul lāha rabbī wa atūbu ilayh’ or ‘allāhummagh fir lī’.
+  = এর পরে মুস্তাহাব: ‘আস্তাগফিরুল্লাহা রাব্বি ওয়া আতুবু ইলাইহ’ অথবা ‘আল্লাহুম্মাগফিরলি’।
+[106] title: Bowing (rukūʿ)
+  = রুকু
+[107] summary: One bends until the fingertips could rest on the knees, and with the body still says the dhikr of rukūʿ; any dhikr suffices, but by obligatory precaution it must be as long as this one, and when time is short or one is compelled, one ‘subḥānal lāh’ suffices. One then stands straight before going down to sajdah, and it is recommended to say ‘samiʿal lāhu liman ḥamidah’ standing and still.
+  = এতটা ঝুঁকতে হবে যাতে আঙুলের ডগা হাঁটুর ওপর রাখা যায়, এবং শরীর স্থির রেখে রুকুর যিকির বলতে হবে; যেকোনো যিকিরই যথেষ্ট, তবে এহতিয়াতে ওয়াজিব হিসেবে তা এই যিকিরের সমান দীর্ঘ হতে হবে, আর সময় কম থাকলে বা নিরুপায় অবস্থায় একবার ‘সুবহানাল্লাহ’ যথেষ্ট। তারপর সিজদায় যাওয়ার আগে সোজা হয়ে দাঁড়াতে হবে, এবং দাঁড়িয়ে স্থির অবস্থায় ‘সামিআল্লাহু লিমান হামিদাহ’ বলা মুস্তাহাব।
+[108] meaning: I declare emphatically that my great Lord is free from imperfections, and I do so by praising Him.
+  = আমি দৃঢ়ভাবে ঘোষণা করছি যে আমার মহান রব সব অপূর্ণতা থেকে পবিত্র, এবং আমি তা তাঁর প্রশংসার সাথে বলছি।
+[109] differences: It is recommended to repeat the dhikr three, five, seven or more times, to keep the back flat, and to invoke ṣalawāt before or after it.
+  = যিকিরটি তিন, পাঁচ, সাত বা ততোধিকবার পুনরাবৃত্তি করা, পিঠ সোজা রাখা এবং এর আগে বা পরে সালাওয়াত পড়া মুস্তাহাব।
+[113] title: Prostration (sujūd)
+  = সিজদা (সুজুদ)
+[114] summary: Each rakʿah has two sajdahs, which together are a rukn. The forehead, both palms, both knees and both big toes are placed on the ground, and the forehead may be no more than four closed fingers higher or lower than the knees and toes. One sits still between the two sajdahs.
+  = প্রতি রাকাতে দুটি সিজদা, যা একসাথে একটি রুকন। কপাল, দুই হাতের তালু, দুই হাঁটু এবং দুই পায়ের বৃদ্ধাঙ্গুলি মাটিতে রাখা হয়, এবং কপাল হাঁটু ও পায়ের আঙুলের চেয়ে চার আঙুল মিলিত পরিমাণের বেশি উঁচু বা নিচু হতে পারবে না। দুই সিজদার মাঝে স্থির হয়ে বসতে হয়।
+[115] meaning: I declare emphatically that my most high Lord is free from imperfections, and I do so by praising Him.
+  = আমি দৃঢ়ভাবে ঘোষণা করছি যে আমার সর্বোচ্চ রব সব অপূর্ণতা থেকে পবিত্র, এবং আমি তা তাঁর প্রশংসার সাথে বলছি।
+[116] differences: Any dhikr suffices, but by obligatory precaution it must be as long as this one; repeating it three, five, seven or more times is recommended.
+  = যেকোনো যিকিরই যথেষ্ট, তবে এহতিয়াতে ওয়াজিব হিসেবে তা এই যিকিরের সমান দীর্ঘ হতে হবে; এটি তিন, পাঁচ, সাত বা ততোধিকবার পুনরাবৃত্তি করা মুস্তাহাব।
+[120] title: Prostrating on earth or what grows from it
+  = মাটিতে বা মাটি থেকে উৎপন্ন জিনিসে সিজদা
+[121] summary: The forehead is placed on earth, or on what grows from the earth and is neither eaten nor worn, such as wood and leaves; not on food, cotton, gold or silver. Limestone, gypsum, brick and baked clay are permitted, as is paper made from wood, grass, cotton or flax.
+  = কপাল রাখা হয় মাটিতে, অথবা মাটি থেকে উৎপন্ন এমন জিনিসে যা খাওয়া বা পরা হয় না, যেমন কাঠ ও পাতা; খাদ্য, তুলা, সোনা বা রুপার ওপর নয়। চুনাপাথর, জিপসাম, ইট ও পোড়া মাটি জায়েজ, এবং কাঠ, ঘাস, তুলা বা শণ থেকে তৈরি কাগজও।
+[122] differences: Imam al-Bāqir (ʿa) was asked about prostrating on tar and said not on it, nor on cotton, wool, anything from animals, food, the fruits of the earth or clothing. Sayyid al-Sistani allows tar and asphalt only when nothing permitted is available (see below).
+  = ইমাম বাকির (আ.)-কে আলকাতরার ওপর সিজদা সম্পর্কে জিজ্ঞাসা করা হলে তিনি বললেন, এর ওপর নয়, তুলার ওপরও নয়, পশমের ওপরও নয়, প্রাণী থেকে প্রাপ্ত কোনো কিছুর ওপরও নয়, খাদ্য, মাটির ফল বা পোশাকের ওপরও নয়। সাইয়্যেদ সিস্তানি আলকাতরা ও পিচের ওপর সিজদার অনুমতি দেন কেবল তখন, যখন জায়েজ কিছু পাওয়া যায় না (নিচে দেখুন)।
+[127] title: Praying on a turbah
+  = তুরবা (মোহর)-এর ওপর নামাজ
+[128] summary: A turbah is a piece of earth or clay on which the forehead is placed in sajdah. In Sayyid al-Sistani's rulings, the best thing to prostrate on is the turbah of Imam al-Ḥusayn (ʿa), then earth, then stone, then grass.
+  = তুরবা (মোহর) হলো মাটি বা কাদামাটির একটি টুকরো, যার ওপর সিজদায় কপাল রাখা হয়। সাইয়্যেদ সিস্তানির বিধান অনুযায়ী সিজদার জন্য সর্বোত্তম জিনিস হলো ইমাম হুসাইনের (আ.) তুরবা (খাকে শিফা), তারপর মাটি, তারপর পাথর, তারপর ঘাস।
+[129] differences: Nothing may come between the forehead and the turbah, so a turbah dirty enough to block contact invalidates the sajdah, although a change of colour does not. The part touching the forehead must be pure, and a turbah that sticks to the forehead in the first sajdah is removed for the second.
+  = কপাল ও তুরবার মাঝে কোনো কিছু থাকতে পারবে না, তাই এত ময়লা তুরবা যা সংস্পর্শে বাধা দেয়, সিজদা বাতিল করে, যদিও রং বদলে যাওয়ায় তা হয় না। কপালে লাগা অংশটি পাক হতে হবে, এবং যে তুরবা প্রথম সিজদায় কপালে লেগে যায়, দ্বিতীয় সিজদার জন্য তা সরিয়ে নেওয়া হয়।
+[133] title: When nothing permitted is at hand
+  = যখন জায়েজ কিছু হাতের কাছে নেই
+[134] summary: If nothing permitted for sajdah is available, or extreme heat or cold prevents using it, tar or asphalt comes first; failing that, one prostrates on one's clothes or anything else, with clothes first by recommended precaution. Tissue paper is permitted only if one knows it is made from something valid for sajdah.
+  = সিজদার জন্য জায়েজ কিছু পাওয়া না গেলে, বা প্রচণ্ড গরম বা ঠান্ডার কারণে তা ব্যবহার করা না গেলে, প্রথমে আলকাতরা বা পিচ; তাও না থাকলে নিজের কাপড়ের ওপর বা অন্য যেকোনো কিছুর ওপর সিজদা করা হবে, এহতিয়াতে মুস্তাহাব হিসেবে কাপড় আগে। টিস্যু পেপার কেবল তখনই জায়েজ, যখন জানা থাকে যে তা সিজদার জন্য সহিহ এমন কিছু থেকে তৈরি।
+[135] when: For example on a plane, in hospital or outdoors without a turbah
+  = যেমন বিমানে, হাসপাতালে বা বাইরে যেখানে তুরবা নেই
+[140] title: Qunūt
+  = কুনুত
+[141] summary: In every obligatory and recommended prayer, qunūt is recommended before the rukūʿ of the second rakʿah, with the hands raised in front of the face, palms to the sky; by obligatory precaution it is not valid without raising the hands. Any dhikr suffices, even one ‘subḥānal lāh’, and the words shown are better.
+  = প্রতিটি ওয়াজিব ও মুস্তাহাব নামাজে দ্বিতীয় রাকাতের রুকুর আগে কুনুত মুস্তাহাব, হাত মুখের সামনে তুলে, তালু আকাশের দিকে রেখে; এহতিয়াতে ওয়াজিব হিসেবে হাত না তুললে তা সহিহ নয়। যেকোনো যিকিরই যথেষ্ট, এমনকি একবার ‘সুবহানাল্লাহ’, আর দেখানো বাক্যগুলো উত্তম।
+[142] meaning: There is no god but Allah, the Forbearing, the Generous. There is no god but Allah, the High, the Great. I declare emphatically that Allah is free from imperfections, [Allah,] Lord of the seven skies and Lord of the seven earths, and all that is in them and all that is between them, and Lord of the Great Throne. And all praise is for Allah, Lord of the worlds.
+  = আল্লাহ ছাড়া কোনো উপাস্য নেই, যিনি সহনশীল, মহানুভব। আল্লাহ ছাড়া কোনো উপাস্য নেই, যিনি সুউচ্চ, মহান। আমি দৃঢ়ভাবে ঘোষণা করছি যে আল্লাহ সব অপূর্ণতা থেকে পবিত্র, [আল্লাহ,] সাত আসমানের রব ও সাত জমিনের রব, এবং এগুলোর মধ্যে যা কিছু আছে ও এগুলোর মাঝে যা কিছু আছে তার, এবং মহান আরশের রব। আর সমস্ত প্রশংসা আল্লাহর, যিনি জগৎসমূহের রব।
+[143] differences: Imam al-Bāqir (ʿa) said qunūt is in every prayer, in the second rakʿah before rukūʿ, and Imam al-Ṣādiq (ʿa) said to say in it whatever Allah puts on one's tongue. A forgotten qunūt may be made up after rukūʿ, or after the salām if remembered in sajdah.
+  = ইমাম বাকির (আ.) বলেছেন, কুনুত প্রতিটি নামাজে, দ্বিতীয় রাকাতে রুকুর আগে, আর ইমাম সাদিক (আ.) বলেছেন, এতে তা-ই বলো যা আল্লাহ তোমার জিহ্বায় এনে দেন। ভুলে যাওয়া কুনুত রুকুর পরে আদায় করা যায়, অথবা সিজদায় মনে পড়লে সালামের পরে।
+[148] title: Tashahhud
+  = তাশাহহুদ
+[149] summary: After the second sajdah of the second rakʿah, and of the last rakʿah (the third of Maghrib, the fourth of Dhuhr, Asr and Isha), one sits still and says the tashahhud. A shorter form, with the two testimonies and the blessing on the Prophet ﷺ and his family, also suffices.
+  = দ্বিতীয় রাকাতের দ্বিতীয় সিজদার পরে, এবং শেষ রাকাতের (মাগরিবের তৃতীয়, যোহর, আসর ও এশার চতুর্থ) দ্বিতীয় সিজদার পরে, স্থির হয়ে বসে তাশাহহুদ পড়তে হয়। দুই সাক্ষ্য এবং নবী ﷺ ও তাঁর পরিবারের ওপর দরুদসহ একটি সংক্ষিপ্ত রূপও যথেষ্ট।
+[150] meaning: I testify that there is no god but Allah, He alone, for whom there is no partner. And I testify that Muḥammad is His servant and His messenger. O Allah! Bless Muḥammad and the progeny of Muḥammad.
+  = আমি সাক্ষ্য দিচ্ছি যে আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি এক, তাঁর কোনো শরিক নেই। এবং আমি সাক্ষ্য দিচ্ছি যে মুহাম্মাদ তাঁর বান্দা ও তাঁর রাসূল। হে আল্লাহ! মুহাম্মাদ ও মুহাম্মাদের বংশধরদের ওপর রহমত বর্ষণ করো।
+[151] differences: It is recommended to sit on the left thigh with the right foot over the sole of the left, hands on the thighs, and to add ‘wa taqabbal shafāʿatahu war faʿ darajatah’ after the ṣalawāt.
+  = বাম উরুর ওপর বসা, ডান পা বাম পায়ের তালুর ওপর রাখা, হাত উরুর ওপর রাখা, এবং সালাওয়াতের পর ‘ওয়া তাকাব্বাল শাফাআতাহু ওয়ারফা দারাজাতাহ’ যোগ করা মুস্তাহাব।
+[155] title: Salām
+  = সালাম
+[156] summary: After the tashahhud of the last rakʿah it is recommended to greet the Prophet ﷺ, and then one must say ‘assalāmu ʿalaykum’, adding ‘wa raḥmatul lāhi wa barakātuh’ by recommended precaution. Alternatively one may say ‘assalāmu ʿalaynā wa ʿalā ʿibādil lāhiṣ ṣāliḥīn’, followed by ‘assalāmu ʿalaykum’ by obligatory precaution.
+  = শেষ রাকাতের তাশাহহুদের পর নবী ﷺ-কে সালাম জানানো মুস্তাহাব, এবং তারপর ‘আসসালামু আলাইকুম’ বলতে হবে, আর এহতিয়াতে মুস্তাহাব হিসেবে ‘ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহ’ যোগ করবে। বিকল্পভাবে ‘আসসালামু আলাইনা ওয়া আলা ইবাদিল্লাহিস সালিহিন’ বলা যায়, এরপর এহতিয়াতে ওয়াজিব হিসেবে ‘আসসালামু আলাইকুম’ বলবে।
+[157] meaning: Peace be upon you O Prophet, and Allah’s mercy and His blessings (be upon you too). Peace be upon us and upon the righteous servants of Allah. Peace be upon you all, and Allah’s mercy and His blessings (be upon you too).
+  = হে নবী, আপনার ওপর সালাম, এবং আল্লাহর রহমত ও তাঁর বরকত (আপনার ওপরও বর্ষিত হোক)। আমাদের ওপর এবং আল্লাহর নেক বান্দাদের ওপর সালাম। তোমাদের সবার ওপর সালাম, এবং আল্লাহর রহমত ও তাঁর বরকত (তোমাদের ওপরও বর্ষিত হোক)।
+[162] title: Order and continuity
+  = ক্রম ও ধারাবাহিকতা
+[163] summary: The parts are performed in their order; deliberately changing it, such as reciting the second surah before al-Ḥamd or prostrating before rukūʿ, invalidates the prayer. They are also performed in close succession: a pause so long that one no longer seems to be praying invalidates it, although long rukūʿ, sujūd and surahs do not.
+  = অংশগুলো তাদের ক্রম অনুযায়ী আদায় করা হয়; ইচ্ছাকৃতভাবে ক্রম বদলানো, যেমন হামদের আগে দ্বিতীয় সূরা পড়া বা রুকুর আগে সিজদা করা, নামাজ বাতিল করে। এগুলো ধারাবাহিকভাবেও আদায় করা হয়: এত দীর্ঘ বিরতি যে মনে হয় না ব্যক্তি নামাজ পড়ছে, নামাজ বাতিল করে, যদিও দীর্ঘ রুকু, সুজুদ ও সূরা তা করে না।
+[167] title: Hands on the thighs, and takbīrs between movements
+  = উরুর ওপর হাত, এবং নড়াচড়ার মাঝে তাকবির
+[168] summary: While standing, it is recommended to place the hands on the thighs with the fingers together and to look at the place of sajdah. Folding one hand over the other in humility invalidates the prayer by obligatory precaution, except by forgetfulness, need or taqiyyah. It is recommended to say a takbīr, with the hands raised, standing still before rukūʿ, before each sajdah, and when sitting up from each sajdah.
+  = দাঁড়ানো অবস্থায় আঙুলগুলো মিলিয়ে হাত উরুর ওপর রাখা এবং সিজদার স্থানের দিকে তাকানো মুস্তাহাব। বিনয় প্রকাশের জন্য এক হাত অন্য হাতের ওপর বাঁধা (তাকাত্তুফ) এহতিয়াতে ওয়াজিব হিসেবে নামাজ বাতিল করে, তবে ভুলে, প্রয়োজনে বা তাকিয়্যার কারণে হলে নয়। হাত তুলে তাকবির বলা মুস্তাহাব, রুকুর আগে স্থির হয়ে দাঁড়িয়ে, প্রতিটি সিজদার আগে, এবং প্রতিটি সিজদা থেকে উঠে বসার সময়।
+[173] title: After the Prayer (Taʿqībāt)
+  = নামাজের পর (তাকিবাত)
+[175] intro: Taʿqībāt are the dhikr, duʿāʾs and Qur'an recited after the prayer. Sayyid al-Sistani says it is better to recite them facing the qibla, before leaving one's place and while still in wuḍūʾ, and that they need not be in Arabic, although what is taught in the books of duʿāʾ is better.
+  = তাকিবাত হলো নামাজের পর পড়া যিকির, দোয়া ও কুরআন। সাইয়্যেদ সিস্তানি বলেন, এগুলো কিবলামুখী হয়ে, নিজের স্থান থেকে ওঠার আগে এবং অজু অবস্থায় পড়া উত্তম, এবং এগুলো আরবিতে হওয়া আবশ্যক নয়, যদিও দোয়ার বইগুলোতে যা শেখানো হয়েছে, তা উত্তম।
+[176] title: Tasbīḥ of Fāṭimah al-Zahrāʾ (ʿa)
+  = হযরত ফাতিমা যাহরা (আ.)-এর তাসবিহ
+[177] summary: Among the most recommended taʿqībāt: ‘allāhu akbar’ 34 times, then ‘alḥamdu lillāh’ 33 times, then ‘subḥānal lāh’ 33 times. Imam al-Ṣādiq (ʿa) said that whoever says it after an obligatory prayer, before moving from his place, is forgiven by Allah, and that one begins with the takbīr.
+  = সবচেয়ে বেশি মুস্তাহাব তাকিবাতের মধ্যে: ‘আল্লাহু আকবার’ ৩৪ বার, তারপর ‘আলহামদুলিল্লাহ’ ৩৩ বার, তারপর ‘সুবহানাল্লাহ’ ৩৩ বার। ইমাম সাদিক (আ.) বলেছেন, যে ওয়াজিব নামাজের পর নিজের স্থান থেকে সরার আগে এটি বলে, আল্লাহ তাকে ক্ষমা করেন, এবং তাকবির দিয়ে শুরু করতে হয়।
+[178] meaning: Allah is greater [than what He is described as]; all praise is for Allah; Allah is free from imperfections.
+  = আল্লাহ মহান [তাঁর সম্পর্কে যা বর্ণনা করা হয় তার চেয়েও]; সমস্ত প্রশংসা আল্লাহর; আল্লাহ সব অপূর্ণতা থেকে পবিত্র।
+[179] when: After each obligatory prayer, before moving from one's place
+  = প্রতিটি ওয়াজিব নামাজের পর, নিজের স্থান থেকে সরার আগে
+[180] differences: Sayyid al-Sistani says ‘subḥānal lāh’ may be said before ‘alḥamdu lillāh’, but after it is better. When asked, Imam al-Ṣādiq (ʿa) said it in this order, counting all hundred on his hand in one sequence.
+  = সাইয়্যেদ সিস্তানি বলেন, ‘সুবহানাল্লাহ’ ‘আলহামদুলিল্লাহ’-এর আগে বলা যায়, তবে পরে বলা উত্তম। জিজ্ঞাসা করা হলে ইমাম সাদিক (আ.) এটি এই ক্রমেই বলেছিলেন, এবং পুরো একশো একটানা নিজের হাতে গুনেছিলেন।
+[185] title: Duʿāʾ after the obligatory prayer
+  = ওয়াজিব নামাজের পর দোয়া
+[186] summary: Imam al-Bāqir (ʿa) said duʿāʾ after an obligatory prayer is better than praying voluntary prayers, and that the least duʿāʾ that suffices after it is this. He also said not to forget, after every prayer, to ask Allah for Paradise and to seek refuge with Him from the Fire.
+  = ইমাম বাকির (আ.) বলেছেন, ওয়াজিব নামাজের পর দোয়া নফল নামাজ পড়ার চেয়ে উত্তম, এবং এর পর ন্যূনতম যে দোয়া যথেষ্ট, তা হলো এটি। তিনি আরও বলেছেন, প্রতিটি নামাজের পর আল্লাহর কাছে জান্নাত চাইতে এবং জাহান্নাম থেকে তাঁর আশ্রয় চাইতে ভুলো না।
+[187] meaning: O Allah, I ask You of every good that Your knowledge encompasses, and I seek refuge with You from every evil that Your knowledge encompasses. O Allah, I ask You for Your well-being in all my affairs, and I seek refuge with You from disgrace in this world and punishment in the Hereafter.
+  = হে আল্লাহ, আমি তোমার কাছে প্রতিটি কল্যাণ চাই, যা তোমার জ্ঞান পরিবেষ্টন করে আছে, এবং প্রতিটি অকল্যাণ থেকে তোমার আশ্রয় চাই, যা তোমার জ্ঞান পরিবেষ্টন করে আছে। হে আল্লাহ, আমি আমার সব কাজে তোমার কাছে নিরাপত্তা চাই, এবং দুনিয়ার লাঞ্ছনা ও আখিরাতের শাস্তি থেকে তোমার আশ্রয় চাই।
+[188] when: After each obligatory prayer
+  = প্রতিটি ওয়াজিব নামাজের পর
+[192] title: Ten times after the morning prayer
+  = সকালের নামাজের পর দশবার
+[193] summary: Imam al-Bāqir (ʿa) said he knew of no fixed tasbīḥ except the tasbīḥ of Fāṭimah (ʿa) and saying this ten times after the morning prayer, and that beyond these one may glorify Allah as much as one wishes.
+  = ইমাম বাকির (আ.) বলেছেন, ফাতিমা (আ.)-এর তাসবিহ এবং সকালের নামাজের পর এটি দশবার বলা ছাড়া তিনি কোনো নির্ধারিত তাসবিহ জানেন না, এবং এগুলোর বাইরে যত ইচ্ছা আল্লাহর তাসবিহ করা যায়।
+[194] meaning: There is no god but Allah alone, with no partner. His is the dominion and His is the praise. He gives life and causes death, and causes death and gives life. In His hand is all good, and He has power over all things.
+  = আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি এক, তাঁর কোনো শরিক নেই। রাজত্ব তাঁরই এবং প্রশংসা তাঁরই। তিনি জীবন দেন ও মৃত্যু ঘটান, এবং মৃত্যু ঘটান ও জীবন দেন। তাঁর হাতেই সব কল্যাণ, এবং তিনি সব কিছুর ওপর ক্ষমতাবান।
+[195] when: After Ṣubḥ
+  = সুবহের পর
+[199] title: Wiping the forehead after Maghrib
+  = মাগরিবের পর কপালে হাত বুলানো
+[200] summary: Imam al-Ṣādiq (ʿa) taught wiping the forehead and face with the right hand after Maghrib and the other prayers while saying this duʿāʾ.
+  = ইমাম সাদিক (আ.) শিখিয়েছেন, মাগরিব ও অন্যান্য নামাজের পর এই দোয়া পড়তে পড়তে ডান হাত দিয়ে কপাল ও মুখমণ্ডলে হাত বুলাতে হয়।
+[201] meaning: In the name of Allah, besides whom there is no god, Knower of the unseen and the seen, the All-Beneficent, the Ever-Merciful. O Allah, I seek refuge with You from worry and grief, illness and want, lowliness and humiliation, and from indecencies, open and hidden.
+  = আল্লাহর নামে, যিনি ছাড়া কোনো উপাস্য নেই, যিনি অদৃশ্য ও দৃশ্যের জ্ঞাতা, পরম করুণাময়, অতি দয়ালু। হে আল্লাহ, আমি দুশ্চিন্তা ও দুঃখ থেকে, অসুস্থতা ও অভাব থেকে, হীনতা ও অপমান থেকে, এবং প্রকাশ্য ও গোপন অশ্লীলতা থেকে তোমার আশ্রয় চাই।
+[202] when: After Maghrib and the other prayers
+  = মাগরিব ও অন্যান্য নামাজের পর
+[206] title: The prostration of thanks
+  = শোকরের সিজদা
+[207] summary: A sajdah of thanks after the prayer is recommended; placing the forehead on the ground with that intention suffices. It is better to say ‘shukran lillāh’ or ‘shukran’ or ‘ʿafwan’ a hundred times, three times or once.
+  = নামাজের পর শোকরের সিজদা মুস্তাহাব; সেই নিয়তে মাটিতে কপাল রাখাই যথেষ্ট। ‘শুকরান লিল্লাহ’ বা ‘শুকরান’ বা ‘আফওয়ান’ একশোবার, তিনবার বা একবার বলা উত্তম।
+[208] meaning: I am very grateful to Allah · I am very grateful (to You, O Allah) · Bestow Your pardon (on me, O Allah)
+  = আমি আল্লাহর প্রতি অত্যন্ত কৃতজ্ঞ · আমি অত্যন্ত কৃতজ্ঞ (তোমার প্রতি, হে আল্লাহ) · তোমার ক্ষমা দান করো (আমাকে, হে আল্লাহ)
+[209] when: After the prayer, and whenever a blessing comes or a hardship is averted
+  = নামাজের পর, এবং যখনই কোনো নিয়ামত আসে বা কোনো বিপদ কেটে যায়
+[214] title: Ṣalāt al-Layl (the Night Prayer)
+  = সালাতুল লাইল (রাতের নামাজ)
+[216] intro: The Qur'an tells the Prophet ﷺ to rise in part of the night with additional prayer, and praises those who seek forgiveness before dawn. The night prayer is the eleven rakʿahs of the daily nāfilah prayed at night.
+  = কুরআন নবী ﷺ-কে রাতের একাংশে অতিরিক্ত নামাজের জন্য উঠতে বলে, এবং যারা সাহরির সময় ক্ষমা প্রার্থনা করে, তাদের প্রশংসা করে। রাতের নামাজ হলো দৈনিক নাফিলার সেই এগারো রাকাত, যা রাতে পড়া হয়।
+[217] title: Eleven rakʿahs: night prayer, shafʿ and witr
+  = এগারো রাকাত: রাতের নামাজ, শাফা ও বিতর
+[218] summary: Sayyid al-Sistani says the eleven rakʿahs are eight with the intention of the night nāfilah, two with the intention of shafʿ and one with the intention of witr; the full method is in the books of duʿāʾ. Al-Ṣadūq describes the eight as prayed in pairs, each with a salām, then the two of shafʿ with a salām, then the single witr.
+  = সাইয়্যেদ সিস্তানি বলেন, এগারো রাকাত হলো: রাতের নাফিলার নিয়তে আট রাকাত, শাফার নিয়তে দুই রাকাত এবং বিতরের নিয়তে এক রাকাত; পূর্ণ পদ্ধতি দোয়ার বইগুলোতে আছে। সাদুক বর্ণনা করেছেন, আট রাকাত দুই দুই করে পড়া হয়, প্রতি দুই রাকাতে সালাম, তারপর শাফার দুই রাকাত সালামসহ, তারপর এক রাকাত বিতর।
+[219] differences: Imam al-Bāqir (ʿa) said the Prophet ﷺ prayed thirteen rakʿahs at night, including the witr and the two rakʿahs of Fajr, at home or on a journey. Tashahhud is said in the one-rakʿah witr, and qunūt in the shafʿ is said with the intention of rajāʾ.
+  = ইমাম বাকির (আ.) বলেছেন, নবী ﷺ রাতে তেরো রাকাত পড়তেন, যার মধ্যে বিতর ও ফজরের দুই রাকাতও ছিল, বাড়িতে হোক বা সফরে। এক রাকাতের বিতরে তাশাহহুদ পড়া হয়, আর শাফায় কুনুত রাজার নিয়তে পড়া হয়।
+[223] title: When to pray it
+  = কখন পড়বেন
+[224] summary: Most jurists hold that its time begins at midnight and lasts until true dawn; Sayyid al-Sistani calls this the recommended precaution and better, while holding that it may be prayed from the start of the night. Its best time is the saḥar, the last third of the night, near the call to the morning prayer.
+  = অধিকাংশ ফকিহ মনে করেন এর ওয়াক্ত মধ্যরাতে শুরু হয়ে সুবহে সাদিক পর্যন্ত থাকে; সাইয়্যেদ সিস্তানি একে এহতিয়াতে মুস্তাহাব ও উত্তম বলেন, যদিও তাঁর মতে রাতের শুরু থেকেই এটি পড়া যায়। এর সর্বোত্তম সময় সাহর, রাতের শেষ তৃতীয়াংশ, সকালের নামাজের আযানের কাছাকাছি।
+[225] differences: Someone who wakes at daybreak may still pray it, without intending it as on time or as qaḍāʾ. Imam al-Ṣādiq (ʿa) described the Prophet ﷺ sleeping after Isha, waking to pray four rakʿahs, sleeping again, praying four more, and rising near dawn for witr.
+  = যে ভোর হওয়ার সময় জাগে, সেও এটি পড়তে পারে, আদা বা কাজার নিয়ত ছাড়া। ইমাম সাদিক (আ.) বর্ণনা করেছেন, নবী ﷺ এশার পর ঘুমাতেন, জেগে চার রাকাত পড়তেন, আবার ঘুমাতেন, আরও চার রাকাত পড়তেন, এবং সুবহে সাদিকের কাছাকাছি সময়ে বিতরের জন্য উঠতেন।
+[226] when: From midnight (or, in Sayyid al-Sistani's view, from the start of the night) until dawn; best in the last third
+  = মধ্যরাত থেকে (অথবা সাইয়্যেদ সিস্তানির মতে রাতের শুরু থেকে) সুবহে সাদিক পর্যন্ত; শেষ তৃতীয়াংশে সর্বোত্তম
+[231] title: Qunūt of the witr
+  = বিতরের কুনুত
+[232] summary: Imam al-Ṣādiq (ʿa) said to seek forgiveness seventy times in the witr, raising the left hand and counting on the right, and that the Prophet ﷺ did so and said this seven times. He also said the qunūt of witr is for seeking forgiveness.
+  = ইমাম সাদিক (আ.) বলেছেন, বিতরে সত্তরবার ক্ষমা প্রার্থনা করতে, বাম হাত তুলে এবং ডান হাতে গুনে, এবং নবী ﷺ তা করতেন ও এই বাক্যটি সাতবার বলতেন। তিনি আরও বলেছেন, বিতরের কুনুত ক্ষমা প্রার্থনার জন্য।
+[233] meaning: This is the place of one who seeks refuge with You from the Fire.
+  = এটি সেই ব্যক্তির স্থান, যে জাহান্নাম থেকে তোমার আশ্রয় চায়।
+[234] differences: Al-Majlisi's concise method (on al-Islam.org) also has the worshipper pray for forty believers and say ‘al-ʿafw’ three hundred times.
+  = মাজলিসির সংক্ষিপ্ত পদ্ধতিতে (al-Islam.org-এ) আরও আছে, নামাজি চল্লিশজন মুমিনের জন্য দোয়া করবে এবং তিনশোবার ‘আল-আফও’ বলবে।
+[238] title: Other Recommended Prayers
+  = অন্যান্য মুস্তাহাব নামাজ
+[240] intro: A few recommended prayers described in Sayyid al-Sistani's rulings and in the narrations.
+  = সাইয়্যেদ সিস্তানির বিধান ও রেওয়ায়েতে বর্ণিত কয়েকটি মুস্তাহাব নামাজ।
+[241] title: Ṣalāt al-Ghufaylah
+  = সালাতুল গুফাইলা
+[242] summary: Two rakʿahs between Maghrib and Isha. After al-Ḥamd, the first rakʿah has Sūrat al-Anbiyāʾ 21:87–88 instead of a surah, and the second has Sūrat al-Anʿām 6:59. In qunūt one says the duʿāʾ shown, names one's needs in the blank, and says a second duʿāʾ given in the ruling.
+  = মাগরিব ও এশার মাঝে দুই রাকাত। হামদের পর প্রথম রাকাতে কোনো সূরার পরিবর্তে সূরা আম্বিয়া ২১:৮৭–৮৮ পড়া হয়, এবং দ্বিতীয় রাকাতে সূরা আনআম ৬:৫৯। কুনুতে দেখানো দোয়াটি পড়া হয়, ফাঁকা স্থানে নিজের প্রয়োজনগুলো উল্লেখ করা হয়, এবং বিধানে দেওয়া দ্বিতীয় একটি দোয়া পড়া হয়।
+[243] meaning: O Allah! I ask You by the treasures of the Unseen that no one knows except You, to bless Muḥammad and the progeny of Muḥammad and to fulfil for me ___.
+  = হে আল্লাহ! আমি তোমার কাছে অদৃশ্যের সেই চাবিগুলোর উসিলায় প্রার্থনা করছি, যেগুলো তুমি ছাড়া কেউ জানে না, যে তুমি মুহাম্মাদ ও মুহাম্মাদের বংশধরদের ওপর রহমত বর্ষণ করো এবং আমার জন্য ___ পূরণ করে দাও।
+[244] when: Between Maghrib and Isha
+  = মাগরিব ও এশার মাঝে
+[248] title: Ṣalāt Jaʿfar al-Ṭayyār
+  = সালাতে জাফর তাইয়ার
+[249] summary: The Prophet ﷺ taught Jaʿfar ibn Abī Ṭālib four rakʿahs, prayed as two pairs, each ending with tashahhud and salām. In each rakʿah, after the recitation, one says the four glorifications 15 times, then 10 times each in rukūʿ, on rising from it, in each sajdah, between the sajdahs and after the second sajdah: 75 in each rakʿah, 300 in all.
+  = নবী ﷺ জাফর ইবনে আবি তালিবকে চার রাকাত শিখিয়েছিলেন, যা দুই দুই রাকাত করে পড়া হয়, প্রতিটি জোড়া তাশাহহুদ ও সালাম দিয়ে শেষ হয়। প্রতি রাকাতে কিরাআতের পর চার তাসবিহ ১৫ বার বলা হয়, তারপর ১০ বার করে রুকুতে, রুকু থেকে উঠে, প্রতিটি সিজদায়, দুই সিজদার মাঝে এবং দ্বিতীয় সিজদার পরে: প্রতি রাকাতে ৭৫ বার, মোট ৩০০ বার।
+[250] meaning: Allah is free from imperfections, all praise is for Allah, there is no god but Allah, and Allah is greater.
+  = আল্লাহ সব অপূর্ণতা থেকে পবিত্র, সমস্ত প্রশংসা আল্লাহর, আল্লাহ ছাড়া কোনো উপাস্য নেই, এবং আল্লাহ মহান।
+[251] when: Any day or night, daily, weekly, monthly or yearly; also while travelling
+  = যেকোনো দিন বা রাতে, প্রতিদিন, সাপ্তাহিক, মাসিক বা বার্ষিক; সফরেও
+[252] differences: A narration in al-Kāfī recommends Sūrat al-Zalzalah, al-ʿĀdiyāt, al-Naṣr and al-Ikhlāṣ in the four rakʿahs. In Man Lā Yaḥḍuruhu al-Faqīh, the main narration has the first fifteen before the recitation and begins them with ‘allāhu akbar’; al-Ṣadūq then cites another narration placing them after the recitation, in the order shown here.
+  = আল-কাফির একটি রেওয়ায়েতে চার রাকাতে সূরা যিলযাল, আদিয়াত, নাসর ও ইখলাস পড়া মুস্তাহাব বলা হয়েছে। মান লা ইয়াহদুরুহুল ফকিহ-এর মূল রেওয়ায়েতে প্রথম পনেরোটি তাসবিহ কিরাআতের আগে, এবং সেগুলো ‘আল্লাহু আকবার’ দিয়ে শুরু করা হয়; তারপর সাদুক আরেকটি রেওয়ায়েত উদ্ধৃত করেছেন, যাতে সেগুলো কিরাআতের পরে, এখানে দেখানো ক্রমে।
+[257] title: Ṣalāt al-Waḥshah for the deceased
+  = মৃত ব্যক্তির জন্য সালাতুল ওয়াহশাত
+[258] summary: Two rakʿahs recommended on the first night after a burial: Āyat al-Kursī once after al-Ḥamd in the first rakʿah (verses 2:255–257 by obligatory precaution), and Sūrat al-Qadr ten times after al-Ḥamd in the second. After the salām one says the duʿāʾ shown with the name of the deceased in the blank.
+  = দাফনের পর প্রথম রাতে মুস্তাহাব দুই রাকাত: প্রথম রাকাতে হামদের পর একবার আয়াতুল কুরসি (এহতিয়াতে ওয়াজিব হিসেবে আয়াত ২:২৫৫–২৫৭), এবং দ্বিতীয় রাকাতে হামদের পর দশবার সূরা কদর। সালামের পর দেখানো দোয়াটি পড়া হয়, ফাঁকা স্থানে মৃত ব্যক্তির নাম নিয়ে।
+[259] meaning: O Allah! Bless Muḥammad and the progeny of Muḥammad, and send the reward of this [prayer] to the grave of ___.
+  = হে আল্লাহ! মুহাম্মাদ ও মুহাম্মাদের বংশধরদের ওপর রহমত বর্ষণ করো, এবং এই [নামাজের] সওয়াব ___-এর কবরে পৌঁছে দাও।
+[260] when: Any time on the first night after burial; best early in the night after Isha
+  = দাফনের পর প্রথম রাতে যেকোনো সময়; এশার পর রাতের শুরুতে সর্বোত্তম
+[265] title: Duʿāʾs Around the Prayer
+  = নামাজকেন্দ্রিক দোয়া
+[267] intro: Recommended words for the adhan and within the prayer, from Sayyid al-Sistani's rulings.
+  = সাইয়্যেদ সিস্তানির বিধান থেকে আযানের জন্য এবং নামাজের মধ্যে মুস্তাহাব বাক্য।
+[268] title: Adhan, iqāmah and responding
+  = আযান, ইকামত ও জবাব দেওয়া
+[269] summary: Adhan and then iqāmah are recommended for men and women before the daily obligatory prayers. Someone who hears an adhan is recommended to repeat quietly whatever part of it he hears.
+  = দৈনিক ওয়াজিব নামাজের আগে পুরুষ ও নারীদের জন্য আযান এবং তারপর ইকামত মুস্তাহাব। যে আযান শোনে, তার জন্য আযানের যে অংশ সে শোনে, তা নিচুস্বরে পুনরাবৃত্তি করা মুস্তাহাব।
+[270] when: Between adhan and iqāmah it is recommended to take a step forward, sit briefly, prostrate, make dhikr or duʿāʾ, be silent briefly, or pray two rakʿahs
+  = আযান ও ইকামতের মাঝে এক কদম এগোনো, অল্পক্ষণ বসা, সিজদা করা, যিকির বা দোয়া করা, অল্পক্ষণ চুপ থাকা, অথবা দুই রাকাত নামাজ পড়া মুস্তাহাব
+[275] title: Before takbīrat al-iḥrām
+  = তাকবিরাতুল ইহরামের আগে
+[276] summary: It is good to say this before the opening takbīr, with the intention of rajāʾ.
+  = শুরুর তাকবিরের আগে রাজার নিয়তে এটি বলা ভালো।
+[277] meaning: O the Benevolent! A sinful person has come to You, and You have instructed the benevolent to overlook the sinner. You are the Benevolent and I am the sinner. By the right of Muḥammad and the progeny of Muḥammad, bless Muḥammad and the progeny of Muḥammad, and overlook my ugly acts of which You are aware.
+  = হে অনুগ্রহকারী! একজন পাপী তোমার কাছে এসেছে, আর তুমি অনুগ্রহকারীকে নির্দেশ দিয়েছ পাপীকে ক্ষমা করে দিতে। তুমি অনুগ্রহকারী আর আমি পাপী। মুহাম্মাদ ও মুহাম্মাদের বংশধরদের হকের উসিলায়, মুহাম্মাদ ও মুহাম্মাদের বংশধরদের ওপর রহমত বর্ষণ করো, এবং আমার যে মন্দ কাজগুলো তুমি জানো, তা ক্ষমা করে দাও।
+[278] when: Just before takbīrat al-iḥrām
+  = তাকবিরাতুল ইহরামের ঠিক আগে
+[281] title: After al-Ḥamd and al-Ikhlāṣ
+  = হামদ ও ইখলাসের পর
+[282] summary: After al-Ḥamd it is recommended to say ‘alḥamdu lillāhi rabbil ʿālamīn’, and after Sūrat al-Ikhlāṣ the words shown, once, twice or three times.
+  = হামদের পর ‘আলহামদুলিল্লাহি রাব্বিল আলামিন’ বলা মুস্তাহাব, আর সূরা ইখলাসের পর দেখানো বাক্যটি, একবার, দুবার বা তিনবার।
+[283] meaning: Such is Allah my Lord.
+  = এমনই আল্লাহ, আমার রব।
+[284] when: After reciting Sūrat al-Ikhlāṣ
+  = সূরা ইখলাস পড়ার পর
+[288] title: In sajdah
+  = সিজদায়
+[289] summary: It is recommended to supplicate in sajdah, ask Allah for one's needs and recite this duʿāʾ, and to invoke ṣalawāt.
+  = সিজদায় দোয়া করা, আল্লাহর কাছে নিজের প্রয়োজনগুলো চাওয়া ও এই দোয়াটি পড়া, এবং সালাওয়াত পড়া মুস্তাহাব।
+[290] meaning: O Best of those who are asked! O Best of givers! Provide for me and provide for my family out of Your grace, for surely You possess tremendous grace.
+  = হে যাদের কাছে চাওয়া হয় তাদের মধ্যে সর্বোত্তম! হে দাতাদের মধ্যে সর্বোত্তম! তোমার অনুগ্রহ থেকে আমাকে ও আমার পরিবারকে রিজিক দাও, কারণ নিশ্চয়ই তুমি মহা অনুগ্রহের অধিকারী।
+[291] when: In sajdah
+  = সিজদায়
+[295] title: Between the two sajdahs
+  = দুই সিজদার মাঝে
+[296] summary: After the first sajdah, sitting with the body still, it is recommended to say this, and then ‘allāhu akbar’ before the second sajdah.
+  = প্রথম সিজদার পর শরীর স্থির রেখে বসে এটি বলা মুস্তাহাব, এবং তারপর দ্বিতীয় সিজদার আগে ‘আল্লাহু আকবার’।
+[297] meaning: I ask Allah my Lord forgiveness for my sins, and I turn to him in repentance.
+  = আমি আমার রব আল্লাহর কাছে আমার গুনাহের ক্ষমা চাই, এবং তওবা করে তাঁর দিকে ফিরে যাই।
+[298] when: Sitting after the first sajdah
+  = প্রথম সিজদার পর বসে
+[302] title: Rising for the next rakʿah
+  = পরের রাকাতের জন্য ওঠা
+[303] summary: This recommended sentence is said while getting up for the next rakʿah.
+  = এই মুস্তাহাব বাক্যটি পরের রাকাতের জন্য ওঠার সময় বলা হয়।
+[304] meaning: By Allah’s power and His strength I stand and sit.
+  = আল্লাহর শক্তি ও তাঁর ক্ষমতায় আমি উঠি ও বসি।
+[305] when: While rising from sitting to standing
+  = বসা থেকে দাঁড়ানোর জন্য ওঠার সময়
+[309] title: Before the tashahhud
+  = তাশাহহুদের আগে
+[310] summary: Before the tashahhud it is recommended to say ‘alḥamdu lillāh’, or the words shown.
+  = তাশাহহুদের আগে ‘আলহামদুলিল্লাহ’, অথবা দেখানো বাক্যগুলো বলা মুস্তাহাব।
+[311] meaning: In the name of Allah and by Allah. All praise is for Allah, and the best names belong to Allah.
+  = আল্লাহর নামে ও আল্লাহর সাহায্যে। সমস্ত প্রশংসা আল্লাহর, এবং সর্বোত্তম নামসমূহ আল্লাহরই।
+[312] when: Sitting for the tashahhud
+  = তাশাহহুদের জন্য বসে
+[316] title: Missed Prayers (Qaḍāʾ)
+  = ছুটে যাওয়া নামাজ (কাজা)
+[318] intro: Sayyid al-Sistani's rulings on making up missed prayers, and on the prayers at the start and end of a woman's period.
+  = ছুটে যাওয়া নামাজ কাজা করা, এবং নারীর ঋতুস্রাব শুরু ও শেষ হওয়ার সময়ের নামাজ নিয়ে সাইয়েদ আল-সিস্তানির বিধান।
+[319] title: A prayer not prayed in its time
+  = যে নামাজ তার সময়ে পড়া হয়নি
+[320] summary: Whoever does not pray a daily prayer in its time must make it up, even if they slept through the whole of its time (ruling 1355). It need not be made up at once, but must not be neglected (ruling 1357). Missed prayers need not be made up in the order they were missed, except prayers of the same day that are prayed in order, such as Dhuhr and Asr, or Maghrib and Isha (ruling 1360).
+  = যে ব্যক্তি দৈনিক নামাজ তার সময়ে পড়েনি, তাকে তা কাজা করতে হবে, এমনকি সে পুরো সময় ঘুমিয়ে থাকলেও (বিধান 1355)। সঙ্গে সঙ্গে কাজা করা আবশ্যক নয়, তবে এতে অবহেলা করা যাবে না (বিধান 1357)। ছুটে যাওয়া নামাজ যে ক্রমে ছুটেছে সেই ক্রমে কাজা করা আবশ্যক নয়, তবে একই দিনের যে নামাজগুলো ক্রম অনুযায়ী পড়তে হয়, যেমন যোহর ও আসর, বা মাগরিব ও এশা, সেগুলো ছাড়া (বিধান 1360)।
+[324] title: Prayers around a period
+  = ঋতুস্রাব শুরু ও শেষ হওয়ার সময়ের নামাজ
+[325] summary: A woman does not make up the prayers she missed during ḥayḍ or nifās, although she makes up the Ramadan fasts she missed during ḥayḍ (rulings 459 and 1355). If enough of a prayer's time had passed to pray it with its preparations before her period started, and she had not prayed it, she must make it up; by obligatory precaution she must also make it up if there was time to pray it with wuḍūʾ, ghusl or even tayammum, even without time for its other preparations (ruling 461). If her period ends near the end of a prayer's time and there is time for ghusl and at least one rakʿah, she must pray it, and make it up if she does not (ruling 462). If there is time only for tayammum, the obligatory precaution is to pray with tayammum, and to make it up if she does not (ruling 463). If she is unsure whether there is enough time, she must pray (ruling 464). In the tracker, mark a prayer owed in this way as missed, so that it is counted.
+  = নারী হায়েজ বা নিফাসের সময় ছুটে যাওয়া নামাজ কাজা করে না, তবে হায়েজের সময় ছুটে যাওয়া রমজানের রোজা কাজা করে (বিধান 459 ও 1355)। ঋতুস্রাব শুরুর আগে নামাজের সময়ের মধ্যে প্রয়োজনীয় প্রস্তুতিসহ নামাজ পড়ার মতো যথেষ্ট সময় পার হয়ে থাকলে এবং সে তা না পড়ে থাকলে, তাকে তা কাজা করতে হবে; আর ওয়াজিব সতর্কতা অনুযায়ী অজু, গোসল বা এমনকি তায়াম্মুম করে নামাজ পড়ার মতো সময় থাকলেও কাজা করতে হবে, যদিও অন্য প্রস্তুতির সময় না থাকে (বিধান 461)। নামাজের সময় শেষ হওয়ার কাছাকাছি তার ঋতুস্রাব শেষ হলে এবং গোসল করা ও অন্তত এক রাকাত পড়ার মতো সময় থাকলে, তাকে সেই নামাজ পড়তে হবে, আর না পড়লে কাজা করতে হবে (বিধান 462)। শুধু তায়াম্মুমের সময় থাকলে ওয়াজিব সতর্কতা হলো তায়াম্মুম করে নামাজ পড়া, আর না পড়লে কাজা করা (বিধান 463)। সময় যথেষ্ট কি না সে বিষয়ে সন্দেহ থাকলে তাকে নামাজ পড়তে হবে (বিধান 464)। ট্র্যাকারে এভাবে আবশ্যক হওয়া নামাজকে "ছুটে গেছে" হিসেবে চিহ্নিত করুন, যাতে তা গণনায় আসে।

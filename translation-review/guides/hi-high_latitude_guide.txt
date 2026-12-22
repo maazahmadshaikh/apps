@@ -1,0 +1,226 @@
+[1] title: Prayer at High Latitudes
+  = ऊँचे अक्षांशों पर नमाज़
+[2] disclaimer: This guide summarises how scholars and fiqh councils have addressed prayer and fasting where twilight, sunset or sunrise do not follow the usual pattern. The councils and schools differ, and their positions are described without choosing between them. The app's high-latitude settings are calculation conventions, not rulings. It is not a fatwa: for rulings that apply to you, please consult a qualified scholar or your local imam.
+  = इस गाइड में आम जानकारी के लिए इसका ख़ुलासा है कि जहाँ धुंधलका, सूरज डूबना या सूरज निकलना आम तरीक़े पर नहीं होता, वहाँ नमाज़ और रोज़े के बारे में उलमा और फ़िक़्ही कौंसिलों ने क्या कहा है। कौंसिलों और मसलकों में इख़्तिलाफ़ है, और उनके मौक़िफ़ किसी एक को चुने बग़ैर बयान किए गए हैं। ऐप की ऊँचे अक्षांश वाली सेटिंग्ज़ हिसाब लगाने के तय-शुदा तरीक़े हैं, शरई हुक्म नहीं। यह फ़तवा नहीं है: जो अहकाम आप पर लागू होते हैं, उनके लिए किसी क़ाबिल आलिम या अपने स्थानीय इमाम से रुजू करें।
+[3] title: Why Times Change in the North
+  = उत्तर में वक़्त क्यों बदलते हैं
+[5] intro: Fajr and Isha are tied to twilight, and Maghrib and the start of the day to sunset and sunrise. Far from the equator these signs behave differently in summer and winter. The figures below are approximate values derived from simple geometry and ignore atmospheric refraction.
+  = फ़ज्र और इशा धुंधलके से जुड़े हैं, और मग़रिब और दिन की शुरुआत सूरज डूबने और सूरज निकलने से। भूमध्य रेखा से दूर ये निशानियाँ गर्मियों और सर्दियों में अलग तरह से ज़ाहिर होती हैं। नीचे दिए गए आँकड़े सादा ज्योमेट्री से निकाले गए तक़रीबी अंदाज़े हैं, और इनमें वायुमंडल में रोशनी के मुड़ने (रिफ़्रैक्शन) को शामिल नहीं किया गया है।
+[6] title: Twilight marks Fajr and Isha
+  = धुंधलके से फ़ज्र और इशा तय होते हैं
+[7] summary: Fajr begins at true dawn and Isha when the evening twilight has disappeared. Calculation methods express these signs as angles of the sun below the horizon: the Muslim World League method uses 18° for Fajr and 17° for Isha, ISNA uses 15° for both, and the methods listed by PrayTimes.org range from 12° to 20°.
+  = फ़ज्र सुबह-ए-सादिक़ से शुरू होती है और इशा तब, जब शाम का धुंधलका (शफ़क़) ग़ायब हो जाए। हिसाब के तरीक़े इन निशानियों को उफ़ुक़ से नीचे सूरज के कोण के तौर पर बयान करते हैं: मुस्लिम वर्ल्ड लीग का तरीक़ा फ़ज्र के लिए 18° और इशा के लिए 17° लेता है, ISNA दोनों के लिए 15°, और PrayTimes.org पर दर्ज तरीक़े 12° से 20° तक हैं।
+[12] title: Why twilight can last all night
+  = धुंधलका पूरी रात क्यों रह सकता है
+[13] summary: Because Earth's axis is tilted by about 23.44°, at the June solstice the sun at local midnight is only about (90° − latitude − 23.44°) below the horizon. So an 18° twilight does not fully end that night from about 48.6°N, and a 15° twilight from about 51.6°N; the further north, the more nights this affects.
+  = चूँकि ज़मीन का धुरा लगभग 23.44° झुका हुआ है, इसलिए जून अयनांत पर स्थानीय आधी रात के वक़्त सूरज उफ़ुक़ से सिर्फ़ लगभग (90° − अक्षांश − 23.44°) नीचे होता है। इसलिए लगभग 48.6° उत्तर से 18° वाला धुंधलका उस रात पूरी तरह ख़त्म नहीं होता, और लगभग 51.6° उत्तर से 15° वाला; जितना उत्तर में जाएँ, उतनी ज़्यादा रातें इससे मुतास्सिर होती हैं।
+[14] when: Around the June solstice. Edmonton, at about 53.5°N, is north of both figures.
+  = जून अयनांत के आसपास। एडमंटन, जो लगभग 53.5° उत्तर पर है, दोनों आँकड़ों से उत्तर में है।
+[18] title: Midnight sun and polar night
+  = आधी रात का सूरज और ध्रुवीय रात
+[19] summary: North of the Arctic Circle, at about 66.56°N (66°33′), the sun stays above the horizon for at least one full day around the June solstice and below it for at least one day around the December solstice, and the closer to the pole, the longer this lasts. Inuvik and Cambridge Bay lie north of the circle; Whitehorse, Yellowknife and Iqaluit lie south of it but still have summer nights when the twilight does not disappear.
+  = आर्कटिक सर्कल के उत्तर में, जो लगभग 66.56° उत्तर (66°33′) पर है, जून अयनांत के आसपास सूरज कम से कम एक पूरे दिन उफ़ुक़ से ऊपर रहता है और दिसंबर अयनांत के आसपास कम से कम एक दिन उसके नीचे, और ध्रुव के जितना क़रीब जाएँ, यह उतना ही ज़्यादा लंबा होता है। इनुविक और कैम्ब्रिज बे आर्कटिक सर्कल के उत्तर में हैं; व्हाइटहॉर्स, येलोनाइफ़ और इक़ालुइत उसके दक्षिण में हैं, लेकिन वहाँ भी गर्मियों में ऐसी रातें होती हैं जब धुंधलका ग़ायब नहीं होता।
+[24] title: The Texts Scholars Cite
+  = वे नुसूस जिनका हवाला उलमा देते हैं
+[26] intro: Councils and scholars who address high latitudes base their answers mainly on the obligation of five daily prayers, the hadith of the Dajjal's long days, and the texts on removing hardship.
+  = जो कौंसिलें और उलमा ऊँचे अक्षांशों के मसले पर बात करते हैं, वे अपने जवाबों की बुनियाद ख़ास तौर पर पाँच रोज़ाना नमाज़ों के फ़र्ज़ होने, दज्जाल के लंबे दिनों वाली हदीस, और मशक़्क़त दूर करने से मुताल्लिक़ नुसूस पर रखते हैं।
+[27] title: Five prayers in a day and night
+  = दिन और रात में पाँच नमाज़ें
+[28] summary: In the hadith of Talhah ibn ʿUbaydullah, the Prophet ﷺ said that five prayers are required in a day and night, and the Qur'an describes prayer as a duty on the believers at appointed times. These texts are cited to show that the five prayers remain due in every 24 hours even where the usual signs fail.
+  = तल्हा बिन उबैदुल्लाह की हदीस में नबी ﷺ ने फ़रमाया कि दिन और रात में पाँच नमाज़ें फ़र्ज़ हैं, और क़ुरआन नमाज़ को ईमान वालों पर मुक़र्रर वक़्तों में फ़र्ज़ बताता है। इन नुसूस से यह दिखाया जाता है कि जहाँ आम निशानियाँ ज़ाहिर न हों, वहाँ भी हर 24 घंटे में पाँचों नमाज़ें अदा करनी ज़रूरी रहती हैं।
+[33] title: "Make an estimate of its extent"
+  = “उसकी मिक़दार का अंदाज़ा लगाओ”
+[34] summary: The Prophet ﷺ said the Dajjal would remain forty days: one like a year, one like a month, one like a week, and the rest like ordinary days. When asked whether one day's prayers would suffice in the day like a year, he replied that they would not, and that they must estimate its extent.
+  = नबी ﷺ ने फ़रमाया कि दज्जाल चालीस दिन रहेगा: एक दिन साल के बराबर, एक महीने के बराबर, एक हफ़्ते के बराबर, और बाक़ी दिन आम दिनों जैसे। जब पूछा गया कि क्या साल जैसे दिन में एक दिन की नमाज़ें काफ़ी होंगी, तो उन्होंने जवाब दिया कि नहीं, बल्कि उसकी मिक़दार का अंदाज़ा लगाना होगा।
+[35] meaning: No, you must make an estimate of its extent.
+  = नहीं, तुम्हें उसकी मिक़दार का अंदाज़ा लगाना होगा।
+[36] differences: The Saudi Council of Senior Scholars, the Islamic Fiqh Council of the Muslim World League and Dar al-Ifta al-Misriyyah all cite this hadith as the basis for estimating times where the signs do not appear, but they differ on what to estimate by (see below). IslamQA cites the same hadith from Sahih Muslim (no. 2937).
+  = सऊदी हैअत किबार अल-उलमा, मुस्लिम वर्ल्ड लीग की इस्लामी फ़िक़्ह कौंसिल और दारुल इफ़्ता अल-मिस्रिय्या, सब इस हदीस को उन जगहों पर वक़्तों का अंदाज़ा लगाने की बुनियाद बताते हैं जहाँ निशानियाँ ज़ाहिर नहीं होतीं, लेकिन इसमें इख़्तिलाफ़ रखते हैं कि अंदाज़ा किस चीज़ से लगाया जाए (नीचे देखें)। IslamQA यही हदीस सहीह मुस्लिम (नंबर 2937) से नक़ल करता है।
+[41] title: Combining to remove hardship
+  = मशक़्क़त दूर करने के लिए जमा
+[42] summary: Ibn ʿAbbas reported that the Prophet ﷺ combined Dhuhr with Asr and Maghrib with Isha in Madinah when there was neither fear nor rain, so that there would be no hardship on his Ummah. Councils cite this hadith when discussing whether Maghrib and Isha may be combined on short summer nights.
+  = इब्न अब्बास ने रिवायत किया कि नबी ﷺ ने मदीना में, जब न डर था न बारिश, ज़ुहर को अस्र के साथ और मग़रिब को इशा के साथ जमा किया, ताकि उनकी उम्मत पर कोई तंगी न हो। कौंसिलें इस हदीस का हवाला तब देती हैं जब इस पर बात हो कि क्या गर्मियों की छोटी रातों में मग़रिब और इशा जमा की जा सकती हैं।
+[43] differences: The councils and scholars cited here that allow combining tie it to real hardship, and the European Council for Fatwa and Research also warns against making it a constant habit. An article in Alukah reports the view of the majority, the Saudi Council of Senior Scholars and the Permanent Committee that combining requires a legitimate excuse, and IslamQA, quoting Ibn Baz, holds that the hadith of Ibn ʿAbbas does not allow combining without an excuse.
+  = यहाँ जिन कौंसिलों और उलमा का हवाला है, उनमें से जो जमा की इजाज़त देते हैं वे इसे हक़ीक़ी मशक़्क़त से जोड़ते हैं, और फ़तवा और तहक़ीक़ की यूरोपी कौंसिल इसे मुस्तक़िल आदत बनाने से भी ख़बरदार करती है। Alukah का एक मज़मून जुम्हूर, सऊदी हैअत किबार अल-उलमा और लजना-ए-दाइमा की यह राय नक़ल करता है कि जमा के लिए जाइज़ उज़्र ज़रूरी है, और IslamQA, इब्न बाज़ के हवाले से, यह राय रखता है कि इब्न अब्बास की हदीस उज़्र के बग़ैर जमा की इजाज़त नहीं देती।
+[44] view: Citing the hadith of Ibn ʿAbbas, al-Qaradawi permits combining Maghrib and Isha in Europe in summer, when Isha is delayed until midnight or later and people must go to work early in the morning. He adds that combining is also permitted there in winter, because the day is very short and working people find it hard to pray each prayer in its time without hardship.
+  = इब्न अब्बास की हदीस का हवाला देते हुए अल-क़रज़ावी यूरोप में गर्मियों में मग़रिब और इशा को जमा करने की इजाज़त देते हैं, जब इशा आधी रात या उसके बाद तक मुअख़्ख़र हो जाए और लोगों को सुबह जल्दी काम पर जाना हो। वे यह भी कहते हैं कि वहाँ सर्दियों में भी जमा जाइज़ है, क्योंकि दिन बहुत छोटा होता है और काम करने वालों के लिए मशक़्क़त के बग़ैर हर नमाज़ को उसके वक़्त पर पढ़ना मुश्किल होता है।
+[46] view: Where the twilight disappears with enough time left to pray Isha, people wait for it unless waiting would cause them hardship, in which case they may combine Isha with Maghrib in Maghrib's time to remove the hardship, citing the hadith of Ibn ʿAbbas.
+  = जहाँ धुंधलका इतना वक़्त रहते ग़ायब हो जाए कि इशा पढ़ी जा सके, वहाँ लोग उसका इंतिज़ार करें, सिवाय इसके कि इंतिज़ार से उन्हें मशक़्क़त हो; ऐसी सूरत में वे मशक़्क़त दूर करने के लिए इशा को मग़रिब के साथ मग़रिब के वक़्त में जमा कर सकते हैं, और वे इसमें इब्न अब्बास की हदीस का हवाला देते हैं।
+[47] view: In a decision quoted by IslamOnline, the Council permits combining Dhuhr and Asr in European countries in winter, when the day is very short and employees find it hard to pray each prayer in its time. It warns against combining without real need and against making it a constant habit.
+  = IslamOnline के नक़ल किए हुए एक फ़ैसले में कौंसिल यूरोपी मुल्कों में सर्दियों में ज़ुहर और अस्र को जमा करने की इजाज़त देती है, जब दिन बहुत छोटा होता है और मुलाज़िमों के लिए हर नमाज़ उसके वक़्त पर पढ़ना मुश्किल होता है। वह हक़ीक़ी ज़रूरत के बग़ैर जमा करने से और इसे मुस्तक़िल आदत बनाने से ख़बरदार करती है।
+[48] view: Answering a questioner in Britain whose mosque combined Maghrib and Isha because the time between Isha and Fajr left too little rest, IslamQA held that the hadith of Ibn ʿAbbas does not allow combining without an excuse such as illness, travel or rain, quoting Ibn Baz's explanation that the Prophet ﷺ combined because of a particular difficulty on that day, such as widespread illness, severe cold or mud. In another answer (89695) it allows combining Isha with Maghrib when Isha is very late and Fajr early, so that praying Isha on time would cause hardship.
+  = ब्रिटेन के एक सवाल करने वाले को, जिसकी मस्जिद मग़रिब और इशा को इसलिए जमा करती थी कि इशा और फ़ज्र के बीच आराम के लिए बहुत कम वक़्त बचता था, जवाब देते हुए IslamQA ने यह राय दी कि इब्न अब्बास की हदीस बीमारी, सफ़र या बारिश जैसे उज़्र के बग़ैर जमा की इजाज़त नहीं देती, और इब्न बाज़ की यह तशरीह नक़ल की कि नबी ﷺ ने उस दिन की किसी ख़ास मुश्किल की वजह से जमा किया था, जैसे फैली हुई बीमारी, सख़्त सर्दी या कीचड़। एक दूसरे जवाब (89695) में वह इशा को मग़रिब के साथ जमा करने की इजाज़त देता है जब इशा बहुत देर से हो और फ़ज्र जल्दी, इस तरह कि इशा वक़्त पर पढ़ने से मशक़्क़त हो।
+[52] title: Scholarly Positions and Council Resolutions
+  = उलमा के मौक़िफ़ और कौंसिलों की क़रारदादें
+[54] intro: The main cases are: day and night are distinct but very uneven; the evening twilight never disappears before dawn; and the sun does not set or does not rise. Several bodies have issued more than one resolution over the years, and these are given as reported by the sources linked.
+  = अहम सूरतें ये हैं: दिन और रात अलग-अलग तो हैं, लेकिन बहुत ग़ैर-बराबर; शाम का धुंधलका सुबह-ए-सादिक़ से पहले कभी ग़ायब नहीं होता; और सूरज डूबता नहीं या निकलता नहीं। कई इदारों ने बरसों में एक से ज़्यादा क़रारदादें जारी की हैं, और ये उसी तरह दी गई हैं जैसे लिंक किए गए माख़ज़ों ने इन्हें नक़ल किया है।
+[55] title: When day and night are distinct, however short
+  = जब दिन और रात अलग-अलग हों, चाहे कितने ही छोटे हों
+[56] summary: Where the sun rises and sets within each 24 hours and the signs of each prayer appear, several councils hold that the prayers are prayed at their own local times even when the night is very short. Dar al-Ifta al-Misriyyah holds that times may be estimated once the day becomes extremely long.
+  = जहाँ हर 24 घंटे के अंदर सूरज निकलता और डूबता हो और हर नमाज़ की निशानियाँ ज़ाहिर होती हों, वहाँ कई कौंसिलों की राय है कि नमाज़ें अपने स्थानीय वक़्तों पर पढ़ी जाएँ, चाहे रात बहुत छोटी हो। दारुल इफ़्ता अल-मिस्रिय्या की राय है कि जब दिन बेहद लंबा हो जाए तो वक़्तों का अंदाज़ा लगाया जा सकता है।
+[57] view: In resolution no. 61 (12/4/1398 AH), the Council held that people in lands where dawn and sunset are distinct pray the five prayers at their known times and fast from dawn to sunset, however long the day.
+  = क़रारदाद नंबर 61 (12/4/1398 हिजरी) में हैअत ने यह राय दी कि जिन मुल्कों में सुबह-ए-सादिक़ और सूरज डूबना अलग-अलग पहचाने जा सकते हैं, वहाँ के लोग पाँचों नमाज़ें उनके मालूम वक़्तों पर पढ़ें और सुबह-ए-सादिक़ से सूरज डूबने तक रोज़ा रखें, चाहे दिन कितना ही लंबा हो।
+[58] view: A resolution of the Council states that where day and night are distinct and total 24 hours, people fast from dawn to sunset in their own land, and may eat only in their night even if it is short. An Alukah article reports that the Council, with the Saudi bodies, holds that each prayer is prayed in its time and combining needs a valid excuse.
+  = कौंसिल की एक क़रारदाद में है कि जहाँ दिन और रात अलग-अलग हों और मिलाकर 24 घंटे हों, वहाँ लोग अपने ही मुल्क में सुबह-ए-सादिक़ से सूरज डूबने तक रोज़ा रखें, और खाना-पीना सिर्फ़ अपनी रात में करें, चाहे वह छोटी हो। Alukah का एक मज़मून नक़ल करता है कि कौंसिल, सऊदी इदारों के साथ, यह राय रखती है कि हर नमाज़ अपने वक़्त पर पढ़ी जाए और जमा के लिए मोतबर उज़्र ज़रूरी है।
+[59] view: Fatwa no. 2347 (2013) treats 6 to 18 hours of daylight as the normal range, in which local times are followed. On days with more than 18 hours of daylight it advises beginning the fast at local dawn and completing the number of hours fasted in Makkah that day, with the prayers after Fajr spaced by Makkah's intervals.
+  = फ़तवा नंबर 2347 (2013) दिन की रोशनी के 6 से 18 घंटों को आम दायरा मानता है, जिसमें स्थानीय वक़्तों पर अमल किया जाता है। जिन दिनों में दिन की रोशनी 18 घंटे से ज़्यादा हो, उनमें यह मशवरा देता है कि रोज़ा स्थानीय सुबह-ए-सादिक़ पर शुरू किया जाए और उतने घंटे पूरे किए जाएँ जितने घंटे उस दिन मक्का में रोज़ा होता है, और फ़ज्र के बाद की नमाज़ों के बीच मक्का के वक़्फ़ों के मुताबिक़ फ़ासला रखा जाए।
+[63] title: When Isha's twilight never disappears
+  = जब इशा का धुंधलका कभी ग़ायब न हो
+[64] summary: On some summer nights from roughly 48° latitude northward, the evening twilight runs into the morning twilight, so the usual signs for Isha and Fajr do not appear. Fiqh councils have answered this in more than one way.
+  = लगभग 48° अक्षांश से उत्तर की तरफ़ गर्मियों की कुछ रातों में शाम का धुंधलका सुबह के धुंधलके से जा मिलता है, इसलिए इशा और फ़ज्र की आम निशानियाँ ज़ाहिर नहीं होतीं। फ़िक़्ही कौंसिलों ने इसके एक से ज़्यादा जवाब दिए हैं।
+[65] view: Where the evening twilight does not disappear before dawn, Isha and the start of the fast are estimated from the last period in which the two twilights were distinct. A Riyadh research centre dates this resolution to 1402 AH (1982).
+  = जहाँ शाम का धुंधलका सुबह-ए-सादिक़ से पहले ग़ायब न हो, वहाँ इशा और रोज़े की शुरुआत का अंदाज़ा उस आख़िरी मुद्दत से लगाया जाता है जिसमें दोनों धुंधलके अलग-अलग थे। रियाद का एक तहक़ीक़ी मरकज़ इस क़रारदाद की तारीख़ 1402 हिजरी (1982) बताता है।
+[66] view: For lands between 48° and 66°, Isha and Fajr are set by proportion to their times in the night of the nearest place where their signs are distinct, and the Council proposed latitude 45° as that place. For example, if Isha begins after one-third of the night at 45°, it begins after one-third of the local night.
+  = 48° और 66° के बीच के इलाक़ों के लिए इशा और फ़ज्र उस सबसे क़रीबी जगह की रात में उनके वक़्तों के तनासुब (अनुपात) से तय किए जाते हैं जहाँ उनकी निशानियाँ अलग-अलग ज़ाहिर होती हों, और कौंसिल ने ऐसी जगह के तौर पर 45° अक्षांश तजवीज़ किया। मिसाल के तौर पर, अगर 45° पर इशा रात का एक-तिहाई गुज़रने के बाद शुरू होती है, तो यहाँ वह स्थानीय रात का एक-तिहाई गुज़रने के बाद शुरू होगी।
+[67] view: The Council clarified that proportional estimation applies when the signs are absent. Where the signs appear but Isha comes very late, Isha is prayed in its time, and those for whom waiting is a hardship, such as students, employees and workers on their working days, may combine, without combining becoming the rule for everyone.
+  = कौंसिल ने वज़ाहत की कि तनासुब से अंदाज़ा उस वक़्त लगाया जाता है जब निशानियाँ मौजूद न हों। जहाँ निशानियाँ ज़ाहिर हों लेकिन इशा बहुत देर से हो, वहाँ इशा अपने वक़्त पर पढ़ी जाए, और जिनके लिए इंतिज़ार करना मशक़्क़त हो, जैसे तलबा, मुलाज़िम और मज़दूर अपने काम के दिनों में, वे जमा कर सकते हैं, मगर इस तरह नहीं कि जमा हर किसी के लिए क़ायदा बन जाए।
+[68] view: The Council endorsed the Fiqh Council's zone-based resolution. In its resolution 3/3 and later decisions it permitted combining Maghrib and Isha in summer when Isha's sign is missing or Isha is delayed until midnight or later, to ease hardship.
+  = कौंसिल ने फ़िक़्ह कौंसिल की ज़ोन (इलाक़ों) वाली क़रारदाद की ताईद की। अपनी क़रारदाद 3/3 और बाद के फ़ैसलों में उसने गर्मियों में मग़रिब और इशा को जमा करने की इजाज़त दी, जब इशा की निशानी मौजूद न हो या इशा आधी रात या उसके बाद तक मुअख़्ख़र हो जाए, ताकि मशक़्क़त कम हो।
+[69] view: Fatwa no. 2259 (2012) holds that prayer is in principle at its time, and that combining is permitted when this causes hardship, including in congregation at mosques. Once the hardship ends, for example when the signs become regular again, the normal rule of praying each prayer in its time returns.
+  = फ़तवा नंबर 2259 (2012) की राय है कि नमाज़ उसूली तौर पर अपने वक़्त पर है, और जब इससे मशक़्क़त हो तो जमा जाइज़ है, मस्जिदों में जमात के साथ भी। जब मशक़्क़त ख़त्म हो जाए, मसलन जब निशानियाँ फिर से बाक़ायदा हो जाएँ, तो हर नमाज़ अपने वक़्त पर पढ़ने का आम क़ायदा लौट आता है।
+[71] view: If the evening twilight lasts until dawn, or disappears too close to dawn to pray Isha, people take the ruling of those who have no Isha time and estimate it by the nearest country where there is enough time; basing it on the times of Makkah was also suggested.
+  = अगर शाम का धुंधलका सुबह-ए-सादिक़ तक रहे, या सुबह-ए-सादिक़ के इतना क़रीब ग़ायब हो कि इशा न पढ़ी जा सके, तो लोग उन लोगों का हुक्म लें जिनके यहाँ इशा का वक़्त नहीं होता, और उसका अंदाज़ा उस सबसे क़रीबी मुल्क से लगाएँ जहाँ काफ़ी वक़्त हो; मक्का के वक़्तों को बुनियाद बनाने की तजवीज़ भी की गई।
+[75] title: The classical schools on a missing Isha
+  = जब इशा का वक़्त न आए: क़दीम मसलकों की राय
+[76] summary: Long before modern calculation, jurists of the schools discussed lands where Isha's time does not come, and they record more than one view.
+  = मसलकों के फ़ुक़हा ने आज के हिसाब-किताब से बहुत पहले उन इलाक़ों पर बहस की जहाँ इशा का वक़्त नहीं आता, और उन्होंने एक से ज़्यादा राय दर्ज की हैं।
+[78] view: Hanafi jurists differed: some, such as al-Shurunbulali and al-Haskafi, held that Isha is not required when its time never comes, while Ibn al-Humam and others held that it remains obligatory and its time is estimated. SeekersGuidance states that the later Hanafi school concluded that Isha remains binding.
+  = हनफ़ी फ़ुक़हा में इख़्तिलाफ़ था: कुछ, जैसे शुरुम्बुलाली और हस्कफ़ी, की राय थी कि जब इशा का वक़्त आता ही न हो तो इशा लाज़िम नहीं, जबकि इब्नुल-हुमाम और दूसरों की राय थी कि यह फ़र्ज़ बाक़ी रहती है और इसके वक़्त का अंदाज़ा लगाया जाता है। SeekersGuidance के मुताबिक़ बाद के हनफ़ी मसलक ने यह नतीजा निकाला कि इशा ज़िम्मे में बाक़ी रहती है।
+[80] view: Zakariyya al-Ansari wrote that those who have no Isha, because their twilight does not set, estimate its time by the nearest land to them. A SeekersGuidance answer citing Reliance of the Traveller likewise says to follow the nearest city that has true times.
+  = ज़करिया अंसारी ने लिखा कि जिनके यहाँ इशा नहीं होती, क्योंकि उनका धुंधलका (शफ़क़) ग़ायब नहीं होता, वे अपने सबसे क़रीबी मुल्क के मुताबिक़ उसके वक़्त का अंदाज़ा लगाएँ। Reliance of the Traveller (उम्दतुस-सालिक का अंग्रेज़ी तर्जुमा) का हवाला देने वाला SeekersGuidance का एक जवाब भी यही कहता है कि उस सबसे क़रीबी शहर की पैरवी की जाए जहाँ हक़ीक़ी वक़्त होते हैं।
+[84] title: An old question: the land of the Bulghar
+  = एक पुराना सवाल: बुलग़ार की सरज़मीन
+[85] summary: Under the heading "the ruling of prayer and fasting in the land of the Bulghar", Siddiq Hasan Khan reviews the Hanafi debate over people who never find Isha's time, sides with Ibn al-Humam that it remains obligatory, and rejects the view that it falls away. Bolghar, the Muslim centre of Volga Bulgaria, lies on the Volga at about 55°N, close to Edmonton's latitude.
+  = “बुलग़ार की सरज़मीन में नमाज़ और रोज़े का हुक्म” के उनवान के तहत सिद्दीक़ हसन ख़ान उन लोगों के बारे में हनफ़ी बहस का जायज़ा लेते हैं जिन्हें इशा का वक़्त कभी नहीं मिलता, इब्नुल-हुमाम की इस राय का साथ देते हैं कि यह लाज़िम बाक़ी रहती है, और इस राय को रद्द करते हैं कि यह साक़ित हो जाती है। बुलग़ार (Bolghar), वोल्गा बुलग़ारिया का मुस्लिम मरकज़, वोल्गा नदी पर लगभग 55° उत्तर पर है, यानी एडमंटन के अक्षांश के क़रीब।
+[86] differences: He also discusses a report, transmitted by al-Zahidi, of an exchange involving al-Hulwani and al-Baqqali, and questions which al-Baqqali is meant, since the one usually named lived too late to have met al-Hulwani and several scholars bore that name.
+  = वे ज़ाहिदी से मंक़ूल एक रिवायत पर भी बहस करते हैं, जिसमें हलवानी और बक़्क़ाली के बीच एक गुफ़्तगू का ज़िक्र है, और सवाल उठाते हैं कि इससे कौन-से बक़्क़ाली मुराद हैं, क्योंकि आम तौर पर जिनका नाम लिया जाता है वे इतने बाद में हुए कि हलवानी से नहीं मिल सकते थे, और इस नाम के कई उलमा गुज़रे हैं।
+[90] title: When the sun does not set or rise
+  = जब सूरज न डूबे या न निकले
+[91] summary: Above the Arctic Circle some days have no sunset or no sunrise. The bodies cited here hold that the five prayers are still due in every 24 hours and that their times are estimated, most of them citing the hadith of the Dajjal; they differ on what to estimate by.
+  = आर्कटिक सर्कल से ऊपर कुछ दिनों में सूरज नहीं डूबता या नहीं निकलता। यहाँ जिन इदारों का हवाला दिया गया है, उनकी राय है कि हर 24 घंटे में पाँचों नमाज़ें तब भी अदा करनी ज़रूरी हैं और उनके वक़्तों का अंदाज़ा लगाया जाता है, और उनमें से ज़्यादातर दज्जाल वाली हदीस का हवाला देते हैं; वे इसमें इख़्तिलाफ़ रखते हैं कि अंदाज़ा किस चीज़ से लगाया जाए।
+[92] view: Resolution no. 61 holds that people there pray the five prayers in every 24 hours, estimating their times by the nearest land where the prayer times are distinct, and that fasting is estimated the same way.
+  = क़रारदाद नंबर 61 की राय है कि वहाँ के लोग हर 24 घंटे में पाँचों नमाज़ें पढ़ें, और उनके वक़्तों का अंदाज़ा उस सबसे क़रीबी मुल्क से लगाएँ जहाँ नमाज़ों के वक़्त अलग-अलग पहचाने जाते हों, और रोज़े का अंदाज़ा भी इसी तरह लगाया जाए।
+[93] view: Its 5th-session resolution (1402 AH, as reported by Alukah) estimates the times by the nearest places with a distinct day and night within 24 hours. Its 9th-session resolution sets all the times above 66° by proportion to their times at latitude 45°.
+  = इसके 5वें इजलास की क़रारदाद (1402 हिजरी, जैसा कि Alukah ने नक़ल किया) वक़्तों का अंदाज़ा उन सबसे क़रीबी जगहों से लगाती है जहाँ 24 घंटों के अंदर दिन और रात अलग-अलग हों। इसके 9वें इजलास की क़रारदाद 66° से ऊपर तमाम वक़्तों को 45° अक्षांश पर उनके वक़्तों के तनासुब से तय करती है।
+[94] view: AMJA describes estimating by the nearest location as the view most Muslims have adopted, and prefers it. It also records the view of estimating by temperate regions such as Makkah and Madinah, and calls the matter one of ijtihad for local religious authorities.
+  = AMJA सबसे क़रीबी जगह से अंदाज़ा लगाने को वह राय बताती है जिसे ज़्यादातर मुसलमानों ने अपनाया है, और इसे तरजीह देती है। वह मक्का और मदीना जैसे मोतदिल इलाक़ों से अंदाज़ा लगाने की राय भी दर्ज करती है, और इस मसले को स्थानीय दीनी ज़िम्मेदारों के लिए इज्तिहाद का मामला क़रार देती है।
+[95] view: Fatwa no. 2347 estimates by Makkah, which it calls the mother of towns, and regards estimating by the nearest moderate country as very unstable in practice.
+  = फ़तवा नंबर 2347 मक्का से अंदाज़ा लगाता है, जिसे वह “उम्मुल-क़ुरा” (बस्तियों की माँ) कहता है, और सबसे क़रीबी मोतदिल मुल्क से अंदाज़ा लगाने को अमली तौर पर बहुत ग़ैर-मुस्तहकम समझता है।
+[100] title: Ways of estimating, at a glance
+  = अंदाज़ा लगाने के तरीक़े, एक नज़र में
+[101] summary: The methods found in the sources are: the nearest place where the times are distinct (aqrab al-bilad); the last day when they were distinct (aqrab al-ayyam); a fixed share of the night, either half (nisf al-layl) or one-seventh (subʿ al-layl); the times or fasting hours of Makkah or Madinah; and proportion to a reference latitude such as 45°.
+  = माख़ज़ों में ये तरीक़े मिलते हैं: सबसे क़रीबी जगह जहाँ वक़्त अलग-अलग पहचाने जाते हों (अक़रब अल-बिलाद); आख़िरी दिन जब वे अलग-अलग थे (अक़रब अल-अय्याम); रात का एक मुक़र्रर हिस्सा, या तो आधा (निस्फ़ अल-लैल) या सातवाँ हिस्सा (सुबुअ अल-लैल); मक्का या मदीना के वक़्त या रोज़े के घंटे; और 45° जैसे किसी हवाले के अक्षांश से तनासुब।
+[102] differences: SeekersGuidance lists the first two and the two fractions of the night, citing al-Nawawi's al-Majmuʿ and Ibn ʿAbidin's Radd al-Muhtar after the last of them, and advises keeping to one unless there is undue difficulty.
+  = SeekersGuidance पहले दो तरीक़े और रात के दोनों हिस्से बयान करता है, इनमें से आख़िरी तरीक़े के बाद नववी की “अल-मजमू” और इब्न आबिदीन की “रद्दुल-मुहतार” का हवाला देता है, और मशवरा देता है कि जब तक ग़ैर-मामूली मुश्किल न हो, एक ही तरीक़े पर क़ायम रहा जाए।
+[107] title: Urooj's High-Latitude Settings
+  = Urooj में ऊँचे अक्षांश की सेटिंग्ज़
+[109] intro: Settings › High-latitude rule decides what the app shows when the twilight-based Fajr or Isha time is missing or falls far into the night. These are calculation conventions; they do not decide which scholarly position you follow.
+  = सेटिंग्ज़ › ऊँचे अक्षांश का नियम यह तय करता है कि जब धुंधलके पर आधारित फ़ज्र या इशा का वक़्त मौजूद न हो या रात में बहुत आगे चला जाए, तो ऐप क्या दिखाए। ये हिसाब लगाने के तय-शुदा तरीक़े हैं; ये यह तय नहीं करते कि आप उलमा के किस मौक़िफ़ पर चलें।
+[110] title: How the rule is applied
+  = नियम कैसे लागू होता है
+[111] summary: The night here means the time from the day's sunset to the next sunrise; the same length is used for that day's Fajr. In every setting the rule acts as a limit: if the twilight-based Fajr would fall earlier than the limit, or does not occur, the app uses the limit, and likewise if Isha would fall later. On a day with no sunset or no sunrise, or when the next morning has no sunrise, the night cannot be measured. The app then follows the setting "When the sun doesn't rise or set": by default it shows the times at the nearest latitude, on the same longitude, where that day has a sunrise and a sunset, and marks them as estimated. It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
+  = यहाँ रात से मुराद उस दिन के सूरज डूबने से अगले सूरज निकलने तक का वक़्त है; उसी दिन की फ़ज्र के लिए भी यही लंबाई इस्तेमाल होती है। हर सेटिंग में नियम एक हद का काम करता है: अगर धुंधलके पर आधारित फ़ज्र इस हद से पहले पड़ती हो, या आती ही न हो, तो ऐप हद वाला वक़्त इस्तेमाल करता है, और इसी तरह अगर इशा इससे बाद में पड़ती हो। जिस दिन सूरज न डूबे या न निकले, या जब अगली सुबह सूरज न निकले, तो रात की लंबाई का हिसाब नहीं लगाया जा सकता। ऐसे में ऐप "जब सूरज न निकले या न डूबे" वाली सेटिंग के मुताबिक़ काम करता है: डिफ़ॉल्ट तौर पर यह उसी देशांतर पर मौजूद उस सबसे क़रीबी अक्षांश के नमाज़ के वक़्त दिखाता है जहाँ उस दिन सूरज निकलता भी हो और डूबता भी हो, और बताता है कि ये वक़्त अंदाज़े से निकाले गए हैं। इसके बजाय यह सूरज निकलने और डूबने वाले सबसे क़रीबी दिन के वक़्त भी दिखा सकता है, या कोई वक़्त नहीं दिखा सकता, और उस सूरत में कोई दूसरा टाइमटेबल ज़रूरी होता है।
+[112] differences: With the Moonsighting Committee method, the library ignores this setting and uses that method's own seasonal adjustment; at 55° and above it also starts from one-seventh of the night. With the Umm al-Qura and Qatar methods, Isha is always a fixed 90 minutes after Maghrib, so the setting only limits Fajr.
+  = मूनसाइटिंग कमेटी के तरीक़े में लाइब्रेरी इस सेटिंग को नज़रअंदाज़ करती है और उस तरीक़े का अपना मौसमी बदलाव इस्तेमाल करती है; 55° और उससे ऊपर वह रात के सातवें हिस्से से भी शुरू करती है। उम्म-उल-क़ुरा और क़तर के तरीक़ों में इशा हमेशा मग़रिब के मुक़र्रर 90 मिनट बाद होती है, इसलिए यह सेटिंग सिर्फ़ फ़ज्र की हद तय करती है।
+[117] title: Automatic
+  = ऑटोमैटिक
+[118] summary: Uses one-seventh of the night north of 48°N and the middle of the night elsewhere, including the far south, following the default built into the calculation library. The 48° figure is also where the Muslim World League's Fiqh Council began its zone of missing Isha and Fajr signs, although the library does not give that as its reason.
+  = 48° उत्तर से आगे (उत्तर में) रात का सातवाँ हिस्सा, और बाक़ी हर जगह, दूर दक्षिण समेत, आधी रात इस्तेमाल करता है, जैसा कि हिसाब की लाइब्रेरी में पहले से तय डिफ़ॉल्ट है। 48° का आँकड़ा वही है जहाँ से मुस्लिम वर्ल्ड लीग की फ़िक़्ह कौंसिल ने इशा और फ़ज्र की निशानियाँ न मिलने वाले ज़ोन की शुरुआत मानी थी, अगरचे लाइब्रेरी इसे अपनी वजह के तौर पर नहीं बताती।
+[122] title: One-seventh of the night
+  = रात का सातवाँ हिस्सा
+[123] summary: Fajr is no earlier than the start of the last seventh of the night, and Isha no later than the end of the first seventh. Dividing the night into seven parts (subʿ al-layl) is one of the estimation methods SeekersGuidance lists from the fiqh literature.
+  = फ़ज्र रात के आख़िरी सातवें हिस्से की शुरुआत से पहले नहीं रखी जाती, और इशा रात के पहले सातवें हिस्से के ख़त्म होने के बाद नहीं। रात को सात हिस्सों में बाँटना (सुबुअ अल-लैल) अंदाज़ा लगाने के उन तरीक़ों में से एक है जिन्हें SeekersGuidance फ़िक़्ह की किताबों से बयान करता है।
+[128] title: Middle of the night
+  = आधी रात
+[129] summary: Fajr and Isha never cross the midpoint of the night: on nights when the limit applies, both are shown at the midpoint. In the method of dividing the night in half (nisf al-layl) that SeekersGuidance describes, the midpoint is where Isha's time ends and Fajr's begins, so Isha would be prayed before it.
+  = फ़ज्र और इशा कभी रात के बीच के वक़्त (आधी रात) को पार नहीं करतीं: जिन रातों में यह हद लागू होती है, उनमें दोनों आधी रात पर दिखाई जाती हैं। रात को आधा-आधा बाँटने (निस्फ़ अल-लैल) के जिस तरीक़े को SeekersGuidance बयान करता है, उसमें आधी रात वह जगह है जहाँ इशा का वक़्त ख़त्म होता है और फ़ज्र का शुरू होता है, इसलिए इशा उससे पहले पढ़ी जाएगी।
+[133] title: Twilight angle
+  = धुंधलके का कोण
+[134] summary: The share of the night is the twilight angle divided by 60: with 18° the limit is 0.3 of the night, and with 15° one-quarter. PrayTimes.org describes this as an intermediate solution used by some recent prayer-time calculators; we did not find a scholarly body that prescribes it.
+  = रात का हिस्सा धुंधलके के कोण को 60 से भाग देकर निकलता है: 18° पर हद रात का 0.3 हिस्सा है, और 15° पर एक-चौथाई। PrayTimes.org इसे एक दरमियानी हल बताता है जिसे नमाज़ के वक़्त निकालने वाले कुछ हालिया कैलकुलेटर इस्तेमाल करते हैं; हमें उलमा का कोई ऐसा इदारा नहीं मिला जो इसे तजवीज़ करता हो।
+[139] title: Fasting at High Latitudes
+  = ऊँचे अक्षांशों पर रोज़ा
+[141] intro: The Qur'an sets the fast from dawn until nightfall. The questions in the North are how to apply this when the day is very long, and what to do when there is no sunset at all.
+  = क़ुरआन रोज़े को सुबह-ए-सादिक़ से रात तक मुक़र्रर करता है। उत्तर में सवाल यह हैं कि जब दिन बहुत लंबा हो तो इस पर कैसे अमल किया जाए, और जब सूरज डूबे ही नहीं तो क्या किया जाए।
+[142] title: Long summer fasts
+  = गर्मियों के लंबे रोज़े
+[143] summary: Where dawn and sunset both occur, the councils cited here hold that the fast runs from local dawn to local sunset, however long. Someone who cannot complete a fast because of its length, or fears serious harm, may break it and make it up later.
+  = जहाँ सुबह-ए-सादिक़ और सूरज डूबना दोनों होते हों, वहाँ यहाँ जिन कौंसिलों का हवाला है उनकी राय है कि रोज़ा स्थानीय सुबह-ए-सादिक़ से स्थानीय सूरज डूबने तक होता है, चाहे कितना ही लंबा हो। जो शख़्स रोज़े की लंबाई की वजह से उसे पूरा न कर सके, या उसे सख़्त नुक़सान का डर हो, वह रोज़ा तोड़ सकता है और बाद में उसकी क़ज़ा कर सकता है।
+[144] view: People fast from dawn to sunset in their own land as long as day and night are distinct and total 24 hours. Whoever cannot complete a day's fast because of its length, or fears serious illness, breaks it and makes it up in any month they can.
+  = जब तक दिन और रात अलग-अलग हों और मिलाकर 24 घंटे हों, लोग अपने ही मुल्क में सुबह-ए-सादिक़ से सूरज डूबने तक रोज़ा रखें। जो शख़्स दिन लंबा होने की वजह से उस दिन का रोज़ा पूरा न कर सके, या उसे सख़्त बीमारी का डर हो, वह रोज़ा तोड़ दे और किसी भी महीने में, जब मुमकिन हो, उसकी क़ज़ा करे।
+[145] view: Those whose day and night fall within 24 hours fast the day whether it is short or long. Those who cannot complete a long fast, on medical advice or clear signs of harm, may break it and make it up later.
+  = जिनके दिन और रात 24 घंटे के अंदर होते हैं, वे दिन का रोज़ा रखें, चाहे वह छोटा हो या लंबा। जो लोग डॉक्टरी मशवरे या नुक़सान की खुली निशानियों की बिना पर लंबा रोज़ा पूरा न कर सकें, वे रोज़ा तोड़ सकते हैं और बाद में उसकी क़ज़ा कर सकते हैं।
+[146] view: On days with more than 18 hours of daylight, the fast begins at local dawn and lasts as many hours as the fast in Makkah that day. Between 6 and 18 hours, local dawn and sunset are followed, and someone for whom this is too hard may break the fast and make it up later.
+  = जिन दिनों में दिन की रोशनी 18 घंटे से ज़्यादा हो, उनमें रोज़ा स्थानीय सुबह-ए-सादिक़ पर शुरू होता है और उतने घंटे चलता है जितने घंटे उस दिन मक्का में रोज़ा होता है। 6 से 18 घंटों के बीच स्थानीय सुबह-ए-सादिक़ और सूरज डूबने पर अमल किया जाता है, और जिसके लिए यह बहुत मुश्किल हो, वह रोज़ा तोड़ सकता है और बाद में उसकी क़ज़ा कर सकता है।
+[151] title: Fasting where the sun does not set
+  = जहाँ सूरज न डूबे, वहाँ रोज़ा
+[152] summary: Where there is no sunset or no sunrise within 24 hours, the bodies cited here do not follow the sun alone, and they differ on what replaces it.
+  = जहाँ 24 घंटे के अंदर सूरज न डूबे या न निकले, वहाँ यहाँ जिन इदारों का हवाला है वे सिर्फ़ सूरज पर नहीं चलते, और इसमें इख़्तिलाफ़ रखते हैं कि उसकी जगह किस चीज़ को लिया जाए।
+[153] view: The start and end of Ramadan and the daily times of starting and breaking the fast are set by the nearest land where night and day are distinct, so that each day totals 24 hours.
+  = रमज़ान का शुरू और ख़त्म होना और रोज़ा रखने और इफ़्तार के रोज़ाना वक़्त उस सबसे क़रीबी मुल्क के मुताबिक़ तय किए जाते हैं जहाँ रात और दिन अलग-अलग हों, ताकि हर दिन मिलाकर 24 घंटे का हो।
+[154] view: AMJA allows estimating the fast by the nearest location or by the fast of Makkah, and reports that the Egyptian fatwa council permitted following Makkah, Madinah or the nearest temperate country.
+  = AMJA सबसे क़रीबी जगह के मुताबिक़ या मक्का के रोज़े के मुताबिक़ रोज़े का अंदाज़ा लगाने की इजाज़त देती है, और नक़ल करती है कि मिस्र की फ़तवा कौंसिल ने मक्का, मदीना या सबसे क़रीबी मोतदिल मुल्क की पैरवी की इजाज़त दी।
+[159] title: Muslim Life in the North
+  = उत्तर में मुसलमानों की ज़िंदगी
+[161] intro: Muslim communities across the Arctic and sub-Arctic have had to choose a timetable in practice.
+  = आर्कटिक और उसके आसपास (सब-आर्कटिक) के इलाक़ों में मुस्लिम बिरादरियों को अमली तौर पर कोई टाइमटेबल चुनना पड़ा है।
+[162] title: The Midnight Sun Mosque, Inuvik
+  = मिडनाइट सन मस्जिद, इनुविक
+[163] summary: Inuvik's mosque was prefabricated in Winnipeg, trucked through Edmonton to Hay River and carried by barge across Great Slave Lake and along the Mackenzie River, a journey of over 4,000 km. It opened on 10 November 2010 and is described as the only mosque in North America above the Arctic Circle.
+  = इनुविक की मस्जिद विनिपेग में पहले से तैयार (प्रीफ़ैब्रिकेटेड) की गई थी, ट्रक से एडमंटन होते हुए हे रिवर तक ले जाई गई, और बजरे पर ग्रेट स्लेव झील पार करके मैकेंज़ी नदी के रास्ते पहुँचाई गई; यह 4,000 किमी से ज़्यादा का सफ़र था। यह 10 नवंबर 2010 को खुली और इसे उत्तरी अमेरिका में आर्कटिक सर्कल से ऊपर की अकेली मस्जिद बताया जाता है।
+[164] differences: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
+  = विकिपीडिया के मुताबिक़ रूस के नोरिल्स्क की नॉर्द कमाल मस्जिद इससे ज़्यादा उत्तर में है।
+[168] title: Ramadan in Inuvik and Iqaluit
+  = इनुविक और इक़ालुइत में रमज़ान
+[169] summary: In 2016, Radio Canada International reported that Inuvik's Muslims had first followed Makkah's times, then Winnipeg's on the advice of the Council of Canadian Imams, and then voted to use Edmonton's sunrise and sunset. In Iqaluit the community followed Ottawa's times, while some members said they would follow Makkah's and others that they would fast the full local day of about 21.5 hours.
+  = 2016 में रेडियो कनाडा इंटरनेशनल ने ख़बर दी कि इनुविक के मुसलमान पहले मक्का के वक़्तों पर चलते थे, फिर कनाडाई इमामों की कौंसिल के मशवरे पर विनिपेग के वक़्तों पर, और फिर उन्होंने वोट से एडमंटन के सूरज निकलने और डूबने के वक़्त अपनाने का फ़ैसला किया। इक़ालुइत में बिरादरी ओटावा के वक़्तों पर चली, जबकि कुछ लोगों ने कहा कि वे मक्का के वक़्तों पर चलेंगे और कुछ ने कहा कि वे लगभग 21.5 घंटे के पूरे स्थानीय दिन का रोज़ा रखेंगे।
+[174] title: Choosing a timetable
+  = टाइमटेबल का चुनाव
+[175] summary: Scholars cited here advise following one method consistently, and suggest that the simplest course is to pray and fast by a local mosque's timetable. AMJA leaves the choice between valid opinions to local religious authorities.
+  = यहाँ जिन उलमा का हवाला है, वे एक ही तरीक़े पर मुसलसल क़ायम रहने का मशवरा देते हैं, और कहते हैं कि सबसे आसान रास्ता यह है कि किसी स्थानीय मस्जिद के टाइमटेबल के मुताबिक़ नमाज़ पढ़ी जाए और रोज़ा रखा जाए। AMJA मोतबर राय में से चुनने का फ़ैसला स्थानीय दीनी ज़िम्मेदारों पर छोड़ती है।
+[179] title: Places In and Near the Arctic
+  = आर्कटिक में और उसके क़रीब की जगहें
+[181] intro: For each place, the app works out today whether the sun sets and rises and whether the Fajr and Isha twilight disappears. Edmonton is included for comparison.
+  = हर जगह के लिए ऐप आज के दिन का हिसाब लगाता है कि सूरज डूबता और निकलता है या नहीं, और फ़ज्र और इशा का धुंधलका ग़ायब होता है या नहीं। मुक़ाबले के लिए एडमंटन भी शामिल है।
+[183] region: Alberta, Canada
+  = अल्बर्टा, कनाडा
+[184] note: In 2016 Inuvik's Muslim community voted to use Edmonton's sunrise and sunset for the Ramadan fast.
+  = 2016 में इनुविक की मुस्लिम बिरादरी ने वोट से तय किया कि रमज़ान के रोज़ों के लिए एडमंटन के सूरज निकलने और डूबने के वक़्त अपनाए जाएँ।
+[186] region: Yukon, Canada
+  = यूकॉन, कनाडा
+[188] region: Northwest Territories, Canada
+  = नॉर्थवेस्ट टेरिटरीज़, कनाडा
+[190] region: Nunavut, Canada
+  = नुनावुत, कनाडा
+[192] region: Nunavut, Canada
+  = नुनावुत, कनाडा
+[193] note: In 2016 the community followed Ottawa's times for Ramadan; some members said they would follow Makkah's.
+  = 2016 में बिरादरी रमज़ान के लिए ओटावा के वक़्तों पर चली, और कुछ लोगों ने कहा कि वे मक्का के वक़्तों पर चलेंगे।
+[195] region: Alaska, United States
+  = अलास्का, अमेरिका
+[197] region: Iceland
+  = आइसलैंड
+[199] region: Greenland
+  = ग्रीनलैंड
+[201] region: Lapland, Finland
+  = लैपलैंड, फ़िनलैंड
+[202] note: The city centre is about 6 km south of the Arctic Circle.
+  = शहर का मरकज़ी हिस्सा आर्कटिक सर्कल से लगभग 6 किमी दक्षिण में है।
+[204] region: Northwest Territories, Canada
+  = नॉर्थवेस्ट टेरिटरीज़, कनाडा
+[205] note: Home of the Midnight Sun Mosque, opened in November 2010.
+  = मिडनाइट सन मस्जिद यहीं है, जो नवंबर 2010 में खुली।
+[207] region: Murmansk Oblast, Russia
+  = मरमंस्क ओब्लास्ट, रूस
+[209] region: Nunavut, Canada
+  = नुनावुत, कनाडा
+[211] region: Krasnoyarsk Krai, Russia
+  = क्रास्नोयार्स्क क्राय, रूस
+[212] note: Home of the Nord Kamal Mosque, inaugurated in 1998.
+  = नॉर्द कमाल मस्जिद यहीं है, जिसका इफ़्तिताह 1998 में हुआ।
+[214] region: Norway
+  = नॉर्वे
+[216] region: Alaska, United States
+  = अलास्का, अमेरिका
+[218] region: Svalbard, Norway
+  = स्वालबार्ड, नॉर्वे

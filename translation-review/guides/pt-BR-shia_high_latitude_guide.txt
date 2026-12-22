@@ -1,0 +1,206 @@
+[1] title: Prayer at High Latitudes
+  = A oração em altas latitudes
+[3] disclaimer: This guide summarises the rulings of Sayyid Ali al-Sistani, as published by his office and by I.M.A.M., on prayer and fasting where twilight, sunset or sunrise do not follow the usual pattern. The app's high-latitude settings are calculation conventions, not rulings. It is not a fatwa: Shia Muslims follow the rulings of their own marjaʿ, so please check his rulings or ask your local centre.
+  = Este guia resume as decisões de Sayyid Ali al-Sistani, conforme publicadas pelo seu escritório e pelo I.M.A.M., sobre a oração e o jejum onde o crepúsculo, o pôr do sol ou o nascer do sol não seguem o padrão habitual. Os ajustes de altas latitudes do app são convenções de cálculo, e não pareceres jurídicos. Não se trata de uma fatwa: os muçulmanos xiitas seguem as decisões do seu próprio marjaʿ, então confira as decisões dele ou pergunte ao seu centro local.
+[4] title: Why Times Change in the North
+  = Por que os horários mudam no norte
+[6] intro: Fajr is tied to true dawn, and in Sayyid al-Sistani's rulings Maghrib waits, as an obligatory precaution, for the eastern redness after sunset to pass overhead; sunrise and sunset frame the day. Far from the equator these signs behave differently in summer and winter. The figures below are approximate values derived from simple geometry and ignore atmospheric refraction.
+  = O Fajr está ligado à alvorada verdadeira e, nas decisões de Sayyid al-Sistani, o Maghrib espera, por precaução obrigatória, que a vermelhidão a leste depois do pôr do sol passe acima da cabeça; o nascer e o pôr do sol delimitam o dia. Longe do equador, esses sinais se comportam de forma diferente no verão e no inverno. Os números abaixo são valores aproximados, obtidos por geometria simples, que desconsideram a refração atmosférica.
+[7] title: Twilight marks Fajr
+  = O crepúsculo marca o Fajr
+[8] summary: Fajr begins at true dawn. Calculation methods express it as an angle of the sun below the horizon: PrayTimes.org lists 16° for the Leva Research Institute in Qum and 17.7° for the University of Tehran's Institute of Geophysics, and its methods range from 12° to 20°. I.M.A.M. gives 18° as the Najaf office's standard (see "The Najaf office's Fajr in the North").
+  = O Fajr começa na alvorada verdadeira. Os métodos de cálculo a expressam como um ângulo do sol abaixo do horizonte: o PrayTimes.org indica 16° para o Leva Research Institute de Qom e 17,7° para o Instituto de Geofísica da Universidade de Teerã, e os seus métodos vão de 12° a 20°. O I.M.A.M. indica 18° como o padrão do escritório de Najaf (veja “O Fajr do escritório de Najaf no norte”).
+[12] title: Why twilight can last all night
+  = Por que o crepúsculo pode durar a noite toda
+[13] summary: Because Earth's axis is tilted by about 23.44°, at the June solstice the sun at local midnight is only about (90° − latitude − 23.44°) below the horizon. So an 18° twilight does not fully end that night from about 48.6°N, and a 15° twilight from about 51.6°N; the further north, the more nights this affects.
+  = Como o eixo da Terra está inclinado cerca de 23,44°, no solstício de junho o sol, à meia-noite local, fica apenas cerca de (90° − latitude − 23,44°) abaixo do horizonte. Assim, um crepúsculo de 18° não termina completamente nessa noite a partir de cerca de 48,6°N, e um crepúsculo de 15°, a partir de cerca de 51,6°N; quanto mais ao norte, mais noites são afetadas.
+[14] when: Around the June solstice. Edmonton, at about 53.5°N, is north of both figures.
+  = Por volta do solstício de junho. Edmonton, a cerca de 53,5°N, fica ao norte de ambos os valores.
+[18] title: Midnight sun and polar night
+  = Sol da meia-noite e noite polar
+[19] summary: North of the Arctic Circle, at about 66.56°N (66°33′), the sun stays above the horizon for at least one full day around the June solstice and below it for at least one day around the December solstice, and the closer to the pole, the longer this lasts. Inuvik and Cambridge Bay lie north of the circle; Whitehorse, Yellowknife and Iqaluit lie south of it but still have summer nights when the twilight does not disappear.
+  = Ao norte do Círculo Polar Ártico, a cerca de 66,56°N (66°33′), o sol permanece acima do horizonte por pelo menos um dia inteiro por volta do solstício de junho e abaixo dele por pelo menos um dia por volta do solstício de dezembro, e quanto mais perto do polo, mais isso dura. Inuvik e Cambridge Bay ficam ao norte do círculo; Whitehorse, Yellowknife e Iqaluit ficam ao sul dele, mas ainda têm noites de verão em que o crepúsculo não desaparece.
+[24] title: The Texts the Sources Cite
+  = Os textos que as fontes citam
+[26] intro: Sayyid al-Sistani's answers on the far north, as his office publishes them, do not quote verses or narrations. The texts below are those his office cites when it speaks of keeping the prayers in their time.
+  = As respostas de Sayyid al-Sistani sobre o extremo norte, conforme o seu escritório as publica, não citam versículos nem narrações. Os textos abaixo são os que o seu escritório cita quando fala de manter as orações no seu horário.
+[27] title: Guarding the five prayers
+  = Guardar as cinco orações
+[28] summary: Al-Sakuni reported from Imam Jaʿfar al-Sadiq that the Prophet ﷺ said Satan stays afraid of a believer as long as he guards the five prayers, and grows bold against him when he neglects them. Sayyid al-Sistani's Code of Practice for Muslims in the West quotes this narration in the introduction to its chapter on prayer, after Imam ʿAli's advice to his sons.
+  = Al-Sakuni relatou do Imam Ja'far al-Sadiq que o Profeta ﷺ disse que Satanás continua com medo do crente enquanto ele guarda as cinco orações, e se torna ousado contra ele quando ele as negligencia. O Code of Practice for Muslims in the West, de Sayyid al-Sistani, cita esta narração na introdução ao seu capítulo sobre a oração, depois do conselho do Imam ʿAli aos seus filhos.
+[29] meaning: Satan continues to be afraid of a believing person as long as he protects his five times daily Salah (prayers), but when he loses them, Satan becomes daring, then he takes him into great sins.
+  = Satanás continua com medo do crente enquanto ele protege as suas cinco salat (orações) diárias, mas quando ele as perde, Satanás se torna ousado e então o leva aos grandes pecados.
+[30] differences: The Code of Practice renders it "as long as he keeps up salat on time". In al-Kāfī the wording is "as long as he guards the five prayers"; a version in al-Ṣadūq's al-Amālī, from Imam al-Sadiq through his forefathers from Imam ʿAli, says he "prays the five prayers in accordance with their timings". Al-Majlisi grades the al-Kāfī chain weak by the well-known standard, and Thaqalayn shows no grading for the al-Amālī version.
+  = O Code of Practice a traduz como “enquanto ele mantém a salat no horário”. No al-Kafi, a formulação é “enquanto ele guarda as cinco orações”; uma versão no al-Amali de al-Saduq, do Imam al-Sadiq por meio dos seus antepassados, do Imam ʿAli, diz que ele “faz as cinco orações de acordo com os seus horários”. Al-Majlisi classifica a cadeia do al-Kafi como fraca pelo critério bem conhecido, e o Thaqalayn não mostra nenhuma classificação para a versão do al-Amali.
+[33] title: "He will make a way out"
+  = “Ele lhe dará uma saída”
+[34] summary: Asked about a worker whose prayer time falls at work and who risks losing his job, Sayyid al-Sistani's office answered that if the work is a real necessity he should still pray on time in whatever way he can, even by gestures for rukuʿ and sajdah, and that such cases are exceptional. It added that he should not accept work that makes him neglect prayer, and quoted this verse.
+  = Perguntado sobre um trabalhador cujo horário de oração cai durante o trabalho e que corre o risco de perder o emprego, o escritório de Sayyid al-Sistani respondeu que, se o trabalho for uma necessidade real, ele deveria ainda assim orar no horário da forma que puder, mesmo com gestos para o ruku e a sajdah, e que esses casos são excepcionais. Acrescentou que ele não deveria aceitar um trabalho que o faça negligenciar a oração, e citou este versículo.
+[35] meaning: And whoever is mindful of Allah, He will make a way out for them, and provide for them from sources they could never imagine.
+  = E a quem for consciente de Allah, Ele dará uma saída, e o proverá de onde ele jamais poderia imaginar.
+[40] title: Rulings of Sayyid al-Sistani
+  = Decisões de Sayyid al-Sistani
+[42] intro: The rulings below are those of Sayyid Ali al-Sistani, from his office's website and books, with answers by I.M.A.M. scholars where they add detail. They cover three cases: the sun rises and sets but the day or night is very short; the twilight never fully ends; and the sun does not set or does not rise for days.
+  = As decisões abaixo são as de Sayyid Ali al-Sistani, tiradas do site e dos livros do seu escritório, com respostas de sábios do I.M.A.M. onde acrescentam detalhes. Elas cobrem três casos: o sol nasce e se põe, mas o dia ou a noite é muito curto; o crepúsculo nunca termina completamente; e o sol não se põe ou não nasce durante dias.
+[43] title: When the sun rises and sets, however briefly
+  = Quando o sol nasce e se põe, por pouco que seja
+[44] summary: Where day and night are marked by sunrise and sunset, the Code of Practice says to rely on them for prayer and fasting, even if prayers come more often on short days or the fast grows long when nights are short. Asked about a place in Sweden with one-hour days for six months and one-hour nights in another season, his office answered that prayer there follows the specific times of dawn, midday (zawal) and sunset.
+  = Onde o dia e a noite são marcados pelo nascer e pelo pôr do sol, o Code of Practice diz para se basear neles para a oração e o jejum, mesmo que as orações se sucedam com mais frequência nos dias curtos ou o jejum fique longo quando as noites são curtas. Perguntado sobre um lugar na Suécia com dias de uma hora durante seis meses e noites de uma hora em outra estação, o seu escritório respondeu que a oração ali segue os horários específicos da alvorada, do meio-dia (zawal) e do pôr do sol.
+[47] title: Very short nights
+  = Noites muito curtas
+[48] summary: Where the day lasts 23 hours, his office answered that Maghrib and Isha are prayed after sunset and Fajr just before sunrise. Where only ten minutes separate sunset and sunrise, one prays Maghrib and Isha first and then Fajr in that interval, keeping to the obligatory parts if time is short.
+  = Onde o dia dura 23 horas, o seu escritório respondeu que o Maghrib e o Isha são feitos depois do pôr do sol e o Fajr pouco antes do nascer do sol. Onde apenas dez minutos separam o pôr do sol do nascer do sol, faz-se primeiro o Maghrib e o Isha e depois o Fajr nesse intervalo, limitando-se às partes obrigatórias se o tempo for curto.
+[53] title: Very short days
+  = Dias muito curtos
+[54] summary: Where the sun is up for only ten minutes, his office answered that there is still a zawal: Dhuhr is prayed at the midpoint between sunrise and sunset, and if there is not time for both prayers before sunset even at their shortest, Asr is prayed after Dhuhr with the intention of qurba mutlaqa (seeking nearness to Allah, without specifying whether the prayer is on time or made up). It appears sufficient to fast that day from dawn to sunset, however short.
+  = Onde o sol fica acima do horizonte por apenas dez minutos, o seu escritório respondeu que ainda há um zawal: o Dhuhr é feito no ponto médio entre o nascer e o pôr do sol, e, se não houver tempo para as duas orações antes do pôr do sol, mesmo na sua forma mais curta, o Asr é feito depois do Dhuhr com a intenção de qurba mutlaqa (buscar a proximidade de Allah, sem especificar se a oração é no horário ou de reposição). Parece suficiente jejuar nesse dia da alvorada ao pôr do sol, por mais curto que seja.
+[59] title: Maghrib when the redness lingers
+  = O Maghrib quando a vermelhidão persiste
+[60] summary: In Sayyid al-Sistani's rulings, as an obligatory precaution, Maghrib is not prayed and the fast is not broken until the redness in the eastern sky that appears after sunset has passed overhead. A questioner in northern Sweden, whose timetable from an Ahl al-Bayt website in Stockholm put Maghrib 1 hour 20 minutes after sunset, was told that waiting for the eastern redness to go is an obligatory precaution, on which one may refer to the next most learned mujtahid, and that if the redness never goes, sunset itself is the measure.
+  = Nas decisões de Sayyid al-Sistani, por precaução obrigatória, o Maghrib não é feito e o jejum não é quebrado até que a vermelhidão no céu a leste que aparece depois do pôr do sol tenha passado acima da cabeça. A uma pessoa no norte da Suécia, cuja tabela de horários, tirada de um site dos Ahl al-Bayt em Estocolmo, colocava o Maghrib 1 hora e 20 minutos depois do pôr do sol, foi dito que esperar a vermelhidão a leste desaparecer é uma precaução obrigatória, sobre a qual se pode recorrer ao mujtahid mais sábio seguinte, e que, se a vermelhidão nunca desaparecer, o próprio pôr do sol é o critério.
+[65] title: Fajr when the night never darkens
+  = O Fajr quando a noite nunca escurece
+[66] summary: Where the sky never becomes fully dark and a faint light like that of dawn lasts all night, his office answered that Fajr begins when the light starts to increase and spread across the horizon. For Fairbanks, Alaska, where Fajr and Maghrib can be minutes apart, I.M.A.M. adds that if the light stays the same from sunset until sunrise, the precaution is to take the middle point as the start of Fajr.
+  = Onde o céu nunca fica completamente escuro e uma luz fraca como a da alvorada dura a noite toda, o seu escritório respondeu que o Fajr começa quando a luz começa a aumentar e a se espalhar pelo horizonte. Para Fairbanks, no Alasca, onde o Fajr e o Maghrib podem estar a poucos minutos um do outro, o I.M.A.M. acrescenta que, se a luz permanecer igual do pôr do sol até o nascer do sol, a precaução é tomar o ponto médio como o início do Fajr.
+[67] differences: This middle-point precaution matches the office's English answer on fasting (25374); its Arabic answer to the same question (23759) gives a different precaution for the fast (see "Fasting where true dawn never appears").
+  = Esta precaução do ponto médio corresponde à resposta em inglês do escritório sobre o jejum (25374); a sua resposta em árabe à mesma pergunta (23759) dá uma precaução diferente para o jejum (veja “O jejum onde a alvorada verdadeira nunca aparece”).
+[71] title: Midnight and the last third
+  = A meia-noite e o último terço
+[72] summary: Sayyid al-Sistani defines midnight as halfway between sunset and true dawn, not 12:00, and the last third of the night as the last third of the time from sunset to dawn. His office notes that the timings of sunset and true dawn differ according to place and season.
+  = Sayyid al-Sistani define a meia-noite como o ponto a meio caminho entre o pôr do sol e a alvorada verdadeira, e não 12:00, e o último terço da noite como o último terço do tempo entre o pôr do sol e a alvorada. O seu escritório observa que os horários do pôr do sol e da alvorada verdadeira variam conforme o lugar e a estação.
+[77] title: Maghrib and Isha on short nights
+  = O Maghrib e o Isha em noites curtas
+[78] summary: In his rulings, the time of Maghrib and Isha runs from Maghrib to midnight: the first part belongs to Maghrib alone, the last part to Isha alone, and the time between is shared. The preferred time of Maghrib, for someone not travelling, lasts until the western redness disappears, and that of Isha from then until one-third of the night.
+  = Nas suas decisões, o horário do Maghrib e do Isha vai do Maghrib até a meia-noite: a primeira parte pertence somente ao Maghrib, a última parte somente ao Isha, e o tempo entre elas é compartilhado. O horário preferencial do Maghrib, para quem não está viajando, dura até a vermelhidão a oeste desaparecer, e o do Isha, a partir daí até um terço da noite.
+[79] differences: For someone kept from praying by sleep, forgetfulness or the like, the time extends to true dawn. Someone who delays them deliberately past midnight should, as an obligatory precaution, pray them before dawn without the intention of either on time or make-up.
+  = Para quem foi impedido de orar pelo sono, pelo esquecimento ou algo semelhante, o horário se estende até a alvorada verdadeira. Quem os adia deliberadamente para depois da meia-noite deveria, por precaução obrigatória, fazê-los antes da alvorada, sem a intenção de que sejam no horário nem de reposição.
+[83] title: When the sun does not set or rise
+  = Quando o sol não se põe ou não nasce
+[84] summary: Where the sun does not set, or does not rise, for days or months, Sayyid al-Sistani's ruling, as an obligatory precaution, is to follow the timings of the closest place that has a night and a day within 24 hours, even if short, and to pray the five prayers by its times with the intention of qurba mutlaqa (seeking nearness to Allah, without specifying whether the prayer is on time or made up).
+  = Onde o sol não se põe, ou não nasce, durante dias ou meses, a decisão de Sayyid al-Sistani, por precaução obrigatória, é seguir os horários do lugar mais próximo que tenha uma noite e um dia dentro de 24 horas, mesmo que curtos, e fazer as cinco orações pelos seus horários com a intenção de qurba mutlaqa (buscar a proximidade de Allah, sem especificar se a oração é no horário ou de reposição).
+[85] differences: None of the answers or books cited here names Makkah, a fixed latitude or "moderate lands"; they speak only of the closest place with a day and a night in 24 hours.
+  = Nenhuma das respostas ou livros citados aqui menciona Meca, uma latitude fixa ou “terras moderadas”; falam apenas do lugar mais próximo com um dia e uma noite em 24 horas.
+[90] title: Relying on timetables
+  = Confiar em tabelas de horários
+[91] summary: Sayyid al-Sistani's office allows relying on calendars and observatories, including non-Muslim ones, when they give confidence. It also warns that there are differences in determining true dawn in some cities of Europe (the English edition adds northern Europe and Canada), so one should make sure a timetable follows the proper view.
+  = O escritório de Sayyid al-Sistani permite confiar em calendários e observatórios, inclusive não muçulmanos, quando inspiram confiança. Também adverte que há diferenças na determinação da alvorada verdadeira em algumas cidades da Europa (a edição em inglês acrescenta o norte da Europa e o Canadá); por isso, deve-se verificar se uma tabela de horários segue a opinião correta.
+[92] differences: Asked about a 13-minute precautionary delay of Fajr printed in a calendar issued for Sayyid al-Sistani, his office answered that it need not be observed if one is confident in the table, which agrees with the view well known among experts. I.M.A.M. told a questioner in the Nordic countries, whose mosque added 30 minutes to the calculated Fajr in summer, that a prayer offered with certainty or confidence that the time had come is valid.
+  = Perguntado sobre um atraso de precaução de 13 minutos no Fajr impresso em um calendário publicado para Sayyid al-Sistani, o seu escritório respondeu que não é preciso observá-lo se se tem confiança na tabela, que concorda com a opinião bem conhecida entre os especialistas. O I.M.A.M. disse a uma pessoa nos países nórdicos, cuja mesquita acrescentava 30 minutos ao Fajr calculado no verão, que uma oração feita com certeza ou confiança de que o horário havia chegado é válida.
+[97] title: The Najaf office's Fajr in the North
+  = O Fajr do escritório de Najaf no norte
+[98] summary: I.M.A.M. follows the prayer timings of the Marjaʿiyya office in Najaf, which sets the beginning of dawn at the sun 18° below the horizon; those who wish to take precaution may delay Fajr by about 15 minutes, which is closer to a 16° calculation. Its Arabic text adds that in cities in the far north, and with long summer days, the time from Fajr to sunrise naturally grows longer. Around the June solstice the sun does not reach 18° below the horizon north of about 48.6°N (see "Why twilight can last all night"), so an 18° time cannot be calculated there; the I.M.A.M. pages do not say what to do on those nights.
+  = O I.M.A.M. segue os horários de oração do escritório da Marjaʿiyya em Najaf, que fixa o início da alvorada com o sol 18° abaixo do horizonte; quem quiser tomar precaução pode atrasar o Fajr em cerca de 15 minutos, o que fica mais próximo de um cálculo com 16°. O seu texto em árabe acrescenta que, em cidades do extremo norte, e com os longos dias de verão, o tempo entre o Fajr e o nascer do sol naturalmente se alonga. Por volta do solstício de junho, o sol não chega a 18° abaixo do horizonte ao norte de cerca de 48,6°N (veja “Por que o crepúsculo pode durar a noite toda”); assim, um horário com 18° não pode ser calculado ali; as páginas do I.M.A.M. não dizem o que fazer nessas noites.
+[103] title: Urooj's High-Latitude Settings
+  = Ajustes de altas latitudes do Urooj
+[105] intro: Settings › High-latitude rule decides what the app shows when the twilight-based Fajr or Isha time is missing or falls far into the night. These are calculation conventions; they do not decide which scholarly position you follow.
+  = Ajustes › Regra de altas latitudes define o que o app mostra quando o horário do Fajr ou do Isha baseado no crepúsculo não existe ou avança muito pela noite. Estas são convenções de cálculo; elas não decidem qual posição dos sábios você segue.
+[106] title: How the rule is applied
+  = Como a regra é aplicada
+[107] summary: The night here means the time from the day's sunset to the next sunrise; the same length is used for that day's Fajr. In every setting the rule acts as a limit: if the twilight-based Fajr would fall earlier than the limit, or does not occur, the app uses the limit, and likewise if Isha would fall later. When the rule moves Fajr, it also moves Imsak, the Islamic midnight and the thirds of the night, because they are worked out from the computed Fajr. In Shia mode, however, a Maghrib worked out by the method's angle is not pulled back to sunset by the rule; only where the sun never gets that far below the horizon, as from about 62°N around the June solstice for a 4.5° angle, does the app show Maghrib at sunset, in line with Sayyid al-Sistani's office's answer that if the redness never goes, sunset is the measure (see "Maghrib when the redness lingers"). On a day with no sunset or no sunrise, or when the next morning has no sunrise, the night cannot be measured. The app then follows the setting "When the sun doesn't rise or set": by default it shows the times at the nearest latitude, on the same longitude, where that day has a sunrise and a sunset, and marks them as estimated. It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
+  = Aqui, a noite significa o tempo entre o pôr do sol do dia e o nascer do sol seguinte; a mesma duração é usada para o Fajr daquele dia. Em todas as opções, a regra atua como um limite: se o Fajr baseado no crepúsculo cair antes do limite, ou não ocorrer, o app usa o limite, e o mesmo vale se o Isha cair depois dele. Quando a regra desloca o Fajr, ela também desloca o Imsak, a meia-noite islâmica e os terços da noite, porque eles são calculados a partir do Fajr calculado. No modo xiita, porém, um Maghrib calculado pelo ângulo do método não é trazido de volta ao pôr do sol pela regra; somente onde o sol nunca desce tanto abaixo do horizonte, como a partir de cerca de 62°N por volta do solstício de junho para um ângulo de 4,5°, o app mostra o Maghrib no pôr do sol, de acordo com a resposta do escritório de Sayyid al-Sistani de que, se a vermelhidão nunca desaparecer, o pôr do sol é o critério (veja “O Maghrib quando a vermelhidão persiste”). Em um dia sem pôr do sol ou sem nascer do sol, ou quando o sol não nasce na manhã seguinte, não é possível determinar a duração da noite. O app segue então o ajuste “Quando o sol não nasce ou não se põe”: por padrão, mostra os horários da latitude mais próxima, na mesma longitude, em que o sol nasce e se põe naquele dia, e os marca como estimados. Como alternativa, pode usar o dia mais próximo com nascer e pôr do sol, ou não mostrar horários; neste último caso, é preciso consultar outra tabela de horários de oração.
+[113] title: Automatic
+  = Automático
+[114] summary: Uses one-seventh of the night north of 48°N and the middle of the night elsewhere, including the far south, following the default built into the calculation library.
+  = Usa um sétimo da noite ao norte de 48°N e o meio da noite nos demais lugares, inclusive no extremo sul, seguindo o padrão embutido na biblioteca de cálculo.
+[118] title: One-seventh of the night
+  = Um sétimo da noite
+[119] summary: Fajr is no earlier than the start of the last seventh of the night, and Isha no later than the end of the first seventh.
+  = O Fajr não é antes do início do último sétimo da noite, e o Isha não é depois do fim do primeiro sétimo.
+[124] title: Middle of the night
+  = Meio da noite
+[125] summary: Fajr and Isha never cross the midpoint of the night: on nights when the limit applies, both are shown at the midpoint. This is a calculation limit measured from sunset to sunrise; it is not the Islamic midnight that Urooj shows on Today.
+  = O Fajr e o Isha nunca ultrapassam o meio da noite: nas noites em que o limite se aplica, ambos são mostrados no meio da noite. Este é um limite de cálculo medido do pôr do sol ao nascer do sol; não é a meia-noite islâmica que o Urooj mostra em Hoje.
+[129] title: Twilight angle
+  = Ângulo do crepúsculo
+[130] summary: The share of the night is the twilight angle divided by 60: with 18° the limit is 0.3 of the night, and with 15° one-quarter. PrayTimes.org describes this as an intermediate solution used by some recent prayer-time calculators; we did not find a scholarly body that prescribes it.
+  = A fração da noite é o ângulo do crepúsculo dividido por 60: com 18°, o limite é 0,3 da noite, e com 15°, um quarto. O PrayTimes.org descreve isso como uma solução intermediária usada por algumas calculadoras recentes de horários de oração; não encontramos nenhum órgão de sábios que a prescreva.
+[135] title: Fasting at High Latitudes
+  = O jejum em altas latitudes
+[137] intro: In Sayyid al-Sistani's rulings the fast runs from true dawn until night, however long the day, for anyone who can bear it. The questions in the North are what to do when it becomes too hard, when there is no true dawn, and when there is no sunset at all.
+  = Nas decisões de Sayyid al-Sistani, o jejum vai da alvorada verdadeira até a noite, por mais longo que seja o dia, para quem conseguir suportá-lo. As questões no norte são o que fazer quando ele se torna difícil demais, quando não há alvorada verdadeira e quando não há pôr do sol algum.
+[138] title: Long summer fasts
+  = Jejuns longos de verão
+[139] summary: Where there is a sunrise and a sunset, fasting is obligatory however long the day, unless it causes severe hardship that is not normally bearable; one may also travel the sharʿi distance, break the fast there and make it up later. The Code of Practice applies this even to a day of 23 hours and a night of one hour: if one cannot fast, the duty that month falls away, the fast is made up later, and fidya is paid if even that is impossible.
+  = Onde há nascer e pôr do sol, o jejum é obrigatório por mais longo que seja o dia, a menos que cause uma dificuldade grave que normalmente não é suportável; também se pode viajar a distância estabelecida pela sharia (shar'i), quebrar o jejum ali e repô-lo depois. O Code of Practice aplica isso até a um dia de 23 horas e uma noite de uma hora: se a pessoa não consegue jejuar, a obrigação desse mês deixa de existir, o jejum é reposto depois, e paga-se a fidya se nem isso for possível.
+[144] title: When the fast becomes too hard
+  = Quando o jejum se torna difícil demais
+[145] summary: Someone who expects severe hardship still intends the fast at dawn; if it becomes unbearable during the day, he may eat or drink, and as an obligatory precaution he takes only what is necessary and refrains for the rest of the day, then makes the day up later with no kaffarah. If fasting would harm him, he is treated like a sick person: the fast is waived and made up later, or replaced by fidya if it cannot be made up.
+  = Quem prevê uma dificuldade grave ainda assim faz a intenção do jejum na alvorada; se durante o dia ele se tornar insuportável, pode comer ou beber e, por precaução obrigatória, toma somente o necessário e se abstém pelo resto do dia, depois repõe o dia sem kaffarah. Se o jejum lhe fizer mal, ele é tratado como um doente: o jejum é dispensado e reposto depois, ou substituído pela fidya se não puder ser reposto.
+[146] differences: His office allows breaking the fast, as an obligatory precaution taking only what is necessary, when fasting leaves someone unable to do the work he needs for his living and he has no alternative. It allowed a nine-year-old girl in Sweden with 23-hour days to break her fast if she feared harm, or a weakness that reaches unbearable hardship.
+  = O seu escritório permite quebrar o jejum, por precaução obrigatória tomando somente o necessário, quando o jejum deixa alguém incapaz de fazer o trabalho de que precisa para o seu sustento e ele não tem alternativa. Permitiu a uma menina de nove anos na Suécia, com dias de 23 horas, quebrar o jejum se temesse um dano, ou uma fraqueza que chegue a uma dificuldade insuportável.
+[150] title: Imsak on light summer nights
+  = O Imsak nas noites claras de verão
+[151] summary: A follower in Sweden found his centre's Imsak time very early. Sayyid al-Sistani's office answered that the time to stop eating is true dawn, which each person should establish for where he lives; once he has a definite time, he need not stop earlier as a precaution, even if dawn might have come sooner.
+  = Um seguidor na Suécia achou o horário do Imsak do seu centro muito cedo. O escritório de Sayyid al-Sistani respondeu que o momento de parar de comer é a alvorada verdadeira, que cada pessoa deveria determinar para o lugar onde mora; uma vez que tenha um horário definido, não precisa parar mais cedo por precaução, mesmo que a alvorada possa ter chegado antes.
+[155] title: Fasting where true dawn never appears
+  = O jejum onde a alvorada verdadeira nunca aparece
+[156] summary: Where the sun sets and rises but the light never fully goes, Sayyid al-Sistani's office answered that if the light fades after sunset and then begins to grow again, even two or three hours later, the fast begins when it starts to grow.
+  = Onde o sol se põe e nasce, mas a luz nunca desaparece completamente, o escritório de Sayyid al-Sistani respondeu que, se a luz diminui depois do pôr do sol e então começa a crescer de novo, mesmo duas ou três horas depois, o jejum começa quando ela começa a crescer.
+[157] differences: Where the light does not change at all between sunset and sunrise, the office's Arabic answer (23759) says that, as an obligatory precaution, one fasts from sunrise to sunset in the hope that it is required and makes the day up later. Its English answer to the same question (25374) says instead that the precaution is to take the middle point as the start of the fast. Both say one can avoid this precaution by moving to a place where dawn appears, or by travelling and making the fast up later. Because the two answers differ, ask Sayyid al-Sistani's office or your local centre before relying on either.
+  = Onde a luz não muda nada entre o pôr do sol e o nascer do sol, a resposta em árabe do escritório (23759) diz que, por precaução obrigatória, jejua-se do nascer ao pôr do sol na esperança de que isso seja exigido, e repõe-se o dia depois. A sua resposta em inglês à mesma pergunta (25374) diz, em vez disso, que a precaução é tomar o ponto médio como o início do jejum. As duas dizem que se pode evitar essa precaução mudando-se para um lugar onde a alvorada aparece, ou viajando e repondo o jejum depois. Como as duas respostas divergem, pergunte ao escritório de Sayyid al-Sistani ou ao seu centro local antes de se basear em qualquer uma delas.
+[160] title: Fasting where the sun does not set
+  = O jejum onde o sol não se põe
+[161] summary: Where there is no day and night within 24 hours, Sayyid al-Sistani's office answers that fasting is not possible there: one moves to a place where one can fast, during Ramadan or afterwards to make it up. If moving is impossible, one pays fidya instead, one mudd of food to a poor person for each day, which the Code of Practice gives as 750 grams of food such as rice or flour.
+  = Onde não há dia e noite dentro de 24 horas, o escritório de Sayyid al-Sistani responde que jejuar ali não é possível: a pessoa se muda para um lugar onde possa jejuar, durante o Ramadã ou depois, para repor. Se mudar-se for impossível, paga-se em vez disso a fidya, um mudd de alimento a um pobre por cada dia, que o Code of Practice indica como 750 gramas de alimento como arroz ou farinha.
+[166] title: Muslim Life in the North
+  = A vida muçulmana no norte
+[168] intro: Muslim communities across the Arctic and sub-Arctic have had to choose a timetable in practice.
+  = As comunidades muçulmanas em todo o Ártico e o Subártico tiveram de escolher, na prática, uma tabela de horários.
+[169] title: The Midnight Sun Mosque, Inuvik
+  = A Mesquita do Sol da Meia-Noite, Inuvik
+[170] summary: Inuvik's mosque was prefabricated in Winnipeg, trucked through Edmonton to Hay River and carried by barge across Great Slave Lake and along the Mackenzie River, a journey of over 4,000 km. It opened on 10 November 2010 and is described as the only mosque in North America above the Arctic Circle.
+  = A mesquita de Inuvik foi pré-fabricada em Winnipeg, transportada de caminhão, passando por Edmonton, até Hay River, e levada de barcaça pelo Grande Lago do Escravo e ao longo do rio Mackenzie, uma viagem de mais de 4.000 km. Foi inaugurada em 10 de novembro de 2010 e é descrita como a única mesquita da América do Norte acima do Círculo Polar Ártico.
+[171] differences: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
+  = A Wikipédia observa que a Mesquita Nord Kamal, em Norilsk, na Rússia, fica mais ao norte.
+[175] title: Ramadan in Iqaluit
+  = O Ramadã em Iqaluit
+[176] summary: In Iqaluit the community followed Ottawa's times, while some members said they would follow Makkah's and others that they would fast the full local day of about 21.5 hours.
+  = Em Iqaluit, a comunidade seguiu os horários de Ottawa, enquanto alguns membros disseram que seguiriam os de Meca e outros que jejuariam o dia local inteiro, de cerca de 21,5 horas.
+[177] differences: In Sayyid al-Sistani's rulings summarised above, where the sun rises and sets the local times are followed (see "Long summer fasts").
+  = Nas decisões de Sayyid al-Sistani resumidas acima, onde o sol nasce e se põe, seguem-se os horários locais (veja “Jejuns longos de verão”).
+[181] title: Places In and Near the Arctic
+  = Lugares no Ártico e perto dele
+[183] intro: For each place, the app works out today whether the sun sets and rises and whether the Fajr and Isha twilight disappears. Edmonton is included for comparison.
+  = Para cada lugar, o app calcula hoje se o sol se põe e nasce e se o crepúsculo do Fajr e do Isha desaparece. Edmonton foi incluída para comparação.
+[185] region: Alberta, Canada
+  = Alberta, Canadá
+[186] note: In 2016 Inuvik's Muslim community voted to use Edmonton's sunrise and sunset for the Ramadan fast.
+  = Em 2016, a comunidade muçulmana de Inuvik votou por usar o nascer e o pôr do sol de Edmonton para o jejum do Ramadã.
+[188] region: Yukon, Canada
+  = Yukon, Canadá
+[190] region: Northwest Territories, Canada
+  = Territórios do Noroeste, Canadá
+[192] region: Nunavut, Canada
+  = Nunavut, Canadá
+[194] region: Nunavut, Canada
+  = Nunavut, Canadá
+[195] note: In 2016 the community followed Ottawa's times for Ramadan; some members said they would follow Makkah's.
+  = Em 2016, a comunidade seguiu os horários de Ottawa no Ramadã, e alguns membros disseram que seguiriam os de Meca.
+[197] region: Alaska, United States
+  = Alasca, Estados Unidos
+[199] region: Iceland
+  = Islândia
+[201] region: Greenland
+  = Groenlândia
+[203] region: Lapland, Finland
+  = Lapônia, Finlândia
+[204] note: The city centre is about 6 km south of the Arctic Circle.
+  = O centro da cidade fica cerca de 6 km ao sul do Círculo Polar Ártico.
+[206] region: Northwest Territories, Canada
+  = Territórios do Noroeste, Canadá
+[207] note: Home of the Midnight Sun Mosque, opened in November 2010.
+  = Abriga a Mesquita do Sol da Meia-Noite, inaugurada em novembro de 2010.
+[209] region: Murmansk Oblast, Russia
+  = Oblast de Murmansk, Rússia
+[211] region: Nunavut, Canada
+  = Nunavut, Canadá
+[213] region: Krasnoyarsk Krai, Russia
+  = Krai de Krasnoyarsk, Rússia
+[214] note: Home of the Nord Kamal Mosque, inaugurated in 1998.
+  = Abriga a Mesquita Nord Kamal, inaugurada em 1998.
+[216] region: Norway
+  = Noruega
+[218] region: Alaska, United States
+  = Alasca, Estados Unidos
+[220] region: Svalbard, Norway
+  = Svalbard, Noruega

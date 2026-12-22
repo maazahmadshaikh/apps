@@ -1,0 +1,226 @@
+[1] title: Prayer at High Latitudes
+  = 高緯度地區的禮拜
+[2] disclaimer: This guide summarises how scholars and fiqh councils have addressed prayer and fasting where twilight, sunset or sunrise do not follow the usual pattern. The councils and schools differ, and their positions are described without choosing between them. The app's high-latitude settings are calculation conventions, not rulings. It is not a fatwa: for rulings that apply to you, please consult a qualified scholar or your local imam.
+  = 本指南概述學者和教法委員會如何處理曙暮光、日落或日出不按通常規律出現的地方的禮拜和齋戒問題。各委員會和學派觀點不同，本指南介紹其觀點，而不在其間作出取捨。本 App 的高緯度設定是計算慣例，而非教法裁決。本指南並非教法裁決（法特瓦）：涉及你個人的教法判斷，請向合格的學者或當地教長請教。
+[3] title: Why Times Change in the North
+  = 為什麼北方的時間會變化
+[5] intro: Fajr and Isha are tied to twilight, and Maghrib and the start of the day to sunset and sunrise. Far from the equator these signs behave differently in summer and winter. The figures below are approximate values derived from simple geometry and ignore atmospheric refraction.
+  = 晨禮和宵禮與曙暮光相關，昏禮和一天的開始則與日落和日出相關。在遠離赤道的地方，這些標誌在夏季和冬季的表現有所不同。以下數字是根據簡單幾何推算的近似值，未考慮大氣折射。
+[6] title: Twilight marks Fajr and Isha
+  = 曙暮光標誌著晨禮和宵禮
+[7] summary: Fajr begins at true dawn and Isha when the evening twilight has disappeared. Calculation methods express these signs as angles of the sun below the horizon: the Muslim World League method uses 18° for Fajr and 17° for Isha, ISNA uses 15° for both, and the methods listed by PrayTimes.org range from 12° to 20°.
+  = 晨禮始於真正的黎明，宵禮始於晚間曙暮光消失之時。計算方法將這些標誌表示為太陽在地平線以下的角度：Muslim World League 方法的晨禮採用 18°、宵禮採用 17°，ISNA 兩者均採用 15°，PrayTimes.org 所列的各方法則在 12° 至 20° 之間。
+[12] title: Why twilight can last all night
+  = 為什麼曙暮光可以持續整夜
+[13] summary: Because Earth's axis is tilted by about 23.44°, at the June solstice the sun at local midnight is only about (90° − latitude − 23.44°) below the horizon. So an 18° twilight does not fully end that night from about 48.6°N, and a 15° twilight from about 51.6°N; the further north, the more nights this affects.
+  = 由於地軸傾斜約 23.44°，在六月至日，當地午夜時太陽僅位於地平線以下約（90° − 緯度 − 23.44°）。因此，從約北緯 48.6° 起，18° 的曙暮光在那一夜不會完全結束；從約北緯 51.6° 起，15° 的曙暮光也是如此；越往北，受影響的夜晚越多。
+[14] when: Around the June solstice. Edmonton, at about 53.5°N, is north of both figures.
+  = 六月至日前後。艾德蒙頓位於約北緯 53.5°，在這兩個緯度以北。
+[18] title: Midnight sun and polar night
+  = 極晝與極夜
+[19] summary: North of the Arctic Circle, at about 66.56°N (66°33′), the sun stays above the horizon for at least one full day around the June solstice and below it for at least one day around the December solstice, and the closer to the pole, the longer this lasts. Inuvik and Cambridge Bay lie north of the circle; Whitehorse, Yellowknife and Iqaluit lie south of it but still have summer nights when the twilight does not disappear.
+  = 在北極圈以北，即約北緯 66.56°（66°33′）以北，六月至日前後太陽至少有一整天停留在地平線以上，十二月至日前後至少有一天停留在地平線以下；越靠近極點，持續時間越長。伊努維克和劍橋灣位於北極圈以北；懷特霍斯、耶洛奈夫和伊卡盧伊特位於北極圈以南，但夏季仍有曙暮光不消失的夜晚。
+[24] title: The Texts Scholars Cite
+  = 學者引用的經訓
+[26] intro: Councils and scholars who address high latitudes base their answers mainly on the obligation of five daily prayers, the hadith of the Dajjal's long days, and the texts on removing hardship.
+  = 處理高緯度問題的委員會和學者，主要依據每日五番禮拜的義務、關於旦扎里的漫長日子的聖訓，以及關於消除困難的經訓。
+[27] title: Five prayers in a day and night
+  = 一晝夜五番禮拜
+[28] summary: In the hadith of Talhah ibn ʿUbaydullah, the Prophet ﷺ said that five prayers are required in a day and night, and the Qur'an describes prayer as a duty on the believers at appointed times. These texts are cited to show that the five prayers remain due in every 24 hours even where the usual signs fail.
+  = 在泰勒哈·本·歐拜杜拉傳述的聖訓中，先知ﷺ說，一晝夜中必須禮五番拜；《古蘭經》也將禮拜描述為信士在規定時間內的義務。這些經訓被引用來說明，即使在通常的標誌失效的地方，每 24 小時內仍須禮五番拜。
+[33] title: "Make an estimate of its extent"
+  = 「你們要估算它的長度」
+[34] summary: The Prophet ﷺ said the Dajjal would remain forty days: one like a year, one like a month, one like a week, and the rest like ordinary days. When asked whether one day's prayers would suffice in the day like a year, he replied that they would not, and that they must estimate its extent.
+  = 先知ﷺ說，旦扎里將停留四十天：一天如一年，一天如一個月，一天如一週，其餘的日子如同平常的日子。有人問，在如一年那樣長的那一天裡，一天的禮拜是否足夠，他回答說不夠，他們必須估算它的長度。
+[35] meaning: No, you must make an estimate of its extent.
+  = 不，你們必須估算它的長度。
+[36] differences: The Saudi Council of Senior Scholars, the Islamic Fiqh Council of the Muslim World League and Dar al-Ifta al-Misriyyah all cite this hadith as the basis for estimating times where the signs do not appear, but they differ on what to estimate by (see below). IslamQA cites the same hadith from Sahih Muslim (no. 2937).
+  = 沙烏地資深學者委員會、伊斯蘭世界聯盟伊斯蘭教法學委員會和埃及教法裁決院都引用這段聖訓，作為在標誌不出現的地方估算時間的依據，但它們對以什麼為準進行估算存在分歧（見下文）。IslamQA 引用了《穆斯林聖訓實錄》中的同一段聖訓（第 2937 號）。
+[41] title: Combining to remove hardship
+  = 為消除困難而並禮
+[42] summary: Ibn ʿAbbas reported that the Prophet ﷺ combined Dhuhr with Asr and Maghrib with Isha in Madinah when there was neither fear nor rain, so that there would be no hardship on his Ummah. Councils cite this hadith when discussing whether Maghrib and Isha may be combined on short summer nights.
+  = 伊本·阿巴斯傳述，先知ﷺ在麥地那既無恐懼也無下雨時，將晌禮與晡禮、昏禮與宵禮合併禮，以免他的穩麥遭受困難。各委員會在討論夏季短夜是否可以合併昏禮與宵禮時，引用了這段聖訓。
+[43] differences: The councils and scholars cited here that allow combining tie it to real hardship, and the European Council for Fatwa and Research also warns against making it a constant habit. An article in Alukah reports the view of the majority, the Saudi Council of Senior Scholars and the Permanent Committee that combining requires a legitimate excuse, and IslamQA, quoting Ibn Baz, holds that the hadith of Ibn ʿAbbas does not allow combining without an excuse.
+  = 此處引用的允許並禮的委員會和學者，都將其與真正的困難掛鉤，歐洲教法裁決與研究委員會還告誡不要將其變成一貫的習慣。Alukah 上的一篇文章記載了多數學者、沙烏地資深學者委員會和常設委員會的觀點，即並禮需要正當的理由；IslamQA 引用伊本·巴茲的話，認為伊本·阿巴斯的聖訓不允許在沒有理由的情況下並禮。
+[44] view: Citing the hadith of Ibn ʿAbbas, al-Qaradawi permits combining Maghrib and Isha in Europe in summer, when Isha is delayed until midnight or later and people must go to work early in the morning. He adds that combining is also permitted there in winter, because the day is very short and working people find it hard to pray each prayer in its time without hardship.
+  = 格爾達維援引伊本·阿巴斯的聖訓，允許在歐洲夏季宵禮推遲到午夜或更晚、而人們又必須清早上班時，合併昏禮與宵禮。他補充說，在那裡冬季也允許並禮，因為白晝很短，上班族難以在沒有困難的情況下按時禮每番禮拜。
+[46] view: Where the twilight disappears with enough time left to pray Isha, people wait for it unless waiting would cause them hardship, in which case they may combine Isha with Maghrib in Maghrib's time to remove the hardship, citing the hadith of Ibn ʿAbbas.
+  = 在曙暮光消失後仍有足夠時間禮宵禮的地方，人們要等待曙暮光消失，除非等待會給他們造成困難；在這種情況下，他們可以在昏禮的時間內將宵禮與昏禮合併禮，以消除困難。他為此援引了伊本·阿巴斯的聖訓。
+[47] view: In a decision quoted by IslamOnline, the Council permits combining Dhuhr and Asr in European countries in winter, when the day is very short and employees find it hard to pray each prayer in its time. It warns against combining without real need and against making it a constant habit.
+  = 在 IslamOnline 所引用的一項決定中，該委員會允許在歐洲國家冬季白晝很短、僱員難以按時禮每番禮拜時合併晌禮與晡禮。它告誡不要在沒有真正需要時並禮，也不要將其變成一貫的習慣。
+[48] view: Answering a questioner in Britain whose mosque combined Maghrib and Isha because the time between Isha and Fajr left too little rest, IslamQA held that the hadith of Ibn ʿAbbas does not allow combining without an excuse such as illness, travel or rain, quoting Ibn Baz's explanation that the Prophet ﷺ combined because of a particular difficulty on that day, such as widespread illness, severe cold or mud. In another answer (89695) it allows combining Isha with Maghrib when Isha is very late and Fajr early, so that praying Isha on time would cause hardship.
+  = 一位在英國的提問者所在的清真寺，因宵禮與晨禮之間的時間太短、休息不足而合併昏禮與宵禮；IslamQA 在答覆時認為，伊本·阿巴斯的聖訓不允許在沒有疾病、旅行或下雨等理由的情況下並禮，並引用伊本·巴茲的解釋：先知ﷺ並禮是因為當天的特殊困難，例如疾病流行、嚴寒或泥濘。在另一份解答（第 89695 號）中，它允許在宵禮很晚、晨禮很早，以致按時禮宵禮會造成困難時，將宵禮與昏禮合併禮。
+[52] title: Scholarly Positions and Council Resolutions
+  = 學者觀點與委員會決議
+[54] intro: The main cases are: day and night are distinct but very uneven; the evening twilight never disappears before dawn; and the sun does not set or does not rise. Several bodies have issued more than one resolution over the years, and these are given as reported by the sources linked.
+  = 主要情況有：晝夜分明，但長短極不均衡；晚間曙暮光在黎明前始終不消失；以及太陽不落或不升。若干機構多年來發布過不止一項決議，此處按所連結來源的報導列出。
+[55] title: When day and night are distinct, however short
+  = 晝夜分明時，無論夜有多短
+[56] summary: Where the sun rises and sets within each 24 hours and the signs of each prayer appear, several councils hold that the prayers are prayed at their own local times even when the night is very short. Dar al-Ifta al-Misriyyah holds that times may be estimated once the day becomes extremely long.
+  = 在每 24 小時內太陽都會升起和落下、且每番禮拜的標誌都會出現的地方，若干委員會認為，即使夜晚很短，禮拜也按其當地時間禮。埃及教法裁決院則認為，一旦白晝變得極長，可以估算時間。
+[57] view: In resolution no. 61 (12/4/1398 AH), the Council held that people in lands where dawn and sunset are distinct pray the five prayers at their known times and fast from dawn to sunset, however long the day.
+  = 在第 61 號決議（伊曆 12/4/1398）中，該委員會認為，在黎明和日落分明的地方，人們按已知的時間禮五番拜，並從黎明到日落封齋，無論白晝有多長。
+[58] view: A resolution of the Council states that where day and night are distinct and total 24 hours, people fast from dawn to sunset in their own land, and may eat only in their night even if it is short. An Alukah article reports that the Council, with the Saudi bodies, holds that each prayer is prayed in its time and combining needs a valid excuse.
+  = 該委員會的一項決議指出，在晝夜分明且合計 24 小時的地方，人們在本地從黎明到日落封齋，並且只能在他們的夜間進食，即使夜很短。Alukah 上的一篇文章稱，該委員會與沙烏地各機構一樣，認為每番禮拜都應在其時間內禮，並禮需要正當的理由。
+[59] view: Fatwa no. 2347 (2013) treats 6 to 18 hours of daylight as the normal range, in which local times are followed. On days with more than 18 hours of daylight it advises beginning the fast at local dawn and completing the number of hours fasted in Makkah that day, with the prayers after Fajr spaced by Makkah's intervals.
+  = 第 2347 號教法裁決（2013 年）將 6 至 18 小時的白晝視為正常範圍，在此範圍內遵循當地時間。在白晝超過 18 小時的日子裡，它建議在當地黎明開始封齋，並封滿當天麥加封齋的小時數；晨禮之後的各番禮拜按麥加的時間間隔排列。
+[63] title: When Isha's twilight never disappears
+  = 宵禮的曙暮光始終不消失時
+[64] summary: On some summer nights from roughly 48° latitude northward, the evening twilight runs into the morning twilight, so the usual signs for Isha and Fajr do not appear. Fiqh councils have answered this in more than one way.
+  = 在大約緯度 48° 以北的一些夏夜，晚間曙暮光與早晨曙暮光相連，因此宵禮和晨禮的通常標誌不會出現。各教法委員會對此作出了不止一種回答。
+[65] view: Where the evening twilight does not disappear before dawn, Isha and the start of the fast are estimated from the last period in which the two twilights were distinct. A Riyadh research centre dates this resolution to 1402 AH (1982).
+  = 在晚間曙暮光於黎明前不消失的地方，宵禮和封齋的開始時間根據兩種曙暮光仍然分明的最後一段時期來估算。利雅得的一個研究中心將這項決議的時間定為伊曆 1402 年（公元 1982 年）。
+[66] view: For lands between 48° and 66°, Isha and Fajr are set by proportion to their times in the night of the nearest place where their signs are distinct, and the Council proposed latitude 45° as that place. For example, if Isha begins after one-third of the night at 45°, it begins after one-third of the local night.
+  = 對於緯度 48° 至 66° 之間的地區，宵禮和晨禮按照其標誌分明的最近地點夜間時間的比例來確定，該委員會提議以緯度 45° 作為該地點。例如，如果在緯度 45° 處宵禮始於夜晚的三分之一之後，那麼在當地也始於夜晚的三分之一之後。
+[67] view: The Council clarified that proportional estimation applies when the signs are absent. Where the signs appear but Isha comes very late, Isha is prayed in its time, and those for whom waiting is a hardship, such as students, employees and workers on their working days, may combine, without combining becoming the rule for everyone.
+  = 該委員會澄清，按比例估算適用於標誌不出現的情況。在標誌出現但宵禮來得很晚的地方，宵禮按其時間禮；對於等待有困難的人，如學生、僱員和工人在工作日，可以並禮，但並禮並不因此成為所有人的通則。
+[68] view: The Council endorsed the Fiqh Council's zone-based resolution. In its resolution 3/3 and later decisions it permitted combining Maghrib and Isha in summer when Isha's sign is missing or Isha is delayed until midnight or later, to ease hardship.
+  = 該委員會認可了伊斯蘭教法學委員會按區域劃分的決議。在其第 3/3 號決議及後來的決定中，它允許在夏季宵禮的標誌缺失、或宵禮推遲到午夜或更晚時合併昏禮與宵禮，以減輕困難。
+[69] view: Fatwa no. 2259 (2012) holds that prayer is in principle at its time, and that combining is permitted when this causes hardship, including in congregation at mosques. Once the hardship ends, for example when the signs become regular again, the normal rule of praying each prayer in its time returns.
+  = 第 2259 號教法裁決（2012 年）認為，禮拜原則上應按其時間禮，而在這樣做造成困難時允許並禮，包括在清真寺集體禮拜時。一旦困難消除，例如標誌重新變得規律時，便恢復每番禮拜按其時間禮的通常規定。
+[71] view: If the evening twilight lasts until dawn, or disappears too close to dawn to pray Isha, people take the ruling of those who have no Isha time and estimate it by the nearest country where there is enough time; basing it on the times of Makkah was also suggested.
+  = 如果晚間曙暮光持續到黎明，或消失時離黎明太近而來不及禮宵禮，人們就適用沒有宵禮時間者的教法判斷，按照有足夠時間的最近國家來估算宵禮的時間；也有以麥加的時間為準的提議。
+[75] title: The classical schools on a missing Isha
+  = 古典學派論宵禮缺失
+[76] summary: Long before modern calculation, jurists of the schools discussed lands where Isha's time does not come, and they record more than one view.
+  = 早在現代計算出現之前，各學派的法學家就討論過宵禮時間不來臨的地方，並記載了不止一種觀點。
+[78] view: Hanafi jurists differed: some, such as al-Shurunbulali and al-Haskafi, held that Isha is not required when its time never comes, while Ibn al-Humam and others held that it remains obligatory and its time is estimated. SeekersGuidance states that the later Hanafi school concluded that Isha remains binding.
+  = 哈乃斐學派法學家存在分歧：一些人，如舒倫布拉利和哈斯卡菲，認為當宵禮時間從不來臨時，宵禮不是必須的；而伊本·胡馬姆等人則認為宵禮仍是必須的，其時間需要估算。SeekersGuidance 指出，後期哈乃斐學派的結論是宵禮仍須履行。
+[80] view: Zakariyya al-Ansari wrote that those who have no Isha, because their twilight does not set, estimate its time by the nearest land to them. A SeekersGuidance answer citing Reliance of the Traveller likewise says to follow the nearest city that has true times.
+  = 宰凱里雅·安薩里寫道，因曙暮光不消失而沒有宵禮的人，按照離他們最近的地方來估算宵禮的時間。SeekersGuidance 的一份引用《旅行者的依靠》（Reliance of the Traveller）的解答同樣說，要遵循有真實時間的最近城市。
+[84] title: An old question: the land of the Bulghar
+  = 一個古老的問題：保加爾之地
+[85] summary: Under the heading "the ruling of prayer and fasting in the land of the Bulghar", Siddiq Hasan Khan reviews the Hanafi debate over people who never find Isha's time, sides with Ibn al-Humam that it remains obligatory, and rejects the view that it falls away. Bolghar, the Muslim centre of Volga Bulgaria, lies on the Volga at about 55°N, close to Edmonton's latitude.
+  = 西迪格·哈桑·汗在「保加爾之地的禮拜與齋戒的教法判斷」這一標題下，回顧了哈乃斐學派關於從未見到宵禮時間的人的爭論，贊同伊本·胡馬姆的觀點，認為宵禮仍是必須的，並駁斥了宵禮可以免除的觀點。博爾加爾是伏爾加保加利亞的穆斯林中心，位於伏爾加河畔，約北緯 55°，接近艾德蒙頓的緯度。
+[86] differences: He also discusses a report, transmitted by al-Zahidi, of an exchange involving al-Hulwani and al-Baqqali, and questions which al-Baqqali is meant, since the one usually named lived too late to have met al-Hulwani and several scholars bore that name.
+  = 他還討論了扎希迪所轉述的一段涉及胡勒瓦尼和巴嘎里的對話，並質疑所指的是哪一位巴嘎里，因為通常被提到的那位生活年代太晚，不可能見過胡勒瓦尼，而且有幾位學者都叫這個名字。
+[90] title: When the sun does not set or rise
+  = 太陽不落或不升時
+[91] summary: Above the Arctic Circle some days have no sunset or no sunrise. The bodies cited here hold that the five prayers are still due in every 24 hours and that their times are estimated, most of them citing the hadith of the Dajjal; they differ on what to estimate by.
+  = 在北極圈以北，有些日子沒有日落或沒有日出。此處引用的機構認為，每 24 小時內仍須禮五番拜，其時間需要估算，其中大多數引用了旦扎里的聖訓；它們對以什麼為準進行估算存在分歧。
+[92] view: Resolution no. 61 holds that people there pray the five prayers in every 24 hours, estimating their times by the nearest land where the prayer times are distinct, and that fasting is estimated the same way.
+  = 第 61 號決議認為，那裡的人每 24 小時禮五番拜，按照禮拜時間分明的最近地方來估算其時間，封齋也以同樣的方式估算。
+[93] view: Its 5th-session resolution (1402 AH, as reported by Alukah) estimates the times by the nearest places with a distinct day and night within 24 hours. Its 9th-session resolution sets all the times above 66° by proportion to their times at latitude 45°.
+  = 其第 5 屆會議的決議（據 Alukah 報導為伊曆 1402 年）按照 24 小時內晝夜分明的最近地方來估算時間。其第 9 屆會議的決議規定，緯度 66° 以上的所有時間都按其在緯度 45° 處時間的比例來確定。
+[94] view: AMJA describes estimating by the nearest location as the view most Muslims have adopted, and prefers it. It also records the view of estimating by temperate regions such as Makkah and Madinah, and calls the matter one of ijtihad for local religious authorities.
+  = AMJA 稱按最近地點估算是大多數穆斯林所採納的觀點，並傾向於這一觀點。它也記錄了按麥加和麥地那等溫和地區估算的觀點，並稱這一問題屬於當地宗教權威的創制（伊智提哈德）範疇。
+[95] view: Fatwa no. 2347 estimates by Makkah, which it calls the mother of towns, and regards estimating by the nearest moderate country as very unstable in practice.
+  = 第 2347 號教法裁決以麥加為準進行估算，稱麥加為「眾城之母」，並認為按最近的溫和國家估算在實踐中很不穩定。
+[100] title: Ways of estimating, at a glance
+  = 估算方法一覽
+[101] summary: The methods found in the sources are: the nearest place where the times are distinct (aqrab al-bilad); the last day when they were distinct (aqrab al-ayyam); a fixed share of the night, either half (nisf al-layl) or one-seventh (subʿ al-layl); the times or fasting hours of Makkah or Madinah; and proportion to a reference latitude such as 45°.
+  = 各來源中提到的方法有：時間分明的最近地方（aqrab al-bilad）；時間分明的最後一天（aqrab al-ayyam）；夜晚的固定比例，即二分之一（nisf al-layl）或七分之一（subʿ al-layl）；麥加或麥地那的時間或封齋時長；以及按某一參考緯度（如 45°）的比例。
+[102] differences: SeekersGuidance lists the first two and the two fractions of the night, citing al-Nawawi's al-Majmuʿ and Ibn ʿAbidin's Radd al-Muhtar after the last of them, and advises keeping to one unless there is undue difficulty.
+  = SeekersGuidance 列出了前兩種方法和夜晚的兩種比例，在最後一種之後引用了奈瓦維的《總彙》（al-Majmuʿ）和伊本·阿比丁的《Radd al-Muhtar》，並建議堅持使用一種方法，除非有過度的困難。
+[107] title: Urooj's High-Latitude Settings
+  = Urooj 的高緯度設定
+[109] intro: Settings › High-latitude rule decides what the app shows when the twilight-based Fajr or Isha time is missing or falls far into the night. These are calculation conventions; they do not decide which scholarly position you follow.
+  = 「設定 › 高緯度規則」決定當基於曙暮光的晨禮或宵禮時間缺失或落在深夜時，本 App 顯示什麼。這些是計算慣例；它們並不決定你遵循哪種學者觀點。
+[110] title: How the rule is applied
+  = 規則如何應用
+[111] summary: The night here means the time from the day's sunset to the next sunrise; the same length is used for that day's Fajr. In every setting the rule acts as a limit: if the twilight-based Fajr would fall earlier than the limit, or does not occur, the app uses the limit, and likewise if Isha would fall later. On a day with no sunset or no sunrise, or when the next morning has no sunrise, the night cannot be measured. The app then follows the setting "When the sun doesn't rise or set": by default it shows the times at the nearest latitude, on the same longitude, where that day has a sunrise and a sunset, and marks them as estimated. It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
+  = 這裡的夜晚是指從當天日落到次日日出的時間；當天的晨禮也使用同樣的長度。在每種設定中，規則都起到界限的作用：如果基於曙暮光的晨禮會早於該界限，或根本不出現，本 App 就採用該界限；宵禮如果會晚於界限，也同樣處理。在沒有日落或沒有日出的日子裡，或次日早晨沒有日出時，無法測定夜晚的長度。此時本 App 遵循「太陽不升起或不落下時」的設定：預設顯示同一經度上當天有日出和日落的最近緯度的禮拜時間，並標為估算時間。也可以改用有日出和日落的最近一天的禮拜時間，或不顯示時間。如果選擇不顯示時間，則需要使用另一份禮拜時間表。
+[112] differences: With the Moonsighting Committee method, the library ignores this setting and uses that method's own seasonal adjustment; at 55° and above it also starts from one-seventh of the night. With the Umm al-Qura and Qatar methods, Isha is always a fixed 90 minutes after Maghrib, so the setting only limits Fajr.
+  = 採用 Moonsighting Committee 方法時，計算庫會忽略此設定，而使用該方法自身的季節性調整；在緯度 55° 及以上，它還會從夜間七分之一開始。採用 Umm al-Qura 和卡達方法時，宵禮始終固定為昏禮後 90 分鐘，因此該設定只限制晨禮。
+[117] title: Automatic
+  = 自動
+[118] summary: Uses one-seventh of the night north of 48°N and the middle of the night elsewhere, including the far south, following the default built into the calculation library. The 48° figure is also where the Muslim World League's Fiqh Council began its zone of missing Isha and Fajr signs, although the library does not give that as its reason.
+  = 在北緯 48° 以北採用夜間七分之一，在其他地區（包括遠南地區）採用夜半，這是計算庫內建的預設規則。48° 這一數字也是伊斯蘭世界聯盟伊斯蘭教法學委員會所劃定的宵禮和晨禮標誌缺失區域的起點，儘管計算庫並未以此作為理由。
+[122] title: One-seventh of the night
+  = 夜間七分之一
+[123] summary: Fajr is no earlier than the start of the last seventh of the night, and Isha no later than the end of the first seventh. Dividing the night into seven parts (subʿ al-layl) is one of the estimation methods SeekersGuidance lists from the fiqh literature.
+  = 晨禮不早於夜間最後七分之一的開始，宵禮不晚於夜間最初七分之一的結束。將夜晚分為七份（subʿ al-layl）是 SeekersGuidance 從教法文獻中列出的估算方法之一。
+[128] title: Middle of the night
+  = 夜半
+[129] summary: Fajr and Isha never cross the midpoint of the night: on nights when the limit applies, both are shown at the midpoint. In the method of dividing the night in half (nisf al-layl) that SeekersGuidance describes, the midpoint is where Isha's time ends and Fajr's begins, so Isha would be prayed before it.
+  = 晨禮和宵禮永遠不會越過夜晚的中點：在適用該界限的夜晚，兩者都顯示在中點。在 SeekersGuidance 所描述的將夜晚一分為二（nisf al-layl）的方法中，中點是宵禮時間結束、晨禮時間開始的時刻，因此宵禮應在中點之前禮。
+[133] title: Twilight angle
+  = 曙暮光角度
+[134] summary: The share of the night is the twilight angle divided by 60: with 18° the limit is 0.3 of the night, and with 15° one-quarter. PrayTimes.org describes this as an intermediate solution used by some recent prayer-time calculators; we did not find a scholarly body that prescribes it.
+  = 夜間比例為曙暮光角度除以 60：採用 18° 時，界限為夜晚的 0.3；採用 15° 時，為四分之一。PrayTimes.org 將此描述為一些較新的禮拜時間計算工具所使用的折中方案；我們沒有找到規定這一方法的學術機構。
+[139] title: Fasting at High Latitudes
+  = 高緯度地區的齋戒
+[141] intro: The Qur'an sets the fast from dawn until nightfall. The questions in the North are how to apply this when the day is very long, and what to do when there is no sunset at all.
+  = 《古蘭經》規定齋戒從黎明持續到夜幕降臨。北方的問題是：白晝很長時如何執行這一規定，以及根本沒有日落時該怎麼辦。
+[142] title: Long summer fasts
+  = 夏季的長時間齋戒
+[143] summary: Where dawn and sunset both occur, the councils cited here hold that the fast runs from local dawn to local sunset, however long. Someone who cannot complete a fast because of its length, or fears serious harm, may break it and make it up later.
+  = 在黎明和日落都會出現的地方，此處引用的委員會認為，齋戒從當地黎明持續到當地日落，無論多長。因齋戒時間過長而無法完成，或擔心受到嚴重傷害的人，可以開齋，日後補齋。
+[144] view: People fast from dawn to sunset in their own land as long as day and night are distinct and total 24 hours. Whoever cannot complete a day's fast because of its length, or fears serious illness, breaks it and makes it up in any month they can.
+  = 只要晝夜分明且合計 24 小時，人們就在本地從黎明到日落封齋。因白晝過長而無法完成一天的齋戒，或擔心患上重病的人，就開齋，並在力所能及的任何月份補齋。
+[145] view: Those whose day and night fall within 24 hours fast the day whether it is short or long. Those who cannot complete a long fast, on medical advice or clear signs of harm, may break it and make it up later.
+  = 晝夜都在 24 小時之內的人，無論白晝長短都要封齋。因醫囑或明顯的傷害跡象而無法完成長時間齋戒的人，可以開齋，日後補齋。
+[146] view: On days with more than 18 hours of daylight, the fast begins at local dawn and lasts as many hours as the fast in Makkah that day. Between 6 and 18 hours, local dawn and sunset are followed, and someone for whom this is too hard may break the fast and make it up later.
+  = 在白晝超過 18 小時的日子裡，齋戒從當地黎明開始，持續的小時數與當天麥加的齋戒相同。白晝在 6 至 18 小時之間時，遵循當地的黎明和日落；覺得這樣太難的人可以開齋，日後補齋。
+[151] title: Fasting where the sun does not set
+  = 太陽不落之處的齋戒
+[152] summary: Where there is no sunset or no sunrise within 24 hours, the bodies cited here do not follow the sun alone, and they differ on what replaces it.
+  = 在 24 小時內沒有日落或沒有日出的地方，此處引用的機構並不只依據太陽，它們對以什麼來替代存在分歧。
+[153] view: The start and end of Ramadan and the daily times of starting and breaking the fast are set by the nearest land where night and day are distinct, so that each day totals 24 hours.
+  = 齋戒月的開始和結束以及每天封齋和開齋的時間，都按照晝夜分明的最近地方來確定，使每一天合計 24 小時。
+[154] view: AMJA allows estimating the fast by the nearest location or by the fast of Makkah, and reports that the Egyptian fatwa council permitted following Makkah, Madinah or the nearest temperate country.
+  = AMJA 允許按最近地點或按麥加的齋戒來估算齋戒時間，並稱埃及的教法裁決機構曾允許遵循麥加、麥地那或最近的溫和國家。
+[159] title: Muslim Life in the North
+  = 北方的穆斯林生活
+[161] intro: Muslim communities across the Arctic and sub-Arctic have had to choose a timetable in practice.
+  = 北極和亞北極各地的穆斯林社群，在實踐中不得不選擇一份時間表。
+[162] title: The Midnight Sun Mosque, Inuvik
+  = 伊努維克的午夜太陽清真寺
+[163] summary: Inuvik's mosque was prefabricated in Winnipeg, trucked through Edmonton to Hay River and carried by barge across Great Slave Lake and along the Mackenzie River, a journey of over 4,000 km. It opened on 10 November 2010 and is described as the only mosque in North America above the Arctic Circle.
+  = 伊努維克的清真寺在溫尼伯預製，用卡車經艾德蒙頓運到海里弗，再用駁船橫渡大奴湖、沿馬更些河運送，全程超過 4,000 公里。它於 2010 年 11 月 10 日啟用，被稱為北美唯一一座位於北極圈以北的清真寺。
+[164] differences: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
+  = 維基百科指出，俄羅斯諾里爾斯克的北卡邁勒清真寺（Nord Kamal）位置更靠北。
+[168] title: Ramadan in Inuvik and Iqaluit
+  = 伊努維克和伊卡盧伊特的齋戒月
+[169] summary: In 2016, Radio Canada International reported that Inuvik's Muslims had first followed Makkah's times, then Winnipeg's on the advice of the Council of Canadian Imams, and then voted to use Edmonton's sunrise and sunset. In Iqaluit the community followed Ottawa's times, while some members said they would follow Makkah's and others that they would fast the full local day of about 21.5 hours.
+  = 2016 年，加拿大國際廣播電台報導稱，伊努維克的穆斯林起初遵循麥加的時間，後來根據加拿大伊瑪目委員會的建議改用溫尼伯的時間，之後又投票決定採用艾德蒙頓的日出和日落時間。在伊卡盧伊特，社群遵循渥太華的時間，而一些成員表示他們將遵循麥加的時間，另一些則表示將按當地完整的白晝封齋，約 21.5 小時。
+[174] title: Choosing a timetable
+  = 選擇時間表
+[175] summary: Scholars cited here advise following one method consistently, and suggest that the simplest course is to pray and fast by a local mosque's timetable. AMJA leaves the choice between valid opinions to local religious authorities.
+  = 此處引用的學者建議始終如一地遵循一種方法，並認為最簡單的做法是按照當地清真寺的時間表禮拜和封齋。AMJA 將在各種有效觀點之間作出選擇的權利留給當地宗教權威。
+[179] title: Places In and Near the Arctic
+  = 北極及其附近的地方
+[181] intro: For each place, the app works out today whether the sun sets and rises and whether the Fajr and Isha twilight disappears. Edmonton is included for comparison.
+  = 對於每個地方，本 App 都會計算今天太陽是否落下和升起，以及晨禮和宵禮的曙暮光是否消失。列入艾德蒙頓以作比較。
+[183] region: Alberta, Canada
+  = 加拿大阿爾伯塔省
+[184] note: In 2016 Inuvik's Muslim community voted to use Edmonton's sunrise and sunset for the Ramadan fast.
+  = 2016 年，伊努維克的穆斯林社群投票決定在齋戒月封齋時採用艾德蒙頓的日出和日落時間。
+[186] region: Yukon, Canada
+  = 加拿大育空地區
+[188] region: Northwest Territories, Canada
+  = 加拿大西北地區
+[190] region: Nunavut, Canada
+  = 加拿大努納武特地區
+[192] region: Nunavut, Canada
+  = 加拿大努納武特地區
+[193] note: In 2016 the community followed Ottawa's times for Ramadan; some members said they would follow Makkah's.
+  = 2016 年齋戒月期間，當地社群遵循渥太華的時間，部分成員則表示將遵循麥加的時間。
+[195] region: Alaska, United States
+  = 美國阿拉斯加州
+[197] region: Iceland
+  = 冰島
+[199] region: Greenland
+  = 格陵蘭
+[201] region: Lapland, Finland
+  = 芬蘭拉普蘭
+[202] note: The city centre is about 6 km south of the Arctic Circle.
+  = 市中心位於北極圈以南約 6 公里處。
+[204] region: Northwest Territories, Canada
+  = 加拿大西北地區
+[205] note: Home of the Midnight Sun Mosque, opened in November 2010.
+  = 午夜太陽清真寺所在地，該清真寺於 2010 年 11 月啟用。
+[207] region: Murmansk Oblast, Russia
+  = 俄羅斯摩爾曼斯克州
+[209] region: Nunavut, Canada
+  = 加拿大努納武特地區
+[211] region: Krasnoyarsk Krai, Russia
+  = 俄羅斯克拉斯諾亞爾斯克邊疆區
+[212] note: Home of the Nord Kamal Mosque, inaugurated in 1998.
+  = 北卡邁勒清真寺所在地，該清真寺於 1998 年落成。
+[214] region: Norway
+  = 挪威
+[216] region: Alaska, United States
+  = 美國阿拉斯加州
+[218] region: Svalbard, Norway
+  = 挪威斯瓦爾巴群島

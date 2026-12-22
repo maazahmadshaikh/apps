@@ -1,0 +1,202 @@
+[1] title: Prayer at High Latitudes
+  = الصلاة في خطوط العرض العليا
+[3] disclaimer: This guide summarises the rulings of Sayyid Ali al-Sistani, as published by his office and by I.M.A.M., on prayer and fasting where twilight, sunset or sunrise do not follow the usual pattern. The app's high-latitude settings are calculation conventions, not rulings. It is not a fatwa: Shia Muslims follow the rulings of their own marjaʿ, so please check his rulings or ask your local centre.
+  = يلخّص هذا الدليل أحكام السيد علي السيستاني، كما نشرها مكتبه ومؤسسة I.M.A.M.، في الصلاة والصيام حيث لا يجري الشفق أو الغروب أو الشروق على النمط المعتاد. وإعدادات خطوط العرض العليا في التطبيق اصطلاحات حسابية، لا أحكام شرعية. وهو ليس فتوى: فالمسلمون الشيعة يعملون بأحكام مرجع تقليدهم، فراجع أحكامه أو اسأل مركزك المحلي.
+[4] title: Why Times Change in the North
+  = لماذا تتغيّر الأوقات في الشمال
+[6] intro: Fajr is tied to true dawn, and in Sayyid al-Sistani's rulings Maghrib waits, as an obligatory precaution, for the eastern redness after sunset to pass overhead; sunrise and sunset frame the day. Far from the equator these signs behave differently in summer and winter. The figures below are approximate values derived from simple geometry and ignore atmospheric refraction.
+  = يرتبط الفجر بطلوع الفجر الصادق، وفي أحكام السيد السيستاني ينتظر المغرب، على الأحوط وجوبًا، أن تتجاوز الحمرة المشرقية بعد الغروب قمّة الرأس؛ والشروق والغروب يحدّان النهار. وبعيدًا عن خط الاستواء تتصرّف هذه العلامات بشكل مختلف في الصيف والشتاء. والأرقام أدناه قيم تقريبية مستخرجة من هندسة بسيطة، ولا تراعي الانكسار الجوي.
+[7] title: Twilight marks Fajr
+  = الشفق علامة الفجر
+[8] summary: Fajr begins at true dawn. Calculation methods express it as an angle of the sun below the horizon: PrayTimes.org lists 16° for the Leva Research Institute in Qum and 17.7° for the University of Tehran's Institute of Geophysics, and its methods range from 12° to 20°. I.M.A.M. gives 18° as the Najaf office's standard (see "The Najaf office's Fajr in the North").
+  = يبدأ الفجر بطلوع الفجر الصادق. وتعبّر طرق الحساب عنه بزاوية انخفاض الشمس تحت الأفق: فيذكر موقع PrayTimes.org الزاوية 16° لمؤسسة Leva Research Institute في قم، و17.7° لمعهد الجيوفيزياء في جامعة طهران، وتتراوح طرقه بين 12° و20°. وتذكر I.M.A.M. أن 18° هي المعيار المعتمد لدى مكتب النجف (انظر «فجر مكتب النجف في الشمال»).
+[12] title: Why twilight can last all night
+  = لماذا قد يستمر الشفق طوال الليل
+[13] summary: Because Earth's axis is tilted by about 23.44°, at the June solstice the sun at local midnight is only about (90° − latitude − 23.44°) below the horizon. So an 18° twilight does not fully end that night from about 48.6°N, and a 15° twilight from about 51.6°N; the further north, the more nights this affects.
+  = لأن محور الأرض مائل بنحو 23.44°، لا تكون الشمس عند منتصف الليل المحلي في الانقلاب الشمسي في يونيو تحت الأفق إلا بنحو (90° − خط العرض − 23.44°). ولذلك لا ينتهي شفق 18° تمامًا في تلك الليلة ابتداءً من نحو 48.6° شمالًا، ولا شفق 15° ابتداءً من نحو 51.6° شمالًا؛ وكلما اتجهنا شمالًا ازداد عدد الليالي التي يحدث فيها ذلك.
+[14] when: Around the June solstice. Edmonton, at about 53.5°N, is north of both figures.
+  = حول الانقلاب الشمسي في يونيو. وتقع إدمونتون، على نحو 53.5° شمالًا، شمال كلا الرقمين.
+[18] title: Midnight sun and polar night
+  = شمس منتصف الليل والليل القطبي
+[19] summary: North of the Arctic Circle, at about 66.56°N (66°33′), the sun stays above the horizon for at least one full day around the June solstice and below it for at least one day around the December solstice, and the closer to the pole, the longer this lasts. Inuvik and Cambridge Bay lie north of the circle; Whitehorse, Yellowknife and Iqaluit lie south of it but still have summer nights when the twilight does not disappear.
+  = شمال الدائرة القطبية الشمالية، الواقعة عند نحو 66.56° شمالًا (66°33′)، تبقى الشمس فوق الأفق يومًا كاملًا على الأقل حول الانقلاب الشمسي في يونيو، وتحته يومًا على الأقل حول الانقلاب الشمسي في ديسمبر، وكلما اقتربنا من القطب طالت هذه المدة. وتقع إنوفيك وكامبريدج باي شمال الدائرة؛ أما وايتهورس ويلونايف وإيكالويت فتقع جنوبها، لكن فيها مع ذلك ليالٍ صيفية لا يغيب فيها الشفق.
+[24] title: The Texts the Sources Cite
+  = النصوص التي تستشهد بها المصادر
+[26] intro: Sayyid al-Sistani's answers on the far north, as his office publishes them, do not quote verses or narrations. The texts below are those his office cites when it speaks of keeping the prayers in their time.
+  = أجوبة السيد السيستاني عن أقصى الشمال، كما ينشرها مكتبه، لا تستشهد بآيات أو روايات. والنصوص أدناه هي التي يستشهد بها مكتبه حين يتحدّث عن المحافظة على الصلوات في أوقاتها.
+[27] title: Guarding the five prayers
+  = المحافظة على الصلوات الخمس
+[28] summary: Al-Sakuni reported from Imam Jaʿfar al-Sadiq that the Prophet ﷺ said Satan stays afraid of a believer as long as he guards the five prayers, and grows bold against him when he neglects them. Sayyid al-Sistani's Code of Practice for Muslims in the West quotes this narration in the introduction to its chapter on prayer, after Imam ʿAli's advice to his sons.
+  = روى السكوني عن الإمام جعفر الصادق (ع) أن النبي ﷺ قال إن الشيطان لا يزال يخاف المؤمن ما حافظ على الصلوات الخمس، فإذا ضيّعهنّ تجرّأ عليه. ويستشهد كتاب السيد السيستاني A Code of Practice for Muslims in the West بهذه الرواية في مقدّمة فصل الصلاة، بعد وصية الإمام علي (ع) لولديه.
+[30] differences: The Code of Practice renders it "as long as he keeps up salat on time". In al-Kāfī the wording is "as long as he guards the five prayers"; a version in al-Ṣadūq's al-Amālī, from Imam al-Sadiq through his forefathers from Imam ʿAli, says he "prays the five prayers in accordance with their timings". Al-Majlisi grades the al-Kāfī chain weak by the well-known standard, and Thaqalayn shows no grading for the al-Amālī version.
+  = يترجمها كتاب Code of Practice بعبارة «ما دام يحافظ على الصلاة في وقتها». ولفظها في الكافي «ما حافظ على الصلوات الخمس»؛ وفي رواية في أمالي الصدوق، عن الإمام الصادق (ع) عن آبائه عن الإمام علي (ع)، أنه «صلّى الصلوات الخمس لمواقيتهن». ويضعّف المجلسي سند الكافي على المشهور، ولا يعرض موقع Thaqalayn درجة لرواية الأمالي.
+[33] title: "He will make a way out"
+  = «يجعل له مخرجًا»
+[34] summary: Asked about a worker whose prayer time falls at work and who risks losing his job, Sayyid al-Sistani's office answered that if the work is a real necessity he should still pray on time in whatever way he can, even by gestures for rukuʿ and sajdah, and that such cases are exceptional. It added that he should not accept work that makes him neglect prayer, and quoted this verse.
+  = سُئل مكتب السيد السيستاني عن عامل يحين وقت صلاته وهو في العمل ويخشى أن يفقد وظيفته، فأجاب بأنه إن كان العمل ضرورة حقيقية فعليه أن يصلّي في الوقت بأي طريقة يستطيعها، ولو بالإيماء للركوع والسجود، وأن هذه الحالات استثنائية. وأضاف أنه لا ينبغي له أن يقبل عملًا يجعله يضيّع الصلاة، واستشهد بهذه الآية.
+[40] title: Rulings of Sayyid al-Sistani
+  = أحكام السيد السيستاني
+[42] intro: The rulings below are those of Sayyid Ali al-Sistani, from his office's website and books, with answers by I.M.A.M. scholars where they add detail. They cover three cases: the sun rises and sets but the day or night is very short; the twilight never fully ends; and the sun does not set or does not rise for days.
+  = الأحكام أدناه هي أحكام السيد علي السيستاني، من موقع مكتبه وكتبه، مع أجوبة علماء I.M.A.M. حيث تضيف تفصيلًا. وهي تغطّي ثلاث حالات: تطلع الشمس وتغرب لكن النهار أو الليل قصير جدًّا؛ والشفق لا ينتهي تمامًا؛ والشمس لا تغرب أو لا تطلع أيامًا.
+[43] title: When the sun rises and sets, however briefly
+  = حين تطلع الشمس وتغرب، ولو لمدة قصيرة
+[44] summary: Where day and night are marked by sunrise and sunset, the Code of Practice says to rely on them for prayer and fasting, even if prayers come more often on short days or the fast grows long when nights are short. Asked about a place in Sweden with one-hour days for six months and one-hour nights in another season, his office answered that prayer there follows the specific times of dawn, midday (zawal) and sunset.
+  = حيث يتميّز النهار والليل بالشروق والغروب، يقول كتاب Code of Practice إنه يُعتمَد عليهما في الصلاة والصيام، وإن تقاربت الصلوات في الأيام القصيرة أو طال الصوم حين تقصر الليالي. وسُئل مكتبه عن مكان في السويد نهاره ساعة واحدة ستة أشهر وليله ساعة واحدة في فصل آخر، فأجاب بأن الصلاة هناك تتبع أوقات الفجر والزوال والغروب الخاصة به.
+[47] title: Very short nights
+  = الليالي القصيرة جدًّا
+[48] summary: Where the day lasts 23 hours, his office answered that Maghrib and Isha are prayed after sunset and Fajr just before sunrise. Where only ten minutes separate sunset and sunrise, one prays Maghrib and Isha first and then Fajr in that interval, keeping to the obligatory parts if time is short.
+  = حيث يدوم النهار 23 ساعة، أجاب مكتبه بأن المغرب والعشاء تُصلّيان بعد الغروب، والفجر قبيل الشروق. وحيث لا تفصل بين الغروب والشروق إلا عشر دقائق، يصلّي المغرب والعشاء أولًا ثم الفجر في تلك المدة، مقتصرًا على الواجبات إن ضاق الوقت.
+[53] title: Very short days
+  = الأيام القصيرة جدًّا
+[54] summary: Where the sun is up for only ten minutes, his office answered that there is still a zawal: Dhuhr is prayed at the midpoint between sunrise and sunset, and if there is not time for both prayers before sunset even at their shortest, Asr is prayed after Dhuhr with the intention of qurba mutlaqa (seeking nearness to Allah, without specifying whether the prayer is on time or made up). It appears sufficient to fast that day from dawn to sunset, however short.
+  = حيث لا تبقى الشمس فوق الأفق إلا عشر دقائق، أجاب مكتبه بأن هناك زوالًا مع ذلك: فيُصلّى الظهر عند منتصف ما بين الشروق والغروب، وإن لم يتّسع الوقت للصلاتين قبل الغروب ولو بأخصر صورهما، صُلّي العصر بعد الظهر بقصد القربة المطلقة (أي بقصد التقرّب إلى الله من دون تعيين الأداء أو القضاء). ويبدو أنه يكفي صوم ذلك اليوم من الفجر إلى الغروب مهما قصر.
+[59] title: Maghrib when the redness lingers
+  = المغرب حين تبقى الحمرة
+[60] summary: In Sayyid al-Sistani's rulings, as an obligatory precaution, Maghrib is not prayed and the fast is not broken until the redness in the eastern sky that appears after sunset has passed overhead. A questioner in northern Sweden, whose timetable from an Ahl al-Bayt website in Stockholm put Maghrib 1 hour 20 minutes after sunset, was told that waiting for the eastern redness to go is an obligatory precaution, on which one may refer to the next most learned mujtahid, and that if the redness never goes, sunset itself is the measure.
+  = في أحكام السيد السيستاني، على الأحوط وجوبًا، لا يُصلّى المغرب ولا يُفطَر حتى تتجاوز قمّةَ الرأس الحمرةُ التي تظهر في الأفق الشرقي بعد الغروب. وسأل سائل في شمال السويد، كان جدوله من موقع لأهل البيت (عليهم السلام) في ستوكهولم يضع المغرب بعد الغروب بساعة وعشرين دقيقة (1:20)، فأُجيب بأن انتظار ذهاب الحمرة المشرقية احتياط وجوبي يجوز فيه الرجوع إلى الأعلم فالأعلم، وأنه إذا لم تذهب الحمرة أبدًا فالغروب نفسه هو المعيار.
+[65] title: Fajr when the night never darkens
+  = الفجر حين لا يظلم الليل
+[66] summary: Where the sky never becomes fully dark and a faint light like that of dawn lasts all night, his office answered that Fajr begins when the light starts to increase and spread across the horizon. For Fairbanks, Alaska, where Fajr and Maghrib can be minutes apart, I.M.A.M. adds that if the light stays the same from sunset until sunrise, the precaution is to take the middle point as the start of Fajr.
+  = حيث لا تظلم السماء تمامًا ويبقى ضوء خافت كضوء الفجر طوال الليل، أجاب مكتبه بأن الفجر يبدأ حين يأخذ الضوء في الازدياد والانتشار في الأفق. وفي فيربانكس بألاسكا، حيث قد لا تفصل بين الفجر والمغرب إلا دقائق، تضيف I.M.A.M. أنه إذا بقي الضوء على حاله من الغروب إلى الشروق، فالاحتياط أن تُعدّ نقطة المنتصف بداية الفجر.
+[67] differences: This middle-point precaution matches the office's English answer on fasting (25374); its Arabic answer to the same question (23759) gives a different precaution for the fast (see "Fasting where true dawn never appears").
+  = هذا الاحتياط بنقطة المنتصف يوافق جواب المكتب الإنجليزي عن الصيام (25374)؛ أما جوابه العربي عن السؤال نفسه (23759) فيذكر احتياطًا مختلفًا للصوم (انظر «الصيام حيث لا يظهر الفجر الصادق»).
+[71] title: Midnight and the last third
+  = منتصف الليل والثلث الأخير
+[72] summary: Sayyid al-Sistani defines midnight as halfway between sunset and true dawn, not 12:00, and the last third of the night as the last third of the time from sunset to dawn. His office notes that the timings of sunset and true dawn differ according to place and season.
+  = يعرّف السيد السيستاني منتصف الليل بأنه منتصف ما بين الغروب والفجر الصادق، لا الساعة 12:00، والثلث الأخير من الليل بأنه الثلث الأخير من المدة بين الغروب والفجر. ويذكر مكتبه أن أوقات الغروب والفجر الصادق تختلف باختلاف المكان والفصل.
+[77] title: Maghrib and Isha on short nights
+  = المغرب والعشاء في الليالي القصيرة
+[78] summary: In his rulings, the time of Maghrib and Isha runs from Maghrib to midnight: the first part belongs to Maghrib alone, the last part to Isha alone, and the time between is shared. The preferred time of Maghrib, for someone not travelling, lasts until the western redness disappears, and that of Isha from then until one-third of the night.
+  = في أحكامه، وقت المغرب والعشاء من المغرب إلى منتصف الليل: أوله مختصّ بالمغرب، وآخره مختصّ بالعشاء، وما بينهما مشترك. ووقت فضيلة المغرب، لغير المسافر، إلى ذهاب الحمرة المغربية، ووقت فضيلة العشاء من ذلك إلى ثلث الليل.
+[79] differences: For someone kept from praying by sleep, forgetfulness or the like, the time extends to true dawn. Someone who delays them deliberately past midnight should, as an obligatory precaution, pray them before dawn without the intention of either on time or make-up.
+  = ولمن منعه من الصلاة نوم أو نسيان أو نحوهما يمتدّ الوقت إلى طلوع الفجر الصادق. ومن أخّرهما عمدًا إلى ما بعد منتصف الليل فعليه، على الأحوط وجوبًا، أن يصلّيهما قبل الفجر من دون نية الأداء أو القضاء.
+[83] title: When the sun does not set or rise
+  = إذا لم تغرب الشمس أو لم تطلع
+[84] summary: Where the sun does not set, or does not rise, for days or months, Sayyid al-Sistani's ruling, as an obligatory precaution, is to follow the timings of the closest place that has a night and a day within 24 hours, even if short, and to pray the five prayers by its times with the intention of qurba mutlaqa (seeking nearness to Allah, without specifying whether the prayer is on time or made up).
+  = حيث لا تغرب الشمس، أو لا تطلع، أيامًا أو شهورًا، فحكم السيد السيستاني، على الأحوط وجوبًا، اتّباع أوقات أقرب مكان فيه ليل ونهار خلال 24 ساعة، ولو كانا قصيرين، وأداء الصلوات الخمس بحسب أوقاته بقصد القربة المطلقة (أي بقصد التقرّب إلى الله من دون تعيين الأداء أو القضاء).
+[85] differences: None of the answers or books cited here names Makkah, a fixed latitude or "moderate lands"; they speak only of the closest place with a day and a night in 24 hours.
+  = لا يذكر أيّ من الأجوبة أو الكتب المستشهد بها هنا مكة، ولا خط عرض ثابتًا، ولا «البلاد المعتدلة»؛ وإنما تتحدّث فقط عن أقرب مكان فيه نهار وليل خلال 24 ساعة.
+[90] title: Relying on timetables
+  = الاعتماد على جداول الأوقات
+[91] summary: Sayyid al-Sistani's office allows relying on calendars and observatories, including non-Muslim ones, when they give confidence. It also warns that there are differences in determining true dawn in some cities of Europe (the English edition adds northern Europe and Canada), so one should make sure a timetable follows the proper view.
+  = يجيز مكتب السيد السيستاني الاعتماد على التقاويم والمراصد، ومنها غير الإسلامية، إذا أورثت الاطمئنان. وينبّه أيضًا إلى وجود اختلافات في تحديد الفجر الصادق في بعض مدن أوروبا (وتضيف النسخة الإنجليزية شمال أوروبا وكندا)، فينبغي التأكّد من أن الجدول يتّبع الرأي الصحيح.
+[92] differences: Asked about a 13-minute precautionary delay of Fajr printed in a calendar issued for Sayyid al-Sistani, his office answered that it need not be observed if one is confident in the table, which agrees with the view well known among experts. I.M.A.M. told a questioner in the Nordic countries, whose mosque added 30 minutes to the calculated Fajr in summer, that a prayer offered with certainty or confidence that the time had come is valid.
+  = وسُئل مكتبه عن تأخير احتياطي للفجر مدته 13 دقيقة مطبوع في تقويم صادر للسيد السيستاني، فأجاب بأنه لا يلزم مراعاته إذا كان المرء مطمئنًّا بالجدول الموافق للرأي المشهور بين أهل الخبرة. وأجابت I.M.A.M. سائلًا في بلدان الشمال الأوروبي، كان مسجده يضيف 30 دقيقة إلى الفجر المحسوب في الصيف، بأن الصلاة المؤدّاة مع اليقين أو الاطمئنان بدخول الوقت صحيحة.
+[97] title: The Najaf office's Fajr in the North
+  = فجر مكتب النجف في الشمال
+[98] summary: I.M.A.M. follows the prayer timings of the Marjaʿiyya office in Najaf, which sets the beginning of dawn at the sun 18° below the horizon; those who wish to take precaution may delay Fajr by about 15 minutes, which is closer to a 16° calculation. Its Arabic text adds that in cities in the far north, and with long summer days, the time from Fajr to sunrise naturally grows longer. Around the June solstice the sun does not reach 18° below the horizon north of about 48.6°N (see "Why twilight can last all night"), so an 18° time cannot be calculated there; the I.M.A.M. pages do not say what to do on those nights.
+  = تتّبع I.M.A.M. أوقات الصلاة لدى مكتب المرجعية في النجف، الذي يحدّد بداية الفجر بانخفاض الشمس 18° تحت الأفق؛ ومن أراد الاحتياط فله أن يؤخّر الفجر نحو 15 دقيقة، وهو أقرب إلى حساب 16°. ويضيف نصّها العربي أن الوقت من الفجر إلى الشروق يطول طبيعيًّا في مدن أقصى الشمال ومع طول نهار الصيف. وحول الانقلاب الصيفي في يونيو لا تبلغ الشمس 18° تحت الأفق شمال نحو 48.6° شمالًا (انظر «لماذا قد يستمر الشفق طوال الليل»)، فلا يمكن حساب وقت على أساس 18° هناك؛ ولا تقول صفحات I.M.A.M. ما يُفعل في تلك الليالي.
+[103] title: Urooj's High-Latitude Settings
+  = إعدادات خطوط العرض العليا في Urooj
+[105] intro: Settings › High-latitude rule decides what the app shows when the twilight-based Fajr or Isha time is missing or falls far into the night. These are calculation conventions; they do not decide which scholarly position you follow.
+  = يحدّد خيار الإعدادات › قاعدة خطوط العرض العليا ما يعرضه التطبيق عندما يكون وقت الفجر أو العشاء المعتمد على الشفق غير موجود أو يقع في عمق الليل. وهذه اصطلاحات حسابية، ولا تحدّد القول الفقهي الذي تتّبعه.
+[106] title: How the rule is applied
+  = كيف تُطبَّق القاعدة
+[107] summary: The night here means the time from the day's sunset to the next sunrise; the same length is used for that day's Fajr. In every setting the rule acts as a limit: if the twilight-based Fajr would fall earlier than the limit, or does not occur, the app uses the limit, and likewise if Isha would fall later. When the rule moves Fajr, it also moves Imsak, the Islamic midnight and the thirds of the night, because they are worked out from the computed Fajr. In Shia mode, however, a Maghrib worked out by the method's angle is not pulled back to sunset by the rule; only where the sun never gets that far below the horizon, as from about 62°N around the June solstice for a 4.5° angle, does the app show Maghrib at sunset, in line with Sayyid al-Sistani's office's answer that if the redness never goes, sunset is the measure (see "Maghrib when the redness lingers"). On a day with no sunset or no sunrise, or when the next morning has no sunrise, the night cannot be measured. The app then follows the setting "When the sun doesn't rise or set": by default it shows the times at the nearest latitude, on the same longitude, where that day has a sunrise and a sunset, and marks them as estimated. It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
+  = المقصود بالليل هنا المدة من غروب شمس اليوم إلى شروق اليوم التالي؛ ويُستعمل الطول نفسه لفجر ذلك اليوم. وتعمل القاعدة في كل الخيارات حدًّا: فإذا كان الفجر المعتمد على الشفق سيقع قبل الحد، أو لم يحدث أصلًا، استعمل التطبيق الحد، وكذلك إذا كان العشاء سيقع بعده. وحين تنقل القاعدة الفجر، تنقل معه أيضًا الإمساك ومنتصف الليل الشرعي وأثلاث الليل، لأنها تُحسب من الفجر المحسوب. أما في الوضع الشيعي فلا تُعيد القاعدة المغربَ المحسوب بزاوية الطريقة إلى وقت الغروب؛ وإنما حيث لا تنخفض الشمس إلى تلك الزاوية أبدًا، كما يحدث من نحو 62° شمالًا حول الانقلاب الصيفي في يونيو لزاوية 4.5°، يعرض التطبيق المغرب عند الغروب، موافقةً لجواب مكتب السيد السيستاني بأنه إذا لم تذهب الحمرة أبدًا فالغروب هو المعيار (انظر «المغرب حين تبقى الحمرة»). وفي يوم لا تغرب فيه الشمس أو لا تشرق، أو إذا لم تشرق في صباح اليوم التالي، لا يمكن حساب طول الليل. وحينئذٍ يتبع التطبيق إعداد «عندما لا تشرق الشمس أو لا تغرب»: فهو يعرض افتراضيًا أوقات الصلاة عند أقرب خط عرض على خط الطول نفسه، تشرق فيه الشمس وتغرب في ذلك اليوم، ويبيّن أن هذه الأوقات تقديرية. ويمكنه بدلًا من ذلك أن يعتمد أقرب يوم فيه شروق وغروب، أو ألّا يعرض أي أوقات، ويلزم حينئذٍ اعتماد جدول آخر.
+[113] title: Automatic
+  = تلقائي
+[114] summary: Uses one-seventh of the night north of 48°N and the middle of the night elsewhere, including the far south, following the default built into the calculation library.
+  = يستعمل سُبع الليل فوق خط العرض 48° شمالًا، ومنتصف الليل فيما عدا ذلك، بما في ذلك أقصى الجنوب، اتباعًا للإعداد الافتراضي المضمَّن في مكتبة الحساب.
+[118] title: One-seventh of the night
+  = سُبع الليل
+[119] summary: Fajr is no earlier than the start of the last seventh of the night, and Isha no later than the end of the first seventh.
+  = لا يكون الفجر قبل بداية السُّبع الأخير من الليل، ولا العشاء بعد نهاية السُّبع الأول.
+[124] title: Middle of the night
+  = منتصف الليل
+[125] summary: Fajr and Isha never cross the midpoint of the night: on nights when the limit applies, both are shown at the midpoint. This is a calculation limit measured from sunset to sunrise; it is not the Islamic midnight that Urooj shows on Today.
+  = لا يتجاوز الفجر ولا العشاء منتصف الليل: ففي الليالي التي يُطبَّق فيها الحد، يُعرض كلاهما عند المنتصف. وهذا حدّ حسابي يُقاس من الغروب إلى الشروق؛ وليس منتصف الليل الشرعي الذي يعرضه Urooj في شاشة «اليوم».
+[129] title: Twilight angle
+  = زاوية الشفق
+[130] summary: The share of the night is the twilight angle divided by 60: with 18° the limit is 0.3 of the night, and with 15° one-quarter. PrayTimes.org describes this as an intermediate solution used by some recent prayer-time calculators; we did not find a scholarly body that prescribes it.
+  = حصة الليل هي زاوية الشفق مقسومةً على 60: فمع 18° يكون الحد 0.3 من الليل، ومع 15° ربعه. ويصف موقع PrayTimes.org هذا بأنه حلّ وسط تستعمله بعض حاسبات أوقات الصلاة الحديثة؛ ولم نجد هيئة علمية شرعية تنصّ عليه.
+[135] title: Fasting at High Latitudes
+  = الصيام في خطوط العرض العليا
+[137] intro: In Sayyid al-Sistani's rulings the fast runs from true dawn until night, however long the day, for anyone who can bear it. The questions in the North are what to do when it becomes too hard, when there is no true dawn, and when there is no sunset at all.
+  = في أحكام السيد السيستاني يمتدّ الصوم من طلوع الفجر الصادق إلى الليل، مهما طال النهار، لمن يطيقه. والأسئلة في الشمال هي: ما العمل إذا صار شاقًّا جدًّا، وإذا لم يكن هناك فجر صادق، وإذا لم يكن هناك غروب أصلًا.
+[138] title: Long summer fasts
+  = صيام الصيف الطويل
+[139] summary: Where there is a sunrise and a sunset, fasting is obligatory however long the day, unless it causes severe hardship that is not normally bearable; one may also travel the sharʿi distance, break the fast there and make it up later. The Code of Practice applies this even to a day of 23 hours and a night of one hour: if one cannot fast, the duty that month falls away, the fast is made up later, and fidya is paid if even that is impossible.
+  = حيث يوجد شروق وغروب، يجب الصوم مهما طال النهار، إلا إذا سبّب حرجًا شديدًا لا يُتحمَّل عادة؛ ويجوز أيضًا السفر بمقدار المسافة الشرعية والإفطار هناك ثم القضاء لاحقًا. ويطبّق كتاب Code of Practice ذلك حتى على نهار مدته 23 ساعة وليل مدته ساعة واحدة: فإن لم يستطع الصوم سقط عنه وجوبه ذلك الشهر، وقضاه لاحقًا، ودفع الفدية إن تعذّر عليه القضاء أيضًا.
+[144] title: When the fast becomes too hard
+  = حين يصير الصوم شاقًّا جدًّا
+[145] summary: Someone who expects severe hardship still intends the fast at dawn; if it becomes unbearable during the day, he may eat or drink, and as an obligatory precaution he takes only what is necessary and refrains for the rest of the day, then makes the day up later with no kaffarah. If fasting would harm him, he is treated like a sick person: the fast is waived and made up later, or replaced by fidya if it cannot be made up.
+  = من يتوقّع حرجًا شديدًا ينوي الصوم مع ذلك عند الفجر؛ فإن صار لا يُطاق أثناء النهار جاز له أن يأكل أو يشرب، وعلى الأحوط وجوبًا يقتصر على مقدار الضرورة ويمسك بقية النهار، ثم يقضي ذلك اليوم لاحقًا ولا كفّارة عليه. وإن كان الصوم يضرّه فحكمه حكم المريض: يسقط عنه الصوم ويقضيه لاحقًا، أو يُستبدَل بالفدية إن لم يمكن قضاؤه.
+[146] differences: His office allows breaking the fast, as an obligatory precaution taking only what is necessary, when fasting leaves someone unable to do the work he needs for his living and he has no alternative. It allowed a nine-year-old girl in Sweden with 23-hour days to break her fast if she feared harm, or a weakness that reaches unbearable hardship.
+  = يجيز مكتبه الإفطار، على الأحوط وجوبًا بالاقتصار على مقدار الضرورة، إذا جعل الصوم المرء عاجزًا عن العمل الذي يحتاجه لمعيشته ولم يكن له بديل. وأجاز لفتاة في التاسعة من عمرها في السويد، نهارها 23 ساعة، أن تفطر إذا خافت الضرر، أو ضعفًا يبلغ حدّ الحرج الذي لا يُتحمَّل.
+[150] title: Imsak on light summer nights
+  = الإمساك في ليالي الصيف المضيئة
+[151] summary: A follower in Sweden found his centre's Imsak time very early. Sayyid al-Sistani's office answered that the time to stop eating is true dawn, which each person should establish for where he lives; once he has a definite time, he need not stop earlier as a precaution, even if dawn might have come sooner.
+  = وجد أحد المقلّدين في السويد أن وقت الإمساك في مركزه مبكّر جدًّا. فأجاب مكتب السيد السيستاني بأن وقت الكفّ عن الأكل هو طلوع الفجر الصادق، الذي ينبغي لكل شخص أن يحدّده لمكان سكنه؛ فإذا حصل لديه وقت محدّد لم يلزمه الإمساك قبله احتياطًا، وإن احتمل أن الفجر طلع قبل ذلك.
+[155] title: Fasting where true dawn never appears
+  = الصيام حيث لا يظهر الفجر الصادق
+[156] summary: Where the sun sets and rises but the light never fully goes, Sayyid al-Sistani's office answered that if the light fades after sunset and then begins to grow again, even two or three hours later, the fast begins when it starts to grow.
+  = حيث تغرب الشمس وتطلع لكن الضوء لا يذهب تمامًا، أجاب مكتب السيد السيستاني بأنه إذا خفت الضوء بعد الغروب ثم أخذ في الازدياد، ولو بعد ساعتين أو ثلاث، يبدأ الصوم حين يبدأ في الازدياد.
+[157] differences: Where the light does not change at all between sunset and sunrise, the office's Arabic answer (23759) says that, as an obligatory precaution, one fasts from sunrise to sunset in the hope that it is required and makes the day up later. Its English answer to the same question (25374) says instead that the precaution is to take the middle point as the start of the fast. Both say one can avoid this precaution by moving to a place where dawn appears, or by travelling and making the fast up later. Because the two answers differ, ask Sayyid al-Sistani's office or your local centre before relying on either.
+  = وحيث لا يتغيّر الضوء أصلًا بين الغروب والشروق، يقول جواب المكتب العربي (23759) إنه يصوم، على الأحوط وجوبًا، من الشروق إلى الغروب برجاء المطلوبية ويقضي ذلك اليوم لاحقًا. أما جوابه الإنجليزي عن السؤال نفسه (25374) فيقول بدلًا من ذلك إن الاحتياط أن تُعدّ نقطة المنتصف بداية الصوم. وكلاهما يذكر أنه يمكن تجنّب هذا الاحتياط بالانتقال إلى مكان يظهر فيه الفجر، أو بالسفر والقضاء لاحقًا. ولأن الجوابين مختلفان، فاسأل مكتب السيد السيستاني أو مركزك المحلي قبل الاعتماد على أيّ منهما.
+[160] title: Fasting where the sun does not set
+  = الصيام حيث لا تغرب الشمس
+[161] summary: Where there is no day and night within 24 hours, Sayyid al-Sistani's office answers that fasting is not possible there: one moves to a place where one can fast, during Ramadan or afterwards to make it up. If moving is impossible, one pays fidya instead, one mudd of food to a poor person for each day, which the Code of Practice gives as 750 grams of food such as rice or flour.
+  = حيث لا يوجد نهار وليل خلال 24 ساعة، يجيب مكتب السيد السيستاني بأن الصوم غير ممكن هناك: فينتقل المرء إلى مكان يمكنه الصوم فيه، في شهر رمضان أو بعده للقضاء. فإن تعذّر الانتقال دفع الفدية بدلًا منه، مُدًّا من الطعام لفقير عن كل يوم، ويقدّره كتاب Code of Practice بـ750 غرامًا من طعام كالأرز أو الدقيق.
+[166] title: Muslim Life in the North
+  = حياة المسلمين في الشمال
+[168] intro: Muslim communities across the Arctic and sub-Arctic have had to choose a timetable in practice.
+  = اضطرت الجاليات المسلمة في المناطق القطبية وشبه القطبية إلى اختيار جدول مواقيت في الواقع العملي.
+[169] title: The Midnight Sun Mosque, Inuvik
+  = مسجد شمس منتصف الليل في إنوفيك
+[170] summary: Inuvik's mosque was prefabricated in Winnipeg, trucked through Edmonton to Hay River and carried by barge across Great Slave Lake and along the Mackenzie River, a journey of over 4,000 km. It opened on 10 November 2010 and is described as the only mosque in North America above the Arctic Circle.
+  = صُنع مسجد إنوفيك بنظام البناء الجاهز في وينيبيغ، ونُقل بالشاحنات عبر إدمونتون إلى هاي ريفر، ثم حُمل على صندل عبر بحيرة العبيد الكبرى وعلى طول نهر ماكنزي، في رحلة تزيد على 4,000 كم. وافتُتح في 10 نوفمبر 2010، ويوصف بأنه المسجد الوحيد في أمريكا الشمالية شمال الدائرة القطبية الشمالية.
+[171] differences: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
+  = تذكر ويكيبيديا أن مسجد نورد كمال في نوريلسك بروسيا يقع أبعد منه شمالًا.
+[175] title: Ramadan in Iqaluit
+  = رمضان في إيكالويت
+[176] summary: In Iqaluit the community followed Ottawa's times, while some members said they would follow Makkah's and others that they would fast the full local day of about 21.5 hours.
+  = في إيكالويت اتبعت الجالية أوقات أوتاوا، بينما قال بعض أفرادها إنهم سيتبعون أوقات مكة، وقال آخرون إنهم سيصومون النهار المحلي كاملًا، ومدته نحو 21.5 ساعة.
+[177] differences: In Sayyid al-Sistani's rulings summarised above, where the sun rises and sets the local times are followed (see "Long summer fasts").
+  = وفي أحكام السيد السيستاني الملخّصة أعلاه، حيث تطلع الشمس وتغرب تُتّبع الأوقات المحلية (انظر «صيام الصيف الطويل»).
+[181] title: Places In and Near the Arctic
+  = أماكن في المنطقة القطبية وقربها
+[183] intro: For each place, the app works out today whether the sun sets and rises and whether the Fajr and Isha twilight disappears. Edmonton is included for comparison.
+  = يحسب التطبيق لكل مكان اليوم ما إذا كانت الشمس تغرب وتشرق، وما إذا كان شفق الفجر والعشاء يغيب. وأُدرجت إدمونتون للمقارنة.
+[185] region: Alberta, Canada
+  = ألبرتا، كندا
+[186] note: In 2016 Inuvik's Muslim community voted to use Edmonton's sunrise and sunset for the Ramadan fast.
+  = في عام 2016 صوّتت الجالية المسلمة في إنوفيك على اعتماد شروق الشمس وغروبها في إدمونتون لصيام رمضان.
+[188] region: Yukon, Canada
+  = يوكون، كندا
+[190] region: Northwest Territories, Canada
+  = الأقاليم الشمالية الغربية، كندا
+[192] region: Nunavut, Canada
+  = نونافوت، كندا
+[194] region: Nunavut, Canada
+  = نونافوت، كندا
+[195] note: In 2016 the community followed Ottawa's times for Ramadan; some members said they would follow Makkah's.
+  = في عام 2016 اتبعت الجالية أوقات أوتاوا في رمضان، وقال بعض أفرادها إنهم سيتبعون أوقات مكة.
+[197] region: Alaska, United States
+  = ألاسكا، الولايات المتحدة
+[199] region: Iceland
+  = آيسلندا
+[201] region: Greenland
+  = غرينلاند
+[203] region: Lapland, Finland
+  = لابلاند، فنلندا
+[204] note: The city centre is about 6 km south of the Arctic Circle.
+  = يقع وسط المدينة على بُعد نحو 6 كم جنوب الدائرة القطبية الشمالية.
+[206] region: Northwest Territories, Canada
+  = الأقاليم الشمالية الغربية، كندا
+[207] note: Home of the Midnight Sun Mosque, opened in November 2010.
+  = فيها مسجد شمس منتصف الليل، الذي افتُتح في نوفمبر 2010.
+[209] region: Murmansk Oblast, Russia
+  = مقاطعة مورمانسك، روسيا
+[211] region: Nunavut, Canada
+  = نونافوت، كندا
+[213] region: Krasnoyarsk Krai, Russia
+  = إقليم كراسنويارسك، روسيا
+[214] note: Home of the Nord Kamal Mosque, inaugurated in 1998.
+  = فيها مسجد نورد كمال، الذي افتُتح عام 1998.
+[216] region: Norway
+  = النرويج
+[218] region: Alaska, United States
+  = ألاسكا، الولايات المتحدة
+[220] region: Svalbard, Norway
+  = سفالبارد، النرويج
