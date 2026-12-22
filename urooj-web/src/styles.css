@@ -505,8 +505,9 @@ li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
 .preview[data-sky='maghrib'] { --sky1: #382966; --sky2: #bd5c5c; --sky3: #faa35c; }
 .preview[data-sky='isha'] { --tint: transparent; --sky1: #050d24; --sky2: #0f1a42; --sky3: #1f2b61; }
 .preview h2 { margin: 0; font-size: 1.05rem; }
-.preview p { margin: auto 0 0; font-size: 0.9rem; line-height: 1.35; }
+.preview p { margin: 0; font-size: 0.9rem; line-height: 1.35; }
 :lang(ur) .preview p, :lang(pa-Arab) .preview p { line-height: 1.8; }
+.preview > p:last-child { margin-top: auto; }
 .preview p b, .preview p b + span { display: block; }
 .preview dl { margin: auto 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
 .preview dt { font-size: 0.8rem; }
@@ -515,12 +516,20 @@ li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
 .preview .hijri-today strong { font-family: var(--rounded); font-size: 3rem; line-height: 1.1; color: var(--gold); }
 .preview .crescent { width: 62px; height: 62px; fill: var(--gold); }
 .preview .five { display: flex; flex-wrap: wrap; gap: 8px 4px; }
-.preview .five span { display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 1 0 auto; min-width: 2.6rem; font-size: 0.8rem; text-align: center; overflow-wrap: normal; }
-.preview .five svg { width: 34px; height: 34px; fill: none; stroke: rgba(255, 255, 255, 0.7); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.preview .five .onTime svg { stroke: var(--success); }
-.preview .five .congregation svg { stroke: var(--gold); }
-.preview .five .late svg { stroke: #ff9f0a; }
-.preview .five .missed svg, .preview .five .missedNotOwed svg { stroke: #ff8a80; }
+.preview .five > span { display: flex; flex-direction: column; align-items: center; gap: 2px; flex: 1 0 auto; min-width: 2.6rem; font-size: 0.8rem; overflow-wrap: normal; }
+/* The heading's link covers the card; the prayers' own controls sit above it. */
+.preview { position: relative; }
+.preview .cover { color: inherit; text-decoration: none; }
+.preview .cover::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+.preview .cover:focus-visible { outline: none; }
+.preview:has(.cover:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.preview .status-pick { z-index: 1; width: 44px; height: 44px; color: rgba(255, 255, 255, 0.85); }
+.preview .status-pick svg { width: 34px; height: 34px; stroke-width: 1.5; }
+.preview .status-pick:has(select:disabled) { opacity: 0.4; }
+.preview .status-pick.onTime { color: var(--success); }
+.preview .status-pick.congregation { color: var(--gold); }
+.preview .status-pick.late { color: #ff9f0a; }
+.preview .status-pick.missed, .preview .status-pick.missedNotOwed { color: #ff8a80; }
 .sun-preview svg { width: 100%; max-height: 170px; }
 .sun-preview svg line { stroke: rgba(255, 255, 255, 0.55); stroke-width: 1; }
 .sun-preview svg path { fill: none; stroke: var(--gold); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
