@@ -8,12 +8,12 @@ import {
   streak, totalMakeUpPrayers, useTracker,
 } from '../tracker'
 
-const NAMES: Record<Obligatory, string> = { fajr: 'Fajr', dhuhr: 'Dhuhr', asr: 'Asr', maghrib: 'Maghrib', isha: 'Isha' }
+export const NAMES: Record<Obligatory, string> = { fajr: 'Fajr', dhuhr: 'Dhuhr', asr: 'Asr', maghrib: 'Maghrib', isha: 'Isha' }
 const MAKE_UP_NAMES: Record<MakeUpPrayer, string> = { ...NAMES, witr: 'Witr' }
 
 // Line icons after the SF Symbols of PrayerStatus.symbolName.
 const RING = 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18'
-const STATUS_ICON: Record<PrayerStatus, string> = {
+export const STATUS_ICON: Record<PrayerStatus, string> = {
   none: RING,
   onTime: `${RING}M8 12.3l2.7 2.7L16.2 9.4`,
   congregation: 'M12 6a2.2 2.2 0 1 0 0 4.4a2.2 2.2 0 1 0 0-4.4M6 8.5a1.8 1.8 0 1 0 0 3.6a1.8 1.8 0 1 0 0-3.6M18 8.5a1.8 1.8 0 1 0 0 3.6a1.8 1.8 0 1 0 0-3.6M7.5 18.5a4.5 4.5 0 0 1 9 0M2.5 17.5a3.6 3.6 0 0 1 5.3-3.1M21.5 17.5a3.6 3.6 0 0 0-5.3-3.1',
