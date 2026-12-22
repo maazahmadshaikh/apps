@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'preact/hooks'
-import { moment, zoneOf } from '../core/calculator'
-import { isRamadan } from '../core/ramadan'
+import { moment } from '../core/calculator'
 import type { PrayerKind } from '../core/settings'
 import { deviceLanguage, loadLanguage, t, tf } from '../i18n'
 import { ASR_TITLES, HIGH_LATITUDE_TITLES, METHOD_TITLES } from '../labels'
@@ -10,6 +9,7 @@ import { Onboarding } from './Onboarding'
 import { Qibla } from './Qibla'
 import { Calendar } from './Calendar'
 import { Guides } from './Guides'
+import { More } from './More'
 import { PlayerBar, Quran } from './Quran'
 import { Ramadan } from './Ramadan'
 import { Settings } from './Settings'
@@ -19,13 +19,13 @@ import { Tracker } from './Tracker'
 
 type Tab = 'today' | 'sun' | 'qibla' | 'tracker' | 'calendar' | 'ramadan' | 'quran' | 'guides' | 'settings' | 'more'
 // Icons drawn after the apps' SF Symbols (sun.horizon, sun.max, location.north.line, moon.haze, checkmark.seal, text.book.closed, book,
-// gearshape, ellipsis.circle, moon.stars).
+// gearshape, square.grid.2x2, moon.stars).
 const ICONS: Record<Tab, string> = {
   sun: 'M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8',
   tracker: 'M12 2.8l2.4 1.6l2.9.1l1 2.7l2.3 1.8l-.8 2.8l.8 2.8l-2.3 1.8l-1 2.7l-2.9.1L12 21.2l-2.4-1.6l-2.9-.1l-1-2.7l-2.3-1.8l.8-2.8l-.8-2.8l2.3-1.8l1-2.7l2.9-.1zM8.5 12.2l2.4 2.4l4.6-4.6',
   calendar: 'M12.5 4a7.5 7.5 0 1 0 7 10.5A6.5 6.5 0 0 1 12.5 4zM17.5 3v3M16 4.5h3M20.5 8.5v2M19.5 9.5h2',
   ramadan: 'M13.5 3a6 6 0 1 0 5.5 8.2A4.8 4.8 0 0 1 13.5 3zM3 16.5h18M5 19.5h14M8 22.5h8',
-  more: 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M7.8 12h.01M12 12h.01M16.2 12h.01',
+  more: 'M4.5 4.5h6v6h-6zM13.5 4.5h6v6h-6zM4.5 13.5h6v6h-6zM13.5 13.5h6v6h-6z',
   today: 'M3 17h18M6.5 17a5.5 5.5 0 0 1 11 0M12 6.5v2.5M5.3 9.3l1.6 1.6M18.7 9.3l-1.6 1.6M7 20.5h10',
   qibla: 'M12 3l3.5 15L12 15.5L8.5 18zM5 21h14',
   quran: 'M5 4.5h10.5a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h10.5M9 8.5h6',
@@ -68,7 +68,7 @@ function useSky(state: State, tab: Tab): PrayerKind | 'night' {
   if (tab === 'calendar') return 'maghrib'
   // The tracker sits on the Isha sky (MacPage(sky: .isha)).
   if (tab === 'tracker') return 'isha'
-  if (tab !== 'today' && tab !== 'qibla' && tab !== 'sun') return 'night'
+  if (tab !== 'today' && tab !== 'qibla' && tab !== 'sun' && tab !== 'more') return 'night'
   return moment(now, state.place, state.settings)?.current.kind ?? 'isha'
 }
 
@@ -131,27 +131,5 @@ export function App() {
       <PlayerBar />
       <nav class="tabs" aria-label="Urooj">{TABS.map((id) => id === 'more' && IN_MORE.includes(tab) ? moreLink() : link(id))}</nav>
     </div>
-  )
-}
-
-/** The pages that are not on the narrow-screen tab bar (the apps' MoreView). */
-function More() {
-  const { place, settings } = useStore()
-  const now = useNow(60_000)
-  const ramadanNow = place ? isRamadan(now, zoneOf(place), settings.hijriOffset) : false
-  return (
-    <section class="more">
-      <h1>{t('More')}</h1>
-      <ul class="card links">
-        {IN_MORE.map((id) => (
-          <li key={id}>
-            <a href={`#${id}`} class="row-link">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[id]} /></svg>
-              <span>{id === 'ramadan' && ramadanNow ? t('Ramadan · this month') : id === 'calendar' ? t('Hijri Calendar') : id === 'sun' ? t('The Sun') : id === 'tracker' ? t('Prayer Tracker') : t(LABELS[id])}</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
   )
 }

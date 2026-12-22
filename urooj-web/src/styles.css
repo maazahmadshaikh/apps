@@ -91,9 +91,10 @@ button:disabled { opacity: 0.6; cursor: progress; }
   -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); border-top: 1px solid var(--line);
 }
 .tabs a {
-  flex: 0 1 120px; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 8px; border-radius: 12px;
+  flex: 0 1 120px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 4px; border-radius: 12px;
   color: var(--muted); text-decoration: none; font-size: 0.75rem;
 }
+.tabs a span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tabs a.on { color: var(--accent); }
 .tabs svg, .sidebar svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
@@ -323,8 +324,8 @@ li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
 .translation-source { margin: 0.25rem 0 0.5rem; }
 .translation-source a { color: var(--accent); }
 
-/* Ramadan (RamadanView) and More */
-.ramadan h1, .more h1 { margin-bottom: 0.75rem; }
+/* Ramadan (RamadanView) */
+.ramadan h1 { margin-bottom: 0.75rem; }
 .ramadan-head h2 { font-size: 1.45rem; margin: 0 0 0.2rem; color: var(--text); }
 .ramadan-head p { margin: 0; }
 .ramadan-head .begins { color: var(--gold); margin-top: 0.35rem; }
@@ -352,8 +353,6 @@ li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
 .fast-pick.fasted { color: var(--success); }
 .fast-pick.notFasted { color: #ff9f0a; }       /* Color.orange */
 .fast-pick.excused { color: #b8a3f0; }         /* Theme.excused */
-.more .row-link { flex-direction: row; align-items: center; gap: 0.8rem; }
-.more .row-link svg { width: 22px; height: 22px; fill: none; stroke: var(--gold); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .ramadan .group { font-size: 0.95rem; color: var(--accent); margin: 1.5rem 0 0.5rem; }
 
 /* Hijri calendar (IslamicCalendarView, MacCalendarView) */
@@ -485,3 +484,52 @@ li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
 .sun-facts { margin: 0; display: grid; gap: 8px; }
 .sun-facts div { display: flex; justify-content: space-between; gap: 12px; }
 .sun-facts dd { margin: 0; font-variant-numeric: tabular-nums; text-align: end; }
+
+/* More: each card shows today's content of the page it opens, on that page's sky */
+.more h1 { font-size: 1.9rem; margin-bottom: 0.75rem; text-shadow: 0 1px 8px rgba(10, 22, 54, 0.6); }
+.more .group { margin: 1.5rem 0 0.6rem; font-size: 1.15rem; text-shadow: 0 1px 8px rgba(10, 22, 54, 0.8); }
+/* The columns are sized in rem, so they become one column when the browser's text is large. */
+.more-cards { display: flex; flex-wrap: wrap; gap: 12px; }
+.more-cards .preview { flex: 1 1 9.5rem; }
+.more-cards .wide { flex-basis: 100%; }
+.guide-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(9.5rem, 100%), 1fr)); gap: 12px; }
+.more .card { margin: 0; color: var(--text); text-decoration: none; }
+.more .card:hover { border-color: var(--accent); }
+.preview {
+  --tint: rgba(10, 22, 54, 0.55);
+  display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; min-width: 0; overflow-wrap: anywhere;
+}
+.more .preview { background: linear-gradient(var(--tint), var(--tint)), linear-gradient(to bottom, var(--sky1), var(--sky2), var(--sky3)); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.preview[data-sky='fajr'] { --sky1: #171f4d; --sky2: #615285; --sky3: #e69980; }
+.preview[data-sky='dhuhr'] { --sky1: #246bcc; --sky2: #5c9eeb; --sky3: #9ed1f7; }
+.preview[data-sky='maghrib'] { --sky1: #382966; --sky2: #bd5c5c; --sky3: #faa35c; }
+.preview[data-sky='isha'] { --tint: transparent; --sky1: #050d24; --sky2: #0f1a42; --sky3: #1f2b61; }
+.preview h2 { margin: 0; font-size: 1.05rem; }
+.preview p { margin: auto 0 0; font-size: 0.9rem; line-height: 1.35; }
+:lang(ur) .preview p, :lang(pa-Arab) .preview p { line-height: 1.8; }
+.preview p b, .preview p b + span { display: block; }
+.preview dl { margin: auto 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+.preview dt { font-size: 0.8rem; }
+.preview dd { margin: 0; font-family: var(--rounded); font-weight: 600; font-variant-numeric: tabular-nums; }
+.preview .hijri-today { margin: 0; display: flex; flex-direction: column; font-size: 1rem; }
+.preview .hijri-today strong { font-family: var(--rounded); font-size: 3rem; line-height: 1.1; color: var(--gold); }
+.preview .crescent { width: 62px; height: 62px; fill: var(--gold); }
+.preview .five { display: flex; flex-wrap: wrap; gap: 8px 4px; }
+.preview .five span { display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 1 0 auto; min-width: 2.6rem; font-size: 0.8rem; text-align: center; overflow-wrap: normal; }
+.preview .five svg { width: 34px; height: 34px; fill: none; stroke: rgba(255, 255, 255, 0.7); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.preview .five .onTime svg { stroke: var(--success); }
+.preview .five .congregation svg { stroke: var(--gold); }
+.preview .five .late svg { stroke: #ff9f0a; }
+.preview .five .missed svg, .preview .five .missedNotOwed svg { stroke: #ff8a80; }
+.sun-preview svg { width: 100%; max-height: 170px; }
+.sun-preview svg line { stroke: rgba(255, 255, 255, 0.55); stroke-width: 1; }
+.sun-preview svg path { fill: none; stroke: var(--gold); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.sun-preview .glow { fill: rgba(255, 255, 255, 0.25); }
+.sun-preview .glow.up { fill: rgba(255, 217, 128, 0.35); }
+.sun-preview .disc { fill: #ccc; }
+.sun-preview .disc.up { fill: #ffd980; }
+.sun-preview dl div:last-child { margin-left: auto; text-align: right; }
+.guide-tiles { list-style: none; margin: 0; padding: 0; }
+.guide-tiles .card { height: 100%; display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+:lang(ur) .guide-tiles .card, :lang(pa-Arab) .guide-tiles .card { line-height: 1.8; }
+.guide-tiles svg { width: 30px; height: 30px; fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
