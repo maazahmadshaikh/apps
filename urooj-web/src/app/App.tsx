@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks'
-import { moment } from '../core/calculator'
+import { moment, zoneOf } from '../core/calculator'
+import { isRamadan } from '../core/ramadan'
 import type { PrayerKind } from '../core/settings'
 import { deviceLanguage, loadLanguage, t, tf } from '../i18n'
 import { ASR_TITLES, HIGH_LATITUDE_TITLES, METHOD_TITLES } from '../labels'
@@ -9,27 +10,34 @@ import { Onboarding } from './Onboarding'
 import { Qibla } from './Qibla'
 import { Guides } from './Guides'
 import { PlayerBar, Quran } from './Quran'
+import { Ramadan } from './Ramadan'
 import { Settings } from './Settings'
 import { Today } from './Today'
 
-type Tab = 'today' | 'qibla' | 'quran' | 'guides' | 'settings'
-// Icons drawn after the Mac sidebar's SF Symbols (sun.horizon, location.north.line, text.book.closed, book, gearshape).
+type Tab = 'today' | 'qibla' | 'ramadan' | 'quran' | 'guides' | 'settings' | 'more'
+// Icons drawn after the apps' SF Symbols (sun.horizon, location.north.line, moon.haze, text.book.closed, book,
+// gearshape, ellipsis.circle).
 const ICONS: Record<Tab, string> = {
+  ramadan: 'M13.5 3a6 6 0 1 0 5.5 8.2A4.8 4.8 0 0 1 13.5 3zM3 16.5h18M5 19.5h14M8 22.5h8',
+  more: 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M7.8 12h.01M12 12h.01M16.2 12h.01',
   today: 'M3 17h18M6.5 17a5.5 5.5 0 0 1 11 0M12 6.5v2.5M5.3 9.3l1.6 1.6M18.7 9.3l-1.6 1.6M7 20.5h10',
   qibla: 'M12 3l3.5 15L12 15.5L8.5 18zM5 21h14',
   quran: 'M5 4.5h10.5a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h10.5M9 8.5h6',
   guides: 'M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5c2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19',
   settings: 'M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3a1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5a1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8a1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1a1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5a1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z',
 }
-const LABELS: Record<Tab, string> = { today: 'Today', qibla: 'Qibla', quran: 'Quran', guides: 'Guides', settings: 'Settings' }
+const LABELS: Record<Tab, string> = { today: 'Today', qibla: 'Qibla', ramadan: 'Ramadan', quran: 'Quran', guides: 'Guides', settings: 'Settings', more: 'More' }
 /** The sidebar's list, in the Mac app's order; Settings sits at its foot, as on the Mac. */
-const MAIN: Tab[] = ['today', 'qibla', 'quran', 'guides']
+const MAIN: Tab[] = ['today', 'qibla', 'ramadan', 'quran', 'guides']
+/** The tab bar on narrow screens keeps to five, as on iPhone; the rest are under More (the apps' MoreView). */
+const TABS: Tab[] = ['today', 'qibla', 'quran', 'more', 'settings']
+const IN_MORE: Tab[] = MAIN.filter((id) => !TABS.includes(id))
 
-// #today, #qibla, #settings, #guides, #guides/<guide>, #guides/<guide>/<item>
+// #today, #qibla, #ramadan, #settings, #more, #guides, #guides/<guide>, #guides/<guide>/<item>, #quran/…
 const route = () => location.hash.replace(/^#/, '').split('/').map(decodeURIComponent)
 const tabFromHash = (): Tab => {
-  const h = route()[0]
-  return h === 'qibla' || h === 'settings' || h === 'guides' || h === 'quran' ? h : 'today'
+  const h = route()[0] as Tab
+  return h in LABELS ? h : 'today'
 }
 
 /** The line under the place in the Mac sidebar (AppModel.methodSummary). */
@@ -78,6 +86,13 @@ export function App() {
   if (loaded === null) return null
   if (!state.onboarded || !state.place) return <main class="app solo"><Onboarding /></main>
 
+  // On the tab bar, More stays lit while one of its pages is open.
+  const moreLink = () => (
+    <a key="more" href="#more" class="on">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS.more} /></svg>
+      <span>{t(LABELS.more)}</span>
+    </a>
+  )
   const link = (id: Tab) => (
     <a key={id} href={`#${id}`} class={tab === id ? 'on' : ''} aria-current={tab === id ? 'page' : undefined}>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[id]} /></svg>
@@ -101,10 +116,32 @@ export function App() {
         </div>
       </nav>
       <div class="app">
-        <main>{tab === 'today' ? <Today /> : tab === 'qibla' ? <Qibla /> : tab === 'quran' ? <Quran surah={path[1]} ayah={path[2]} /> : tab === 'guides' ? <Guides file={path[1]} item={path[2]} /> : <Settings />}</main>
+        <main>{tab === 'today' ? <Today /> : tab === 'qibla' ? <Qibla /> : tab === 'ramadan' ? <Ramadan /> : tab === 'quran' ? <Quran surah={path[1]} ayah={path[2]} /> : tab === 'guides' ? <Guides file={path[1]} item={path[2]} /> : tab === 'more' ? <More /> : <Settings />}</main>
       </div>
       <PlayerBar />
-      <nav class="tabs" aria-label="Urooj">{[...MAIN, 'settings' as Tab].map(link)}</nav>
+      <nav class="tabs" aria-label="Urooj">{TABS.map((id) => id === 'more' && IN_MORE.includes(tab) ? moreLink() : link(id))}</nav>
     </div>
+  )
+}
+
+/** The pages that are not on the narrow-screen tab bar (the apps' MoreView). */
+function More() {
+  const { place, settings } = useStore()
+  const now = useNow(60_000)
+  const ramadanNow = place ? isRamadan(now, zoneOf(place), settings.hijriOffset) : false
+  return (
+    <section class="more">
+      <h1>{t('More')}</h1>
+      <ul class="card links">
+        {IN_MORE.map((id) => (
+          <li key={id}>
+            <a href={`#${id}`} class="row-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[id]} /></svg>
+              <span>{id === 'ramadan' && ramadanNow ? t('Ramadan · this month') : t(LABELS[id])}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
   )
 }
