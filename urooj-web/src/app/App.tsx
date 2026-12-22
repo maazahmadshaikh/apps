@@ -8,16 +8,18 @@ import { AlertWatcher } from './AlertWatcher'
 import { type State, useNow, useStore } from '../store'
 import { Onboarding } from './Onboarding'
 import { Qibla } from './Qibla'
+import { Calendar } from './Calendar'
 import { Guides } from './Guides'
 import { PlayerBar, Quran } from './Quran'
 import { Ramadan } from './Ramadan'
 import { Settings } from './Settings'
 import { Today } from './Today'
 
-type Tab = 'today' | 'qibla' | 'ramadan' | 'quran' | 'guides' | 'settings' | 'more'
+type Tab = 'today' | 'qibla' | 'calendar' | 'ramadan' | 'quran' | 'guides' | 'settings' | 'more'
 // Icons drawn after the apps' SF Symbols (sun.horizon, location.north.line, moon.haze, text.book.closed, book,
-// gearshape, ellipsis.circle).
+// gearshape, ellipsis.circle, moon.stars).
 const ICONS: Record<Tab, string> = {
+  calendar: 'M12.5 4a7.5 7.5 0 1 0 7 10.5A6.5 6.5 0 0 1 12.5 4zM17.5 3v3M16 4.5h3M20.5 8.5v2M19.5 9.5h2',
   ramadan: 'M13.5 3a6 6 0 1 0 5.5 8.2A4.8 4.8 0 0 1 13.5 3zM3 16.5h18M5 19.5h14M8 22.5h8',
   more: 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M7.8 12h.01M12 12h.01M16.2 12h.01',
   today: 'M3 17h18M6.5 17a5.5 5.5 0 0 1 11 0M12 6.5v2.5M5.3 9.3l1.6 1.6M18.7 9.3l-1.6 1.6M7 20.5h10',
@@ -26,9 +28,9 @@ const ICONS: Record<Tab, string> = {
   guides: 'M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5c2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19',
   settings: 'M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3a1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5a1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8a1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1a1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5a1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z',
 }
-const LABELS: Record<Tab, string> = { today: 'Today', qibla: 'Qibla', ramadan: 'Ramadan', quran: 'Quran', guides: 'Guides', settings: 'Settings', more: 'More' }
+const LABELS: Record<Tab, string> = { today: 'Today', qibla: 'Qibla', calendar: 'Calendar', ramadan: 'Ramadan', quran: 'Quran', guides: 'Guides', settings: 'Settings', more: 'More' }
 /** The sidebar's list, in the Mac app's order; Settings sits at its foot, as on the Mac. */
-const MAIN: Tab[] = ['today', 'qibla', 'ramadan', 'quran', 'guides']
+const MAIN: Tab[] = ['today', 'qibla', 'calendar', 'ramadan', 'quran', 'guides']
 /** The tab bar on narrow screens keeps to five, as on iPhone; the rest are under More (the apps' MoreView). */
 const TABS: Tab[] = ['today', 'qibla', 'quran', 'more', 'settings']
 const IN_MORE: Tab[] = MAIN.filter((id) => !TABS.includes(id))
@@ -58,6 +60,8 @@ function methodSummary(state: State): string {
 function useSky(state: State, tab: Tab): PrayerKind | 'night' {
   const now = useNow(30_000)
   if (!state.onboarded || !state.place) return 'fajr' // the Mac's first-launch screens use the Fajr sky
+  // The Hijri calendar sits on the Maghrib sky, as on the Mac (MacPage(sky: .maghrib)).
+  if (tab === 'calendar') return 'maghrib'
   if (tab !== 'today' && tab !== 'qibla') return 'night'
   return moment(now, state.place, state.settings)?.current.kind ?? 'isha'
 }
@@ -116,7 +120,7 @@ export function App() {
         </div>
       </nav>
       <div class="app">
-        <main>{tab === 'today' ? <Today /> : tab === 'qibla' ? <Qibla /> : tab === 'ramadan' ? <Ramadan /> : tab === 'quran' ? <Quran surah={path[1]} ayah={path[2]} /> : tab === 'guides' ? <Guides file={path[1]} item={path[2]} /> : tab === 'more' ? <More /> : <Settings />}</main>
+        <main>{tab === 'today' ? <Today /> : tab === 'qibla' ? <Qibla /> : tab === 'calendar' ? <Calendar /> : tab === 'ramadan' ? <Ramadan /> : tab === 'quran' ? <Quran surah={path[1]} ayah={path[2]} /> : tab === 'guides' ? <Guides file={path[1]} item={path[2]} /> : tab === 'more' ? <More /> : <Settings />}</main>
       </div>
       <PlayerBar />
       <nav class="tabs" aria-label="Urooj">{TABS.map((id) => id === 'more' && IN_MORE.includes(tab) ? moreLink() : link(id))}</nav>
@@ -137,7 +141,7 @@ function More() {
           <li key={id}>
             <a href={`#${id}`} class="row-link">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[id]} /></svg>
-              <span>{id === 'ramadan' && ramadanNow ? t('Ramadan · this month') : t(LABELS[id])}</span>
+              <span>{id === 'ramadan' && ramadanNow ? t('Ramadan · this month') : id === 'calendar' ? t('Hijri Calendar') : t(LABELS[id])}</span>
             </a>
           </li>
         ))}
