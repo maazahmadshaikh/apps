@@ -1,4 +1,5 @@
 import { Fragment } from 'preact'
+import { useRef } from 'preact/hooks'
 import { schedule, timeOf, zoneOf } from '../core/calculator'
 import { HORIZON, sunCrossings, sunPath, sunPosition } from '../core/astronomy'
 import { type UpcomingEvent, upcoming } from '../core/events'
@@ -10,7 +11,7 @@ import { longDate, time } from '../format'
 import { guideFiles } from '../guides'
 import { formatNumber, language, locale, t, tf } from '../i18n'
 import { useNow, useStore } from '../store'
-import { effectiveStatus, OBLIGATORY, selectableStatuses, useTracker } from '../tracker'
+import { effectiveStatus, type Obligatory, OBLIGATORY, selectableStatuses, setStatus, useTracker } from '../tracker'
 import { GuideTiles } from './Guides'
 import { NAMES, StatusPick } from './Tracker'
 
@@ -54,7 +55,7 @@ export function More() {
       <h2 class="group veil">
         <a href="#guides">
           {t('Guides')}
-          <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+          <Chevron />
         </a>
       </h2>
       <GuideTiles files={own} />
@@ -67,6 +68,9 @@ export function More() {
     </section>
   )
 }
+
+/** Says that a card or heading opens a page. */
+const Chevron = () => <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
 
 /**
  * Today's five prayers, marked right here once their time has begun; the rest of the card opens the tracker.
@@ -91,10 +95,16 @@ function TrackerCard() {
   })
   // The prayer whose time it is, while it isn't marked, invites a tap.
   const current = prayers.filter((p) => p.begun).pop()
+  const circles = useRef<HTMLDivElement>(null)
+  const mark = (kind: Obligatory) => {
+    setStatus('onTime', key, kind)
+    // The button goes away once used; its prayer's circle, where the choice can be changed, takes the focus.
+    circles.current?.querySelectorAll('select')[OBLIGATORY.indexOf(kind)]?.focus({ preventScroll: true })
+  }
   return (
     <div class="card preview wide" data-sky="isha">
-      <h2><a class="cover" href="#tracker">{t('Prayer Tracker')}</a></h2>
-      <div class="five">
+      <h2><a class="cover" href="#tracker">{t('Prayer Tracker')}</a><Chevron /></h2>
+      <div class="five" ref={circles}>
         {prayers.map(({ kind, status, begun }) => (
           <span key={kind} class={begun ? (kind === current?.kind && status === 'none' ? 'invite' : '') : 'later'}>
             <StatusPick day={key} kind={kind} status={status} options={options} enabled={begun} label={t(NAMES[kind])} />
@@ -103,6 +113,9 @@ function TrackerCard() {
         ))}
       </div>
       <p>{beforeFajr ? longDate(day, tz) : tf('%lld of 5 prayers logged today', prayers.filter((p) => p.status !== 'none').length)}</p>
+      {current?.status === 'none' && (
+        <button type="button" class="mark-prayed" onClick={() => mark(current.kind)}>{tf('Mark %@ as prayed', t(NAMES[current.kind]))}</button>
+      )}
     </div>
   )
 }
@@ -129,7 +142,7 @@ function CalendarCard() {
       : e.daysAway === 0 ? t('Today') : e.daysAway === 1 ? t('Tomorrow') : tf('in %lld days', e.daysAway)
   return (
     <a class="card preview" data-sky="maghrib" href="#calendar">
-      <h2>{t('Hijri Calendar')}</h2>
+      <h2>{t('Hijri Calendar')}<Chevron /></h2>
       <p class="hijri-today">
         <strong>{formatNumber(h.day)}</strong>
         <span>{['ja', 'ko', 'zh-Hans'].includes(language()) ? `${year} ${month}` : `${month} ${year}`}</span>
@@ -172,7 +185,7 @@ function RamadanCard() {
   const left = first !== undefined ? daysBetween(now, first, tz) : 0
   return (
     <a class="card preview" data-sky="fajr" href="#ramadan">
-      <h2>{t('Ramadan')}</h2>
+      <h2>{t('Ramadan')}<Chevron /></h2>
       {fast !== undefined ? (
         <dl class="fast-times">
           <div><dt>{t('Suhoor ends')}</dt><dd><bdi>{at('fajr')}</bdi></dd></div>
@@ -217,7 +230,7 @@ function SunCard() {
   const up = altitude > HORIZON
   return (
     <a class="card preview wide sun-preview" data-sky={up ? 'dhuhr' : 'isha'} href="#sun">
-      <h2>{t('The Sun')}</h2>
+      <h2>{t('The Sun')}<Chevron /></h2>
       {/* Left to right in every language, as the dial is. */}
       <svg viewBox="0 0 320 94" aria-hidden="true">
         <line x1="8" x2="312" y1={y(0)} y2={y(0)} />
