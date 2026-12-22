@@ -34,7 +34,6 @@
  "Ramadan %@": "伊历%@年斋月",
  "Next": "下一个",
  "Alarm": "闹钟",
- "%@ after": "%@后",
  "Egyptian General Authority": "埃及测绘总局",
  "Karachi (Islamic Sciences)": "卡拉奇（伊斯兰科学大学）",
  "Moonsighting Committee": "观月委员会",
@@ -47,5 +46,7 @@
  "This is an optional gift to the developer for his work. It is not charity and not zakat.": "你可以自愿赠送一份礼物，感谢开发者的付出。这不是施舍，也不是天课。",
  "This is an optional gift to the developer for his work. It is not zakat.": "你可以自愿赠送一份礼物，感谢开发者的付出。这不是天课。",
  "Fajr and Isha never cross the midpoint of the night": "晨礼不早于夜半，宵礼不晚于夜半",
- "Support": "帮助与支持"
+ "Support": "帮助与支持",
+ "Starts in": "起始月份",
+ "Prayer times through %@": "%@ 年全年礼拜时间"
 }

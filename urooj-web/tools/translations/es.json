@@ -11,7 +11,6 @@
  "The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.": "Los colores corresponden a la lectura de Asim según la transmisión de Hafs por la vía de ash-Shatibiyyah. Las vocales largas normales no se marcan con colores. Los colores ayudan a leer, pero no sustituyen el aprendizaje con un maestro.",
  "Support": "Ayuda",
  "Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.": "Horas que otros usuarios de Urooj han compartido para esta mezquita. Tus propios horarios siempre tienen prioridad. Confirma las horas compartidas o avisa si alguna es incorrecta para que se pueda corregir.",
- "From": "Desde",
  "Set regular times": "Definir horarios habituales",
  "%@ iqamah %@": "Iqama de %1$@: %2$@",
  "Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.": {
@@ -25,7 +24,6 @@
  "Sun %.0f degrees above the horizon. %@.": "Sol a %1$.0f° sobre el horizonte. %2$@.",
  "Sun %.0f degrees below the horizon. %@.": "Sol a %1$.0f° bajo el horizonte. %2$@.",
  "Imported %.0f seconds.": "Duración del audio importado: %.0f s.",
- "You can mark this after %@": "Podrás marcar esta oración a partir de las %@",
  "Importing your own adhan recording is available on the iPhone.": "Puedes importar tu propia grabación del adhan en el iPhone.",
  "Sun up": "Ya salió el sol",
  "Tells you today's time for a prayer.": "Te dice a qué hora se reza hoy una oración concreta.",
