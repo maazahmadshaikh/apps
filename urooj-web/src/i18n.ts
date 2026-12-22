@@ -77,13 +77,15 @@ export function tf(key: string, ...args: (string | number)[]): string {
     template = template[rule] ?? template.other ?? key
   }
   let next = 0
-  return (template as string).replace(/%(?:(\d+)\$)?(@|lld|ld|d|\.(\d)f|f|%)/g, (_m, pos: string | undefined, spec: string, prec: string | undefined) => {
+  // %02d pads with zeros to the width given ("%d h %02d min").
+  return (template as string).replace(/%(?:(\d+)\$)?(?:0(\d))?(@|lld|ld|d|\.(\d)f|f|%)/g, (_m, pos: string | undefined, pad: string | undefined, spec: string, prec: string | undefined) => {
     if (spec === '%') return '%'
     const arg = args[pos ? Number(pos) - 1 : next++]
     if (arg === undefined) return ''
     if (typeof arg === 'string') return arg
     if (spec === '@') return formatNumber(arg)
     if (spec.endsWith('f')) return formatNumber(arg, prec === undefined ? 6 : Number(prec))
+    if (pad) return new Intl.NumberFormat(locale(), { minimumIntegerDigits: Number(pad), useGrouping: false }).format(Math.trunc(arg))
     return formatNumber(Math.trunc(arg))
   })
 }
