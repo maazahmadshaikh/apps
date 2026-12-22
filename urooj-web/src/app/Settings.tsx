@@ -8,6 +8,7 @@ import { chime, notificationsSupported, unlockSound } from '../alerts'
 import { LANGUAGES, nativeName, t, tf } from '../i18n'
 import { ASR_TITLES, HIGH_LATITUDE_TITLES, METHOD_TITLES, POLAR_TITLES, PRAYER_NAMES, SCHOOL_TITLES, TRADITION_TITLES } from '../labels'
 import { update, updateSettings, useStore } from '../store'
+import { FindSchool } from './FindSchool'
 import { PlacePicker } from './PlacePicker'
 
 function Section({ title, children }: { title: string; children: ComponentChildren }) {
@@ -68,6 +69,7 @@ export function Settings() {
   const { settings: s, place, language, alerts, alertSound } = useStore()
   const [permission, setPermission] = useState(notificationsSupported() ? Notification.permission : 'unsupported')
   const [picking, setPicking] = useState(false)
+  const [finding, setFinding] = useState(false)
   const shia = s.tradition === 'shia'
   const c = s.customMethod
   const minutesRule = s.maghribRule.rule === 'minutesAfterSunset'
@@ -110,6 +112,10 @@ export function Settings() {
         <Choice<School> name="school" value={s.school}
           options={schoolOptions(s.tradition).map((v) => [v, SCHOOL_TITLES[v]])}
           onChange={(v) => updateSettings((x) => chooseSchool(x, v))} />
+        {s.tradition === 'sunni' && (finding
+          ? <FindSchool onSeeAll={() => setFinding(false)} onSkip={() => setFinding(false)}
+              onChoose={(v) => { updateSettings((x) => chooseSchool(x, v)); setFinding(false) }} />
+          : <button type="button" onClick={() => setFinding(true)}>{t("I don't know, help me find out")}</button>)}
       </Section>
 
       <Section title={t('Method')}>

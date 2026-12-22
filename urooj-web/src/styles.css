@@ -214,8 +214,22 @@ select { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid var(
 .onboarding .logo { border-radius: 22px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35); }
 .onboarding .ar { color: var(--accent); font-family: "Noto Nastaliq Urdu", "Urdu Typesetting", serif; font-weight: 400; }
 .onboarding h2 { margin-top: 22px; }
-.onboarding .stack { display: grid; gap: 10px; margin: 14px 0; }
+.onboarding .stack, .finder .stack { display: grid; gap: 10px; margin: 14px 0; }
 .onboarding .picker { text-align: start; }
+
+/* School finder: in the first run, and inside Settings */
+.finder h2:focus { outline: none; }
+.settings .finder { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.finder .count { margin: 0; }
+button.big.on { border-color: var(--accent); }
+button.big.primary { background: var(--accent); }
+button.plain { background: none; border: 0; color: var(--accent); }
+.asr-times { margin: 14px 0; }
+.asr-times p { margin: 0; font-weight: 600; }
+.asr-times dl { display: flex; gap: 28px; margin: 4px 0 0; }
+.onboarding .asr-times dl { justify-content: center; }
+.asr-times dt { color: var(--muted); font-size: 0.88rem; }
+.asr-times dd { margin: 0; font-weight: 600; }
 
 /* Chevrons point the way the days run: mirrored in right-to-left languages. */
 .days .chev { display: block; }
