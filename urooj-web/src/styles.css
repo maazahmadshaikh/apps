@@ -322,3 +322,36 @@ li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
 .reader .translation-source { text-align: center; margin: 0 0 0.75rem; }
 .translation-source { margin: 0.25rem 0 0.5rem; }
 .translation-source a { color: var(--accent); }
+
+/* Ramadan (RamadanView) and More */
+.ramadan h1, .more h1 { margin-bottom: 0.75rem; }
+.ramadan-head h2 { font-size: 1.45rem; margin: 0 0 0.2rem; color: var(--text); }
+.ramadan-head p { margin: 0; }
+.ramadan-head .begins { color: var(--gold); margin-top: 0.35rem; }
+.ramadan-head .stats { display: flex; gap: 1.5rem; margin-top: 0.6rem; }
+.ramadan-head .stats p { display: flex; flex-direction: column; }
+.ramadan-head .stats strong { font-family: var(--rounded); font-size: 1.35rem; font-variant-numeric: tabular-nums; }
+.ramadan-head .stats span { font-size: 0.85rem; color: var(--muted); }
+.ramadan .note { margin: 0.5rem 0.25rem 0; }
+.ramadan-days { list-style: none; padding: 6px; margin: 0; }
+.ramadan-days li { display: flex; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 12px; }
+.ramadan-days li + li { border-top: 1px solid var(--line); }
+.ramadan-days li.today-row { background: rgba(244, 206, 128, 0.18); border-top-color: transparent; }
+.ramadan-days li.today-row + li { border-top-color: transparent; }
+.ramadan-days .when { flex: 1; display: flex; flex-direction: column; min-width: 7rem; }
+.ramadan-days .at { display: flex; flex-direction: column; align-items: flex-end; min-width: 4.6rem; font-family: var(--rounded); font-variant-numeric: tabular-nums; }
+.ramadan-days .at small { font-family: system-ui, sans-serif; font-size: 0.75rem; }
+.ramadan-days .iftar bdi { font-weight: 600; }
+.ramadan-days small { font-size: 0.8rem; }
+.fast-pick { position: relative; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; flex: none; color: var(--muted); }
+.fast-pick svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.fast-pick select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; padding: 0; border: 0; }
+.fast-pick select:disabled { cursor: default; }
+.fast-pick:has(select:disabled) { opacity: 0.3; }
+.fast-pick:focus-within { outline: 2px solid var(--accent); outline-offset: 1px; }
+.fast-pick.fasted { color: var(--success); }
+.fast-pick.notFasted { color: #ff9f0a; }       /* Color.orange */
+.fast-pick.excused { color: #b8a3f0; }         /* Theme.excused */
+.more .row-link { flex-direction: row; align-items: center; gap: 0.8rem; }
+.more .row-link svg { width: 22px; height: 22px; fill: none; stroke: var(--gold); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.ramadan .group { font-size: 0.95rem; color: var(--accent); margin: 1.5rem 0 0.5rem; }

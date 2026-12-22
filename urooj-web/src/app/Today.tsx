@@ -1,6 +1,7 @@
 import { useState } from 'preact/hooks'
 import { type RowKind, moment, momentProgress, rows, schedule, timeOf, zoneOf } from '../core/calculator'
 import { arabicDigits, hijriDate, HIJRI_MONTHS_AR } from '../core/hijri'
+import { fastingLabel } from '../core/ramadan'
 import { addingDays } from '../core/tz'
 import { ARABIC, alertName } from '../alerts'
 import { countdown, hijriText, longDate, time } from '../format'
@@ -44,6 +45,8 @@ export function Today() {
   const list = s ? rows(s, settings) : []
   const currentKind = m?.current.dayKey === s?.dayKey ? m?.current.kind : null
   const next = m?.next
+  // During Ramadan, the next Fajr is the end of suhoor and the next Maghrib is iftar.
+  const fasting = next ? fastingLabel(next.kind, next.date, tz, settings.hijriOffset) : null
   // The Arabic names would only repeat the titles in an Arabic interface.
   const showArabic = language() !== 'ar'
 
@@ -65,7 +68,7 @@ export function Today() {
       <div class={`pair${m && next ? '' : ' single'}`}>
         {m && next && (
           <div class="card next" aria-live="polite">
-            <p class="label">{next.kind === 'sunrise' ? t('Fajr ends at sunrise') : t('Next prayer')}</p>
+            <p class="label">{fasting ? tf('%@ · Ramadan', t(fasting)) : next.kind === 'sunrise' ? t('Fajr ends at sunrise') : t('Next prayer')}</p>
             <p class="next-name">
               <span class="serif">{alertName(next, settings)}</span>
               {showArabic && <span class="ar" lang="ar" dir="rtl">{ARABIC[next.kind]}</span>}

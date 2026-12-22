@@ -1,0 +1,48 @@
+import { describe, expect, it } from 'vitest'
+import { defaultSettings } from '../src/core/settings'
+import { daysBetween, fastingLabel, ramadanDays, timetable } from '../src/core/ramadan'
+import { dayKey, fromWallTime } from '../src/core/tz'
+
+const edmonton = { name: 'Edmonton', latitude: 53.5461, longitude: -113.4938, timeZoneID: 'America/Edmonton' }
+const at = (y: number, m: number, d: number, h = 12) => fromWallTime('America/Edmonton', y, m, d, h)
+
+describe('Ramadan timetable', () => {
+  it('finds the next Ramadan before it begins (1448: 8 February to 9 March 2027, Umm al-Qura)', () => {
+    const table = timetable(at(2026, 12, 22), edmonton, defaultSettings())
+    expect(table[0]!.dayKey).toBe('2027-02-08')
+    expect(table[0]!.hijriDay).toBe(1)
+    expect(table.length).toBeGreaterThanOrEqual(29)
+    expect(table.length).toBeLessThanOrEqual(30)
+    expect(table.map((d) => d.hijriDay)).toEqual(table.map((_, i) => i + 1))
+    for (const d of table) {
+      expect(d.suhoorEnds).toBeLessThan(d.iftar)
+      expect(dayKey(d.suhoorEnds, 'America/Edmonton')).toBe(d.dayKey)
+    }
+  })
+
+  it('keeps the current Ramadan while it is under way, and moves on once it is over', () => {
+    const during = ramadanDays(at(2027, 2, 20), 'America/Edmonton', 0)
+    expect(dayKey(during[0]!, 'America/Edmonton')).toBe('2027-02-08')
+    const lastDay = dayKey(during[during.length - 1]!, 'America/Edmonton')
+    const [y, m, d] = lastDay.split('-').map(Number)
+    const after = ramadanDays(at(y!, m!, d! + 1), 'America/Edmonton', 0)
+    expect(dayKey(after[0]!, 'America/Edmonton') > '2028-01-01').toBe(true)
+  })
+
+  it('follows the Hijri date adjustment', () => {
+    const later = ramadanDays(at(2026, 12, 22), 'America/Edmonton', -1)
+    expect(dayKey(later[0]!, 'America/Edmonton')).toBe('2027-02-09')
+  })
+
+  it('labels Fajr and Maghrib only in Ramadan', () => {
+    expect(fastingLabel('maghrib', at(2027, 2, 10, 17), 'America/Edmonton', 0)).toBe('Iftar')
+    expect(fastingLabel('fajr', at(2027, 2, 10, 6), 'America/Edmonton', 0)).toBe('Suhoor ends')
+    expect(fastingLabel('dhuhr', at(2027, 2, 10), 'America/Edmonton', 0)).toBeNull()
+    expect(fastingLabel('maghrib', at(2027, 1, 10, 17), 'America/Edmonton', 0)).toBeNull()
+  })
+
+  it('counts whole days', () => {
+    expect(daysBetween(at(2027, 2, 7, 23), at(2027, 2, 8, 1), 'America/Edmonton')).toBe(1)
+    expect(daysBetween(at(2026, 12, 22), at(2027, 2, 8), 'America/Edmonton')).toBe(48)
+  })
+})
