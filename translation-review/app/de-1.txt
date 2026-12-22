@@ -1,0 +1,1371 @@
+[1] %.1f° from true north (%@)
+  = %1$.1f° von geografisch Nord (%2$@)
+[2] %.1f° high
+  = %.1f° hoch
+[3] %.2f× height (Asr at %.2f×)
+  = %1$.2f× Höhe (Asr bei %2$.2f×)
+[4] %1$@ %2$@ %3$@ AH
+  = %1$@ %2$@ %3$@ n. H.
+[5] %@ Asr
+  = Asr (%@)
+[6] %@ km to Makkah
+  = %@ km bis Mekka
+[7] %@ lit · %@ days old
+  = %1$@ beleuchtet · %2$@ Tage alt
+[8] %@ time
+  = %@-Zeit
+[9] %@ · Ramadan
+  = %@ · Ramadan
+[10] %@ · day %lld of the lunar month
+  = %1$@ · Tag %2$lld des Mondmonats
+[11] %d h %02d min
+  = %1$d Std. %2$02d Min.
+[12] %lld Ramadan
+  = %lld. Ramadan
+[13] %lld day streak
+  one: %lld Tag in Folge
+  other: %lld Tage in Folge
+[14] %lld min
+  = %lld Min.
+[15] %lld of 5 prayers logged today
+  = %lld von 5 Gebeten heute erfasst
+[16] %lld prayers · %lld fasts
+  = Gebete: %lld · Fastentage: %lld
+[17] 1 Muharram
+  = 1. Muharram
+[18] 1 Shawwal
+  = 1. Schawwal
+[19] 1/7 night rule
+  = Regel: 1/7 der Nacht
+[20] 10 Dhu al-Hijjah
+  = 10. Dhu l-Hiddscha
+[21] 11–13 Dhu al-Hijjah
+  = 11.–13. Dhu l-Hiddscha
+[22] A precaution before Fajr
+  = Eine Vorsichtsmaßnahme vor Fadschr
+[23] About
+  = Info
+[24] Add bookmark
+  = Lesezeichen hinzufügen
+[25] Add missed prayers from my tracker (%lld)
+  = Versäumte Gebete aus meinem Tracker hinzufügen (%lld)
+[26] Add one
+  = Eins mehr
+[27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
+  = Fügt die in deinem Tracker als versäumt markierten Gebete bis gestern hinzu. Jedes wird nur einmal hinzugefügt.
+[28] Adjust times (minutes)
+  = Zeiten anpassen (Minuten)
+[29] After Maghrib
+  = Nach Maghrib
+[30] Alert sound
+  = Hinweiston
+[31] Altitude %.1f°  ·  Direction %.0f° %@
+  = Höhe %1$.1f°  ·  Richtung %2$.0f° %3$@
+[32] Approaching Dhuhr
+  = Dhuhr naht
+[33] Arbaʿīn of Imam al-Ḥusayn
+  = Arbaʿin von Imam Hussein
+[34] Asr
+  = Asr
+[35] Asr (prime time)
+  = Asr (Vorzugszeit)
+[36] Asr time
+  = Asr-Zeit
+[37] Automatic
+  = Automatisch
+[38] Available to download
+  = Zum Herunterladen verfügbar
+[39] Ayahs
+  = Verse
+[40] Ayahs: %lld
+  = Verse: %lld
+[41] Begins in %lld days, in shā’ Allāh
+  one: Beginnt in %lld Tag, in shā’ Allāh
+  other: Beginnt in %lld Tagen, in shā’ Allāh
+[42] Begins tomorrow, in shā’ Allāh
+  = Beginnt morgen, in shā’ Allāh
+[43] Below the horizon
+  = Unter dem Horizont
+[44] Birth of Fāṭima al-Zahrāʾ
+  = Geburt von Fatima az-Zahra
+[45] Birth of Imam Muḥammad al-Bāqir
+  = Geburt von Imam Muhammad al-Baqir
+[46] Birth of Imam Muḥammad al-Jawād
+  = Geburt von Imam Muhammad al-Dschawad
+[47] Birth of Imam Mūsā al-Kāẓim
+  = Geburt von Imam Musa al-Kazim
+[48] Birth of Imam al-Mahdī
+  = Geburt von Imam al-Mahdi
+[49] Birth of Imam al-Ḥasan
+  = Geburt von Imam Hasan
+[50] Birth of Imam al-Ḥasan al-ʿAskarī
+  = Geburt von Imam Hasan al-Askari
+[51] Birth of Imam al-Ḥusayn
+  = Geburt von Imam Hussein
+[52] Birth of Imam ʿAlī al-Hādī
+  = Geburt von Imam Ali al-Hadi
+[53] Birth of Imam ʿAlī al-Riḍā
+  = Geburt von Imam Ali ar-Rida
+[54] Birth of Imam ʿAlī al-Sajjād
+  = Geburt von Imam Ali as-Saddschad
+[55] Birth of Imam ʿAlī ibn Abī Ṭālib
+  = Geburt von Imam Ali ibn Abi Talib
+[56] Birth of al-ʿAbbās ibn ʿAlī
+  = Geburt von al-Abbas ibn Ali
+[57] Birth of the Prophet ﷺ and of Imam Jaʿfar al-Ṣādiq
+  = Geburt des Propheten ﷺ und von Imam Dschafar as-Sadiq
+[58] Bookmarked
+  = Mit Lesezeichen
+[59] Bookmarks
+  = Lesezeichen
+[60] By the method's angle
+  = Nach dem Winkel der Methode
+[61] Calculations: Adhan library (MIT)
+  = Berechnungen: Adhan-Bibliothek (MIT)
+[62] Calendar
+  = Kalender
+[63] Cancel
+  = Abbrechen
+[64] Change
+  = Ändern
+[65] Choose a city
+  = Stadt auswählen
+[66] Choose a city instead
+  = Stattdessen Stadt auswählen
+[67] Close
+  = Schließen
+[68] Continue reading
+  = Weiterlesen
+[69] Continue to the next surah  (note: Toggle in the Quran reader's recitation menu: when a surah's recitation ends, the next surah plays automatically.)
+  = Mit der nächsten Sure fortfahren
+[70] Current location
+  = Aktueller Standort
+[71] Custom angles
+  = Eigene Winkel
+[72] Date adjustment
+  = Datumsanpassung
+[73] Dates differ between sources
+  = Die Daten unterscheiden sich je nach Quelle
+[74] Day of ʿArafah
+  = Tag von ʿArafa
+[75] Daylight
+  = Tageslicht
+[76] Days of Tashriq
+  = Taschrīq-Tage
+[77] Delete
+  = Löschen
+[78] Dhu al-Hijjah
+  = Dhu l-Hiddscha
+[79] Dhu al-Qaʿdah
+  = Dhu l-Qaʿda
+[80] Dhuhr
+  = Dhuhr
+[81] Didn't fast
+  = Nicht gefastet
+[82] Differences between schools
+  = Unterschiede zwischen den Rechtsschulen
+[83] Directions come from the compass; keep away from metal and magnets.
+  = Die Richtungen stammen vom Kompass; halte Abstand zu Metall und Magneten.
+[84] Diyanet (Turkey, approx.)
+  = Diyanet (Türkei, ungefähr)
+[85] Download
+  = Herunterladen
+[86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
+  = Ziehe über die Skala, um dich durch den Tag zu bewegen. Punkte markieren jedes Gebet an seiner Stelle auf der Sonnenbahn; der höchste Punkt ist der Zenit (urooj), und Dhuhr beginnt kurz danach.
+[87] Dubai (UAE)
+  = Dubai (VAE)
+[88] Duha
+  = Duha
+[89] E
+  = O
+[90] Egyptian General Authority
+  = Egyptian General Authority
+[91] Eid al-Adha
+  = Opferfest (Eid al-Adha)
+[92] Eid al-Fitr
+  = Fest des Fastenbrechens (Eid al-Fitr)
+[93] Eid al-Ghadīr
+  = Eid al-Ghadir
+[94] Estimated times
+  = Geschätzte Zeiten
+[95] Excused
+  = Befreit
+[96] Excused (to make up)
+  = Befreit (nachzuholen)
+[97] Fajr
+  = Fadschr
+[98] Fajr 15°, Isha 15°
+  = Fadschr 15°, Ischa 15°
+[99] Fajr 16°, Isha 14°, Maghrib 4°
+  = Fadschr 16°, Ischa 14°, Maghrib 4°
+[100] Fajr 17.7°, Isha 14°, Maghrib 4.5°
+  = Fadschr 17,7°, Ischa 14°, Maghrib 4,5°
+[101] Fajr 18.2°, Isha 18.2°
+  = Fadschr 18,2°, Ischa 18,2°
+[102] Fajr 18.5°, Isha 90 min after Maghrib
+  = Fadschr 18,5°, Ischa 90 Min. nach Maghrib
+[103] Fajr 18°, Isha 17.5°
+  = Fadschr 18°, Ischa 17,5°
+[104] Fajr 18°, Isha 17°
+  = Fadschr 18°, Ischa 17°
+[105] Fajr 18°, Isha 17°, Diyanet offsets
+  = Fadschr 18°, Ischa 17°, Diyanet-Korrekturen
+[106] Fajr 18°, Isha 18°
+  = Fadschr 18°, Ischa 18°
+[107] Fajr 18°, Isha 18°, seasonal adjustment
+  = Fadschr 18°, Ischa 18°, jahreszeitliche Anpassung
+[108] Fajr 18°, Isha 90 min after Maghrib
+  = Fadschr 18°, Ischa 90 Min. nach Maghrib
+[109] Fajr 18°, Maghrib 4.5°
+  = Fadschr 18°, Maghrib 4,5°
+[110] Fajr 19.5°, Isha 17.5°
+  = Fadschr 19,5°, Ischa 17,5°
+[111] Fajr 20°, Isha 18°
+  = Fadschr 20°, Ischa 18°
+[112] Fajr and Isha never cross the midpoint of the night
+  = Fadschr und Ischa überschreiten nie die Mitte der Nacht
+[113] Fajr angle
+  = Fadschr-Winkel
+[114] Fajr ends at sunrise
+  = Fadschr endet mit Sonnenaufgang
+[115] Fajr no earlier than the last seventh; Isha no later than the first seventh
+  = Fadschr nicht vor dem letzten Siebtel; Ischa nicht nach dem ersten Siebtel
+[116] Fajr precaution
+  = Vorsichtsmaßnahme Fadschr
+[117] Fajr time
+  = Fadschr-Zeit
+[118] Farḍ
+  = Farḍ
+[119] Fasted
+  = Gefastet
+[120] Fasts
+  = Fastentage
+[121] Fasts to make up
+  = Nachzuholende Fastentage
+[122] First Night of Qadr
+  = Erste Nacht von Qadr
+[123] First day of fasting
+  = Erster Fastentag
+[124] First quarter
+  = Erstes Viertel
+[125] First ten days of Dhu al-Hijjah
+  = Die ersten zehn Tage von Dhu l-Hiddscha
+[126] First third of the night
+  = Erstes Drittel der Nacht
+[127] Follows your location
+  = Folgt deinem Standort
+[128] Full moon
+  = Vollmond
+[129] Guide unavailable
+  = Leitfaden nicht verfügbar
+[130] Guides
+  = Leitfäden
+[131] Hanafi
+  = Hanafi
+[132] Hanbali
+  = Hanbali
+[133] High-latitude rule
+  = Regel für hohe Breiten
+[134] Hijri Calendar
+  = Hidschri-Kalender
+[135] Hijri date
+  = Hidschri-Datum
+[136] Hijri date changes at Maghrib
+  = Hidschri-Datum wechselt mit Maghrib
+[137] Hijri dates follow the Umm al-Qura calculation; adjust them in Settings to match local moon sighting.
+  = Hidschri-Daten folgen der Umm-al-Qura-Berechnung; passe sie in den Einstellungen an die örtliche Mondsichtung an.
+[138] ISNA
+  = ISNA
+[139] ISNA (North America)
+  = ISNA (Nordamerika)
+[140] Iftar
+  = Iftar
+[141] Imam ʿAlī was struck
+  = Verwundung von Imam Ali
+[142] Imsak
+  = Imsak
+[143] In congregation
+  = In Gemeinschaft
+[144] Include Shia guides
+  = Schiitische Leitfäden einbeziehen
+[145] Include Sunni guides
+  = Sunnitische Leitfäden einbeziehen
+[146] Isha
+  = Ischa
+[147] Isha angle
+  = Ischa-Winkel
+[148] Isha time
+  = Ischa-Zeit
+[149] Islamic New Year
+  = Islamisches Neujahr
+[150] Islamic midnight
+  = Islamische Mitternacht
+[151] It is time for %1$@ (%2$@).
+  = Es ist Zeit für %1$@ (%2$@).
+[152] Jaʿfari
+  = Dschaʿfari
+[153] Jumada al-Akhirah
+  = Dschumada l-Achira
+[154] Jumada al-Ula
+  = Dschumada l-Ula
+[155] Jumuʿah
+  = Freitagsgebet
+[156] Juz
+  = Juz
+[157] Juz %lld
+  = Juz %lld
+[158] Karachi (Islamic Sciences)
+  = Karachi (Islamische Wissenschaften)
+[159] Keep count of prayers and fasts owed from the past.
+  = Behalte den Überblick über Gebete und Fastentage, die du aus der Vergangenheit nachholen musst.
+[160] Kuwait
+  = Kuwait
+[161] Language
+  = Sprache
+[162] Last 30 days
+  = Letzte 30 Tage
+[163] Last 30 days by prayer
+  = Letzte 30 Tage nach Gebet
+[164] Last 7 days
+  = Letzte 7 Tage
+[165] Last quarter
+  = Letztes Viertel
+[166] Last ten nights
+  = Die letzten zehn Nächte
+[167] Last third begins
+  = Letztes Drittel beginnt
+[168] Last third of the night
+  = Letztes Drittel der Nacht
+[169] Leva Institute, Qum
+  = Leva-Institut, Qom
+[170] Loading the Quran…
+  = Koran wird geladen…
+[171] Location
+  = Standort
+[172] Mabʿath: the beginning of the Prophet's ﷺ mission
+  = Mabʿath: Beginn der Sendung des Propheten ﷺ
+[173] Maghrib
+  = Maghrib
+[174] Maghrib angle
+  = Maghrib-Winkel
+[175] Maghrib time
+  = Maghrib-Zeit
+[176] Make-up prayers
+  = Nachzuholende Gebete
+[177] Maliki
+  = Maliki
+[178] Mark %@ as prayed
+  = %@ als gebetet markieren
+[179] Martyrdom of Fāṭima al-Zahrāʾ
+  = Martyrium von Fatima az-Zahra
+[180] Martyrdom of Imam Jaʿfar al-Ṣādiq
+  = Martyrium von Imam Dschafar as-Sadiq
+[181] Martyrdom of Imam Muḥammad al-Bāqir
+  = Martyrium von Imam Muhammad al-Baqir
+[182] Martyrdom of Imam Muḥammad al-Jawād
+  = Martyrium von Imam Muhammad al-Dschawad
+[183] Martyrdom of Imam Mūsā al-Kāẓim
+  = Martyrium von Imam Musa al-Kazim
+[184] Martyrdom of Imam al-Ḥasan
+  = Martyrium von Imam Hasan
+[185] Martyrdom of Imam al-Ḥasan al-ʿAskarī
+  = Martyrium von Imam Hasan al-Askari
+[186] Martyrdom of Imam ʿAlī
+  = Martyrium von Imam Ali
+[187] Martyrdom of Imam ʿAlī al-Hādī
+  = Martyrium von Imam Ali al-Hadi
+[188] Martyrdom of Imam ʿAlī al-Riḍā
+  = Martyrium von Imam Ali ar-Rida
+[189] Martyrdom of Imam ʿAlī al-Sajjād
+  = Martyrium von Imam Ali as-Saddschad
+[190] Meccan
+  = Mekkanisch
+[191] Medinan
+  = Medinensisch
+[192] Method
+  = Methode
+[193] Middle of the night
+  = Mitte der Nacht
+[194] Midnight sun: the sun doesn't set
+  = Mitternachtssonne: Die Sonne geht nicht unter
+[195] Minutes after Maghrib
+  = Minuten nach Maghrib
+[196] Minutes after sunset
+  = Minuten nach Sonnenuntergang
+[197] Missed
+  = Versäumt
+[198] Missed, no make-up owed
+  = Versäumt, kein Nachholen nötig
+[199] Moonsighting Committee
+  = Moonsighting Committee
+[200] More
+  = Mehr
+[201] Morning (ḍuḥā)
+  = Vormittag (ḍuḥā)
+[202] Most virtuous days of the year
+  = Die vorzüglichsten Tage des Jahres
+[203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
+  = Bewege den Zeiger über die Skala, um zu sehen, wo die Sonne zu jedem Zeitpunkt steht. Der höchste Punkt ist der Zenit (urooj); Dhuhr beginnt kurz danach.
+[204] Mubāhala
+  = Mubahala
+[205] Muharram
+  = Muharram
+[206] Muslim World League
+  = Muslim World League
+[207] N
+  = N
+[208] NE
+  = NO
+[209] NW
+  = NW
+[210] Najaf (Sistani's office)
+  = Nadschaf (Büro Sistanis)
+[211] Nearest day with a sunrise and sunset
+  = Nächster Tag mit Sonnenauf- und -untergang
+[212] Nearest place with a day and a night
+  = Nächster Ort mit Tag und Nacht
+[213] New moon
+  = Neumond
+[214] Next
+  = Weiter
+[215] Next prayer
+  = Nächstes Gebet
+[216] Next surah
+  = Nächste Sure
+[217] Night portion derived from the twilight angle (angle ÷ 60)
+  = Nachtanteil aus dem Dämmerungswinkel (Winkel ÷ 60)
+[218] Night · Isha time
+  = Nacht · Ischa-Zeit
+[219] No ads, now or ever. No account is needed, and your prayer times are worked out on your device.
+  = Keine Werbung, weder jetzt noch künftig. Du brauchst kein Konto, und deine Gebetszeiten werden auf deinem Gerät berechnet.
+[220] No particular school
+  = Keine bestimmte Rechtsschule
+[221] Noon shadow
+  = Mittagsschatten
+[222] Not in this recitation
+  = Nicht in dieser Rezitation
+[223] Not logged
+  = Nicht erfasst
+[224] Notes
+  = Notizen
+[225] On this device
+  = Auf diesem Gerät
+[226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
+  = Einer der weißen Tage (al-Ayyām al-Bīḍ), an denen das Fasten empfohlen ist
+[227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
+  = Eine Sure dieser Reihe, al-Mu'minun (23), stammt stattdessen von Assabile und wird von Uroojs Kopie auf GitHub abgespielt.
+[228] One-seventh above 48°, middle of the night below
+  = Ein Siebtel oberhalb von 48°, darunter Mitte der Nacht
+[229] One-seventh of the night
+  = Ein Siebtel der Nacht
+[230] Passing of the Prophet ﷺ
+  = Ableben des Propheten ﷺ
+[231] Pause
+  = Pausieren
+[232] Pause recitation
+  = Rezitation pausieren
+[233] Play
+  = Abspielen
+[234] Play from this ayah
+  = Ab diesem Vers abspielen
+[235] Play recitation
+  = Rezitation abspielen
+[236] Polar night: the sun doesn't rise
+  = Polarnacht: Die Sonne geht nicht auf
+[237] Prayed in congregation
+  = In Gemeinschaft gebetet
+[238] Prayed late (qadaʾ)
+  = Verspätet gebetet (qadaʾ)
+[239] Prayed on time
+  = Pünktlich gebetet
+[240] Prayer Tracker
+  = Gebetstracker
+[241] Prayer While Travelling
+  = Gebet auf Reisen
+[242] Prayer alerts
+  = Gebetshinweise
+[243] Prayer at High Latitudes
+  = Gebet in hohen Breiten
+[244] Prayer times
+  = Gebetszeiten
+[245] Prayers
+  = Gebete
+[246] Preview
+  = Vorschau
+[247] Previous
+  = Zurück
+[248] Previous surah
+  = Vorherige Sure
+[249] Privacy Policy
+  = Datenschutzerklärung
+[250] Qatar
+  = Katar
+[251] Qibla
+  = Qibla
+[252] Quran
+  = Koran
+[253] Quran text
+  = Korantext
+[254] Rabiʿ al-Awwal
+  = Rabiʿ al-Awwal
+[255] Rabiʿ al-Thani
+  = Rabiʿ ath-Thani
+[256] Rajab
+  = Radschab
+[257] Ramadan
+  = Ramadan
+[258] Ramadan %@
+  = Ramadan %@
+[259] Ramadan begins
+  = Ramadan beginnt
+[260] Recitations
+  = Rezitationen
+[261] Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.
+  = Die Rezitationen stammen von mp3quran.net, das allen erlaubt, seine Aufnahmen zu teilen. Urooj spielt sie unverändert ab.
+[262] Reciter
+  = Rezitator
+[263] Recommended fast
+  = Empfohlenes Fasten
+[264] Recommended fast before ʿAshura
+  = Empfohlenes Fasten vor ʿAschura
+[265] Recommended fast for non-pilgrims
+  = Empfohlenes Fasten für Nicht-Pilger
+[266] References
+  = Quellen
+[267] Remove bookmark
+  = Lesezeichen entfernen
+[268] Remove one
+  = Eins weniger
+[269] Repeat %lld times
+  = %lld-mal wiederholen
+[270] Report an error in the translation
+  = Fehler in der Übersetzung melden
+[271] S
+  = S
+[272] SE
+  = SO
+[273] SW
+  = SW
+[274] Safar
+  = Safar
+[275] Salafi (Ahl al-Hadith)
+  = Salafi (Ahl al-Hadith)
+[276] Same as device
+  = Wie Gerät
+[277] School (madhhab)
+  = Rechtsschule (Madhhab)
+[278] Search
+  = Suchen
+[279] Search surahs and ayahs
+  = Suren und Verse durchsuchen
+[280] Second Night of Qadr
+  = Zweite Nacht von Qadr
+[281] See the sun's path in the sky
+  = Sonnenbahn am Himmel ansehen
+[282] Seek Laylat al-Qadr on the odd nights
+  = Suche die Lailat al-Qadr in den ungeraden Nächten
+[283] Set location
+  = Standort festlegen
+[284] Settings
+  = Einstellungen
+[285] Shadow = 2× object (later Asr)
+  = Schatten = 2× Objekt (spätere Asr-Zeit)
+[286] Shafiʿi
+  = Schafiʿi
+[287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
+  = Schafiʿi, Maliki, Hanbali: Schatten = 1× Objekt
+[288] Shawwal
+  = Schawwal
+[289] Shaʿban
+  = Schaʿban
+[290] Shia (Jaʿfari)
+  = Schiitisch (Dschaʿfari)
+[291] Shia guides
+  = Schiitische Leitfäden
+[292] Shia times
+  = Schiitische Zeiten
+[293] Show Asr (prime time)
+  = Asr (Vorzugszeit) anzeigen
+[294] Show Isha
+  = Ischa anzeigen
+[295] Show all
+  = Alle anzeigen
+[296] Show fewer
+  = Weniger anzeigen
+[297] Show no times
+  = Keine Zeiten anzeigen
+[298] Singapore (MUIS)
+  = Singapur (MUIS)
+[299] Standard
+  = Standard
+[300] Suhoor ends
+  = Suhur endet
+[301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
+  = Suhur endet mit Fadschr, und Iftar ist zu Maghrib, gemäß deinen Berechnungseinstellungen. Beginn und Ende des Ramadan folgen dem Hidschri-Kalender; passe ihn in den Einstellungen an die Mondsichtung deiner Gemeinde an.
+[302] Sun
+  = Sonne
+[303] Sun %.0f degrees above the horizon. %@.
+  = Sonne %1$.0f Grad über dem Horizont. %2$@.
+[304] Sun %.0f degrees below the horizon. %@.
+  = Sonne %1$.0f Grad unter dem Horizont. %2$@.
+[305] Sun at its zenith (zawāl)
+  = Sonne im Zenit (zawāl)
+[306] Sunnah after
+  = Sunna danach
+[307] Sunnah before
+  = Sunna davor
+[308] Sunnah of Prayer
+  = Sunna des Gebets
+[309] Sunni
+  = Sunnitisch
+[310] Sunni guides
+  = Sunnitische Leitfäden
+[311] Sunrise
+  = Sonnenaufgang
+[312] Sunset
+  = Sonnenuntergang
+[313] Support
+  = Unterstützen
+[314] Surahs
+  = Suren
+[315] Tahajjud (night prayer)
+  = Tahadschud (Nachtgebet)
+[316] Taraweeh
+  = Tarawih
+[317] Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.
+  = Die Tarawih-Aufnahmen stammen von QuranicAudio.com (Quran Foundation). Urooj spielt sie unverändert ab.
+[318] Tasuʿa
+  = Tasuʿa
+[319] Tehran (Geophysics)
+  = Teheran (Geophysik)
+[320] The Prayer in Jaʿfari Practice
+  = Das Gebet in der dschaʿfaritischen Praxis
+[321] The Quran text could not be loaded.
+  = Der Korantext konnte nicht geladen werden.
+[322] The Sun
+  = Die Sonne
+[323] The download didn't finish. Check your connection and try again.
+  = Der Download wurde nicht abgeschlossen. Prüfe deine Verbindung und versuche es erneut.
+[324] The downloaded file didn't match the published translation, so it wasn't kept.
+  = Die heruntergeladene Datei stimmte nicht mit der veröffentlichten Übersetzung überein und wurde daher nicht gespeichert.
+[325] The guide's content couldn't be loaded.
+  = Der Inhalt des Leitfadens konnte nicht geladen werden.
+[326] The guides don't cover this yet
+  = Die Leitfäden behandeln das noch nicht
+[327] The method's conventional Isha angle
+  = Der übliche Ischa-Winkel der Methode
+[328] The recitation couldn't be loaded. Check your connection and try again.
+  = Die Rezitation konnte nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.
+[329] Third Night of Qadr
+  = Dritte Nacht von Qadr
+[330] This ayah doesn't exist
+  = Diesen Vers gibt es nicht
+[331] This device has no compass. Face %lld° from north.
+  = Dieses Gerät hat keinen Kompass. Richte dich auf %lld° von Norden aus.
+[332] Times are computed on your device from the sun's position. For congregational prayers, follow your masjid's timetable.
+  = Die Zeiten werden auf deinem Gerät aus dem Sonnenstand berechnet. Für Gemeinschaftsgebete richte dich nach dem Gebetsplan deiner Moschee.
+[333] Times shown
+  = Angezeigte Zeiten
+[334] Timetable
+  = Gebetsplan
+[335] Today
+  = Heute
+[336] Tomorrow
+  = Morgen
+[337] Tracker
+  = Tracker
+[338] Tradition
+  = Tradition
+[339] Translation
+  = Übersetzung
+[340] Translations
+  = Übersetzungen
+[341] Translations download from QuranEnc.com exactly as published. QuranEnc sees the request like any website visit; Urooj adds nothing about you.
+  = Übersetzungen werden genau so von QuranEnc.com heruntergeladen, wie sie veröffentlicht wurden. QuranEnc sieht die Anfrage wie jeden Besuch einer Website; Urooj fügt nichts über dich hinzu.
+[342] Try again
+  = Erneut versuchen
+[343] Turn on prayer alerts
+  = Gebetshinweise aktivieren
+[344] Twilight angle
+  = Dämmerungswinkel
+[345] Type a number
+  = Zahl eingeben
+[346] Umm al-Qura (Makkah)
+  = Umm al-Qura (Mekka)
+[347] Until shortly before Dhuhr
+  = Bis kurz vor Dhuhr
+[348] Up now: %.0f° high, %@
+  = Jetzt über dem Horizont: %1$.0f° hoch, %2$@
+[349] Upcoming
+  = Demnächst
+[350] Update to version %@
+  = Auf Version %@ aktualisieren
+[351] Urooj
+  = Urooj
+[352] Urooj %@
+  = Urooj %@
+[353] Use my location
+  = Meinen Standort verwenden
+[354] Version %@
+  = Version %@
+[355] W
+  = W
+[356] Waning crescent
+  = Abnehmende Sichel
+[357] Waning gibbous
+  = Abnehmender Mond
+[358] Waxing crescent
+  = Zunehmende Sichel
+[359] Waxing gibbous
+  = Zunehmender Mond
+[360] What the schools say
+  = Was die Rechtsschulen sagen
+[361] Which school (madhhab) do you follow?
+  = Welcher Rechtsschule (Madhhab) folgst du?
+[362] Which tradition do you follow?
+  = Welcher Tradition folgst du?
+[363] Witr
+  = Witr
+[364] Witr is listed for those who make it up; schools differ on whether it is required.
+  = Witr ist für diejenigen aufgeführt, die es nachholen; die Rechtsschulen sind uneins, ob es verpflichtend ist.
+[365] Wudu and Tayammum
+  = Wudu und Tayammum
+[366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
+  = Die Tarawih-Aufnahmen von Yasser al-Dosari aus dem Jahr 1425 werden mit freundlicher Genehmigung von %@ bereitgestellt. Urooj spielt sie unverändert ab.
+[367] You are facing the Qibla
+  = Du bist zur Qibla ausgerichtet
+[368] You can change this any time in Settings.
+  = Du kannst das jederzeit in den Einstellungen ändern.
+[369] Your own Fajr, Isha and Maghrib settings
+  = Deine eigenen Einstellungen für Fadschr, Ischa und Maghrib
+[370] Your school
+  = Deine Rechtsschule
+[371] Zenith
+  = Zenit
+[372] at %@
+  = um %@
+[373] in %lld days
+  one: in %lld Tag
+  other: in %lld Tagen
+[374] ʿAshura
+  = ʿAschura
+[375] ʿĀshūrāʾ: martyrdom of Imam al-Ḥusayn
+  = ʿAschura: Martyrium von Imam Hussein
+[376] %+ld min
+  = %+ld Min.
+[377] %.0f° high · %.0f° %@
+  = %1$.0f° hoch · %2$.0f° %3$@
+[378] %.1f km away
+  = %.1f km entfernt
+[379] %.1f× height
+  = %.1f× Höhe
+[380] %1$@ begin at %2$@.
+  = %1$@ beginnen um %2$@.
+[381] %1$@ begins at %2$@.
+  = %1$@ beginnt um %2$@.
+[382] %1$@ ends in %2$@ minutes
+  = %1$@ endet in %2$@ Minuten
+[383] %1$@ in %2$@ min
+  = %1$@ in %2$@ Min.
+[384] %1$@ · %2$@ parts
+  = %1$@ · %2$@ Teile
+[385] %@ a year · just you, on all your devices
+  = %@ pro Jahr · nur du, auf all deinen Geräten
+[386] %@ a year · up to 6 family members
+  = %@ pro Jahr · bis zu 6 Familienmitglieder
+[387] %@ adhan
+  = %@-Adhan
+[388] %@ after
+  = %@ nach
+[389] %@ after sunrise
+  = %@ nach Sonnenaufgang
+[390] %@ before Fajr
+  = %@ vor Fadschr
+[391] %@ has no recording of this surah. Choose another reciter in Reading options.
+  = Von %@ gibt es keine Aufnahme dieser Sure. Wähle in den Leseoptionen einen anderen Rezitator.
+[392] %@ iqamah
+  = %@-Iqama
+[393] %@ iqamah %@
+  = %1$@-Iqama %2$@
+[394] %@ is at %@, in %@.
+  = %1$@ ist um %2$@, in %3$@.
+[395] %@ km
+  = %@ km
+[396] %@ once · extras for life
+  = Einmalig %@ · Extras auf Lebenszeit
+[397] %@ once · extras for life, for up to 6 family members
+  = Einmalig %@ · Extras auf Lebenszeit für bis zu 6 Familienmitglieder
+[398] %@ today is at %@.
+  = %1$@ ist heute um %2$@.
+[399] %@ today is at %@. Iqamah at %@ is at %@.
+  = %1$@ ist heute um %2$@. Iqama in %3$@ um %4$@.
+[400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = %@. Oberhalb von 48° Breite kann die Dämmerung für Fadschr und Ischa im Sommer ausbleiben; die Regel für hohe Breiten hält diese Zeiten in einem sinnvollen Rahmen.
+[401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
+  = %@. Auf deinem Mac berechnet; der Gebetsplan deiner Moschee kann um einige Minuten abweichen.
+[402] %@: %@ (Fajr %@, sunrise %@)
+  = %@: %@ (Fadschr %@, Sonnenaufgang %@)
+[403] %@: %@. Click to toggle; open the menu for more.
+  = %1$@: %2$@. Zum Umschalten klicken; weitere Optionen im Menü.
+[404] %@° N
+  = %@° N
+[405] %@° S
+  = %@° S
+[406] %@’s timetable is running out
+  = Der Gebetsplan von %@ läuft bald ab
+[407] %lld adjusted
+  = %lld angepasst
+[408] %lld days
+  one: %lld Tag
+  other: %lld Tage
+[409] %lld days · shared %@
+  = Tage: %1$lld · geteilt %2$@
+[410] %lld days · shared %@ · %lld confirmed
+  = Tage: %1$lld · geteilt %2$@ · bestätigt: %3$lld
+[411] %lld km
+  = %lld km
+[412] %lld m away
+  = %lld m entfernt
+[413] %lld min after Fajr begins
+  = %lld Min. nach Beginn von Fadschr
+[414] %lld min after Maghrib
+  = %lld Min. nach Maghrib
+[415] %lld min after sunrise
+  = %lld Min. nach Sonnenaufgang
+[416] %lld min after sunset
+  = %lld Min. nach Sonnenuntergang
+[417] %lld min before Fajr
+  = %lld Min. vor Fadschr
+[418] %lld min before sunrise
+  = %lld Min. vor Sonnenaufgang
+[419] %lld of %lld
+  = %lld von %lld
+[420] %lld of 5
+  = %lld von 5
+[421] %lld of these days are in the past or more than two months ahead and won't be kept.
+  one: %lld dieser Tage liegt in der Vergangenheit oder mehr als zwei Monate in der Zukunft und wird nicht übernommen.
+  other: %lld dieser Tage liegen in der Vergangenheit oder mehr als zwei Monate in der Zukunft und werden nicht übernommen.
+[422] %lld on time, %lld late, %lld missed
+  = %lld pünktlich, %lld verspätet, %lld versäumt
+[423] %lld other events (talks, classes and the like) were left out.
+  one: %lld weiterer Termin (Vortrag, Unterricht o. Ä.) wurde ausgelassen.
+  other: %lld weitere Termine (Vorträge, Unterricht und Ähnliches) wurden ausgelassen.
+[424] %lld parts
+  = %lld Teile
+[425] %lld times
+  one: %lld Zeit
+  other: %lld Zeiten
+[426] %lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.
+  one: %lld Zeit war nicht für jeden Tag angegeben (verbundene Zellen) und wurde daher aus benachbarten Tagen ergänzt. Sie ist unten grau dargestellt.
+  other: %lld Zeiten waren nicht für jeden Tag angegeben (verbundene Zellen) und wurden daher aus benachbarten Tagen ergänzt. Sie sind unten grau dargestellt.
+[427] %lldh %@m
+  = %1$lld Std. %2$@ Min.
+[428] %lldm
+  = %lld Min.
+[429] (estimated: twilight lasts all night)
+  = (geschätzt: Die Dämmerung dauert die ganze Nacht)
+[430] +%lld days
+  one: +%lld Tag
+  other: +%lld Tage
+[431] +%lld minutes
+  = +%lld Minuten
+[432] -%lld days
+  one: -%lld Tag
+  other: -%lld Tage
+[433] 0 min
+  = 0 Min.
+[434] 2, 4 or 6 counts when you stop at the end of the ayah.
+  = 2, 4 oder 6 Zählzeiten, wenn du am Ende des Verses anhältst.
+[435] 30 days
+  = 30 Tage
+[436] 4 or 5 counts.
+  = 4 oder 5 Zählzeiten.
+[437] 6 counts (the letter ayn: 4 or 6).
+  = 6 Zählzeiten (beim Buchstaben Ain: 4 oder 6).
+[438] 7 days
+  = 7 Tage
+[439] A constant compass bearing, as drawn on a flat map. A minority practice, shown for information.
+  = Eine gleichbleibende Kompasspeilung, wie auf einer flachen Karte gezeichnet. Eine Minderheitenpraxis, zur Information angezeigt.
+[440] A free trial becomes a paid subscription unless you cancel at least 24 hours before it ends.
+  = Ein kostenloser Testzeitraum wird zu einem kostenpflichtigen Abo, wenn du nicht mindestens 24 Stunden vor seinem Ende kündigst.
+[441] A nasal sound held for 2 counts.
+  = Ein nasaler Klang, 2 Zählzeiten gehalten.
+[442] A note of thanks after you support, and a small Supporter mark in Settings.
+  = Ein Dankeswort nach deiner Unterstützung und ein kleines Unterstützer-Abzeichen in den Einstellungen.
+[443] A precaution before dawn for fasting, not a ruling.
+  = Eine Vorsichtsmaßnahme vor der Morgendämmerung beim Fasten, kein Rechtsurteil.
+[444] A real alarm each morning that moves with the time of Fajr.
+  = Ein echter Wecker jeden Morgen, der sich mit der Fadschr-Zeit verschiebt.
+[445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
+  = Ein echter Wecker, der sich jeden Tag mit Fadschr verschiebt. Er klingelt in Weckerlautstärke, auch wenn dein Telefon stummgeschaltet ist.
+[446] A reminder to read Sūrat al-Kahf today.
+  = Eine Erinnerung, heute die Sura al-Kahf zu lesen.
+[447] A thank-you and a Supporter mark
+  = Ein Dankeschön und ein Unterstützer-Abzeichen
+[448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Etwa %1$@ km von %2$@ entfernt. Ob und wie Gebete auf Reisen verkürzt oder zusammengelegt werden, ist zwischen den Rechtsschulen unterschiedlich; folge deinem eigenen Madhhab oder frage deinen Imam.
+[449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Etwa %@ km von zu Hause entfernt. Ob und wie Gebete auf Reisen verkürzt oder zusammengelegt werden, ist zwischen den Rechtsschulen unterschiedlich; folge deinem eigenen Madhhab oder frage deinen Imam.
+[450] About this text
+  = Über diesen Text
+[451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = Oberhalb von 48° Breite kann die Dämmerung für Fadschr und Ischa im Sommer ausbleiben; die Regel für hohe Breiten hält diese Zeiten in einem sinnvollen Rahmen.
+[452] Accent colours for the app, the widgets and Apple Watch.
+  = Akzentfarben für die App, die Widgets und die Apple Watch.
+[453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
+  = Genaue Gebetszeiten, Qibla und ein Gebetstracker für iPhone und Apple Watch, berechnet auf deinem Gerät.
+[454] Actions for %@
+  = Aktionen für %@
+[455] Add
+  = Hinzufügen
+[456] Add Urooj to your Home Screen or Lock Screen, and to any watch face as a complication.
+  = Füge Urooj zu deinem Home-Bildschirm oder Sperrbildschirm hinzu und als Komplikation zu jedem Zifferblatt.
+[457] Add a Jumuʿah time
+  = Zeit für Freitagsgebet hinzufügen
+[458] Add a masjid from the list below, then scan its monthly timetable, subscribe to its calendar link, or enter its times.
+  = Füge eine Moschee aus der Liste unten hinzu. Scanne dann ihren Monatsplan, abonniere ihren Kalenderlink oder gib ihre Zeiten ein.
+[459] Add a timetable
+  = Gebetsplan hinzufügen
+[460] Add masjid
+  = Moschee hinzufügen
+[461] Add next month’s timetable to keep its iqamah times.
+  = Füge den Gebetsplan des nächsten Monats hinzu, um die Iqama-Zeiten zu behalten.
+[462] Add your mosque
+  = Füge deine Moschee hinzu
+[463] Adhan
+  = Adhan
+[464] Adhan and iqamah
+  = Adhan und Iqama
+[465] Adhan sound
+  = Adhan-Ton
+[466] Adhan times from %@  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Adhan-Zeiten von %@
+[467] Adjust times
+  = Zeiten anpassen
+[468] Adjustment
+  = Anpassung
+[469] After Fajr begins
+  = Nach Beginn von Fadschr
+[470] After prayer
+  = Nach dem Gebet
+[471] Alarm
+  = Weckton
+[472] Alarms are off for Urooj. Open Settings
+  = Wecker sind für Urooj deaktiviert. Einstellungen öffnen
+[473] Alerts
+  = Hinweise
+[474] Alerts are scheduled through %@, %@. iOS allows 64 pending alerts per app, so Urooj tops them up whenever you open it and in the background.
+  = Hinweise sind bis %1$@, %2$@ geplant. iOS erlaubt 64 ausstehende Hinweise pro App, daher füllt Urooj sie bei jedem Öffnen und im Hintergrund auf.
+[475] Alerts mirror to your Apple Watch when your iPhone is locked.
+  = Hinweise werden auf deine Apple Watch gespiegelt, wenn dein iPhone gesperrt ist.
+[476] Alhamdulillah
+  = Alhamdulillah
+[477] All five
+  = Alle fünf
+[478] All of today's times. Tap a circle to log a prayer.
+  = Alle heutigen Zeiten. Tippe auf einen Kreis, um ein Gebet zu erfassen.
+[479] All praise is for Allah
+  = Alles Lob gebührt Allah
+[480] Allah is greater [than what He is described as].
+  = Allah ist größer [als das, womit Er beschrieben wird].
+[481] Allah is sufficient for us, and He is the best Guardian
+  = Allah genügt uns, und Er ist der beste Beschützer
+[482] Allah is the Greatest
+  = Allah ist der Größte
+[483] Allahu Akbar
+  = Allahu akbar
+[484] Allahumma salli ʿala Muhammadin wa āli Muhammad
+  = Allahumma salli ʿala Muhammadin wa āli Muhammad
+[485] Allahumma salli ʿala Muhammadin wa ʿala āli Muhammad
+  = Allahumma salli ʿala Muhammadin wa ʿala āli Muhammad
+[486] Allow Notifications
+  = Mitteilungen erlauben
+[487] Allow alarms
+  = Wecker erlauben
+[488] Allow notifications
+  = Mitteilungen erlauben
+[489] Alternate app icons
+  = Alternative App-Symbole
+[490] Altitude
+  = Höhe
+[491] An echoing bounce on the letter.
+  = Ein federnder Nachhall auf dem Buchstaben.
+[492] Angle
+  = Winkel
+[493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
+  = Die Antworten stammen direkt aus den geprüften Texten der Leitfäden. Die Ansicht deiner Rechtsschule wird zuerst angezeigt. Deine Fragen bleiben auf diesem Gerät.
+[494] App Group not enabled: widgets can't read your location
+  = App Group nicht aktiviert: Widgets können deinen Standort nicht lesen
+[495] App icon
+  = App-Symbol
+[496] App icons
+  = App-Symbole
+[497] Appearance
+  = Darstellung
+[498] Applies to the Next Prayer, Today's Prayers and Hijri Date widgets.
+  = Gilt für die Widgets „Nächstes Gebet“, „Heutige Gebete“ und „Hidschri-Datum“.
+[499] Ask a question, e.g. Does sleeping break wudu?
+  = Stell eine Frage, z. B. Bricht Schlaf das Wudu?
+[500] Ask the Guides
+  = Die Leitfäden fragen
+[501] Ask the guides
+  = Die Leitfäden fragen
+[502] Ask the guides is a Supporter feature. The guides themselves stay free for everyone to read.
+  = „Die Leitfäden fragen“ ist eine Funktion für Unterstützer. Die Leitfäden selbst bleiben für alle kostenlos.
+[503] Asr at %.2f×
+  = Asr bei %.2f×
+[504] Asr begins at %@.
+  = Asr beginnt um %@.
+[505] Astaghfirullah
+  = Astaghfirullah
+[506] At a glance
+  = Auf einen Blick
+[507] At sunset
+  = Bei Sonnenuntergang
+[508] Aurora
+  = Polarlicht
+[509] Ayah timings aren't available for %@.
+  = Für %@ sind keine Verszeitmarken verfügbar.
+[510] Banner only
+  = Nur Banner
+[511] Based on the Umm al-Qura calendar. Shift it by a day or two to match your community's moon sighting.
+  = Basiert auf dem Umm-al-Qura-Kalender. Verschiebe ihn um ein oder zwei Tage, damit er zur Mondsichtung deiner Gemeinde passt.
+[512] Bearing
+  = Peilung
+[513] Become a Supporter
+  = Unterstützer werden
+[514] Before sunrise
+  = Vor Sonnenaufgang
+[515] Before the time ends
+  = Vor Ende der Zeit
+[516] Beige
+  = Beige
+[517] Best around %1$@, until %2$@
+  = Am besten gegen %1$@, bis %2$@
+[518] Best around %@, until %@
+  = Am besten gegen %1$@, bis %2$@
+[519] Best matches
+  = Beste Treffer
+[520] Best streak
+  = Beste Serie
+[521] Between %lld and %lld.
+  = Zwischen %lld und %lld.
+[522] Between clear and merged, with a held nasal sound.
+  = Zwischen deutlich und verschmolzen, mit gehaltenem nasalem Klang.
+[523] By prayer
+  = Nach Gebet
+[524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
+  = Auf deinem Gerät berechnet. Der Gebetsplan deiner Moschee vor Ort kann um einige Minuten abweichen.
+[525] Calculated time
+  = Berechnete Zeit
+[526] Calculation
+  = Berechnung
+[527] Calendar events
+  = Kalenderereignisse
+[528] Calligraphic
+  = Kalligrafisch
+[529] Calligraphy
+  = Kalligrafie
+[530] Camera access is off. Allow it for Urooj in Settings › Privacy & Security › Camera.
+  = Der Kamerazugriff ist deaktiviert. Erlaube ihn für Urooj unter Einstellungen › Datenschutz & Sicherheit › Kamera.
+[531] Camera tracking isn't available
+  = Kameraverfolgung ist nicht verfügbar
+[532] Certainly, the prayer has been established.
+  = Wahrlich, das Gebet hat begonnen.
+[533] Change calendar link
+  = Kalenderlink ändern
+[534] Check for updates to the text
+  = Nach Updates für den Text suchen
+[535] Check link
+  = Link prüfen
+[536] Check the month and year; they're read from the timetable when it shows them.
+  = Prüfe Monat und Jahr; sie werden aus dem Gebetsplan übernommen, wenn er sie angibt.
+[537] Check the times
+  = Zeiten prüfen
+[538] Choose a City…
+  = Stadt auswählen …
+[539] Choose an audio file (MP3, M4A, WAV or AIFF) that you have the right to use. iOS limits notification sounds to 30 seconds, so Urooj keeps the first 29½ seconds and fades out the end. The full adhan isn't possible as a notification sound.
+  = Wähle eine Audiodatei (MP3, M4A, WAV oder AIFF), die du verwenden darfst. iOS begrenzt Mitteilungstöne auf 30 Sekunden, daher behält Urooj die ersten 29½ Sekunden und blendet das Ende aus. Der vollständige Adhan ist als Mitteilungston nicht möglich.
+[540] Choose file (PDF, image, CSV, .ics)
+  = Datei auswählen (PDF, Bild, CSV, .ics)
+[541] Choose photo or screenshot
+  = Foto oder Bildschirmfoto auswählen
+[542] Choose reciter
+  = Rezitator auswählen
+[543] City or address
+  = Stadt oder Adresse
+[544] Claim this masjid
+  = Eintrag dieser Moschee übernehmen
+[545] Classic
+  = Klassisch
+[546] Clear
+  = Löschen
+[547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
+  = Klicke auf einen Kreis, um ein Gebet als gebetet zu markieren, oder öffne sein Menü für „In Gemeinschaft“, „Verspätet“ oder „Versäumt“. Der Mac führt sein eigenes Protokoll; die Synchronisierung mit deinem iPhone erfordert iCloud, das in der kostenpflichtigen Entwicklermitgliedschaft enthalten ist.
+[548] Closest matches
+  = Ähnlichste Treffer
+[549] Collapsed
+  = Eingeklappt
+[550] Colour theme
+  = Farbthema
+[551] Colour themes
+  = Farbthemen
+[552] Columns
+  = Spalten
+[553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
+  = Das Zusammenlegen ist im dschaʿfaritischen Fiqh erlaubt; jedes Gebet zu seiner Vorzugszeit zu verrichten, wird als besser beschrieben.
+[554] Community sharing isn't switched on in this build.
+  = Das Teilen mit der Gemeinschaft ist in diesem Build nicht aktiviert.
+[555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
+  = Die Kompassgenauigkeit ist gering. Entferne dich von Metall und Elektronik und bewege dein iPhone in Form einer Acht.
+[556] Connected
+  = Verbunden
+[557] Continue on your iPhone
+  = Auf dem iPhone fortfahren
+[558] Copied
+  = Kopiert
+[559] Copy
+  = Kopieren
+[560] Couldn't reach Masjidbox. Check your connection and try again.
+  = Masjidbox ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut.
+[561] Couldn't reach iCloud right now.
+  = iCloud ist gerade nicht erreichbar.
+[562] Couldn't share: %@
+  = Teilen fehlgeschlagen: %@
+[563] Count
+  = Zählen
+[564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
+  = Zählt die in deinem Tracker als versäumt markierten Gebete bis gestern. Jedes wird einmal hinzugefügt.
+[565] Current
+  = Aktuell
+[566] Current streak
+  = Aktuelle Serie
+[567] Custom
+  = Eigene
+[568] Date
+  = Datum
+[569] Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.
+  = Die Daten folgen der Umm-al-Qura-Berechnung mit einer Anpassung von %+ld Tagen. Die örtliche Mondsichtung kann abweichen; passe dies in den Einstellungen an.
+[570] Dates follow the Umm al-Qura calculation. Local moon sighting may differ; adjust in Settings.
+  = Die Daten folgen der Umm-al-Qura-Berechnung. Die örtliche Mondsichtung kann abweichen; passe dies in den Einstellungen an.
+[571] Day
+  = Tag
+[572] Day %1$@ · night %2$@
+  = Tag %1$@ · Nacht %2$@
+[573] Days found
+  = Gefundene Tage
+[574] Days with times
+  = Tage mit Zeiten
+[575] December solstice
+  = Dezember-Sonnenwende
+[576] Default
+  = Standard
+[577] Delete saved surahs
+  = Gespeicherte Suren löschen
+[578] Delete these excused days?
+  = Diese befreiten Tage löschen?
+[579] Desert
+  = Wüste
+[580] Dhikr
+  = Dhikr
+[581] Dhuhr and Asr
+  = Dhuhr und Asr
+[582] Direction
+  = Richtung
+[583] Directions in Maps
+  = Route in Karten
+[584] Dismiss
+  = Ausblenden
+[585] Distance to Makkah
+  = Entfernung nach Mekka
+[586] Don't show again
+  = Nicht mehr anzeigen
+[587] Done
+  = Fertig
+[588] Download a translation in your language
+  = Eine Übersetzung in deiner Sprache herunterladen
+[589] Download again
+  = Erneut herunterladen
+[590] Each prayer
+  = Jedes Gebet
+[591] Edit
+  = Bearbeiten
+[592] Edit excused days
+  = Befreite Tage bearbeiten
+[593] Edit phrase and target
+  = Formel und Ziel bearbeiten
+[594] Edit target
+  = Ziel bearbeiten
+[595] Edit…
+  = Bearbeiten …
+[596] End
+  = Ende
+[597] End excused days
+  = Befreite Tage beenden
+[598] End today
+  = Heute beenden
+[599] Enjoying Urooj? It's free and ad-free. Support it if you can.
+  = Gefällt dir Urooj? Die App ist kostenlos und werbefrei. Unterstütze sie, wenn du kannst.
+[600] Estimated times: the sun doesn't rise or set here on this day. These are the times at latitude %@, the nearest with a day and a night.
+  = Geschätzte Zeiten: Die Sonne geht hier an diesem Tag nicht auf oder nicht unter. Dies sind die Zeiten am Breitengrad %@, dem nächstgelegenen Breitengrad mit Tag und Nacht.
+[601] Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.
+  = Geschätzte Zeiten: Die Sonne geht hier an diesem Tag nicht auf oder nicht unter. Dies sind die Zeiten vom %@, dem nächsten Tag mit Sonnenauf- und -untergang.
+[602] Event notifications
+  = Mitteilungen zu Ereignissen
+[603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
+  = Jede Hadith-Quellenangabe wurde mit ihrer Seite auf Sunnah.com abgeglichen; tippe auf eine Quellenangabe, um dort den vollständigen Text und die Einstufung zu lesen.
+[604] Every phrase uses this target. Swipe left or right on the phrase to change it.
+  = Jede Formel verwendet dieses Ziel. Wische auf der Formel nach links oder rechts, um sie zu wechseln.
+[605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
+  = Jede Quellenangabe wurde mit der Seite abgeglichen, auf die sie verweist. Die Rechtsurteile sind die von Sayyid as-Sistani; wenn du einem anderen Mardschaʿ folgst, prüfe seine Rechtsurteile.
+[606] Every reference was checked against the page it links to; tap a reference to read it in full.
+  = Jede Quelle wurde mit der verlinkten Seite abgeglichen; tippe auf eine Quelle, um sie vollständig zu lesen.
+[607] Excused days
+  = Befreite Tage
+[608] Excused since %@
+  = Befreit seit %@
+[609] Expanded
+  = Ausgeklappt
+[610] Export Prayer Times
+  = Gebetszeiten exportieren
+[611] Export Prayer Times to Calendar…
+  = Gebetszeiten in Kalender exportieren …
+[612] Export to Calendar…
+  = In Kalender exportieren …
+[613] Exported %lld days of prayer times
+  one: Gebetszeiten für %lld Tag exportiert
+  other: Gebetszeiten für %lld Tage exportiert
+[614] Extra prayers
+  = Zusätzliche Gebete
+[615] Extra widget designs
+  = Zusätzliche Widget-Designs
+[616] FAJR ENDS
+  = FADSCHR ENDET
+[617] Face %lld° %@
+  = Richte dich auf %1$lld° %2$@ aus
+[618] Fajr 18°, Maghrib 4.5° (Sistani's office)
+  = Fadschr 18°, Maghrib 4,5° (Büro Sistanis)
+[619] Fajr adhan
+  = Fadschr-Adhan
+[620] Fajr began at %1$@. Sunrise is at %2$@.
+  = Fadschr hat um %1$@ begonnen. Sonnenaufgang ist um %2$@.
+[621] Fajr begins at %@.
+  = Fadschr beginnt um %@.
+[622] Fajr ends
+  = Fadschr endet
+[623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
+  = Fadschr endet mit Sonnenaufgang. Dhuhr endet mit dem Beginn von Asr, Asr mit Maghrib und Ischa mit der Mitte der Nacht (sunnitisch) oder wie in deiner Tradition festgelegt.
+[624] Fajr sound
+  = Fadschr-Ton
+[625] Fajr time has ended.
+  = Die Fadschr-Zeit ist vorbei.
+[626] Fajr wake-up alarm
+  = Fadschr-Wecker
+[627] Fasts to make up: %lld
+  = Nachzuholende Fastentage: %lld
+[628] Fewer %@
+  = Weniger %@
+[629] Find on Masjidbox
+  = Auf Masjidbox suchen
+[630] Finding direction…
+  = Richtung wird ermittelt …
+[631] Finding north…
+  = Norden wird ermittelt …
+[632] Finding your position…
+  = Position wird ermittelt …
+[633] First day
+  = Erster Tag
+[634] Five alternate app icons on iPhone and iPad.
+  = Fünf alternative App-Symbole für iPhone und iPad.
+[635] Five more accent colours for the app and its widgets.
+  = Fünf weitere Akzentfarben für die App und ihre Widgets.
+[636] Five more designs for Urooj's icon.
+  = Fünf weitere Designs für das Urooj-Symbol.
+[637] Fixed time
+  = Feste Zeit
+[638] Following your location keeps times correct when you travel.
+  = Wenn die Zeiten deinem Standort folgen, bleiben sie auch auf Reisen korrekt.
+[639] Follows along ayah by ayah
+  = Folgt Vers für Vers
+[640] Font
+  = Schrift
+[641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
+  = Für Tage der Menstruation oder des Wochenflusses, an denen nicht gebetet wird. Sie zählen nicht zu deinen versäumten Gebeten und deine Serie läuft weiter. Wird auf diesem Gerät und, falls vorhanden, in dessen Backup gespeichert.
+[642] For now, that is Yasser al-Dosari's Taraweeh 1425.
+  = Derzeit ist das Yasser al-Dosaris Tarawih von 1425.
+[643] Found
+  = Gefunden
+[644] Free for %lld days, then %@ a year.
+  = %lld Tage kostenlos, danach %@ pro Jahr.
+[645] Friday: Sūrat al-Kahf
+  = Freitag: Sura al-Kahf
+[646] From
+  = Zeitraum
+[647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
+  = Vollbild-Wecker sind für Urooj deaktiviert, daher erscheint der Wecker nur als Mitteilung. Erlauben
+[648] Full-width reminder banner at prayer time
+  = Erinnerungsbanner in voller Breite zur Gebetszeit
+[649] General
+  = Allgemein
+[650] Get an alert at each prayer time, with the option to add your own adhan recording later.
+  = Erhalte zu jeder Gebetszeit einen Hinweis – mit der Möglichkeit, später deine eigene Adhan-Aufnahme hinzuzufügen.
+[651] Get new months automatically
+  = Neue Monate automatisch laden
+[652] Ghunnah
+  = Ghunna
+[653] Glory be to Allah
+  = Gepriesen sei Allah
+[654] Glory be to Allah, and praise be to Him
+  = Gepriesen sei Allah, und Lob sei Ihm
+[655] Glory be to Allah, the Magnificent
+  = Gepriesen sei Allah, der Gewaltige
+[656] Gold
+  = Gold
+[657] Great circle (shortest path)
+  = Großkreis (kürzester Weg)
+[658] Great circle: %@
+  = Großkreis: %@
+[659] Haptics
+  = Haptik
+[660] Hasbunallahu wa niʿmal-wakil
+  = Hasbunallahu wa niʿmal-wakil
+[661] Hasten to success.
+  = Eilt zum Erfolg.
+[662] Hasten to the best act.
+  = Eilt zur besten Tat.
+[663] Hasten to the prayer.
+  = Eilt zum Gebet.
+[664] Held for 2 counts.
+  = 2 Zählzeiten gehalten.
+[665] Hijri Date
+  = Hidschri-Datum
+[666] History
+  = Verlauf
+[667] Hold your iPhone flat, away from magnets and metal.
+  = Halte dein iPhone flach und fern von Magneten und Metall.
+[668] Home
+  = Zuhause
+[669] How high the sun is right now, and its direction.
+  = Wie hoch die Sonne gerade steht und in welcher Richtung.
+[670] How much of the current prayer's time has passed.
+  = Wie viel der Zeit des aktuellen Gebets bereits vergangen ist.
+[671] I combine my prayers
+  = Ich lege meine Gebete zusammen
+[672] I seek Allah's forgiveness
+  = Ich bitte Allah um Vergebung
+[673] I testify that Muhammad is the Messenger of Allah.
+  = Ich bezeuge, dass Muhammad der Gesandte Allahs ist.
+[674] I testify that there is no god but Allah.
+  = Ich bezeuge, dass es keinen Gott gibt außer Allah.
+[675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
+  = Ich bezeuge, dass Ali der Fürst der Gläubigen und der Wali Allahs ist.
+[676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
+  = Ibn Taimiyya, Ibn Baz und Ibn Uthaimin vertraten, dass ein Gebet, das absichtlich ausgelassen wurde, bis seine Zeit vorbei war, nicht nachgeholt wird: Man bereut und betet mehr freiwillige Gebete. Ein durch Schlaf oder Vergessen versäumtes Gebet wird nachgeholt. Zähle nur, was du nach der Ansicht schuldest, der du folgst.
+[677] Idgham with ghunnah
+  = Idgham mit Ghunna
+[678] Idgham without ghunnah
+  = Idgham ohne Ghunna
+[679] Ikhfa
+  = Ikhfa
+[680] Import recording…
+  = Aufnahme importieren …

@@ -1,0 +1,982 @@
+[679] Ikhfa
+  = Ikhfaa
+[680] Import recording…
+  = Soo geli duubis…
+[681] Imported %.0f seconds.
+  = Waxaa la soo geliyay %.0f ilbiriqsi.
+[682] Imported timetable
+  = Jadwal la soo geliyay
+[683] Importing your own adhan recording is available on the iPhone.
+  = Soo gelinta duubistaada addinka waxaa laga heli karaa iPhone-ka.
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Af-Urduuga, ereyga urooj wuxuu la macno yahay sarta, barta ugu sarreysa ee qorraxda. Duhur wuxuu bilaabmaa zawaalka, marka qorraxdu dhaafto bartaas, sidaa darteed urooj-o-zawaal waxay magac u tahay daqiiqadda qeexda waqti salaadeed. Ereygu wuxuu kale oo uu la macno yahay kor u bixid, wuxuuna xidid la wadaagaa Micraajka, socdaalkii habeenkii ee lagu faral yeelay shanta salaadood ee maalinlaha ah.
+[685] In the Arabic text
+  = Ku jira qoraalka Carabiga
+[686] In the translation
+  = Ku jira tarjumaadda
+[687] IndoPak
+  = IndoPak
+[688] Iqamah
+  = Iqaamo
+[689] Iqamah %@
+  = Iqaamo %@
+[690] Iqamah at %1$@ is at %2$@.
+  = Iqaamada %1$@ waa %2$@.
+[691] Iqamah for the whole period
+  = Iqaamada muddada oo dhan
+[692] Iqamah times
+  = Waqtiyada iqaamada
+[693] Iqamah times at %@
+  = Waqtiyada iqaamada ee %@
+[694] Iqlab
+  = Iqlaab
+[695] Isha begins after Maghrib, which today is at %@.
+  = Cishe waxay bilaabataa Maqribka kadib. Maqribka maanta waa %@.
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = Cishe waxay bilaabataa Maqribka kadib. Maqribka maanta waa %1$@. Iqaamada %2$@ waa %3$@.
+[697] Isha begins at %@.
+  = Cishe wuxuu bilaabmayaa %@.
+[698] Isha ends at
+  = Cishe wuxuu ku dhammaadaa
+[699] Islamic midnight is at %@.
+  = Bartamaha habeenka ee sharciga waa %@.
+[700] It is time for %@ · %@
+  = Waa waqtigii %1$@ · %2$@
+[701] It is time for %@ · %@ · Iqamah at %@ %@
+  = Waa waqtigii %1$@ · %2$@ · Iqaamada %3$@ %4$@
+[702] It isn't time for %@ yet.
+  = Weli ma gaarin waqtiga %@.
+[703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
+  = Jamiʿ at-Tirmidhi 2035, darajadiisu waa hasan (Darussalam)
+[704] Jamāʿah
+  = Jamaaco
+[705] Journey time
+  = Muddada socodka
+[706] Journey time sets the “leave by” reminder before each iqamah.
+  = Muddada socodku waxay go'aamisaa xusuusinta “waqtiga bixitaanka” ka hor iqaamo kasta.
+[707] Jumuʿah %@
+  = Jimce %@
+[708] Jumuʿah %lld
+  = Jimce %lld
+[709] Jumuʿah and Asr
+  = Jimce iyo Casar
+[710] June solstice
+  = Qorrax-joogsiga Juun
+[711] Keep while excused
+  = Sii hay inta cudurdaarku jiro
+[712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
+  = Waxay tirinta waqtiga ee menu bar-ka iyo ogeysiisyada salaadda ku haysaa jadwalkooda.
+[713] La hawla wa la quwwata illa billah
+  = Laa xawla walaa quwwata illaa billaah
+[714] La ilaha illallah
+  = Laa ilaaha illallaah
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = Laa ilaaha illallaahu waxdahu laa shariika lah, lahul-mulku wa lahul-xamd, wa huwa calaa kulli shay'in qadiir
+[716] Large
+  = Weyn
+[717] Larger
+  = Ka weyn
+[718] Larger Arabic text
+  = Weynee qoraalka Carabiga
+[719] Largest
+  = Ugu weyn
+[720] Last day
+  = Maalinta ugu dambeysa
+[721] Late
+  = Daahay
+[722] Leave a tip
+  = Bixi bakhshiish
+[723] Leave for %@
+  = U bax %@
+[724] Left %lld°
+  = Bidix %lld°
+[725] Lifetime Family
+  = Qoys Joogto ah
+[726] Lifetime Supporter
+  = Taageere Joogto ah
+[727] Living Sky
+  = Samada Nool
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = Waa waqtiyada saacadda deegaanka, sidaa darteed xariiqyadu way boodaan marka la beddelo waqtiga xagaaga (daylight saving). Loolka %@°, xeerka loolka sare wuxuu Subax iyo Cishe ee xagaaga ku hayaa waqti la gaari karo.
+[729] Locating…
+  = Goobta waa la raadinayaa…
+[730] Location access is off. You can turn it on in Settings, or choose a city instead.
+  = Gelitaanka goobta waa dansan yahay. Waxaad ka shidi kartaa Settings, ama taa beddelkeed dooro magaalo.
+[731] Lock Screen countdown
+  = Tirinta waqtiga ee Shaashadda Quful
+[732] Log prayer
+  = Diiwaangeli salaadda
+[733] Logs one of today's prayers as prayed on time.
+  = Waxay diiwaangelisaa mid ka mid ah salaadaha maanta inay waqtigeedii lagu tukaday.
+[734] Logs the current prayer as prayed on time.
+  = Waxay diiwaangelisaa salaadda hadda inay waqtigeedii lagu tukaday.
+[735] Logs the current prayer in Urooj.
+  = Waxay salaadda hadda ku diiwaangelisaa Urooj.
+[736] Looking for shared times…
+  = Waxaa la raadinayaa waqtiyada la wadaagay…
+[737] Madani pages
+  = Bogagga mushafka Madiina
+[738] Madd before a hamza
+  = Madd ka horreeya hamsa
+[739] Madd before a stop
+  = Madd ka horreeya joogsi
+[740] Madd with a small letter
+  = Madd leh xaraf yar
+[741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
+  = Waxaa sameeyay Maaz Ahmad Shaikh oo ku sugan Edmonton, Kanada.
+[742] Made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada.
+  = Waxaa sameeyay Maaz Ahmad Shaikh, horumariye madax-bannaan oo ku sugan Edmonton, Kanada.
+[743] Maghrib and Isha
+  = Maqrib iyo Cishe
+[744] Makkah
+  = Makka
+[745] Manage subscription
+  = Maamul is-diiwaangelinta
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = App-yo badan oo salaadeed waxay kharashkooda ka helaan xayaysiis ama xog uruurin. Urooj midkoodna ma leh: waa bilaash, akoon uma baahna, waqtiyada salaaddaada iyo diiwaankaagana waxay ku haysaa qalabkaaga. Waxay u adeegtaa Muslimiinta Sunniga iyo Shiicada, waxay ku jirtaa 32 luqadood, hagayaasheeduna waxay xusaan ilahooda. Taageerayaasha ayaa sii wada.
+[747] Mark Current Prayer as Prayed
+  = U Calaamadee Salaadda Hadda in la Tukaday
+[748] Mark Prayed
+  = Calaamadee in la Tukaday
+[749] Mark Prayer as Prayed
+  = U Calaamadee Salaadda in la Tukaday
+[750] Mark as prayed
+  = Calaamadee in la tukaday
+[751] Mark prayed
+  = Calaamadee in la tukaday
+[752] Mark your prayers in the tracker and your statistics will appear here.
+  = Salaadahaaga ku calaamadee diiwaanka, tirakoobkaaguna halkan ayuu ka muuqan doonaa.
+[753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
+  = Salaadahaaga ku calaamadee bogga Maanta ama diiwaanka, tirakoobkaaguna halkan ayuu ka muuqan doonaa.
+[754] Marked %@ as prayed.
+  = %@ waxaa loo calaamadeeyay in la tukaday.
+[755] Marked %@ as prayed. May Allah accept it.
+  = %@ waxaa loo calaamadeeyay in la tukaday. Alle ha kaa aqbalo.
+[756] Masjid
+  = Masjid
+[757] Masjid calendar link
+  = Linkiga kalandarka masjidka
+[758] Masjid data provided by Masjidbox
+  = Xogta masjidka waxaa bixiyay Masjidbox
+[759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
+  = Goobaha masaajiddu waxay ka yimaadaan Apple Maps. Ku dar waqtiyada masjid kasta adigoo iskaan garaynaya jadwalkiisa ama ku biiraya linkiga kalandarkiisa.
+[760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
+  = Goobaha masaajiddu waxay ka yimaadaan Apple Maps. Waqtiyadu waxay ka yimaadaan jadwalka masjidka ama linkiga kalandarkiisa, ama isticmaaleyaasha kale ee Urooj ee wadaagay.
+[761] Masjid name or city
+  = Magaca masjidka ama magaalada
+[762] Masjids
+  = Masaajid
+[763] May Allah reward you with good
+  = Alle khayr ha kaa siiyo
+[764] Meaning given in summary; see the reference for a full translation.
+  = Macnaha waxaa lagu bixiyay soo koobid; tixraaca ka eeg tarjumaad buuxda.
+[765] Merged into the next letter with a nasal sound.
+  = Waxaa lagu daraa xarafka xiga, iyadoo leh cod sanka ka baxa.
+[766] Merged into the next letter with no nasal sound.
+  = Waxaa lagu daraa xarafka xiga, iyadoo aan lahayn cod sanka ka baxa.
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = Hababku waxay ku kala duwan yihiin xaglaha loo isticmaalo Subax iyo Maqrib. Raac marjacaaga ama xarunta Islaamka ee deegaankaaga.
+[768] Middle of the night in %@ minutes
+  = Bartamaha habeenka %@ daqiiqo kadib
+[769] Minimal
+  = Fudud
+[770] Minutes after adhan
+  = Daqiiqado addinka kadib
+[771] Minutes after start
+  = Daqiiqado bilowga kadib
+[772] Moon
+  = Dayax
+[773] Moon %lld%%
+  = Dayax %lld%%
+[774] Moon Phase
+  = Wejiga Dayaxa
+[775] More %@
+  = Ku kordhi %@
+[776] More of the sun
+  = Wax dheeraad ah oo qorraxda ku saabsan
+[777] Most Muslims in North America face north-east, along the shortest path over the globe. A minority face east or south-east, following a constant compass direction (rhumb line) as on a flat map. Urooj shows the shortest path by default.
+  = Muslimiinta Waqooyiga Ameerika badankoodu waxay u jeestaan waqooyi-bari, iyagoo raacaya waddada ugu gaaban ee dulmarta dhulka. Tiro yar ayaa u jeesta bari ama koonfur-bari, iyagoo raacaya jiho jiheeye oo aan isbeddelin (khadka rumb) sida khariidad siman. Urooj wuxuu si caadi ah u muujiyaa waddada ugu gaaban.
+[778] Move more slowly
+  = Si tartiib ah u dhaqaaji
+[779] Move your iPhone slowly to start
+  = Si tartiib ah u dhaqaaji iPhone-kaaga si aad u bilowdo
+[780] Move your phone in a figure-eight to calibrate the compass.
+  = Taleefankaaga u dhaqaaji qaab sideed (8) ah si aad u hagaajiso jiheeyaha.
+[781] Moved to 5 minutes before sunrise
+  = Waxaa loo raray 5 daqiiqo ka hor qorrax soo baxa
+[782] Moved to 5 minutes before sunrise.
+  = Waxaa loo raray 5 daqiiqo ka hor qorrax soo baxa.
+[783] Moved to the start of Fajr.
+  = Waxaa loo raray bilowga Subaxa.
+[784] Moved to when Fajr begins
+  = Waxaa loo raray marka Subaxu galo
+[785] Mushaf style
+  = Qaabka mushafka
+[786] My Fajr adhan recording
+  = Duubistayda addinka Subax
+[787] My adhan recording
+  = Duubistayda addinka
+[788] My masjids
+  = Masaajiddayda
+[789] NEXT
+  = XIGA
+[790] Nafilah after
+  = Naafilada ka dambeysa
+[791] Nafilah before
+  = Naafilada ka horreysa
+[792] Najaf
+  = Najaf
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = Hababka Najaf, Leva ama Tehran, Maqrib kadib marka casaantu dhammaato, bartamaha habeenka iyo Imsaak
+[794] Name
+  = Magaca
+[795] Nearby
+  = Agagaarka
+[796] Necessary madd
+  = Madd laasim
+[797] New day begins at Maghrib
+  = Maalinta cusub waxay bilaabataa Maqrib
+[798] Next Prayer
+  = Salaadda Xigta
+[799] Next iqamah
+  = Iqaamada xigta
+[800] Next page
+  = Bogga xiga
+[801] Next phrase
+  = Weedha xigta
+[802] Night Crescent
+  = Hilaalka Habeenka
+[803] No Supporter purchases were found for this account.
+  = Iibsasho Taageere ah lagama helin akoonkan.
+[804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
+  = Lambarrada maalmaha lama helin, sidaa darteed safafka waxaa loo qaatay maalinta 1aad, 2aad, 3aad … ee bisha.
+[805] No make-up
+  = Qadaa ma leh
+[806] No masjids found nearby on Apple Maps.
+  = Apple Maps laguma helin masaajid agagaarka ah.
+[807] No masjids found.
+  = Masaajid lama helin.
+[808] No one has shared this masjid's times yet. Add its timetable and share it to help others.
+  = Weli qofna ma wadaagin waqtiyada masjidkan. Ku dar jadwalkiisa oo la wadaag si aad dadka kale u caawiso.
+[809] No places found. Try adding the province or country.
+  = Meelo lama helin. Isku day inaad ku darto gobolka ama dalka.
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = Waqtiyo salaadeed lama aqoonsan. Isku day sawir ka cad oo jadwalka oo dhan muuqdo.
+[811] No prayers logged yet
+  = Weli salaad lama diiwaangelin
+[812] No purchases were found for this Google account.
+  = Iibsasho lagama helin akoonkan Google.
+[813] No text was found. Try a sharper, well-lit photo of the whole table.
+  = Qoraal lama helin. Isku day sawir ka cad oo iftiin fiican leh oo jadwalka oo dhan ah.
+[814] No times entered yet
+  = Weli waqtiyo lama gelin
+[815] None
+  = Midna
+[816] Noon
+  = Duhurnimo
+[817] Not now
+  = Hadda maya
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = Qayb kama aha addinka iyo iqaamada; waa la jecel yahay in la yiraahdo shahaadada labaad kadib, iyadoo laga niyaysanayo in Alle loogu dhowaado (Sistani, Islamic Laws, Masalada 905; Minhaj al-Salihin).
+[819] Not pronounced
+  = Laguma dhawaaqo
+[820] Not set
+  = Lama dejin
+[821] Not used
+  = Lama isticmaalin
+[822] Not yet time
+  = Waqtigii weli ma gaarin
+[823] Notifications
+  = Ogeysiisyada
+[824] Notifications are off for Urooj. Open Settings
+  = Ogeysiisyada Urooj way dansan yihiin. Fur Settings
+[825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
+  = Ogeysiisyada Urooj way dansan yihiin. Ka shid System Settings › Notifications › Urooj.
+[826] Now
+  = Hadda
+[827] Number
+  = Tirada
+[828] Nun or tanwin read as a mim before ba, with a nasal sound.
+  = Nuun ama tanwiin ka horreeya xarafka ba waxaa loo akhriyaa sida miim, iyadoo leh cod sanka ka baxa.
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = Alloow, ku salli Muxammad iyo ehelka Muxammad
+[830] OK
+  = Hagaag
+[831] Off
+  = Dansan
+[832] On
+  = Shidan
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = Maalmaha Jimcaha, waqtiga Jimce ee ugu horreeya ayaa beddela iqaamada Duhur.
+[834] On the day
+  = Maalinta laftigeeda
+[835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Noocan iOS, alaarmka toosintu waa ogeysiis, mana dhawaaqi doono marka taleefankaagu aamusan yahay.
+[836] On time
+  = Waqtigeedii
+[837] One set of iqamah times
+  = Hal koox oo waqtiyada iqaamada ah
+[838] Ongoing
+  = Socda
+[839] Open Urooj
+  = Fur Urooj
+[840] Open Urooj on your iPhone to sync your location and settings.
+  = Ka fur Urooj iPhone-kaaga si aad isugu waafajiso goobtaada iyo dejintaada.
+[841] Open Urooj to set your location
+  = Fur Urooj si aad u dejiso goobtaada
+[842] Open Urooj to set your location first.
+  = Marka hore fur Urooj si aad u dejiso goobtaada.
+[843] Open Urooj to set your location.
+  = Fur Urooj si aad u dejiso goobtaada.
+[844] Open Urooj when I log in
+  = Fur Urooj marka aan galo
+[845] Open in Calendar
+  = Ka fur Kalandarka
+[846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
+  = Fur faylka si aad waqtiyada ugu darto Kalandarka. Talo: ku soo geli kalandar cusub si aad mar dambe u qariso ama u tirtirto iyagoo wada jira.
+[847] Opens Ask the guides, to find what Urooj's guides say about a question.
+  = Wuxuu furaa Weydii hagayaasha si aad u ogaato waxa hagayaasha Urooj ka yiraahdaan su'aal.
+[848] Opens the tasbeeh counter.
+  = Wuxuu furaa tiriyaha tusbaxa.
+[849] Options
+  = Doorashooyin
+[850] Other Urooj users who add %@ get these times automatically. Your name isn't shared.
+  = Isticmaaleyaasha kale ee Urooj ee ku dara %@ waxay si toos ah u helayaan waqtiyadan. Magacaaga lama wadaago.
+[851] Out of date
+  = Waa duugoobay
+[852] Page %lld
+  = Bogga %lld
+[853] Page colour
+  = Midabka bogga
+[854] Paste image or table
+  = Dhaji sawir ama jadwal
+[855] Pause prayer alerts while excused
+  = Jooji ogeysiisyada salaadda inta cudurdaarku jiro
+[856] Period
+  = Muddo
+[857] Phrase
+  = Weedh
+[858] Phrase %lld of %lld
+  = Weedh %lld ka mid ah %lld
+[859] Pick a date
+  = Dooro taariikh
+[860] Pick a date…
+  = Dooro taariikh…
+[861] Play from %@
+  = Ka daar %@
+[862] Play from here
+  = Ka daar halkan
+[863] Play surah from the start
+  = Suuradda ka daar bilowga
+[864] Playback position
+  = Halka uu akhrisku marayo
+[865] Playback speed
+  = Xawaaraha daarista
+[866] Point at something with more detail, then at the sky
+  = U jeedi wax faahfaahin badan leh, kadibna samada
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = Habeenka cirifka: qorraxdu ma soo baxdo, duhurkii gabbal keliya ayaa jira
+[868] Pray before Maghrib (%@).
+  = Tuko ka hor Maqrib (%@).
+[869] Prayed
+  = La tukaday
+[870] Prayed together
+  = Wada jir loo tukaday
+[871] Prayer
+  = Salaad
+[872] Prayer Countdown
+  = Tirinta Waqtiga Salaadda
+[873] Prayer Time
+  = Waqtiga Salaadda
+[874] Prayer Time Ring
+  = Giraanta Waqtiga Salaadda
+[875] Prayer times by the four schools' methods
+  = Waqtiyada salaadda ee hababka afarta madhab
+[876] Prayer times could not be calculated for this place and date.
+  = Waqtiyada salaadda looma xisaabin karin meeshan iyo taariikhdan.
+[877] Prayer times provided by Masjidbox
+  = Waqtiyada salaadda waxaa bixiyay Masjidbox
+[878] Prayer times through %@
+  = Waqtiyada salaadda ilaa %@
+[879] Prayer times – %@
+  = Waqtiyada salaadda – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = Waqtiyada salaadda, jidka qorraxda iyo Qiblada, oo lagu xisaabiyo Mac-gaaga.
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = Salaadaha diiwaankaaga lagu calaamadeeyay “La seegay, qadaa ma leh” halkan laguma daro.
+[882] Prayers on these days are not counted as missed.
+  = Salaadaha maalmahan looma tiriyo kuwo la seegay.
+[883] Preset
+  = Diyaarsan
+[884] Preview Urooj chime
+  = Dhageyso codka Urooj
+[885] Previous page
+  = Bogga hore
+[886] Previous phrase
+  = Weedhii hore
+[887] Prices couldn't be loaded right now. Check your connection, then try again.
+  = Qiimayaasha hadda lama soo shubi karin. Hubi xiriirkaaga, kadibna isku day mar kale.
+[888] Purchases couldn't be restored. Please try again.
+  = Iibsashooyinka lama soo celin karin. Fadlan isku day mar kale.
+[889] Purchases need the Google Play Store.
+  = Iibsashadu waxay u baahan tahay Google Play Store.
+[890] Qalqalah
+  = Qalqala
+[891] Qibla · Makkah
+  = Qibla · Makka
+[892] Quit
+  = Ka bax
+[893] Ramadan · this month
+  = Ramadaan · bishan
+[894] Reading options
+  = Doorashooyinka akhriska
+[895] Reading timetable…
+  = Jadwalka waa la akhrinayaa…
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = Akhrisyada waxaa laga daaraa mp3quran.net, ama suuradaha aad u kaydiso dhegeysi internet la'aan ah. mp3quran.net codsiga wuxuu u arkaa sida booqasho kasta oo bog internet ah; Urooj waxba kaaga ma daro.
+[897] Reciters and saved surahs
+  = Qaariyada iyo suuradaha la kaydiyay
+[898] Reminder before
+  = Xusuusin ka hor
+[899] Reminders
+  = Xusuusinno
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = Xusuusinuhu waxay yimaadaan Duhur iyo Maqrib labada salaadba.
+[901] Remove
+  = Ka saar
+[902] Remove masjid
+  = Ka saar masjidka
+[903] Remove timetable
+  = Ka saar jadwalka
+[904] Replace recording…
+  = Beddel duubista…
+[905] Report a problem
+  = Soo sheeg dhibaato
+[906] Report an error
+  = Soo sheeg khalad
+[907] Reset
+  = Dib u deji
+[908] Reset all
+  = Dib u deji dhammaan
+[909] Reset the count?
+  = Tirinta dib ma loo dejiyaa?
+[910] Reset the counter?
+  = Tiriyaha dib ma loo dejiyaa?
+[911] Restore purchases
+  = Soo celi iibsashada
+[912] Results
+  = Natiijooyinka
+[913] Rhumb line: %@
+  = Khadka rumb: %@
+[914] Right %lld°
+  = Midig %lld°
+[915] Rings even when your phone is on silent.
+  = Wuu dhawaaqaa xitaa marka taleefankaagu aamusan yahay.
+[916] Rounds: %@
+  = Wareegyo: %@
+[917] Rounds: %lld
+  = Wareegyo: %lld
+[918] Salat al-Layl
+  = Salaatul Layl
+[919] Save
+  = Kaydi
+[920] Save for offline listening
+  = U kaydi dhegeysi internet la'aan ah
+[921] Saved for offline listening
+  = Waa loo kaydiyay dhegeysi internet la'aan ah
+[922] Saved surahs: %lld
+  = Suuradaha la kaydiyay: %lld
+[923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
+  = Iskaan garee ama sawir jadwalka bishii ee masjidka, ama dooro PDF-kiisa ama sawir-shaashadeed. Urooj wuxuu ku akhriyaa qalabkaaga, wuxuuna buuxiyaa addinka iyo iqaamada maalin kasta si aad u hubiso.
+[924] Scan with camera
+  = Ku iskaan garee kamaradda
+[925] Scanned timetable
+  = Jadwal la iskaan gareeyay
+[926] Searching Apple Maps…
+  = Waxaa laga raadinayaa Apple Maps…
+[927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
+  = Ku arag eray kasta oo iftiimaysa marka la akhrinayo, oo taabo eray si aad halkaas uga daarto, akhrisyada leh waqtiyada erayada. Akhrisyada oo dhan iyo iftiinka aayadaha way u bilaash yihiin qof walba.
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = Ku arag jidka qorraxda kamaraddaada, eeg maalin kasta oo sannadka ka mid ah, oo arag sida waqtiyada salaaddu isu beddelaan sannadka oo dhan. Giraanta qorraxda ee maanta waa u bilaash qof walba.
+[929] Selected
+  = La doortay
+[930] Separate alert for %@
+  = Ogeysiis gooni ah oo %@
+[931] Set %@ as home
+  = Ka dhig %@ guriga
+[932] Set regular times
+  = Deji waqtiyo joogto ah
+[933] Settings…
+  = Dejinta…
+[934] Shadow
+  = Hadh
+[935] Share with others at this masjid
+  = La wadaag dadka kale ee masjidkan
+[936] Shared by the community
+  = Bulshada ayaa wadaagtay
+[937] Shared times need their iCloud indexes set up (see README, Community-shared masjid times).
+  = Waqtiyada la wadaagay waxay u baahan yihiin in la dejiyo tusmooyinkooda iCloud (eeg README, Community-shared masjid times).
+[938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
+  = Waqti kasta u dhaqaaji ilaa 30 daqiiqo, tusaale ahaan si uu ula jaanqaado jadwalka masjidkaaga.
+[939] Show beyond
+  = Muuji marka ay ka badato
+[940] Show translation
+  = Muuji tarjumaadda
+[941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
+  = Waxay ka muuqdaan shanta salaadood hoostooda diiwaanka. Waxaa lagu kaydiyaa qalabkan iyo kaydkiisa dheeraadka ah, haddii uu jiro.
+[942] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island each time you open Urooj. To start it automatically, add “Start Prayer Countdown” to a Shortcuts automation.
+  = Waxay muujisaa tirinta waqtiga salaadda xigta ee Shaashadda Quful iyo Dynamic Island mar kasta oo aad furto Urooj. Si ay si toos ah u bilaabato, ku dar “Bilow Tirinta Waqtiga Salaadda” automation-ka Shortcuts.
+[943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
+  = Waxay muujisaa tirinta waqtiga salaadda xigta ee Shaashadda Quful iyo Dynamic Island.
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = Waxay qoraal ku muujisaa bogga Maanta marka aad guriga ka fog tahay. Urooj ma bixiyo xukun ku saabsan soo gaabinta ama isku darka salaadaha.
+[945] Sign in to iCloud in Settings to share times.
+  = Ka gal iCloud gudaha Settings si aad waqtiyada u wadaagto.
+[946] Since %@
+  = Tan iyo %@
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = Xafiiska Sistani ee Maraykanka (I.M.A.M.) wuxuu sheegay in kuwa doonaa ay Subax dib u dhigi karaan qiyaastii 15 daqiiqo taxaddar ahaan.
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = Sistani, Islamic Laws, Masalada 904 (https://www.sistani.org/english/book/48/2228/) iyo Minhaj al-Salihin mujallad 1 (https://www.sistani.org/arabic/book/23720/4637/)
+[949] Sky
+  = Samo
+[950] Sky, Minimal and Calligraphic designs for the widgets.
+  = Naqshadaha Samo, Fudud iyo Far Carabi ee widgetyada.
+[951] Smaller Arabic text
+  = Yaree qoraalka Carabiga
+[952] Snooze 5 min
+  = Dib u dhig 5 daq
+[953] Some
+  = Qaar
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = Masaajidda qaar waxay waqtiyada salaadda u daabacaan sidii kalandar aad ku biiri karto; masaajidda isticmaasha MasjidBox waxay mid ka samayn karaan dashboard-kooda. Masjidkaaga weydii linkiga. Urooj wuxuu hubiyaa maalintii laba jeer si uu u helo waqtiyo cusub.
+[955] Sound
+  = Cod
+[956] Start
+  = Bilow
+[957] Start Prayer Countdown
+  = Bilow Tirinta Waqtiga Salaadda
+[958] Start counting
+  = Bilow tirinta
+[959] Start excused days
+  = Bilow maalmaha cudurdaarka
+[960] Starts in
+  = Bisha bilowga
+[961] Startup
+  = Bilowga
+[962] Statistics
+  = Tirakoob
+[963] Stop
+  = Jooji
+[964] Stop following the calendar link
+  = Jooji raacidda linkiga kalandarka
+[965] SubhanAllah
+  = Subxaanallaah
+[966] SubhanAllahi wa bihamdihi
+  = Subxaanallaahi wa bixamdihi
+[967] SubhanAllahil-ʿAzim
+  = Subxaanallaahil-Cadiim
+[968] Subscribe
+  = Ku biir
+[969] Subscribe to the masjid's calendar link
+  = Ku biir linkiga kalandarka masjidka
+[970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
+  = Is-diiwaangelintu si toos ah ayay u cusboonaataa sannad kasta ilaa aad joojiso. Waad joojin kartaa waqti kasta, adigoo isticmaalaya dejinta akoonkaaga App Store.
+[971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
+  = Is-diiwaangelintu si toos ah ayay u cusboonaataa sannad kasta ilaa aad joojiso. Waad joojin kartaa waqti kasta, adigoo isticmaalaya dejinta akoonkaaga Google Play.
+[972] Suggest this topic
+  = Soo jeedi mawduucan
+[973] Sun Height
+  = Joogga Qorraxda
+[974] Sun at noon
+  = Qorraxda duhurnimada
+[975] Sun data unavailable
+  = Xogta qorraxda lama heli karo
+[976] Sun down
+  = Qorraxdu way dhacday
+[977] Sun now
+  = Qorraxda hadda
+[978] Sun path · %@
+  = Jidka qorraxda · %@
+[979] Sun up
+  = Qorraxdu way soo baxday
+[980] Sun's angle below the horizon
+  = Xagalka qorraxdu ka hooseyso jiidda cirka
+[981] Sun's path, hourly
+  = Jidka qorraxda, saacad-saacad
+[982] Sunnah prayers
+  = Salaadaha sunnada
+[983] Sunrise is at %@.
+  = Qorrax soo baxu waa %@.
+[984] Sunrise · %@
+  = Qorrax soo bax · %@
+[985] Sunset is at %@.
+  = Qorrax dhacu waa %@.
+[986] Support Urooj
+  = Taageer Urooj
+[987] Supporter
+  = Taageere
+[988] Supporter Family · yearly
+  = Taageere Qoys · sannadle
+[989] Supporter extras
+  = Dheeraadyada Taageeraha
+[990] Supporter · yearly
+  = Taageere · sannadle
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = Taageerayaashu waxay eegi karaan maalin kasta oo sannadka ka mid ah, waxayna arki karaan sida waqtiyada salaaddu isu beddelaan sannadka oo dhan.
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = Taageerayaashu waxay arki karaan jidka qorraxda iyagoo adeegsanaya kamaradda, waxay eegi karaan maalin kasta oo sannadka ka mid ah, waxayna arki karaan sida waqtiyada salaaddu isu beddelaan sannadka oo dhan.
+[993] Switch
+  = U wareeg
+[994] Switch to %@ defaults?
+  = U wareeg dejinta caadiga ah ee %@?
+[995] Sync to Apple Watch now
+  = Hadda la jaanqaad Apple Watch
+[996] System default
+  = Caadiga nidaamka
+[997] Tahajjud and Witr
+  = Tahajjud iyo Witir
+[998] Tajweed colour key
+  = Sharraxaadda midabada tajwiidka
+[999] Tajweed colours
+  = Midabada tajwiidka
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = Taabo goobo si aad salaad u calaamadiso; taabo oo hay si aad u doorato jamaaco, daahay ama la seegay. Diiwaanku wuxuu la jaanqaadaa Apple Watch-kaaga.
+[1001] Tap an extra to try it for 30 seconds.
+  = Taabo dheeraad si aad u tijaabiso 30 ilbiriqsi.
+[1002] Tap anywhere to count
+  = Meel kasta taabo si aad u tiriso
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = Duubista taraawiixda sidaas oo kale ayaa laga daaraa QuranicAudio.com (Quran Foundation).
+[1004] Target
+  = Hadaf
+[1005] Tasbeeh
+  = Tusbax
+[1006] Tasbeeh · %lld
+  = Tusbax · %lld
+[1007] Tasbih al-Zahraʾ
+  = Tusbaxa az-Zahraa
+[1008] Tells you the next prayer and how long until it.
+  = Waxay kuu sheegtaa salaadda xigta iyo inta ka harsan.
+[1009] Tells you today's time for a prayer.
+  = Waxay kuu sheegtaa waqtiga maanta ee salaad.
+[1010] Terms of Use
+  = Shuruudaha Isticmaalka
+[1011] Text size
+  = Cabbirka qoraalka
+[1012] Thank you for supporting Urooj.
+  = Mahadsanid taageeridda Urooj.
+[1013] Thank you. Your timetable is now shared with others at this masjid.
+  = Mahadsanid. Jadwalkaaga hadda waxaa la wadaagay dadka kale ee masjidkan.
+[1014] Thanks for confirming.
+  = Mahadsanid xaqiijinta.
+[1015] Thanks. Times with several reports are hidden from others.
+  = Mahadsanid. Waqtiyada leh warbixinno badan waa laga qariyaa dadka kale.
+[1016] That audio file is empty.
+  = Faylkaas codka ahi waa madhan yahay.
+[1017] That calendar isn't available over a secure (https) connection, which Apple requires.
+  = Kalandarkaas lagama heli karo xiriir ammaan ah (https), kaas oo Apple ay shardi ka dhigto.
+[1018] That doesn't look like a calendar link. It should start with webcal:// or https://.
+  = Taasi uma eka linkiga kalandar. Waa inuu ku bilaabmaa webcal:// ama https://.
+[1019] That file could not be read as audio. Try an MP3, M4A, WAV or AIFF file.
+  = Faylkaas looma akhrin karin cod ahaan. Isku day fayl MP3, M4A, WAV ama AIFF ah.
+[1020] That file couldn't be opened as an image or PDF.
+  = Faylkaas looma furi karin sawir ama PDF ahaan.
+[1021] That link didn't return a calendar.
+  = Linkigaas kalandar ma soo celin.
+[1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
+  = Hadda lama gaari karo App Store, sidaa darteed qorshayaasha lama muujin karo. Wax kasta oo kor ku xusan waa waxa taageeriddu ka kooban tahay.
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = Qoraalka IndoPak waxaa diyaariyay Ayman Siddiqui iyo R. Siddiqua, waxaana laga soo qaatay Quranic Universal Library (Tarteel). Fartiisa, AlQuran IndoPak by QuranWBW, waxaa sameeyay Ayman Siddiqui, isagoo ku saleeyay farta Al Qalam. Urooj labadaba wuu soo bandhigaa iyagoo aan la beddelin, bilaashna u ah qof walba.
+[1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
+  = Bogagga mushafka Madiina waxay ka yimaadeen King Fahd Glorious Qur'an Printing Complex, kaas oo u oggol qof kasta inuu si bilaash ah u isticmaalo.
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = Nabiga ﷺ wuxuu sheegay in qofkii loo sameeyo wanaag oo ku yiraahda kii u sameeyay, “Alle khayr ha kaa siiyo,” uu si buuxda u ammaanay.
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = Qoraalka Qur'aanka iyo tarjumaadda waxaa loo muujiyaa sida saxda ah ee loo daabacay. Urooj ma beddelo.
+[1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
+  = Samada shaashadda Maanta waxay raacdaa joogga dhabta ah ee qorraxda ee meesha aad joogto, daqiiqad kasta.
+[1028] The ayah timings couldn't be loaded.
+  = Waqtiyada aayadaha lama soo dejin karin.
+[1029] The calendar has no prayer times Urooj could recognise.
+  = Kalandarku ma laha waqtiyo salaadeed oo Urooj aqoonsan karo.
+[1030] The camera view stopped: %@
+  = Muuqaalka kamaraddu wuu istaagay: %@
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = Midabadu waxay raacaan akhriska Xafs ee laga weriyey Caasim, iyadoo loo marayo ash-Shaadibiyah. Shaqallada dhaadheer ee caadiga ah lama midabeeyo. Midabadu waa caawimaad akhriska ah, mana beddelaan wax ka barashada macallin.
+[1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
+  = Jihada waddada ugu gaaban ee dusha Dhulka ilaa Kacbada.
+[1033] The evening before
+  = Fiidka ka horreeya
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = Xariiqda cagaaran waa jidka ugu gaaban ee dhulka korkiisa, taasina waa sababta ay ugu qalloocan tahay khariidad siman. Mac-gaagu ma laha jiheeye, sidaa darteed jihadan ku isticmaal jiheeye ama shaashadda Qiblada ee Urooj ee ku jirta iPhone-kaaga ama saacaddaada.
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = Hagayaashu marka hore waxay muujiyaan aragtida madhabkaaga, kuwa kalena hoosteeda. Doorashada Xanafi waxay sidoo kale dejisaa waqtiga dambe ee Casarka. Waxaad tan ku beddeli kartaa wakhti kasta Dejinta.
+[1036] The last third of the night has begun.
+  = Saddex-meelood-meelka ugu dambeeya ee habeenka wuu bilaabmay.
+[1037] The middle of the night is at %@.
+  = Bartamaha habeenka waa %@.
+[1038] The next iqamah at your masjid, from Masjidbox.
+  = Iqaamada xigta ee masjidkaaga, oo laga helay Masjidbox.
+[1039] The next prayer with a live countdown.
+  = Salaadda xigta oo leh tirin waqti oo toos ah.
+[1040] The purchase couldn't be completed. Please try again.
+  = Iibsashada lama dhammaystiri karin. Fadlan isku day mar kale.
+[1041] The purchase didn't go through. Please try again.
+  = Iibsashadu ma dhicin. Fadlan isku day mar kale.
+[1042] The sun's path in the sky
+  = Jidka qorraxda ee samada
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = Midabada tajwiidku waxay ka yimaadeen quran-tajweed (CC BY 4.0), Urooj ayaana ku waafajiyey qoraalkan isagoo sameeyey dhowr sixitaan.
+[1044] The text could not be loaded.
+  = Qoraalka lama soo gelin karin.
+[1045] The timetable has run out. Add the new month's.
+  = Jadwalku wuu dhammaaday. Ku dar kan bisha cusub.
+[1046] The translation couldn't be saved on this device.
+  = Tarjumaadda laguma kaydin karin qalabkan.
+[1047] Then %@ at %@
+  = Kadib %1$@: %2$@
+[1048] There is no god but Allah
+  = Ilaah aan Alle ahayn ma jiro
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = Ilaah aan Alle keligiis ahayn ma jiro, shariig ma leh. Isagaa leh xukunka, isagaana leh mahadda, wax walbana wuu karaa.
+[1050] There is no god but Allah.
+  = Ilaah ma jiro Alle mooyee.
+[1051] There is no power and no strength except through Allah
+  = Ma jiro awood iyo xoog midna, Alle mooyee
+[1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
+  = Sawir ama jadwal kuma jiro clipboard-ka. Marka hore ka koobiyee jadwal bog internet ama sawir-shaashadeed.
+[1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
+  = Taariikhahani way tageen ama waxay ka fog yihiin laba bilood, sidaa darteed lama kaydin doono. Hubi bisha iyo sannadka.
+[1054] These may not answer your question exactly; the guides may not cover it yet.
+  = Waxaa laga yaabaa in kuwani aysan si sax ah uga jawaabin su'aashaada; waxaa laga yaabaa in hagayaashu aysan weli taaban.
+[1055] They're right
+  = Waa sax
+[1056] Third testimony
+  = Shahaadada saddexaad
+[1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
+  = Tani waxay beddeshaa habka xisaabinta iyo waqtiyada la muujiyo. Hagaajinta daqiiqadahaagu way sii jirayaan.
+[1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
+  = Tani waxay beddeshaa habka xisaabinta iyo waqtiyada la muujiyo. Hagaajinta waqtiyadaadu way sii jirayaan.
+[1059] This device can't show the camera view.
+  = Qalabkani ma muujin karo muuqaalka kamaradda.
+[1060] This guide doesn't record a %@ position on this.
+  = Hagahan kuma qorna aragtida madhabka %@ ee arrintan.
+[1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
+  = Tani waa hadiyad ikhtiyaari ah oo horumariyaha loo siiyo shaqadiisa. Ma aha sadaqo, mana aha sako.
+[1062] This is an optional gift to the developer for his work. It is not zakat.
+  = Tani waa hadiyad ikhtiyaari ah oo horumariyaha loo siiyo shaqadiisa. Ma aha sako.
+[1063] This is my masjid
+  = Kani waa masjidkayga
+[1064] This masjid is no longer on Masjidbox.
+  = Masjidkani kuma jiro Masjidbox mar dambe.
+[1065] This month
+  = Bishan
+[1066] This translation couldn't be verified, so it isn't shown.
+  = Tarjumaaddan lama xaqiijin karin, sidaas darteed lama muujinayo.
+[1067] This year
+  = Sannadkan
+[1068] Three more designs for the Home Screen widgets.
+  = Saddex naqshadood oo kale oo loogu talagalay widgetyada Shaashadda Hore.
+[1069] Time
+  = Waqti
+[1070] Time for Fajr
+  = Waa waqtigii Subaxa
+[1071] Times are wrong
+  = Waqtiyadu waa khalad
+[1072] Times from Masjidbox
+  = Waqtiyada laga helay Masjidbox
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = Waqtiyo ay isticmaaleyaasha kale ee Urooj u wadaageen masjidkan. Jadwalladaada gaarka ah ayaa had iyo jeer mudnaanta leh. Xaqiiji ama soo sheeg waqtiyada la wadaagay si aad u caawiso inay sax ahaadaan.
+[1074] Times shared
+  = Waqtiyada waa la wadaagay
+[1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
+  = Waqtiyada ay wadaagaan isticmaaleyaasha kale ee Urooj halkan ayay ka muuqan doonaan marka wadaagista bulshada laga shido nuqulkan.
+[1076] Times unavailable
+  = Waqtiyo lama heli karo
+[1077] Times until
+  = Waqtiyadu waxay socdaan ilaa
+[1078] Times: Masjidbox
+  = Waqtiyada: Masjidbox
+[1079] Timetable until %@
+  = Jadwalka ilaa %@
+[1080] Tips unlock nothing; they are simply thanks.
+  = Bakhshiishku waxba ma furo; waa mahadnaq keliya.
+[1081] To make up
+  = Qadaa
+[1082] Today's Prayers
+  = Salaadaha Maanta
+[1083] Today's date in the Islamic calendar.
+  = Taariikhda maanta ee kalandarka Islaamka.
+[1084] Today's sky follows the real sun where you are, minute by minute.
+  = Samada Maanta waxay raacdaa qorraxda dhabta ah ee meesha aad joogto, daqiiqad kasta.
+[1085] Today's total is kept.
+  = Wadarta maanta waa la hayaa.
+[1086] Today, %@
+  = Maanta, %@
+[1087] Today: %@
+  = Maanta: %@
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = Maanta: %@ (Subax %@, qorrax soo bax %@)
+[1089] Today: %lld
+  = Maanta: %lld
+[1090] Tomorrow is an excused day, so the alarm won't ring.
+  = Berri waa maalin cudurdaar, sidaa darteed alaarmku ma dhawaaqi doono.
+[1091] Tomorrow, %@
+  = Berri, %@
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = Berri: %@ (Subax %@, qorrax soo bax %@)
+[1093] Tonight's moon and how much of it is lit.
+  = Dayaxa caawa iyo inta ka iftiimaysa.
+[1094] Top: adhan · bottom: iqamah.
+  = Kor: addin · hoos: iqaamo.
+[1095] Total
+  = Wadarta
+[1096] Tracking is limited
+  = Raadraacu waa xaddidan yahay
+[1097] Traditional (rhumb line)
+  = Dhaqameed (khadka rumb)
+[1098] Translator's notes
+  = Faallooyinka turjubaanka
+[1099] Travel
+  = Safar
+[1100] Travel notice
+  = Ogeysiiska safarka
+[1101] Turn left %lld°
+  = U leexo bidix %lld°
+[1102] Turn right %lld°
+  = U leexo midig %lld°
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = Su'aal ku qor ereyadaada, Urooj-na wuxuu helayaa qaybaha hagayaasha ee ka jawaabaya, aragtida madhabkaagu waa ta ugu horreysa. Hagayaasha laftoodu way u bilaash yihiin qof walba.
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = Su'aal ku qor ereyadaada, sida "Hurdadu ma jebisaa weysada?", Urooj-na wuxuu helayaa qaybaha hagayaasha ee ka jawaabaya, aragtida madhabkaagu waa ta ugu horreysa.
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Ilaa alaarmada la oggolaado, alaarmka toosintu waa ogeysiis, mana dhawaaqi doono marka taleefankaagu aamusan yahay.
+[1106] Urooj chime
+  = Codka Urooj
+[1107] Urooj guides: topic suggestion
+  = Hagayaasha Urooj: soo jeedin mawduuc
+[1108] Urooj is free, with no ads, ever, and everything that helps you pray stays free. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj waa bilaash, xayaysiisna ma laha weligiis, wax kasta oo kaa caawiya inaad tukatana bilaash ayuu ahaanayaa. Haddii uu ku anfaco, waad taageeri kartaa horumarintiisa, waxaadna heli doontaa dheeraadyo yar sidii mahadnaq.
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj waa bilaash, xayaysiisna ma laha weligiis. Wax kasta oo aad salaadda u baahan tahay, oo ay ku jiraan hagayaasha oo dhammaystiran iyo Qur'aanka, qof walba bilaash ayay u ahaanayaan. Haddii uu ku anfaco, waad taageeri kartaa horumarintiisa, waxaadna heli doontaa dheeraadyo yar sidii mahadnaq.
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Urooj waa sarta, barta ugu sarreysa ee qorraxda. Duhur wuxuu bilaabmaa zawaalka, marka qorraxdu dhaafto bartaas, sidaa darteed urooj-o-zawaal waxay magac u tahay daqiiqadda qeexda waqti salaadeed. Ereygu wuxuu kale oo uu la macno yahay kor u bixid, wuxuuna xidid la wadaagaa Micraajka, socdaalkii habeenkii ee lagu faral yeelay shanta salaadood ee maalinlaha ah.
+[1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
+  = Urooj wuxuu tiir kasta ku aaddiyay salaad isagoo barbardhigaya waqtiyada la xisaabiyay. Beddel kuwa u muuqda inay khaldan yihiin.
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Urooj wuxuu isticmaalaa waqtiyada addinka ee ku qoran jadwalka masjidkan, inta kalena wuu xisaabiyaa. Waqti jadwalka ku qoran oo si weyn uga duwan waqtiga la xisaabiyay lama isticmaalo.
+[1113] Urooj · zawāl %@
+  = Urooj · zawaal %@
+[1114] Use
+  = Isticmaal
+[1115] Use My Location
+  = Isticmaal Goobtayda
+[1116] Use my current location
+  = Isticmaal goobtayda hadda
+[1117] Use this masjid's adhan times  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Isticmaal waqtiyada addinka ee masjidkan
+[1118] Use times
+  = Isticmaal waqtiyada
+[1119] Use watch location
+  = Isticmaal goobta saacadda
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = Waxaa loo isticmaalaa Subax marka Subax loo dejiyo “Duubistayda addinka”. Haddii aadan mid soo gelin, duubista guud ayaa la isticmaalaa.
+[1121] Used on days the timetable doesn't cover.
+  = Waxaa la isticmaalaa maalmaha uusan jadwalku daboolin.
+[1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.
+  = Waxaa la isticmaalayaa waqooyiga birlabta maadaama goobta la heli waayay; jihadu waxay ku leexan kartaa dhowr darajo.
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = Habka loo adeegsado waqtiyada salaadda ee meesha ugu dhow waxaa taageera Golaha Culimada Waaweyn ee Sacuudiga, AMJA, Sayid al-Sistani iyo kuwo kale. Hagaha loolka sare wuxuu tilmaamayaa cidda taageerta hab kasta.
+[1124] Uthmani
+  = Cusmaani
+[1125] Uthmani with tajweed
+  = Cusmaani oo leh midabada tajwiidka
+[1126] Version
+  = Nuqulka
+[1127] Wake me
+  = I toosi
+[1128] Wake-up alarm
+  = Alaarmka toosinta
+[1129] What supporting includes
+  = Waxa taageeriddu ka kooban tahay
+[1130] When the sun doesn't rise or set
+  = Marka qorraxdu aanay soo bixin ama aanay dhicin
+[1131] Where do you pray?
+  = Halkee ayaad ku tukataa?
+[1132] White
+  = Caddaan
+[1133] Why another prayer app?
+  = Maxaa app salaadeed kale loo sameeyay?
+[1134] Why “Urooj”?
+  = Maxaa loogu magac daray “Urooj”?
+[1135] Widget designs
+  = Naqshadaha widgetyada
+[1136] Widget style
+  = Qaabka widget-ka
+[1137] Widgets & Apple Watch
+  = Widgetyada & Apple Watch
+[1138] Widgets & complications
+  = Widgetyada & complications
+[1139] Word-by-word highlighting
+  = Iftiinka eray eray
+[1140] Word-by-word highlighting is a Supporter extra.
+  = Iftiinka eray eray waa adeeg dheeraad ah oo u gaar ah taageerayaasha.
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = Si toos ah ayaa looga xisaabiyay booska qorraxda iyadoo la adeegsanayo xagalka gabbalka ee habkaaga, %@°. Waqtiyada maanta waxay raacayaan xeerkaaga loolka sare (%@).
+[1142] Written, but not pronounced when you read on.
+  = Waa qoran yahay, laakiin laguma dhawaaqo marka aad akhriska sii waddo.
+[1143] Wrong masjid
+  = Masjid khaldan
+[1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
+  = Duubista taraawiixda 1425 ee Yasser al-Dosari sidaas oo kale ayaa laga daaraa server-ka yaldosry.com (media.altilawat.com).
+[1145] Year
+  = Sannad
+[1146] Year overview
+  = Dulmarka sannadka
+[1147] You can choose your own adhan recording in Settings › Notifications.
+  = Waxaad ka dooran kartaa duubistaada addinka Dejinta › Ogeysiisyada.
+[1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
+  = Salaaddan waxaad calaamadin kartaa %@ kadib
+[1149] You can suggest it as a topic for a future update.
+  = Waxaad u soo jeedin kartaa inay noqoto mawduuc cusboonaysiin dambe.
+[1150] You're a Supporter
+  = Waxaad tahay Taageere
+[1151] You're travelling
+  = Waad safraysaa
+[1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
+  = Launcher-kaagu wuxuu u baahan karaa wax yar si uu u muujiyo astaanta cusub. Haddii Urooj ka lumo shaashaddaada hore, mar kale kaga dar liiska app-yada.
+[1153] Your location
+  = Goobtaada
+[1154] Your location could not be found right now. Try again, or choose a city.
+  = Goobtaada hadda lama heli karin. Isku day mar kale, ama dooro magaalo.
+[1155] Your purchase is pending. The extras unlock as soon as it's complete.
+  = Iibsashadaadu way sugaysaa. Dheeraadyadu way furmi doonaan isla marka ay dhammaato.
+[1156] Your purchase is waiting for approval. The extras unlock as soon as it's approved.
+  = Iibsashadaadu waxay sugaysaa oggolaansho. Dheeraadyadu way furmi doonaan isla marka la oggolaado.
+[1157] Your purchases have been restored.
+  = Iibsashooyinkaagii waa la soo celiyay.
+[1158] Zenith today %.0f°
+  = Sarta maanta %.0f°
+[1159] e.g. women's entrance, parking
+  = tusaale: albaabka haweenka, baarkinka
+[1160] from %@
+  = laga bilaabo %@
+[1161] full darkness %@
+  = mugdi buuxa %@
+[1162] of %@
+  = ka mid ah %@
+[1163] of %lld
+  = ka mid ah %lld
+[1164] twilight never ends
+  = gabbalku ma dhammaado
+[1165] webcal:// or https:// link
+  = Linkiga webcal:// ama https://
+[1166] ×%@
+  = ×%@
+[1167] ×%lld
+  = ×%lld
+[1168] “Leave for the masjid” reminders
+  = Xusuusinta “U bax masjidka”
+[1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
+  = ★ waxay calaamadisaa masjidkaaga: waqtiyadiisa iqaamada ayaa ka muuqda bogga Maanta, waxayna go'aamiyaan xusuusinta “waqtiga bixitaanka”.

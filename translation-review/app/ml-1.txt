@@ -1,0 +1,1364 @@
+[1] %.1f° from true north (%@)
+  = യഥാർഥ വടക്കുനിന്ന് %1$.1f° (%2$@)
+[2] %.1f° high
+  = %.1f° ഉയരം
+[3] %.2f× height (Asr at %.2f×)
+  = ഉയരത്തിന്റെ %1$.2f× (അസ്ർ %2$.2f×-ൽ)
+[4] %1$@ %2$@ %3$@ AH
+  = %1$@ %2$@ %3$@ ഹി.
+[5] %@ Asr
+  = %@ അസ്ർ
+[6] %@ km to Makkah
+  = മക്കയിലേക്ക് %@ കി.മീ.
+[7] %@ lit · %@ days old
+  = %1$@ പ്രകാശം · %2$@ ദിവസം പ്രായം
+[8] %@ time
+  = %@ സമയം
+[9] %@ · Ramadan
+  = %@ · റമദാൻ
+[10] %@ · day %lld of the lunar month
+  = %1$@ · ചാന്ദ്രമാസത്തിലെ %2$lld-ാം ദിവസം
+[11] %d h %02d min
+  = %1$d മ %2$02d മി
+[12] %lld Ramadan
+  = റമദാൻ %lld
+[13] %lld day streak
+  = തുടർച്ചയായി %lld ദിവസം
+[14] %lld min
+  = %lld മിനിറ്റ്
+[15] %lld of 5 prayers logged today
+  = ഇന്ന് 5 നിസ്കാരങ്ങളിൽ %lld എണ്ണം രേഖപ്പെടുത്തി
+[16] %lld prayers · %lld fasts
+  = നിസ്കാരങ്ങൾ: %lld · നോമ്പുകൾ: %lld
+[17] 1 Muharram
+  = മുഹർറം 1
+[18] 1 Shawwal
+  = ശവ്വാൽ 1
+[19] 1/7 night rule
+  = രാത്രിയുടെ 1/7 നിയമം
+[20] 10 Dhu al-Hijjah
+  = ദുൽ ഹിജ്ജ 10
+[21] 11–13 Dhu al-Hijjah
+  = ദുൽ ഹിജ്ജ 11–13
+[22] A precaution before Fajr
+  = സുബ്ഹിനു മുമ്പുള്ള ഒരു മുൻകരുതൽ
+[23] About
+  = വിവരം
+[24] Add bookmark
+  = ബുക്ക്മാർക്ക് ചേർക്കുക
+[25] Add missed prayers from my tracker (%lld)
+  = എന്റെ ട്രാക്കറിൽ നിന്ന് നഷ്ടമായ നിസ്കാരങ്ങൾ ചേർക്കുക (%lld)
+[26] Add one
+  = ഒന്ന് കൂട്ടുക
+[27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
+  = ട്രാക്കറിൽ നഷ്ടമായി എന്ന് അടയാളപ്പെടുത്തിയ നിസ്കാരങ്ങൾ ഇന്നലെ വരെ ചേർക്കുന്നു. ഓരോന്നും ഒരിക്കൽ മാത്രം ചേർക്കും.
+[28] Adjust times (minutes)
+  = സമയങ്ങൾ ക്രമീകരിക്കുക (മിനിറ്റ്)
+[29] After Maghrib
+  = മഗ്‌രിബിനു ശേഷം
+[30] Alert sound
+  = അറിയിപ്പ് ശബ്ദം
+[31] Altitude %.1f°  ·  Direction %.0f° %@
+  = ഉയരം %1$.1f°  ·  ദിശ %2$.0f° %3$@
+[32] Approaching Dhuhr
+  = ളുഹ്ർ അടുക്കുന്നു
+[33] Arbaʿīn of Imam al-Ḥusayn
+  = ഇമാം ഹുസൈന്റെ അർബഈൻ
+[34] Asr
+  = അസ്ർ
+[35] Asr (prime time)
+  = അസ്ർ (ശ്രേഷ്ഠ സമയം)
+[36] Asr time
+  = അസ്ർ സമയം
+[37] Automatic
+  = സ്വയമേവ
+[38] Available to download
+  = ഡൗൺലോഡ് ചെയ്യാൻ ലഭ്യം
+[39] Ayahs
+  = ആയത്തുകൾ
+[40] Ayahs: %lld
+  = ആയത്തുകൾ: %lld
+[41] Begins in %lld days, in shā’ Allāh
+  = ഇൻ ശാ അല്ലാഹ്, %lld ദിവസത്തിനകം ആരംഭിക്കും
+[42] Begins tomorrow, in shā’ Allāh
+  = ഇൻ ശാ അല്ലാഹ്, നാളെ ആരംഭിക്കും
+[43] Below the horizon
+  = ചക്രവാളത്തിനു താഴെ
+[44] Birth of Fāṭima al-Zahrāʾ
+  = ഫാത്വിമ സഹ്റായുടെ ജനനം
+[45] Birth of Imam Muḥammad al-Bāqir
+  = ഇമാം മുഹമ്മദ് ബാഖിറിന്റെ ജനനം
+[46] Birth of Imam Muḥammad al-Jawād
+  = ഇമാം മുഹമ്മദ് ജവാദിന്റെ ജനനം
+[47] Birth of Imam Mūsā al-Kāẓim
+  = ഇമാം മൂസാ കാളിമിന്റെ ജനനം
+[48] Birth of Imam al-Mahdī
+  = ഇമാം മഹ്ദിയുടെ ജനനം
+[49] Birth of Imam al-Ḥasan
+  = ഇമാം ഹസന്റെ ജനനം
+[50] Birth of Imam al-Ḥasan al-ʿAskarī
+  = ഇമാം ഹസൻ അസ്കരിയുടെ ജനനം
+[51] Birth of Imam al-Ḥusayn
+  = ഇമാം ഹുസൈന്റെ ജനനം
+[52] Birth of Imam ʿAlī al-Hādī
+  = ഇമാം അലി ഹാദിയുടെ ജനനം
+[53] Birth of Imam ʿAlī al-Riḍā
+  = ഇമാം അലി രിളായുടെ ജനനം
+[54] Birth of Imam ʿAlī al-Sajjād
+  = ഇമാം അലി സജ്ജാദിന്റെ ജനനം
+[55] Birth of Imam ʿAlī ibn Abī Ṭālib
+  = ഇമാം അലി ബിൻ അബീ ത്വാലിബിന്റെ ജനനം
+[56] Birth of al-ʿAbbās ibn ʿAlī
+  = അബ്ബാസ് ബിൻ അലിയുടെ ജനനം
+[57] Birth of the Prophet ﷺ and of Imam Jaʿfar al-Ṣādiq
+  = നബി ﷺയുടെയും ഇമാം ജഅ്ഫർ സ്വാദിഖിന്റെയും ജനനം
+[58] Bookmarked
+  = ബുക്ക്മാർക്ക് ചെയ്തു
+[59] Bookmarks
+  = ബുക്ക്മാർക്കുകൾ
+[60] By the method's angle
+  = രീതിയുടെ കോൺ അനുസരിച്ച്
+[61] Calculations: Adhan library (MIT)
+  = കണക്കുകൂട്ടലുകൾ: Adhan library (MIT)
+[62] Calendar
+  = കലണ്ടർ
+[63] Cancel
+  = റദ്ദാക്കുക
+[64] Change
+  = മാറ്റുക
+[65] Choose a city
+  = നഗരം തിരഞ്ഞെടുക്കുക
+[66] Choose a city instead
+  = പകരം നഗരം തിരഞ്ഞെടുക്കുക
+[67] Close
+  = അടയ്ക്കുക
+[68] Continue reading
+  = വായന തുടരുക
+[69] Continue to the next surah  (note: Toggle in the Quran reader's recitation menu: when a surah's recitation ends, the next surah plays automatically.)
+  = അടുത്ത സൂറത്ത് തുടർന്നും പ്ലേ ചെയ്യുക
+[70] Current location
+  = നിലവിലെ ലൊക്കേഷൻ
+[71] Custom angles
+  = ഇഷ്ടാനുസൃത കോണുകൾ
+[72] Date adjustment
+  = തീയതി ക്രമീകരണം
+[73] Dates differ between sources
+  = സ്രോതസ്സുകൾക്കിടയിൽ തീയതികൾ വ്യത്യസ്തമാണ്
+[74] Day of ʿArafah
+  = അറഫാ ദിനം
+[75] Daylight
+  = പകൽ ദൈർഘ്യം
+[76] Days of Tashriq
+  = അയ്യാമുത്തശ്‌രീഖ്
+[77] Delete
+  = ഇല്ലാതാക്കുക
+[78] Dhu al-Hijjah
+  = ദുൽ ഹിജ്ജ
+[79] Dhu al-Qaʿdah
+  = ദുൽ ഖഅ്ദ
+[80] Dhuhr
+  = ളുഹ്ർ
+[81] Didn't fast
+  = നോമ്പെടുത്തില്ല
+[82] Differences between schools
+  = മദ്ഹബുകൾ തമ്മിലുള്ള വ്യത്യാസങ്ങൾ
+[83] Directions come from the compass; keep away from metal and magnets.
+  = ദിശകൾ കോമ്പസിൽനിന്നാണ്; ലോഹങ്ങളിൽനിന്നും കാന്തങ്ങളിൽനിന്നും അകന്നുനിൽക്കുക.
+[84] Diyanet (Turkey, approx.)
+  = Diyanet (തുർക്കി, ഏകദേശം)
+[85] Download
+  = ഡൗൺലോഡ് ചെയ്യുക
+[86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
+  = ദിവസത്തിലൂടെ നീങ്ങാൻ ഡയലിനു കുറുകെ വലിക്കുക. സൂര്യന്റെ പാതയിൽ ഓരോ നിസ്കാരവും വരുന്ന സ്ഥാനം കുത്തുകൾ കാണിക്കുന്നു; ഏറ്റവും ഉയർന്ന ബിന്ദു ഉച്ചസ്ഥാനമാണ് (ഉറൂജ്), ളുഹ്ർ അതിനു തൊട്ടുപിന്നാലെ ആരംഭിക്കുന്നു.
+[87] Dubai (UAE)
+  = Dubai (യു.എ.ഇ.)
+[88] Duha
+  = ളുഹാ
+[89] E
+  = കി
+[90] Egyptian General Authority
+  = Egyptian General Authority
+[91] Eid al-Adha
+  = ബലി പെരുന്നാൾ
+[92] Eid al-Fitr
+  = ചെറിയ പെരുന്നാൾ
+[93] Eid al-Ghadīr
+  = ഈദുൽ ഗദീർ
+[94] Estimated times
+  = കണക്കാക്കിയ സമയങ്ങൾ
+[95] Excused
+  = ഒഴിവ്
+[96] Excused (to make up)
+  = ഒഴിവുണ്ട് (ഖളാ വീട്ടണം)
+[97] Fajr
+  = സുബ്ഹ്
+[98] Fajr 15°, Isha 15°
+  = സുബ്ഹ് 15°, ഇശാ 15°
+[99] Fajr 16°, Isha 14°, Maghrib 4°
+  = സുബ്ഹ് 16°, ഇശാ 14°, മഗ്‌രിബ് 4°
+[100] Fajr 17.7°, Isha 14°, Maghrib 4.5°
+  = സുബ്ഹ് 17.7°, ഇശാ 14°, മഗ്‌രിബ് 4.5°
+[101] Fajr 18.2°, Isha 18.2°
+  = സുബ്ഹ് 18.2°, ഇശാ 18.2°
+[102] Fajr 18.5°, Isha 90 min after Maghrib
+  = സുബ്ഹ് 18.5°, ഇശാ മഗ്‌രിബിന് 90 മിനിറ്റ് ശേഷം
+[103] Fajr 18°, Isha 17.5°
+  = സുബ്ഹ് 18°, ഇശാ 17.5°
+[104] Fajr 18°, Isha 17°
+  = സുബ്ഹ് 18°, ഇശാ 17°
+[105] Fajr 18°, Isha 17°, Diyanet offsets
+  = സുബ്ഹ് 18°, ഇശാ 17°, Diyanet ക്രമീകരണങ്ങൾ
+[106] Fajr 18°, Isha 18°
+  = സുബ്ഹ് 18°, ഇശാ 18°
+[107] Fajr 18°, Isha 18°, seasonal adjustment
+  = സുബ്ഹ് 18°, ഇശാ 18°, കാലാനുസൃത ക്രമീകരണം
+[108] Fajr 18°, Isha 90 min after Maghrib
+  = സുബ്ഹ് 18°, ഇശാ മഗ്‌രിബിന് 90 മിനിറ്റ് ശേഷം
+[109] Fajr 18°, Maghrib 4.5°
+  = സുബ്ഹ് 18°, മഗ്‌രിബ് 4.5°
+[110] Fajr 19.5°, Isha 17.5°
+  = സുബ്ഹ് 19.5°, ഇശാ 17.5°
+[111] Fajr 20°, Isha 18°
+  = സുബ്ഹ് 20°, ഇശാ 18°
+[112] Fajr and Isha never cross the midpoint of the night
+  = സുബ്ഹും ഇശാഉം ഒരിക്കലും രാത്രിയുടെ മധ്യബിന്ദു കടക്കില്ല
+[113] Fajr angle
+  = സുബ്ഹ് കോൺ
+[114] Fajr ends at sunrise
+  = സൂര്യോദയത്തോടെ സുബ്ഹ് അവസാനിക്കുന്നു
+[115] Fajr no earlier than the last seventh; Isha no later than the first seventh
+  = സുബ്ഹ് രാത്രിയുടെ അവസാന ഏഴിലൊന്നിനു മുമ്പല്ല; ഇശാ ആദ്യ ഏഴിലൊന്നിനു ശേഷമല്ല
+[116] Fajr precaution
+  = സുബ്ഹ് മുൻകരുതൽ
+[117] Fajr time
+  = സുബ്ഹ് സമയം
+[118] Farḍ
+  = ഫർള്
+[119] Fasted
+  = നോമ്പെടുത്തു
+[120] Fasts
+  = നോമ്പുകൾ
+[121] Fasts to make up
+  = വീട്ടാനുള്ള നോമ്പുകൾ
+[122] First Night of Qadr
+  = ഒന്നാം ലൈലത്തുൽ ഖദ്ർ
+[123] First day of fasting
+  = നോമ്പിന്റെ ആദ്യ ദിവസം
+[124] First quarter
+  = ആദ്യ പാദം
+[125] First ten days of Dhu al-Hijjah
+  = ദുൽ ഹിജ്ജയിലെ ആദ്യ പത്തു ദിവസങ്ങൾ
+[126] First third of the night
+  = രാത്രിയുടെ ആദ്യ മൂന്നിലൊന്ന്
+[127] Follows your location
+  = നിങ്ങളുടെ ലൊക്കേഷൻ പിന്തുടരുന്നു
+[128] Full moon
+  = പൗർണമി
+[129] Guide unavailable
+  = ഗൈഡ് ലഭ്യമല്ല
+[130] Guides
+  = ഗൈഡുകൾ
+[131] Hanafi
+  = ഹനഫി
+[132] Hanbali
+  = ഹമ്പലി
+[133] High-latitude rule
+  = ഉയർന്ന അക്ഷാംശ നിയമം
+[134] Hijri Calendar
+  = ഹിജ്റ കലണ്ടർ
+[135] Hijri date
+  = ഹിജ്റ തീയതി
+[136] Hijri date changes at Maghrib
+  = ഹിജ്റ തീയതി മഗ്‌രിബോടെ മാറുന്നു
+[137] Hijri dates follow the Umm al-Qura calculation; adjust them in Settings to match local moon sighting.
+  = ഹിജ്റ തീയതികൾ Umm al-Qura കണക്കുകൂട്ടൽ പിന്തുടരുന്നു; പ്രാദേശിക മാസപ്പിറവി ദർശനവുമായി യോജിക്കാൻ ക്രമീകരണങ്ങളിൽ മാറ്റുക.
+[138] ISNA
+  = ISNA
+[139] ISNA (North America)
+  = ISNA (വടക്കേ അമേരിക്ക)
+[140] Iftar
+  = നോമ്പുതുറ
+[141] Imam ʿAlī was struck
+  = ഇമാം അലിക്ക് വെട്ടേറ്റു
+[142] Imsak
+  = ഇംസാക്
+[143] In congregation
+  = ജമാഅത്തായി
+[144] Include Shia guides
+  = ശിയാ ഗൈഡുകൾ ഉൾപ്പെടുത്തുക
+[145] Include Sunni guides
+  = സുന്നി ഗൈഡുകൾ ഉൾപ്പെടുത്തുക
+[146] Isha
+  = ഇശാ
+[147] Isha angle
+  = ഇശാ കോൺ
+[148] Isha time
+  = ഇശാ സമയം
+[149] Islamic New Year
+  = ഹിജ്റ പുതുവർഷം
+[150] Islamic midnight
+  = ശർഈ അർധരാത്രി
+[151] It is time for %1$@ (%2$@).
+  = %1$@ സമയമായി (%2$@).
+[152] Jaʿfari
+  = ജഅ്ഫരി
+[153] Jumada al-Akhirah
+  = ജമാദുൽ ആഖിർ
+[154] Jumada al-Ula
+  = ജമാദുൽ ഊലാ
+[155] Jumuʿah
+  = ജുമുഅ
+[156] Juz
+  = ജുസ്ഉകൾ
+[157] Juz %lld
+  = ജുസ്ഉ %lld
+[158] Karachi (Islamic Sciences)
+  = Karachi (ഇസ്‌ലാമിക് സയൻസസ് സർവകലാശാല)
+[159] Keep count of prayers and fasts owed from the past.
+  = മുൻകാലത്ത് വീട്ടാനുള്ള നിസ്കാരങ്ങളുടെയും നോമ്പുകളുടെയും എണ്ണം സൂക്ഷിക്കുക.
+[160] Kuwait
+  = Kuwait
+[161] Language
+  = ഭാഷ
+[162] Last 30 days
+  = കഴിഞ്ഞ 30 ദിവസം
+[163] Last 30 days by prayer
+  = കഴിഞ്ഞ 30 ദിവസം, നിസ്കാരം തിരിച്ച്
+[164] Last 7 days
+  = കഴിഞ്ഞ 7 ദിവസം
+[165] Last quarter
+  = അവസാന പാദം
+[166] Last ten nights
+  = അവസാന പത്തു രാവുകൾ
+[167] Last third begins
+  = അവസാന മൂന്നിലൊന്ന് ആരംഭിക്കുന്നു
+[168] Last third of the night
+  = രാത്രിയുടെ അവസാന മൂന്നിലൊന്ന്
+[169] Leva Institute, Qum
+  = ലേവ ഇൻസ്റ്റിറ്റ്യൂട്ട്, ഖും
+[170] Loading the Quran…
+  = ഖുർആൻ ലോഡ് ചെയ്യുന്നു…
+[171] Location
+  = ലൊക്കേഷൻ
+[172] Mabʿath: the beginning of the Prophet's ﷺ mission
+  = മബ്അസ്: നബി ﷺയുടെ ദൗത്യത്തിന്റെ ആരംഭം
+[173] Maghrib
+  = മഗ്‌രിബ്
+[174] Maghrib angle
+  = മഗ്‌രിബ് കോൺ
+[175] Maghrib time
+  = മഗ്‌രിബ് സമയം
+[176] Make-up prayers
+  = ഖളാ നിസ്കാരങ്ങൾ
+[177] Maliki
+  = മാലികി
+[178] Mark %@ as prayed
+  = %@ നിസ്കരിച്ചതായി അടയാളപ്പെടുത്തുക
+[179] Martyrdom of Fāṭima al-Zahrāʾ
+  = ഫാത്വിമ സഹ്റായുടെ ശഹാദത്ത്
+[180] Martyrdom of Imam Jaʿfar al-Ṣādiq
+  = ഇമാം ജഅ്ഫർ സ്വാദിഖിന്റെ ശഹാദത്ത്
+[181] Martyrdom of Imam Muḥammad al-Bāqir
+  = ഇമാം മുഹമ്മദ് ബാഖിറിന്റെ ശഹാദത്ത്
+[182] Martyrdom of Imam Muḥammad al-Jawād
+  = ഇമാം മുഹമ്മദ് ജവാദിന്റെ ശഹാദത്ത്
+[183] Martyrdom of Imam Mūsā al-Kāẓim
+  = ഇമാം മൂസാ കാളിമിന്റെ ശഹാദത്ത്
+[184] Martyrdom of Imam al-Ḥasan
+  = ഇമാം ഹസന്റെ ശഹാദത്ത്
+[185] Martyrdom of Imam al-Ḥasan al-ʿAskarī
+  = ഇമാം ഹസൻ അസ്കരിയുടെ ശഹാദത്ത്
+[186] Martyrdom of Imam ʿAlī
+  = ഇമാം അലിയുടെ ശഹാദത്ത്
+[187] Martyrdom of Imam ʿAlī al-Hādī
+  = ഇമാം അലി ഹാദിയുടെ ശഹാദത്ത്
+[188] Martyrdom of Imam ʿAlī al-Riḍā
+  = ഇമാം അലി രിളായുടെ ശഹാദത്ത്
+[189] Martyrdom of Imam ʿAlī al-Sajjād
+  = ഇമാം അലി സജ്ജാദിന്റെ ശഹാദത്ത്
+[190] Meccan
+  = മക്കി
+[191] Medinan
+  = മദനി
+[192] Method
+  = രീതി
+[193] Middle of the night
+  = രാത്രിയുടെ മധ്യം
+[194] Midnight sun: the sun doesn't set
+  = അർധരാത്രി സൂര്യൻ: സൂര്യൻ അസ്തമിക്കുന്നില്ല
+[195] Minutes after Maghrib
+  = മഗ്‌രിബിനു ശേഷം മിനിറ്റുകൾ
+[196] Minutes after sunset
+  = സൂര്യാസ്തമയത്തിനു ശേഷം മിനിറ്റുകൾ
+[197] Missed
+  = നഷ്ടമായി
+[198] Missed, no make-up owed
+  = നഷ്ടമായി, ഖളാ ഇല്ല
+[199] Moonsighting Committee
+  = Moonsighting Committee
+[200] More
+  = കൂടുതൽ
+[201] Morning (ḍuḥā)
+  = പൂർവാഹ്നം (ളുഹാ)
+[202] Most virtuous days of the year
+  = വർഷത്തിലെ ഏറ്റവും ശ്രേഷ്ഠമായ ദിനങ്ങൾ
+[203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
+  = ഏതു നിമിഷവും സൂര്യൻ എവിടെയാണെന്ന് കാണാൻ ഡയലിനു കുറുകെ പോയിന്റർ നീക്കുക. ഏറ്റവും ഉയർന്ന ബിന്ദു ഉച്ചസ്ഥാനമാണ് (ഉറൂജ്); ളുഹ്ർ അതിനു തൊട്ടുപിന്നാലെ ആരംഭിക്കുന്നു.
+[204] Mubāhala
+  = മുബാഹല
+[205] Muharram
+  = മുഹർറം
+[206] Muslim World League
+  = Muslim World League
+[207] N
+  = വ
+[208] NE
+  = വകി
+[209] NW
+  = വപ
+[210] Najaf (Sistani's office)
+  = നജഫ് (സീസ്താനിയുടെ ഓഫീസ്)
+[211] Nearest day with a sunrise and sunset
+  = സൂര്യോദയവും അസ്തമയവുമുള്ള ഏറ്റവും അടുത്ത ദിവസം
+[212] Nearest place with a day and a night
+  = പകലും രാത്രിയുമുള്ള ഏറ്റവും അടുത്ത സ്ഥലം
+[213] New moon
+  = അമാവാസി
+[214] Next
+  = അടുത്തത്
+[215] Next prayer
+  = അടുത്ത നിസ്കാരം
+[216] Next surah
+  = അടുത്ത സൂറത്ത്
+[217] Night portion derived from the twilight angle (angle ÷ 60)
+  = സന്ധ്യാകോണിൽനിന്ന് കണക്കാക്കുന്ന രാത്രിഭാഗം (കോൺ ÷ 60)
+[218] Night · Isha time
+  = രാത്രി · ഇശാ സമയം
+[219] No ads, now or ever. No account is needed, and your prayer times are worked out on your device.
+  = പരസ്യങ്ങളില്ല, ഇപ്പോഴുമില്ല, ഇനി ഒരിക്കലുമുണ്ടാകില്ല. അക്കൗണ്ട് ആവശ്യമില്ല; നിങ്ങളുടെ നിസ്കാര സമയങ്ങൾ നിങ്ങളുടെ ഉപകരണത്തിൽത്തന്നെയാണ് കണക്കാക്കുന്നത്.
+[220] No particular school
+  = പ്രത്യേക മദ്ഹബ് ഇല്ല
+[221] Noon shadow
+  = ഉച്ചനിഴൽ
+[222] Not in this recitation
+  = ഈ പാരായണത്തിൽ ഇല്ല
+[223] Not logged
+  = രേഖപ്പെടുത്തിയിട്ടില്ല
+[224] Notes
+  = കുറിപ്പുകൾ
+[225] On this device
+  = ഈ ഉപകരണത്തിൽ
+[226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
+  = അയ്യാമുൽ ബീളിൽ (വെളുത്ത ദിനങ്ങൾ) ഒന്ന്, നോമ്പ് സുന്നത്തുള്ള ദിനം
+[227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
+  = ഈ സെറ്റിലെ ഒരു സൂറത്ത്, അൽ-മുഅ്മിനൂൻ (23), Assabile-ൽ നിന്നുള്ളതാണ്; GitHub-ലെ Urooj-ന്റെ പകർപ്പിൽ നിന്നാണ് അത് പ്ലേ ചെയ്യുന്നത്.
+[228] One-seventh above 48°, middle of the night below
+  = 48°-നു മുകളിൽ ഏഴിലൊന്ന്, താഴെ രാത്രിയുടെ മധ്യം
+[229] One-seventh of the night
+  = രാത്രിയുടെ ഏഴിലൊന്ന്
+[230] Passing of the Prophet ﷺ
+  = നബി ﷺയുടെ വഫാത്ത്
+[231] Pause
+  = താൽക്കാലികമായി നിർത്തുക
+[232] Pause recitation
+  = പാരായണം താൽക്കാലികമായി നിർത്തുക
+[233] Play
+  = പ്ലേ ചെയ്യുക
+[234] Play from this ayah
+  = ഈ ആയത്തിൽ നിന്ന് പ്ലേ ചെയ്യുക
+[235] Play recitation
+  = പാരായണം പ്ലേ ചെയ്യുക
+[236] Polar night: the sun doesn't rise
+  = ധ്രുവരാത്രി: സൂര്യൻ ഉദിക്കുന്നില്ല
+[237] Prayed in congregation
+  = ജമാഅത്തായി നിസ്കരിച്ചു
+[238] Prayed late (qadaʾ)
+  = വൈകി നിസ്കരിച്ചു (ഖളാ)
+[239] Prayed on time
+  = കൃത്യസമയത്ത് നിസ്കരിച്ചു
+[240] Prayer Tracker
+  = നിസ്കാര ട്രാക്കർ
+[241] Prayer While Travelling
+  = യാത്രയിലെ നിസ്കാരം
+[242] Prayer alerts
+  = നിസ്കാര അറിയിപ്പുകൾ
+[243] Prayer at High Latitudes
+  = ഉയർന്ന അക്ഷാംശങ്ങളിലെ നിസ്കാരം
+[244] Prayer times
+  = നിസ്കാര സമയങ്ങൾ
+[245] Prayers
+  = നിസ്കാരങ്ങൾ
+[246] Preview
+  = പ്രിവ്യൂ
+[247] Previous
+  = മുമ്പത്തേത്
+[248] Previous surah
+  = മുമ്പത്തെ സൂറത്ത്
+[249] Privacy Policy
+  = സ്വകാര്യതാ നയം
+[250] Qatar
+  = Qatar
+[251] Qibla
+  = ഖിബ്‌ല
+[252] Quran
+  = ഖുർആൻ
+[253] Quran text
+  = ഖുർആൻ പാഠം
+[254] Rabiʿ al-Awwal
+  = റബീഉൽ അവ്വൽ
+[255] Rabiʿ al-Thani
+  = റബീഉൽ ആഖിർ
+[256] Rajab
+  = റജബ്
+[257] Ramadan
+  = റമദാൻ
+[258] Ramadan %@
+  = റമദാൻ %@
+[259] Ramadan begins
+  = റമദാൻ ആരംഭം
+[260] Recitations
+  = പാരായണങ്ങൾ
+[261] Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.
+  = പാരായണങ്ങൾ mp3quran.net-ൽ നിന്നുള്ളതാണ്; അതിന്റെ റെക്കോർഡിംഗുകൾ ആർക്കും പങ്കിടാൻ അത് അനുവദിക്കുന്നു. Urooj അവ മാറ്റമില്ലാതെ പ്ലേ ചെയ്യുന്നു.
+[262] Reciter
+  = ഖാരി
+[263] Recommended fast
+  = സുന്നത്തായ നോമ്പ്
+[264] Recommended fast before ʿAshura
+  = ആശൂറാഇനു മുമ്പുള്ള സുന്നത്തായ നോമ്പ്
+[265] Recommended fast for non-pilgrims
+  = ഹജ്ജിനു പോകാത്തവർക്ക് സുന്നത്തായ നോമ്പ്
+[266] References
+  = അവലംബങ്ങൾ
+[267] Remove bookmark
+  = ബുക്ക്മാർക്ക് നീക്കുക
+[268] Remove one
+  = ഒന്ന് കുറയ്ക്കുക
+[269] Repeat %lld times
+  = %lld തവണ ആവർത്തിക്കുക
+[270] Report an error in the translation
+  = പരിഭാഷയിലെ പിശക് അറിയിക്കുക
+[271] S
+  = തെ
+[272] SE
+  = തെകി
+[273] SW
+  = തെപ
+[274] Safar
+  = സ്വഫർ
+[275] Salafi (Ahl al-Hadith)
+  = സലഫി (അഹ്‌ലുൽ ഹദീസ്)
+[276] Same as device
+  = ഉപകരണത്തിലേതുപോലെ
+[277] School (madhhab)
+  = മദ്ഹബ്
+[278] Search
+  = തിരയുക
+[279] Search surahs and ayahs
+  = സൂറത്തുകളും ആയത്തുകളും തിരയുക
+[280] Second Night of Qadr
+  = രണ്ടാം ലൈലത്തുൽ ഖദ്ർ
+[281] See the sun's path in the sky
+  = ആകാശത്ത് സൂര്യന്റെ പാത കാണുക
+[282] Seek Laylat al-Qadr on the odd nights
+  = ഒറ്റയായ രാവുകളിൽ ലൈലത്തുൽ ഖദ്ർ അന്വേഷിക്കുക
+[283] Set location
+  = ലൊക്കേഷൻ സജ്ജീകരിക്കുക
+[284] Settings
+  = ക്രമീകരണങ്ങൾ
+[285] Shadow = 2× object (later Asr)
+  = നിഴൽ = വസ്തുവിന്റെ 2× (പിന്നീടുള്ള അസ്ർ)
+[286] Shafiʿi
+  = ശാഫിഈ
+[287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
+  = ശാഫിഈ, മാലികി, ഹമ്പലി: നിഴൽ = വസ്തുവിന്റെ 1×
+[288] Shawwal
+  = ശവ്വാൽ
+[289] Shaʿban
+  = ശഅ്ബാൻ
+[290] Shia (Jaʿfari)
+  = ശിയാ (ജഅ്ഫരി)
+[291] Shia guides
+  = ശിയാ ഗൈഡുകൾ
+[292] Shia times
+  = ശിയാ സമയങ്ങൾ
+[293] Show Asr (prime time)
+  = അസ്ർ (ശ്രേഷ്ഠ സമയം) കാണിക്കുക
+[294] Show Isha
+  = ഇശാ കാണിക്കുക
+[295] Show all
+  = എല്ലാം കാണിക്കുക
+[296] Show fewer
+  = കുറച്ച് കാണിക്കുക
+[297] Show no times
+  = സമയങ്ങൾ കാണിക്കേണ്ട
+[298] Singapore (MUIS)
+  = Singapore (MUIS)
+[299] Standard
+  = സാധാരണ
+[300] Suhoor ends
+  = അത്താഴ സമയം അവസാനിക്കുന്നു
+[301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
+  = നിങ്ങളുടെ കണക്കുകൂട്ടൽ ക്രമീകരണങ്ങൾ പ്രകാരം, അത്താഴ സമയം സുബ്ഹോടെ അവസാനിക്കുന്നു, നോമ്പുതുറ മഗ്‌രിബിനാണ്. റമദാനിന്റെ ആരംഭവും അവസാനവും ഹിജ്റ കലണ്ടർ പിന്തുടരുന്നു; നിങ്ങളുടെ സമൂഹത്തിന്റെ മാസപ്പിറവി ദർശനവുമായി യോജിക്കാൻ ക്രമീകരണങ്ങളിൽ അത് മാറ്റുക.
+[302] Sun
+  = സൂര്യൻ
+[303] Sun %.0f degrees above the horizon. %@.
+  = സൂര്യൻ ചക്രവാളത്തിന് %1$.0f ഡിഗ്രി മുകളിൽ. %2$@.
+[304] Sun %.0f degrees below the horizon. %@.
+  = സൂര്യൻ ചക്രവാളത്തിന് %1$.0f ഡിഗ്രി താഴെ. %2$@.
+[305] Sun at its zenith (zawāl)
+  = സൂര്യൻ ഉച്ചസ്ഥാനത്ത് (സവാൽ)
+[306] Sunnah after
+  = ശേഷമുള്ള സുന്നത്ത്
+[307] Sunnah before
+  = മുമ്പുള്ള സുന്നത്ത്
+[308] Sunnah of Prayer
+  = നിസ്കാരത്തിലെ സുന്നത്തുകൾ
+[309] Sunni
+  = സുന്നി
+[310] Sunni guides
+  = സുന്നി ഗൈഡുകൾ
+[311] Sunrise
+  = സൂര്യോദയം
+[312] Sunset
+  = സൂര്യാസ്തമയം
+[313] Support
+  = പിന്തുണ
+[314] Surahs
+  = സൂറത്തുകൾ
+[315] Tahajjud (night prayer)
+  = തഹജ്ജുദ് (രാത്രി നിസ്കാരം)
+[316] Taraweeh
+  = തറാവീഹ്
+[317] Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.
+  = തറാവീഹ് റെക്കോർഡിംഗുകൾ QuranicAudio.com (Quran Foundation)-ൽ നിന്നുള്ളതാണ്. Urooj അവ മാറ്റമില്ലാതെ പ്ലേ ചെയ്യുന്നു.
+[318] Tasuʿa
+  = താസൂആ
+[319] Tehran (Geophysics)
+  = Tehran (ജിയോഫിസിക്സ് ഇൻസ്റ്റിറ്റ്യൂട്ട്)
+[320] The Prayer in Jaʿfari Practice
+  = ജഅ്ഫരി രീതിയിലെ നിസ്കാരം
+[321] The Quran text could not be loaded.
+  = ഖുർആൻ പാഠം ലോഡ് ചെയ്യാനായില്ല.
+[322] The Sun
+  = സൂര്യൻ
+[323] The download didn't finish. Check your connection and try again.
+  = ഡൗൺലോഡ് പൂർത്തിയായില്ല. നിങ്ങളുടെ കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.
+[324] The downloaded file didn't match the published translation, so it wasn't kept.
+  = ഡൗൺലോഡ് ചെയ്ത ഫയൽ പ്രസിദ്ധീകരിച്ച പരിഭാഷയുമായി പൊരുത്തപ്പെട്ടില്ല, അതിനാൽ അത് സൂക്ഷിച്ചില്ല.
+[325] The guide's content couldn't be loaded.
+  = ഗൈഡിന്റെ ഉള്ളടക്കം ലോഡ് ചെയ്യാനായില്ല.
+[326] The guides don't cover this yet
+  = ഗൈഡുകൾ ഇതുവരെ ഈ വിഷയം ഉൾക്കൊള്ളുന്നില്ല
+[327] The method's conventional Isha angle
+  = രീതിയുടെ പതിവ് ഇശാ കോൺ
+[328] The recitation couldn't be loaded. Check your connection and try again.
+  = പാരായണം ലോഡ് ചെയ്യാനായില്ല. നിങ്ങളുടെ കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.
+[329] Third Night of Qadr
+  = മൂന്നാം ലൈലത്തുൽ ഖദ്ർ
+[330] This ayah doesn't exist
+  = ഈ ആയത്ത് നിലവിലില്ല
+[331] This device has no compass. Face %lld° from north.
+  = ഈ ഉപകരണത്തിൽ കോമ്പസ് ഇല്ല. വടക്കുനിന്ന് %lld° ദിശയിലേക്ക് തിരിയുക.
+[332] Times are computed on your device from the sun's position. For congregational prayers, follow your masjid's timetable.
+  = സൂര്യന്റെ സ്ഥാനത്തെ അടിസ്ഥാനമാക്കി നിങ്ങളുടെ ഉപകരണത്തിലാണ് സമയങ്ങൾ കണക്കാക്കുന്നത്. ജമാഅത്ത് നിസ്കാരങ്ങൾക്ക് നിങ്ങളുടെ പള്ളിയുടെ സമയപ്പട്ടിക പിന്തുടരുക.
+[333] Times shown
+  = കാണിക്കുന്ന സമയങ്ങൾ
+[334] Timetable
+  = സമയപ്പട്ടിക
+[335] Today
+  = ഇന്ന്
+[336] Tomorrow
+  = നാളെ
+[337] Tracker
+  = ട്രാക്കർ
+[338] Tradition
+  = പാരമ്പര്യം
+[339] Translation
+  = പരിഭാഷ
+[340] Translations
+  = പരിഭാഷകൾ
+[341] Translations download from QuranEnc.com exactly as published. QuranEnc sees the request like any website visit; Urooj adds nothing about you.
+  = പരിഭാഷകൾ QuranEnc.com-ൽ നിന്ന് പ്രസിദ്ധീകരിച്ചതുപോലെ തന്നെ ഡൗൺലോഡ് ആകുന്നു. QuranEnc ഈ അഭ്യർത്ഥനയെ ഏതൊരു വെബ്സൈറ്റ് സന്ദർശനവും പോലെയാണ് കാണുന്നത്; Urooj നിങ്ങളെക്കുറിച്ച് ഒന്നും ചേർക്കുന്നില്ല.
+[342] Try again
+  = വീണ്ടും ശ്രമിക്കുക
+[343] Turn on prayer alerts
+  = നിസ്കാര അറിയിപ്പുകൾ ഓണാക്കുക
+[344] Twilight angle
+  = സന്ധ്യാകോൺ
+[345] Type a number
+  = ഒരു സംഖ്യ ടൈപ്പ് ചെയ്യുക
+[346] Umm al-Qura (Makkah)
+  = Umm al-Qura (മക്ക)
+[347] Until shortly before Dhuhr
+  = ളുഹ്റിന് അല്പം മുമ്പ് വരെ
+[348] Up now: %.0f° high, %@
+  = ഇപ്പോൾ ആകാശത്ത്: %1$.0f° ഉയരം, %2$@
+[349] Upcoming
+  = വരാനിരിക്കുന്നവ
+[350] Update to version %@
+  = പതിപ്പ് %@-ലേക്ക് അപ്ഡേറ്റ് ചെയ്യുക
+[351] Urooj
+  = Urooj
+[352] Urooj %@
+  = Urooj %@
+[353] Use my location
+  = എന്റെ ലൊക്കേഷൻ ഉപയോഗിക്കുക
+[354] Version %@
+  = പതിപ്പ് %@
+[355] W
+  = പ
+[356] Waning crescent
+  = ക്ഷയിക്കുന്ന ചന്ദ്രക്കല
+[357] Waning gibbous
+  = ക്ഷയിക്കുന്ന മുക്കാൽ ചന്ദ്രൻ
+[358] Waxing crescent
+  = വളരുന്ന ചന്ദ്രക്കല
+[359] Waxing gibbous
+  = വളരുന്ന മുക്കാൽ ചന്ദ്രൻ
+[360] What the schools say
+  = മദ്ഹബുകളുടെ അഭിപ്രായങ്ങൾ
+[361] Which school (madhhab) do you follow?
+  = നിങ്ങൾ ഏത് മദ്ഹബാണ് പിന്തുടരുന്നത്?
+[362] Which tradition do you follow?
+  = നിങ്ങൾ ഏത് പാരമ്പര്യമാണ് പിന്തുടരുന്നത്?
+[363] Witr
+  = വിത്ർ
+[364] Witr is listed for those who make it up; schools differ on whether it is required.
+  = ഖളാ വീട്ടുന്നവർക്കായി വിത്ർ ഉൾപ്പെടുത്തിയിരിക്കുന്നു; അത് നിർബന്ധമാണോ എന്നതിൽ മദ്ഹബുകൾക്കിടയിൽ അഭിപ്രായവ്യത്യാസമുണ്ട്.
+[365] Wudu and Tayammum
+  = വുളുവും തയമ്മുമും
+[366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
+  = യാസിർ അദ്ദോസരിയുടെ 1425-ലെ തറാവീഹ് റെക്കോർഡിംഗുകൾ %@-ന്റെ അനുമതിയോടെ നൽകുന്നതാണ്. Urooj അവ മാറ്റമില്ലാതെ പ്ലേ ചെയ്യുന്നു.
+[367] You are facing the Qibla
+  = നിങ്ങൾ ഖിബ്‌ലയെ അഭിമുഖീകരിക്കുന്നു
+[368] You can change this any time in Settings.
+  = ഇത് എപ്പോൾ വേണമെങ്കിലും ക്രമീകരണങ്ങളിൽ മാറ്റാം.
+[369] Your own Fajr, Isha and Maghrib settings
+  = സുബ്ഹ്, ഇശാ, മഗ്‌രിബ് എന്നിവയ്ക്കുള്ള നിങ്ങളുടെ സ്വന്തം ക്രമീകരണങ്ങൾ
+[370] Your school
+  = നിങ്ങളുടെ മദ്ഹബ്
+[371] Zenith
+  = ഉച്ചസ്ഥാനം
+[372] at %@
+  = %@ മണിക്ക്
+[373] in %lld days
+  = %lld ദിവസത്തിനകം
+[374] ʿAshura
+  = ആശൂറാഅ്
+[375] ʿĀshūrāʾ: martyrdom of Imam al-Ḥusayn
+  = ആശൂറാഅ്: ഇമാം ഹുസൈന്റെ ശഹാദത്ത്
+[376] %+ld min
+  = %+ld മിനിറ്റ്
+[377] %.0f° high · %.0f° %@
+  = %1$.0f° ഉയരം · %2$.0f° %3$@
+[378] %.1f km away
+  = %.1f കി.മീ. അകലെ
+[379] %.1f× height
+  = ഉയരത്തിന്റെ %.1f×
+[380] %1$@ begin at %2$@.
+  = %1$@ %2$@-ന് ആരംഭിക്കുന്നു.
+[381] %1$@ begins at %2$@.
+  = %1$@ ആരംഭം: %2$@.
+[382] %1$@ ends in %2$@ minutes
+  = %1$@ ഇനി %2$@ മിനിറ്റിൽ അവസാനിക്കും
+[383] %1$@ in %2$@ min
+  = %1$@ ഇനി %2$@ മിനിറ്റിൽ
+[384] %1$@ · %2$@ parts
+  = %1$@ · %2$@ ഭാഗങ്ങൾ
+[385] %@ a year · just you, on all your devices
+  = വർഷത്തിൽ %@ · നിങ്ങൾക്ക് മാത്രം, നിങ്ങളുടെ എല്ലാ ഉപകരണങ്ങളിലും
+[386] %@ a year · up to 6 family members
+  = വർഷത്തിൽ %@ · 6 കുടുംബാംഗങ്ങൾ വരെ
+[387] %@ adhan
+  = %@ ബാങ്ക്
+[388] %@ after
+  = %@ എത്ര മിനിറ്റ് കഴിഞ്ഞ്
+[389] %@ after sunrise
+  = സൂര്യോദയത്തിന് %@ ശേഷം
+[390] %@ before Fajr
+  = സുബ്ഹിന് %@ മുമ്പ്
+[391] %@ has no recording of this surah. Choose another reciter in Reading options.
+  = %@-ന്റെ ഈ സൂറത്തിന്റെ റെക്കോർഡിംഗ് ഇല്ല. വായനാ ഓപ്ഷനുകളിൽ മറ്റൊരു ഖാരിയെ തിരഞ്ഞെടുക്കുക.
+[392] %@ iqamah
+  = %@ ഇഖാമത്ത്
+[393] %@ iqamah %@
+  = %1$@ ഇഖാമത്ത് %2$@
+[394] %@ is at %@, in %@.
+  = %1$@ സമയം %2$@, ഇനി %3$@.
+[395] %@ km
+  = %@ കി.മീ.
+[396] %@ once · extras for life
+  = ഒറ്റത്തവണ %@ · ആജീവനാന്തം അധിക സൗകര്യങ്ങൾ
+[397] %@ once · extras for life, for up to 6 family members
+  = ഒറ്റത്തവണ %@ · 6 കുടുംബാംഗങ്ങൾക്ക് വരെ ആജീവനാന്തം അധിക സൗകര്യങ്ങൾ
+[398] %@ today is at %@.
+  = ഇന്നത്തെ %1$@ സമയം: %2$@.
+[399] %@ today is at %@. Iqamah at %@ is at %@.
+  = ഇന്നത്തെ %1$@ സമയം: %2$@. %3$@-ൽ ഇഖാമത്ത്: %4$@.
+[400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = %@. 48° അക്ഷാംശത്തിനു മുകളിൽ, വേനൽക്കാലത്ത് സുബ്ഹിന്റെയും ഇശാഇന്റെയും സന്ധ്യാവെളിച്ചം അപ്രത്യക്ഷമാകാം; ഉയർന്ന അക്ഷാംശ നിയമം ആ സമയങ്ങളെ ന്യായമായ പരിധിയിൽ നിർത്തുന്നു.
+[401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
+  = %@. നിങ്ങളുടെ Mac-ൽ കണക്കാക്കിയത്; നിങ്ങളുടെ പള്ളിയുടെ സമയപ്പട്ടിക ഏതാനും മിനിറ്റ് വ്യത്യാസപ്പെട്ടേക്കാം.
+[402] %@: %@ (Fajr %@, sunrise %@)
+  = %@: %@ (സുബ്ഹ് %@, സൂര്യോദയം %@)
+[403] %@: %@. Click to toggle; open the menu for more.
+  = %1$@: %2$@. മാറ്റാൻ ക്ലിക്ക് ചെയ്യുക; കൂടുതൽ ഓപ്ഷനുകൾക്ക് മെനു തുറക്കുക.
+[404] %@° N
+  = %@° വടക്ക്
+[405] %@° S
+  = %@° തെക്ക്
+[406] %@’s timetable is running out
+  = %@ സമയപ്പട്ടിക തീരാറായി
+[407] %lld adjusted
+  = %lld എണ്ണം ക്രമീകരിച്ചു
+[408] %lld days
+  = %lld ദിവസം
+[409] %lld days · shared %@
+  = %1$lld ദിവസം · പങ്കിട്ടത് %2$@
+[410] %lld days · shared %@ · %lld confirmed
+  = %1$lld ദിവസം · പങ്കിട്ടത് %2$@ · സ്ഥിരീകരിച്ചവർ: %3$lld
+[411] %lld km
+  = %lld കി.മീ.
+[412] %lld m away
+  = %lld മീ. അകലെ
+[413] %lld min after Fajr begins
+  = സുബ്ഹ് തുടങ്ങി %lld മിനിറ്റ് കഴിഞ്ഞ്
+[414] %lld min after Maghrib
+  = മഗ്‌രിബിന് %lld മിനിറ്റ് ശേഷം
+[415] %lld min after sunrise
+  = സൂര്യോദയത്തിന് %lld മിനിറ്റ് ശേഷം
+[416] %lld min after sunset
+  = സൂര്യാസ്തമയത്തിന് %lld മിനിറ്റ് ശേഷം
+[417] %lld min before Fajr
+  = സുബ്ഹിന് %lld മിനിറ്റ് മുമ്പ്
+[418] %lld min before sunrise
+  = സൂര്യോദയത്തിന് %lld മിനിറ്റ് മുമ്പ്
+[419] %lld of %lld
+  = %2$lld-ൽ %1$lld
+[420] %lld of 5
+  = 5-ൽ %lld
+[421] %lld of these days are in the past or more than two months ahead and won't be kept.
+  = ഇവയിൽ %lld ദിവസം കഴിഞ്ഞുപോയതോ രണ്ടു മാസത്തിലധികം മുന്നിലുള്ളതോ ആയതിനാൽ സൂക്ഷിക്കില്ല.
+[422] %lld on time, %lld late, %lld missed
+  = കൃത്യസമയത്ത് %lld, വൈകി %lld, നഷ്ടമായത് %lld
+[423] %lld other events (talks, classes and the like) were left out.
+  = മറ്റ് %lld പരിപാടികൾ (പ്രഭാഷണങ്ങൾ, ക്ലാസുകൾ തുടങ്ങിയവ) ഒഴിവാക്കി.
+[424] %lld parts
+  = %lld ഭാഗങ്ങൾ
+[425] %lld times
+  = %lld സമയങ്ങൾ
+[426] %lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.
+  = %lld സമയങ്ങൾ എല്ലാ ദിവസത്തേക്കും അച്ചടിച്ചിരുന്നില്ല (ലയിപ്പിച്ച സെല്ലുകൾ), അതിനാൽ അവ അടുത്ത ദിവസങ്ങളിൽനിന്ന് പൂരിപ്പിച്ചു. അവ താഴെ ചാരനിറത്തിൽ കാണിച്ചിരിക്കുന്നു.
+[427] %lldh %@m
+  = %1$lldമ %2$@മി
+[428] %lldm
+  = %lldമി
+[429] (estimated: twilight lasts all night)
+  = (ഏകദേശം: സന്ധ്യാവെളിച്ചം രാത്രി മുഴുവൻ നീളുന്നു)
+[430] +%lld days
+  = +%lld ദിവസം
+[431] +%lld minutes
+  = +%lld മിനിറ്റ്
+[432] -%lld days
+  = -%lld ദിവസം
+[433] 0 min
+  = 0 മിനിറ്റ്
+[434] 2, 4 or 6 counts when you stop at the end of the ayah.
+  = ആയത്തിന്റെ അവസാനം നിർത്തുമ്പോൾ 2, 4 അല്ലെങ്കിൽ 6 ഹറകത്ത്.
+[435] 30 days
+  = 30 ദിവസം
+[436] 4 or 5 counts.
+  = 4 അല്ലെങ്കിൽ 5 ഹറകത്ത്.
+[437] 6 counts (the letter ayn: 4 or 6).
+  = 6 ഹറകത്ത് (ഐൻ അക്ഷരം: 4 അല്ലെങ്കിൽ 6).
+[438] 7 days
+  = 7 ദിവസം
+[439] A constant compass bearing, as drawn on a flat map. A minority practice, shown for information.
+  = പരന്ന ഭൂപടത്തിൽ വരയ്ക്കുന്നതുപോലെ സ്ഥിരമായ ഒരു കോമ്പസ് ദിശ. ഇത് ഒരു ന്യൂനപക്ഷ രീതിയാണ്, വിവരത്തിനായി കാണിക്കുന്നു.
+[440] A free trial becomes a paid subscription unless you cancel at least 24 hours before it ends.
+  = സൗജന്യ ട്രയൽ അവസാനിക്കുന്നതിന് കുറഞ്ഞത് 24 മണിക്കൂർ മുമ്പ് റദ്ദാക്കിയില്ലെങ്കിൽ, അത് പണമടച്ചുള്ള സബ്‌സ്ക്രിപ്ഷനായി മാറും.
+[441] A nasal sound held for 2 counts.
+  = മൂക്കിലൂടെയുള്ള ശബ്ദം, 2 ഹറകത്ത് നീളത്തിൽ.
+[442] A note of thanks after you support, and a small Supporter mark in Settings.
+  = പിന്തുണച്ചതിനുശേഷം ഒരു നന്ദിക്കുറിപ്പ്, ക്രമീകരണങ്ങളിൽ ഒരു ചെറിയ സപ്പോർട്ടർ മുദ്ര.
+[443] A precaution before dawn for fasting, not a ruling.
+  = നോമ്പിനായി പ്രഭാതത്തിനു മുമ്പുള്ള ഒരു മുൻകരുതൽ, ഒരു വിധിയല്ല.
+[444] A real alarm each morning that moves with the time of Fajr.
+  = എല്ലാ പ്രഭാതത്തിലും സുബ്ഹിന്റെ സമയത്തിനൊപ്പം മാറുന്ന യഥാർത്ഥ അലാറം.
+[445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
+  = എല്ലാ ദിവസവും സുബ്ഹിനൊപ്പം മാറുന്ന യഥാർത്ഥ അലാറം. ഫോൺ സൈലന്റിലാണെങ്കിലും അലാറത്തിന്റെ ശബ്ദനിലയിൽ മുഴങ്ങും.
+[446] A reminder to read Sūrat al-Kahf today.
+  = ഇന്ന് സൂറത്തുൽ കഹ്ഫ് ഓതാനുള്ള ഓർമപ്പെടുത്തൽ.
+[447] A thank-you and a Supporter mark
+  = ഒരു നന്ദിക്കുറിപ്പും സപ്പോർട്ടർ മുദ്രയും
+[448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = %2$@-ൽനിന്ന് ഏകദേശം %1$@ കി.മീ. യാത്രയിൽ നിസ്കാരം ചുരുക്കുകയോ ഒരുമിച്ചാക്കുകയോ ചെയ്യാമോ, എങ്ങനെ എന്നതിൽ മദ്ഹബുകൾക്കിടയിൽ അഭിപ്രായവ്യത്യാസമുണ്ട്; നിങ്ങളുടെ മദ്ഹബ് പിന്തുടരുകയോ നിങ്ങളുടെ ഇമാമിനോട് ചോദിക്കുകയോ ചെയ്യുക.
+[449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = വീട്ടിൽനിന്ന് ഏകദേശം %@ കി.മീ. യാത്രയിൽ നിസ്കാരം ചുരുക്കുകയോ ഒരുമിച്ചാക്കുകയോ ചെയ്യാമോ, എങ്ങനെ എന്നതിൽ മദ്ഹബുകൾക്കിടയിൽ അഭിപ്രായവ്യത്യാസമുണ്ട്; നിങ്ങളുടെ മദ്ഹബ് പിന്തുടരുകയോ നിങ്ങളുടെ ഇമാമിനോട് ചോദിക്കുകയോ ചെയ്യുക.
+[450] About this text
+  = ഈ പാഠത്തെക്കുറിച്ച്
+[451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = 48° അക്ഷാംശത്തിനു മുകളിൽ, വേനൽക്കാലത്ത് സുബ്ഹിന്റെയും ഇശാഇന്റെയും സന്ധ്യാവെളിച്ചം അപ്രത്യക്ഷമാകാം; ഉയർന്ന അക്ഷാംശ നിയമം ആ സമയങ്ങളെ ന്യായമായ പരിധിയിൽ നിർത്തുന്നു.
+[452] Accent colours for the app, the widgets and Apple Watch.
+  = ആപ്പിനും വിജറ്റുകൾക്കും Apple Watch-നും ആക്സന്റ് നിറങ്ങൾ.
+[453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
+  = iPhone-നും Apple Watch-നുമായി കൃത്യമായ നിസ്കാര സമയങ്ങൾ, ഖിബ്‌ല, നിസ്കാര ട്രാക്കർ — നിങ്ങളുടെ ഉപകരണത്തിൽത്തന്നെ കണക്കാക്കുന്നു.
+[454] Actions for %@
+  = %@-നുള്ള പ്രവർത്തനങ്ങൾ
+[455] Add
+  = ചേർക്കുക
+[456] Add Urooj to your Home Screen or Lock Screen, and to any watch face as a complication.
+  = Urooj നിങ്ങളുടെ ഹോം സ്ക്രീനിലോ ലോക്ക് സ്ക്രീനിലോ ചേർക്കുക, ഏതു വാച്ച് ഫെയ്‌സിലും കോംപ്ലിക്കേഷനായും ചേർക്കാം.
+[457] Add a Jumuʿah time
+  = ജുമുഅ സമയം ചേർക്കുക
+[458] Add a masjid from the list below, then scan its monthly timetable, subscribe to its calendar link, or enter its times.
+  = താഴെയുള്ള പട്ടികയിൽനിന്ന് ഒരു പള്ളി ചേർക്കുക, എന്നിട്ട് അതിന്റെ പ്രതിമാസ സമയപ്പട്ടിക സ്കാൻ ചെയ്യുകയോ കലണ്ടർ ലിങ്ക് സബ്‌സ്ക്രൈബ് ചെയ്യുകയോ സമയങ്ങൾ നൽകുകയോ ചെയ്യുക.
+[459] Add a timetable
+  = സമയപ്പട്ടിക ചേർക്കുക
+[460] Add masjid
+  = പള്ളി ചേർക്കുക
+[461] Add next month’s timetable to keep its iqamah times.
+  = ഇഖാമത്ത് സമയങ്ങൾ തുടർന്നും ലഭിക്കാൻ അടുത്ത മാസത്തെ സമയപ്പട്ടിക ചേർക്കുക.
+[462] Add your mosque
+  = നിങ്ങളുടെ പള്ളി ചേർക്കുക
+[463] Adhan
+  = ബാങ്ക്
+[464] Adhan and iqamah
+  = ബാങ്കും ഇഖാമത്തും
+[465] Adhan sound
+  = ബാങ്കിന്റെ ശബ്ദം
+[466] Adhan times from %@  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = ബാങ്ക് സമയങ്ങൾ: %@
+[467] Adjust times
+  = സമയങ്ങൾ ക്രമീകരിക്കുക
+[468] Adjustment
+  = ക്രമീകരണം
+[469] After Fajr begins
+  = സുബ്ഹ് തുടങ്ങിയ ശേഷം
+[470] After prayer
+  = നിസ്കാരത്തിനു ശേഷം
+[471] Alarm
+  = അലാറം
+[472] Alarms are off for Urooj. Open Settings
+  = Urooj-നുള്ള അലാറങ്ങൾ ഓഫാണ്. ക്രമീകരണങ്ങൾ തുറക്കുക
+[473] Alerts
+  = അറിയിപ്പുകൾ
+[474] Alerts are scheduled through %@, %@. iOS allows 64 pending alerts per app, so Urooj tops them up whenever you open it and in the background.
+  = അറിയിപ്പുകൾ %1$@, %2$@ വരെ ഷെഡ്യൂൾ ചെയ്തിട്ടുണ്ട്. iOS ഒരു ആപ്പിന് 64 അറിയിപ്പുകൾ മാത്രമേ മുൻകൂട്ടി അനുവദിക്കൂ, അതിനാൽ നിങ്ങൾ തുറക്കുമ്പോഴും പശ്ചാത്തലത്തിലും Urooj അവ വീണ്ടും നിറയ്ക്കുന്നു.
+[475] Alerts mirror to your Apple Watch when your iPhone is locked.
+  = iPhone ലോക്ക് ചെയ്തിരിക്കുമ്പോൾ അറിയിപ്പുകൾ നിങ്ങളുടെ Apple Watch-ലും വരും.
+[476] Alhamdulillah
+  = അൽഹംദുലില്ലാഹ്
+[477] All five
+  = അഞ്ചും
+[478] All of today's times. Tap a circle to log a prayer.
+  = ഇന്നത്തെ എല്ലാ സമയങ്ങളും. ഒരു നിസ്കാരം രേഖപ്പെടുത്താൻ വൃത്തത്തിൽ ടാപ്പ് ചെയ്യുക.
+[479] All praise is for Allah
+  = എല്ലാ സ്തുതിയും അല്ലാഹുവിനാണ്
+[480] Allah is greater [than what He is described as].
+  = അല്ലാഹു ഏറ്റവും വലിയവനാണ് [അവനെക്കുറിച്ച് വർണിക്കപ്പെടുന്നതിനെക്കാൾ].
+[481] Allah is sufficient for us, and He is the best Guardian
+  = ഞങ്ങൾക്ക് അല്ലാഹു മതി, അവനാണ് ഏറ്റവും നല്ല സംരക്ഷകൻ
+[482] Allah is the Greatest
+  = അല്ലാഹു ഏറ്റവും വലിയവനാണ്
+[483] Allahu Akbar
+  = അല്ലാഹു അക്ബർ
+[484] Allahumma salli ʿala Muhammadin wa āli Muhammad
+  = അല്ലാഹുമ്മ സ്വല്ലി അലാ മുഹമ്മദിൻ വ ആലി മുഹമ്മദ്
+[485] Allahumma salli ʿala Muhammadin wa ʿala āli Muhammad
+  = അല്ലാഹുമ്മ സ്വല്ലി അലാ മുഹമ്മദിൻ വ അലാ ആലി മുഹമ്മദ്
+[486] Allow Notifications
+  = അറിയിപ്പുകൾ അനുവദിക്കുക
+[487] Allow alarms
+  = അലാറങ്ങൾ അനുവദിക്കുക
+[488] Allow notifications
+  = അറിയിപ്പുകൾ അനുവദിക്കുക
+[489] Alternate app icons
+  = ഇതര ആപ്പ് ഐക്കണുകൾ
+[490] Altitude
+  = ഉയരം
+[491] An echoing bounce on the letter.
+  = അക്ഷരത്തിന്റെ ശബ്ദം പ്രതിധ്വനിയോടെ കുതിക്കുന്നു.
+[492] Angle
+  = കോൺ
+[493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
+  = മറുപടികൾ പരിശോധിച്ച ഗൈഡ് വാചകം തന്നെയാണ്; നിങ്ങളുടെ മദ്ഹബിന്റെ അഭിപ്രായം ആദ്യം വരും. നിങ്ങളുടെ ചോദ്യങ്ങൾ ഈ ഉപകരണത്തിൽ തന്നെ നിൽക്കും.
+[494] App Group not enabled: widgets can't read your location
+  = App Group പ്രവർത്തനക്ഷമമല്ല: വിജറ്റുകൾക്ക് നിങ്ങളുടെ ലൊക്കേഷൻ വായിക്കാനാകില്ല
+[495] App icon
+  = ആപ്പ് ഐക്കൺ
+[496] App icons
+  = ആപ്പ് ഐക്കണുകൾ
+[497] Appearance
+  = രൂപം
+[498] Applies to the Next Prayer, Today's Prayers and Hijri Date widgets.
+  = അടുത്ത നിസ്കാരം, ഇന്നത്തെ നിസ്കാരങ്ങൾ, ഹിജ്റ തീയതി എന്നീ വിജറ്റുകൾക്ക് ബാധകമാണ്.
+[499] Ask a question, e.g. Does sleeping break wudu?
+  = ചോദ്യം എഴുതുക, ഉദാ. ഉറക്കം വുളു മുറിക്കുമോ?
+[500] Ask the Guides
+  = ഗൈഡുകളോട് ചോദിക്കുക
+[501] Ask the guides
+  = ഗൈഡുകളോട് ചോദിക്കുക
+[502] Ask the guides is a Supporter feature. The guides themselves stay free for everyone to read.
+  = ഗൈഡുകളോട് ചോദിക്കുക സപ്പോർട്ടർമാർക്കുള്ള സൗകര്യമാണ്. ഗൈഡുകൾ എല്ലാവർക്കും സൗജന്യമായി തുടരും.
+[503] Asr at %.2f×
+  = അസ്ർ %.2f×-ൽ
+[504] Asr begins at %@.
+  = അസ്ർ %@-ന് ആരംഭിക്കുന്നു.
+[505] Astaghfirullah
+  = അസ്തഗ്ഫിറുല്ലാഹ്
+[506] At a glance
+  = ഒറ്റനോട്ടത്തിൽ
+[507] At sunset
+  = സൂര്യാസ്തമയത്തിൽ
+[508] Aurora
+  = അറോറ
+[509] Ayah timings aren't available for %@.
+  = %@-ന് ആയത്തുകളുടെ സമയവിവരം ലഭ്യമല്ല.
+[510] Banner only
+  = ബാനർ മാത്രം
+[511] Based on the Umm al-Qura calendar. Shift it by a day or two to match your community's moon sighting.
+  = Umm al-Qura കലണ്ടറിനെ അടിസ്ഥാനമാക്കിയത്. നിങ്ങളുടെ സമൂഹത്തിന്റെ മാസപ്പിറവി ദർശനവുമായി യോജിക്കാൻ ഒന്നോ രണ്ടോ ദിവസം മാറ്റുക.
+[512] Bearing
+  = ദിശാകോൺ
+[513] Become a Supporter
+  = സപ്പോർട്ടർ ആകുക
+[514] Before sunrise
+  = സൂര്യോദയത്തിന് മുമ്പ്
+[515] Before the time ends
+  = സമയം തീരുന്നതിനു മുമ്പ്
+[516] Beige
+  = ബീജ്
+[517] Best around %1$@, until %2$@
+  = ഉത്തമം ഏകദേശം %1$@-ന്, %2$@ വരെ
+[518] Best around %@, until %@
+  = ഉത്തമം ഏകദേശം %@-ന്, %@ വരെ
+[519] Best matches
+  = ഏറ്റവും യോജിച്ച ഫലങ്ങൾ
+[520] Best streak
+  = മികച്ച തുടർച്ച
+[521] Between %lld and %lld.
+  = %lld-നും %lld-നും ഇടയിൽ.
+[522] Between clear and merged, with a held nasal sound.
+  = ഇള്ഹാറിനും ഇദ്ഗാമിനും ഇടയിൽ, നീട്ടിയ ഗുന്നത്തോടെ.
+[523] By prayer
+  = നിസ്കാരം തിരിച്ച്
+[524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
+  = നിങ്ങളുടെ ഉപകരണത്തിൽ കണക്കാക്കിയത്. നിങ്ങളുടെ പ്രാദേശിക പള്ളിയുടെ സമയപ്പട്ടിക ഏതാനും മിനിറ്റ് വ്യത്യാസപ്പെട്ടേക്കാം.
+[525] Calculated time
+  = കണക്കാക്കിയ സമയം
+[526] Calculation
+  = കണക്കുകൂട്ടൽ
+[527] Calendar events
+  = കലണ്ടർ സംഭവങ്ങൾ
+[528] Calligraphic
+  = കാലിഗ്രഫിക്
+[529] Calligraphy
+  = കാലിഗ്രഫി
+[530] Camera access is off. Allow it for Urooj in Settings › Privacy & Security › Camera.
+  = ക്യാമറ ആക്സസ് ഓഫാണ്. ക്രമീകരണങ്ങൾ › സ്വകാര്യതയും സുരക്ഷയും › ക്യാമറ എന്നതിൽ Urooj-ന് അനുവദിക്കുക.
+[531] Camera tracking isn't available
+  = ക്യാമറ ട്രാക്കിംഗ് ലഭ്യമല്ല
+[532] Certainly, the prayer has been established.
+  = തീർച്ചയായും നിസ്കാരം നിലകൊണ്ടിരിക്കുന്നു.
+[533] Change calendar link
+  = കലണ്ടർ ലിങ്ക് മാറ്റുക
+[534] Check for updates to the text
+  = പാഠത്തിന്റെ അപ്ഡേറ്റുകൾ പരിശോധിക്കുക
+[535] Check link
+  = ലിങ്ക് പരിശോധിക്കുക
+[536] Check the month and year; they're read from the timetable when it shows them.
+  = മാസവും വർഷവും പരിശോധിക്കുക; സമയപ്പട്ടികയിൽ അവയുണ്ടെങ്കിൽ അതിൽനിന്നാണ് വായിക്കുന്നത്.
+[537] Check the times
+  = സമയങ്ങൾ പരിശോധിക്കുക
+[538] Choose a City…
+  = നഗരം തിരഞ്ഞെടുക്കുക…
+[539] Choose an audio file (MP3, M4A, WAV or AIFF) that you have the right to use. iOS limits notification sounds to 30 seconds, so Urooj keeps the first 29½ seconds and fades out the end. The full adhan isn't possible as a notification sound.
+  = ഉപയോഗിക്കാൻ നിങ്ങൾക്ക് അവകാശമുള്ള ഒരു ഓഡിയോ ഫയൽ (MP3, M4A, WAV അല്ലെങ്കിൽ AIFF) തിരഞ്ഞെടുക്കുക. iOS അറിയിപ്പ് ശബ്ദങ്ങൾ 30 സെക്കൻഡായി പരിമിതപ്പെടുത്തുന്നു, അതിനാൽ Urooj ആദ്യത്തെ 29½ സെക്കൻഡ് നിലനിർത്തി അവസാനം പതിയെ മങ്ങിക്കുന്നു. മുഴുവൻ ബാങ്ക് അറിയിപ്പ് ശബ്ദമായി സാധ്യമല്ല.
+[540] Choose file (PDF, image, CSV, .ics)
+  = ഫയൽ തിരഞ്ഞെടുക്കുക (PDF, ചിത്രം, CSV, .ics)
+[541] Choose photo or screenshot
+  = ഫോട്ടോ അല്ലെങ്കിൽ സ്ക്രീൻഷോട്ട് തിരഞ്ഞെടുക്കുക
+[542] Choose reciter
+  = ഖാരിയെ തിരഞ്ഞെടുക്കുക
+[543] City or address
+  = നഗരം അല്ലെങ്കിൽ വിലാസം
+[544] Claim this masjid
+  = ഈ പള്ളിയുടെ പ്രൊഫൈലിന്റെ ചുമതല ഏറ്റെടുക്കുക
+[545] Classic
+  = ക്ലാസിക്
+[546] Clear
+  = മായ്ക്കുക
+[547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
+  = ഒരു നിസ്കാരം നിർവഹിച്ചതായി അടയാളപ്പെടുത്താൻ വൃത്തത്തിൽ ക്ലിക്ക് ചെയ്യുക; ജമാഅത്ത്, വൈകി, നഷ്ടമായി എന്നിവയ്ക്ക് അതിന്റെ മെനു തുറക്കുക. Mac സ്വന്തം രേഖ സൂക്ഷിക്കുന്നു; നിങ്ങളുടെ iPhone-മായി സമന്വയിപ്പിക്കാൻ iCloud വേണം, അത് പണമടച്ചുള്ള ഡെവലപ്പർ അംഗത്വത്തോടൊപ്പമാണ് ലഭിക്കുക.
+[548] Closest matches
+  = ഏറ്റവും സാമ്യമുള്ള ഫലങ്ങൾ
+[549] Collapsed
+  = അടച്ചിരിക്കുന്നു
+[550] Colour theme
+  = കളർ തീം
+[551] Colour themes
+  = കളർ തീമുകൾ
+[552] Columns
+  = നിരകൾ
+[553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
+  = ജഅ്ഫരി ഫിഖ്ഹിൽ നിസ്കാരങ്ങൾ ഒരുമിച്ചാക്കുന്നത് അനുവദനീയമാണ്; ഓരോ നിസ്കാരവും അതിന്റെ ശ്രേഷ്ഠ സമയത്ത് നിർവഹിക്കുന്നത് കൂടുതൽ ഉത്തമമെന്ന് പറയപ്പെടുന്നു.
+[554] Community sharing isn't switched on in this build.
+  = ഈ ബിൽഡിൽ കമ്മ്യൂണിറ്റി പങ്കിടൽ ഓണാക്കിയിട്ടില്ല.
+[555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
+  = കോമ്പസിന്റെ കൃത്യത കുറവാണ്. ലോഹങ്ങളിൽനിന്നും ഇലക്ട്രോണിക് ഉപകരണങ്ങളിൽനിന്നും മാറി, നിങ്ങളുടെ iPhone എട്ടിന്റെ ആകൃതിയിൽ ചലിപ്പിക്കുക.
+[556] Connected
+  = കണക്റ്റ് ചെയ്തു
+[557] Continue on your iPhone
+  = നിങ്ങളുടെ iPhone-ൽ തുടരുക
+[558] Copied
+  = പകർത്തി
+[559] Copy
+  = പകർത്തുക
+[560] Couldn't reach Masjidbox. Check your connection and try again.
+  = Masjidbox-ൽ എത്താനായില്ല. കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.
+[561] Couldn't reach iCloud right now.
+  = ഇപ്പോൾ iCloud-ൽ എത്താനായില്ല.
+[562] Couldn't share: %@
+  = പങ്കിടാനായില്ല: %@
+[563] Count
+  = എണ്ണുക
+[564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
+  = ട്രാക്കറിൽ നഷ്ടമായി എന്ന് അടയാളപ്പെടുത്തിയ നിസ്കാരങ്ങൾ ഇന്നലെ വരെ എണ്ണുന്നു. ഓരോന്നും ഒരിക്കൽ ചേർക്കും.
+[565] Current
+  = നിലവിലുള്ളത്
+[566] Current streak
+  = നിലവിലെ തുടർച്ച
+[567] Custom
+  = ഇഷ്ടാനുസൃതം
+[568] Date
+  = തീയതി
+[569] Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.
+  = തീയതികൾ %+ld ദിവസത്തെ ക്രമീകരണത്തോടെ Umm al-Qura കണക്കുകൂട്ടൽ പിന്തുടരുന്നു. പ്രാദേശിക മാസപ്പിറവി ദർശനം വ്യത്യാസപ്പെട്ടേക്കാം; ക്രമീകരണങ്ങളിൽ മാറ്റുക.
+[570] Dates follow the Umm al-Qura calculation. Local moon sighting may differ; adjust in Settings.
+  = തീയതികൾ Umm al-Qura കണക്കുകൂട്ടൽ പിന്തുടരുന്നു. പ്രാദേശിക മാസപ്പിറവി ദർശനം വ്യത്യാസപ്പെട്ടേക്കാം; ക്രമീകരണങ്ങളിൽ മാറ്റുക.
+[571] Day
+  = ദിവസം
+[572] Day %1$@ · night %2$@
+  = പകൽ %1$@ · രാത്രി %2$@
+[573] Days found
+  = കണ്ടെത്തിയ ദിവസങ്ങൾ
+[574] Days with times
+  = സമയങ്ങളുള്ള ദിവസങ്ങൾ
+[575] December solstice
+  = ഡിസംബർ അയനാന്തം
+[576] Default
+  = ഡിഫോൾട്ട്
+[577] Delete saved surahs
+  = സേവ് ചെയ്‌ത സൂറത്തുകൾ ഇല്ലാതാക്കുക
+[578] Delete these excused days?
+  = ഈ ഒഴിവുള്ള ദിവസങ്ങൾ ഇല്ലാതാക്കണോ?
+[579] Desert
+  = മരുഭൂമി
+[580] Dhikr
+  = ദിക്ർ
+[581] Dhuhr and Asr
+  = ളുഹ്റും അസ്റും
+[582] Direction
+  = ദിശ
+[583] Directions in Maps
+  = Maps-ൽ വഴി
+[584] Dismiss
+  = ഒഴിവാക്കുക
+[585] Distance to Makkah
+  = മക്കയിലേക്കുള്ള ദൂരം
+[586] Don't show again
+  = വീണ്ടും കാണിക്കരുത്
+[587] Done
+  = പൂർത്തിയായി
+[588] Download a translation in your language
+  = നിങ്ങളുടെ ഭാഷയിലുള്ള പരിഭാഷ ഡൗൺലോഡ് ചെയ്യുക
+[589] Download again
+  = വീണ്ടും ഡൗൺലോഡ് ചെയ്യുക
+[590] Each prayer
+  = ഓരോ നിസ്കാരവും
+[591] Edit
+  = എഡിറ്റ് ചെയ്യുക
+[592] Edit excused days
+  = ഒഴിവുള്ള ദിവസങ്ങൾ എഡിറ്റ് ചെയ്യുക
+[593] Edit phrase and target
+  = വാചകവും ലക്ഷ്യവും തിരുത്തുക
+[594] Edit target
+  = ലക്ഷ്യം തിരുത്തുക
+[595] Edit…
+  = എഡിറ്റ് ചെയ്യുക…
+[596] End
+  = അവസാനം
+[597] End excused days
+  = ഒഴിവുള്ള ദിവസങ്ങൾ അവസാനിപ്പിക്കുക
+[598] End today
+  = ഇന്ന് അവസാനിപ്പിക്കുക
+[599] Enjoying Urooj? It's free and ad-free. Support it if you can.
+  = Urooj ഇഷ്ടപ്പെടുന്നുണ്ടോ? ഇത് സൗജന്യവും പരസ്യരഹിതവുമാണ്. കഴിയുമെങ്കിൽ പിന്തുണയ്ക്കുക.
+[600] Estimated times: the sun doesn't rise or set here on this day. These are the times at latitude %@, the nearest with a day and a night.
+  = കണക്കാക്കിയ സമയങ്ങൾ: ഈ ദിവസം ഇവിടെ സൂര്യോദയമോ സൂര്യാസ്തമയമോ ഇല്ല. പകലും രാത്രിയുമുള്ള ഏറ്റവും അടുത്ത അക്ഷാംശമായ %@-ലെ നിസ്കാരസമയങ്ങളാണിവ.
+[601] Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.
+  = കണക്കാക്കിയ സമയങ്ങൾ: ഈ ദിവസം ഇവിടെ സൂര്യോദയമോ സൂര്യാസ്തമയമോ ഇല്ല. സൂര്യോദയവും സൂര്യാസ്തമയവുമുള്ള ഏറ്റവും അടുത്ത ദിവസമായ %@-ലെ നിസ്കാരസമയങ്ങളാണിവ.
+[602] Event notifications
+  = സംഭവ അറിയിപ്പുകൾ
+[603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
+  = ഓരോ ഹദീസ് അവലംബവും Sunnah.com-ലെ അതിന്റെ പേജുമായി ഒത്തുനോക്കിയിട്ടുണ്ട്; പൂർണ വാചകവും അതിന്റെ പദവിയും അവിടെ വായിക്കാൻ ഒരു അവലംബത്തിൽ ടാപ്പ് ചെയ്യുക.
+[604] Every phrase uses this target. Swipe left or right on the phrase to change it.
+  = എല്ലാ വാചകങ്ങൾക്കും ഈ ലക്ഷ്യമാണ് ഉപയോഗിക്കുന്നത്. വാചകം മാറ്റാൻ അതിൽ ഇടത്തോട്ടോ വലത്തോട്ടോ സ്വൈപ്പ് ചെയ്യുക.
+[605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
+  = ഓരോ അവലംബവും അത് ലിങ്ക് ചെയ്യുന്ന പേജുമായി ഒത്തുനോക്കി പരിശോധിച്ചതാണ്. വിധികൾ സയ്യിദ് സീസ്താനിയുടേതാണ്; നിങ്ങൾ മറ്റൊരു മർജഇനെ പിന്തുടരുന്നുവെങ്കിൽ, അദ്ദേഹത്തിന്റെ വിധികൾ പരിശോധിക്കുക.
+[606] Every reference was checked against the page it links to; tap a reference to read it in full.
+  = ഓരോ അവലംബവും അത് ലിങ്ക് ചെയ്യുന്ന പേജുമായി ഒത്തുനോക്കി പരിശോധിച്ചതാണ്; പൂർണ്ണമായി വായിക്കാൻ ഒരു അവലംബത്തിൽ ടാപ്പ് ചെയ്യുക.
+[607] Excused days
+  = ഒഴിവുള്ള ദിവസങ്ങൾ
+[608] Excused since %@
+  = %@ മുതൽ ഒഴിവ്
+[609] Expanded
+  = തുറന്നിരിക്കുന്നു
+[610] Export Prayer Times
+  = നിസ്കാര സമയങ്ങൾ എക്സ്പോർട്ട് ചെയ്യുക
+[611] Export Prayer Times to Calendar…
+  = നിസ്കാര സമയങ്ങൾ കലണ്ടറിലേക്ക് എക്സ്പോർട്ട് ചെയ്യുക…
+[612] Export to Calendar…
+  = കലണ്ടറിലേക്ക് എക്സ്പോർട്ട് ചെയ്യുക…
+[613] Exported %lld days of prayer times
+  = %lld ദിവസത്തെ നിസ്കാര സമയങ്ങൾ എക്സ്പോർട്ട് ചെയ്തു
+[614] Extra prayers
+  = അധിക നിസ്കാരങ്ങൾ
+[615] Extra widget designs
+  = അധിക വിജറ്റ് ഡിസൈനുകൾ
+[616] FAJR ENDS
+  = സുബ്ഹ് അവസാനിക്കുന്നു
+[617] Face %lld° %@
+  = %1$lld° %2$@ ദിശയിലേക്ക് തിരിയുക
+[618] Fajr 18°, Maghrib 4.5° (Sistani's office)
+  = സുബ്ഹ് 18°, മഗ്‌രിബ് 4.5° (സീസ്താനിയുടെ ഓഫീസ്)
+[619] Fajr adhan
+  = സുബ്ഹിന്റെ ബാങ്ക്
+[620] Fajr began at %1$@. Sunrise is at %2$@.
+  = സുബ്ഹ് %1$@-ന് തുടങ്ങി. സൂര്യോദയം %2$@-ന്.
+[621] Fajr begins at %@.
+  = സുബ്ഹ് %@-ന് ആരംഭിക്കുന്നു.
+[622] Fajr ends
+  = സുബ്ഹ് അവസാനിക്കുന്നു
+[623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
+  = സൂര്യോദയത്തോടെ സുബ്ഹ് അവസാനിക്കുന്നു. അസ്ർ തുടങ്ങുമ്പോൾ ളുഹ്ർ അവസാനിക്കുന്നു, അസ്ർ മഗ്‌രിബോടെയും ഇശാ രാത്രിയുടെ മധ്യത്തോടെയും (സുന്നി), അല്ലെങ്കിൽ നിങ്ങളുടെ പാരമ്പര്യം അനുസരിച്ച്.
+[624] Fajr sound
+  = സുബ്ഹിന്റെ ശബ്ദം
+[625] Fajr time has ended.
+  = സുബ്ഹിന്റെ സമയം അവസാനിച്ചു.
+[626] Fajr wake-up alarm
+  = സുബ്ഹിന് ഉണർത്താനുള്ള അലാറം
+[627] Fasts to make up: %lld
+  = വീട്ടാനുള്ള നോമ്പുകൾ: %lld
+[628] Fewer %@
+  = %@ കുറയ്ക്കുക
+[629] Find on Masjidbox
+  = Masjidbox-ൽ തിരയുക
+[630] Finding direction…
+  = ദിശ കണ്ടെത്തുന്നു…
+[631] Finding north…
+  = വടക്ക് കണ്ടെത്തുന്നു…
+[632] Finding your position…
+  = നിങ്ങളുടെ സ്ഥാനം കണ്ടെത്തുന്നു…
+[633] First day
+  = ആദ്യ ദിവസം
+[634] Five alternate app icons on iPhone and iPad.
+  = iPhone-ലും iPad-ലും അഞ്ച് ഇതര ആപ്പ് ഐക്കണുകൾ.
+[635] Five more accent colours for the app and its widgets.
+  = ആപ്പിനും അതിന്റെ വിജറ്റുകൾക്കും അഞ്ച് ആക്സന്റ് നിറങ്ങൾ കൂടി.
+[636] Five more designs for Urooj's icon.
+  = Urooj ഐക്കണിന് അഞ്ച് ഡിസൈനുകൾ കൂടി.
+[637] Fixed time
+  = നിശ്ചിത സമയം
+[638] Following your location keeps times correct when you travel.
+  = നിങ്ങളുടെ ലൊക്കേഷൻ പിന്തുടരുന്നതിനാൽ യാത്രയിലും സമയങ്ങൾ ശരിയായിരിക്കും.
+[639] Follows along ayah by ayah
+  = ആയത്ത് ആയത്തായി പിന്തുടരുന്നു
+[640] Font
+  = ഫോണ്ട്
+[641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
+  = ആർത്തവത്തിന്റെയോ പ്രസവരക്തത്തിന്റെയോ ദിവസങ്ങൾക്കായി, നിസ്കാരം നിർവഹിക്കാത്ത സമയം. ഇവ നിങ്ങളുടെ നഷ്ടമായ നിസ്കാരങ്ങളിൽ ഉൾപ്പെടില്ല, നിങ്ങളുടെ തുടർച്ചയും മുറിയില്ല. ഈ ഉപകരണത്തിലും, ബാക്കപ്പ് ഉണ്ടെങ്കിൽ അതിലും സൂക്ഷിക്കുന്നു.
+[642] For now, that is Yasser al-Dosari's Taraweeh 1425.
+  = ഇപ്പോൾ അത് യാസിർ അദ്ദോസരിയുടെ 1425-ലെ തറാവീഹ് ആണ്.
+[643] Found
+  = കണ്ടെത്തിയത്
+[644] Free for %lld days, then %@ a year.
+  = %lld ദിവസം സൗജന്യം, തുടർന്ന് വർഷത്തിൽ %@.
+[645] Friday: Sūrat al-Kahf
+  = വെള്ളിയാഴ്ച: സൂറത്തുൽ കഹ്ഫ്
+[646] From
+  = കാലയളവ്
+[647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
+  = Urooj-നുള്ള ഫുൾ-സ്ക്രീൻ അലാറങ്ങൾ ഓഫാണ്, അതിനാൽ അലാറം ഒരു അറിയിപ്പായി മാത്രം കാണിക്കും. അനുവദിക്കുക
+[648] Full-width reminder banner at prayer time
+  = നിസ്കാര സമയത്ത് മുഴുവീതി ഓർമപ്പെടുത്തൽ ബാനർ
+[649] General
+  = പൊതുവായവ
+[650] Get an alert at each prayer time, with the option to add your own adhan recording later.
+  = ഓരോ നിസ്കാര സമയത്തും അറിയിപ്പ് നേടുക; പിന്നീട് നിങ്ങളുടെ സ്വന്തം ബാങ്ക് റെക്കോർഡിംഗ് ചേർക്കാനും സൗകര്യമുണ്ട്.
+[651] Get new months automatically
+  = പുതിയ മാസങ്ങൾ സ്വയമേവ നേടുക
+[652] Ghunnah
+  = ഗുന്നത്ത്
+[653] Glory be to Allah
+  = അല്ലാഹു പരിശുദ്ധനാണ്
+[654] Glory be to Allah, and praise be to Him
+  = അല്ലാഹു പരിശുദ്ധനാണ്, സ്തുതി അവനുള്ളതാണ്
+[655] Glory be to Allah, the Magnificent
+  = മഹാനായ അല്ലാഹു പരിശുദ്ധനാണ്
+[656] Gold
+  = സ്വർണം
+[657] Great circle (shortest path)
+  = മഹാവൃത്തം (ഏറ്റവും ചെറിയ പാത)
+[658] Great circle: %@
+  = മഹാവൃത്തം: %@
+[659] Haptics
+  = ഹാപ്റ്റിക്സ്
+[660] Hasbunallahu wa niʿmal-wakil
+  = ഹസ്ബുനല്ലാഹു വ നിഅ്മൽ വകീൽ
+[661] Hasten to success.
+  = വിജയത്തിലേക്ക് വേഗം വരൂ.
+[662] Hasten to the best act.
+  = ഏറ്റവും ഉത്തമമായ കർമത്തിലേക്ക് വേഗം വരൂ.
+[663] Hasten to the prayer.
+  = നിസ്കാരത്തിലേക്ക് വേഗം വരൂ.
+[664] Held for 2 counts.
+  = 2 ഹറകത്ത് നീട്ടുന്നു.
+[665] Hijri Date
+  = ഹിജ്റ തീയതി
+[666] History
+  = ചരിത്രം
+[667] Hold your iPhone flat, away from magnets and metal.
+  = കാന്തങ്ങളിൽനിന്നും ലോഹങ്ങളിൽനിന്നും അകലെ, നിങ്ങളുടെ iPhone പരന്ന നിലയിൽ പിടിക്കുക.
+[668] Home
+  = വീട്
+[669] How high the sun is right now, and its direction.
+  = സൂര്യൻ ഇപ്പോൾ എത്ര ഉയരത്തിലാണെന്നും അതിന്റെ ദിശയും.
+[670] How much of the current prayer's time has passed.
+  = നിലവിലെ നിസ്കാര സമയത്തിൽ എത്ര കഴിഞ്ഞുവെന്ന്.
+[671] I combine my prayers
+  = ഞാൻ നിസ്കാരങ്ങൾ ഒരുമിച്ചാക്കി നിസ്കരിക്കുന്നു
+[672] I seek Allah's forgiveness
+  = ഞാൻ അല്ലാഹുവിനോട് പാപമോചനം തേടുന്നു
+[673] I testify that Muhammad is the Messenger of Allah.
+  = മുഹമ്മദ് അല്ലാഹുവിന്റെ റസൂലാണെന്ന് ഞാൻ സാക്ഷ്യം വഹിക്കുന്നു.
+[674] I testify that there is no god but Allah.
+  = അല്ലാഹു അല്ലാതെ ആരാധനയ്ക്കർഹനായി ആരുമില്ലെന്ന് ഞാൻ സാക്ഷ്യം വഹിക്കുന്നു.
+[675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
+  = അലി അമീറുൽ മുഅ്മിനീനും അല്ലാഹുവിന്റെ വലിയ്യുമാണെന്ന് ഞാൻ സാക്ഷ്യം വഹിക്കുന്നു.
+[676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
+  = സമയം കഴിയുംവരെ മനഃപൂർവം ഉപേക്ഷിച്ച നിസ്കാരം ഖളാ ചെയ്യേണ്ടതില്ലെന്നും, പകരം പശ്ചാത്തപിച്ച് കൂടുതൽ നഫ്ൽ നിസ്കാരങ്ങൾ നിർവഹിക്കണമെന്നും ഇബ്നു തൈമിയ്യ, ഇബ്നു ബാസ്, ഇബ്നു ഉസൈമീൻ എന്നിവർ അഭിപ്രായപ്പെട്ടിരുന്നു. ഉറക്കം കൊണ്ടോ മറവി കൊണ്ടോ നഷ്ടമായ നിസ്കാരം ഖളാ ചെയ്യണം. നിങ്ങൾ പിന്തുടരുന്ന അഭിപ്രായപ്രകാരം ഖളാ ചെയ്യാൻ ബാധ്യതയുള്ള നിസ്കാരങ്ങൾ മാത്രം എണ്ണുക.
+[677] Idgham with ghunnah
+  = ഗുന്നത്തോടെയുള്ള ഇദ്ഗാം
+[678] Idgham without ghunnah
+  = ഗുന്നത്തില്ലാത്ത ഇദ്ഗാം
+[679] Ikhfa
+  = ഇഖ്ഫാഅ്
+[680] Import recording…
+  = റെക്കോർഡിംഗ് ഇമ്പോർട്ട് ചെയ്യുക…
+[681] Imported %.0f seconds.
+  = %.0f സെക്കൻഡ് ഇമ്പോർട്ട് ചെയ്തു.
+[682] Imported timetable
+  = ഇമ്പോർട്ട് ചെയ്ത സമയപ്പട്ടിക

@@ -1,0 +1,972 @@
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = اردو میں عروج کا مطلب سمت الراس ہے، یعنی سورج کا سب سے بلند مقام۔ ظہر زوال پر شروع ہوتی ہے، جب سورج اس چوٹی سے گزر جاتا ہے، اسی لیے “عروج و زوال” اس لمحے کا نام ہے جو ایک نماز کا وقت متعین کرتا ہے۔ اس لفظ کے معنی بلندی کی طرف چڑھنا بھی ہیں، اور اس کا مادہ معراج سے مشترک ہے، وہ رات کا سفر جس میں پانچ وقت کی نمازیں فرض کی گئیں۔
+[685] In the Arabic text
+  = عربی متن میں
+[686] In the translation
+  = ترجمے میں
+[687] IndoPak
+  = انڈو پاک
+[688] Iqamah
+  = جماعت
+[689] Iqamah %@
+  = جماعت %@
+[690] Iqamah at %1$@ is at %2$@.
+  = ‏%1$@ میں جماعت %2$@ پر ہے۔
+[691] Iqamah for the whole period
+  = پوری مدت کے لیے جماعت
+[692] Iqamah times
+  = جماعت کے اوقات
+[693] Iqamah times at %@
+  = ‏%@ میں جماعت کے اوقات
+[694] Iqlab
+  = اقلاب
+[695] Isha begins after Maghrib, which today is at %@.
+  = عشاء کا وقت مغرب کے بعد شروع ہوتا ہے، اور آج مغرب کا وقت %@ ہے۔
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = عشاء کا وقت مغرب کے بعد شروع ہوتا ہے، اور آج مغرب کا وقت %1$@ ہے۔ %2$@ میں جماعت %3$@ پر ہے۔
+[697] Isha begins at %@.
+  = عشاء کا وقت %@ پر شروع ہوتا ہے۔
+[698] Isha ends at
+  = عشاء کا اختتام
+[699] Islamic midnight is at %@.
+  = شرعی نصف شب %@ پر ہے۔
+[700] It is time for %@ · %@
+  = ‏%1$@ کا وقت ہو گیا ہے · %2$@
+[701] It is time for %@ · %@ · Iqamah at %@ %@
+  = ‏%1$@ کا وقت ہو گیا ہے · %2$@ · %3$@ میں جماعت %4$@
+[702] It isn't time for %@ yet.
+  = ابھی %@ کا وقت نہیں ہوا۔
+[703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
+  = جامع ترمذی 2035، درجہ: حسن (دار السلام)
+[704] Jamāʿah
+  = باجماعت
+[705] Journey time
+  = سفر کا وقت
+[706] Journey time sets the “leave by” reminder before each iqamah.
+  = سفر کا وقت ہر جماعت سے پہلے “روانگی” کی یاد دہانی طے کرتا ہے۔
+[707] Jumuʿah %@
+  = جمعہ %@
+[708] Jumuʿah %lld
+  = جمعہ %lld
+[709] Jumuʿah and Asr
+  = جمعہ اور عصر
+[710] June solstice
+  = جون کا انقلابِ شمسی
+[711] Keep while excused
+  = عذر کے دنوں میں بھی جاری رکھیں
+[712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
+  = مینو بار میں الٹی گنتی اور نماز کے الرٹس کو وقت پر رکھتا ہے۔
+[713] La hawla wa la quwwata illa billah
+  = لا حول ولا قوۃ الا باللہ
+[714] La ilaha illallah
+  = لا الہ الا اللہ
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = لا الہ الا اللہ وحدہ لا شریک لہ، لہ الملک ولہ الحمد وہو علی کل شیء قدیر
+[716] Large
+  = بڑا
+[717] Larger
+  = زیادہ بڑا
+[718] Larger Arabic text
+  = عربی متن بڑا کریں
+[719] Largest
+  = سب سے بڑا
+[720] Last day
+  = آخری دن
+[721] Late
+  = تاخیر سے
+[722] Leave a tip
+  = ٹپ دیں
+[723] Leave for %@
+  = ‏%@ کے لیے روانہ ہوں
+[724] Left %lld°
+  = بائیں %lld°
+[725] Lifetime Family
+  = تاحیات خاندانی
+[726] Lifetime Supporter
+  = تاحیات معاون
+[727] Living Sky
+  = زندہ آسمان
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = مقامی گھڑی کے اوقات، اس لیے ڈے لائٹ سیونگ کی تبدیلی پر لکیریں اچانک بدلتی ہیں۔ %@° عرض بلد پر، بلند عرض بلد کا قاعدہ گرمیوں میں فجر اور عشاء کو قابلِ عمل حد میں رکھتا ہے۔
+[729] Locating…
+  = مقام معلوم کیا جا رہا ہے…
+[730] Location access is off. You can turn it on in Settings, or choose a city instead.
+  = مقام تک رسائی بند ہے۔ آپ اسے ترتیبات میں آن کر سکتے ہیں، یا اس کے بجائے شہر منتخب کریں۔
+[731] Lock Screen countdown
+  = لاک اسکرین پر الٹی گنتی
+[732] Log prayer
+  = نماز درج کریں
+[733] Logs one of today's prayers as prayed on time.
+  = آج کی نمازوں میں سے ایک کو وقت پر ادا شدہ درج کرتا ہے۔
+[734] Logs the current prayer as prayed on time.
+  = موجودہ نماز کو وقت پر ادا شدہ درج کرتا ہے۔
+[735] Logs the current prayer in Urooj.
+  = موجودہ نماز Urooj میں درج کرتا ہے۔
+[736] Looking for shared times…
+  = شیئر کیے گئے اوقات تلاش کیے جا رہے ہیں…
+[737] Madani pages
+  = مدینہ کے مصحف کے صفحات
+[738] Madd before a hamza
+  = ہمزہ سے پہلے مد
+[739] Madd before a stop
+  = مدِ عارض وقفی
+[740] Madd with a small letter
+  = چھوٹے حرف والا مد
+[741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
+  = بنانے والے: معاذ احمد شیخ، ایڈمنٹن، کینیڈا۔
+[742] Made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada.
+  = بنانے والے: معاذ احمد شیخ، ایڈمنٹن، کینیڈا کے ایک آزاد ڈیولپر۔
+[743] Maghrib and Isha
+  = مغرب اور عشاء
+[744] Makkah
+  = مکہ
+[745] Manage subscription
+  = سبسکرپشن کا انتظام کریں
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = بہت سی نماز ایپس اپنا خرچ اشتہارات سے یا ڈیٹا جمع کر کے نکالتی ہیں۔ Urooj میں ان دونوں میں سے کچھ نہیں: یہ مفت ہے، اس کے لیے کسی اکاؤنٹ کی ضرورت نہیں، اور یہ آپ کے اوقاتِ نماز اور ٹریکر کو آپ کے آلے پر ہی رکھتی ہے۔ یہ سنی اور شیعہ دونوں مسلمانوں کے لیے ہے، 32 زبانوں میں دستیاب ہے، اور اس کی رہنمائی میں ماخذوں کے حوالے دیے گئے ہیں۔ معاونین اسے جاری رکھتے ہیں۔
+[747] Mark Current Prayer as Prayed
+  = موجودہ نماز کو ادا شدہ نشان زد کریں
+[748] Mark Prayed
+  = ادا شدہ نشان زد کریں
+[749] Mark Prayer as Prayed
+  = نماز کو ادا شدہ نشان زد کریں
+[750] Mark as prayed
+  = ادا شدہ نشان زد کریں
+[751] Mark prayed
+  = ادا شدہ نشان زد کریں
+[752] Mark your prayers in the tracker and your statistics will appear here.
+  = ٹریکر میں اپنی نمازوں پر نشان لگائیں، آپ کے اعداد و شمار یہاں نظر آئیں گے۔
+[753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
+  = “آج” پر یا ٹریکر میں اپنی نمازوں پر نشان لگائیں، آپ کے اعداد و شمار یہاں نظر آئیں گے۔
+[754] Marked %@ as prayed.
+  = ‏%@ ادا شدہ نشان زد ہو گئی۔
+[755] Marked %@ as prayed. May Allah accept it.
+  = ‏%@ ادا شدہ نشان زد ہو گئی۔ اللہ قبول فرمائے۔
+[756] Masjid
+  = مسجد
+[757] Masjid calendar link
+  = مسجد کا کیلنڈر لنک
+[758] Masjid data provided by Masjidbox
+  = مسجد کی معلومات Masjidbox کی جانب سے
+[759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
+  = مساجد کے مقامات Apple Maps سے لیے جاتے ہیں۔ ہر مسجد کے اوقات اس کا نظام الاوقات اسکین کر کے یا اس کے کیلنڈر لنک کو سبسکرائب کر کے شامل کریں۔
+[760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
+  = مساجد کے مقامات Apple Maps سے لیے جاتے ہیں۔ اوقات مسجد کے نظام الاوقات یا کیلنڈر لنک سے آتے ہیں، یا Urooj کے ان دوسرے صارفین سے جنہوں نے انہیں شیئر کیا۔
+[761] Masjid name or city
+  = مسجد کا نام یا شہر
+[762] Masjids
+  = مساجد
+[763] May Allah reward you with good
+  = اللہ آپ کو جزائے خیر دے
+[764] Meaning given in summary; see the reference for a full translation.
+  = مفہوم خلاصے کی صورت میں دیا گیا ہے؛ مکمل ترجمے کے لیے حوالہ دیکھیں۔
+[765] Merged into the next letter with a nasal sound.
+  = غنہ کے ساتھ اگلے حرف میں ملا کر پڑھا جاتا ہے۔
+[766] Merged into the next letter with no nasal sound.
+  = غنہ کے بغیر اگلے حرف میں ملا کر پڑھا جاتا ہے۔
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = طریقوں میں فجر اور مغرب کے زاویوں کا فرق ہے۔ اپنے مرجعِ تقلید یا مقامی مرکز کی پیروی کریں۔
+[768] Middle of the night in %@ minutes
+  = نصف شب %@ منٹ میں
+[769] Minimal
+  = سادہ
+[770] Minutes after adhan
+  = اذان کے اتنے منٹ بعد
+[771] Minutes after start
+  = وقت شروع ہونے کے اتنے منٹ بعد
+[772] Moon
+  = چاند
+[773] Moon %lld%%
+  = چاند %lld%%
+[774] Moon Phase
+  = چاند کی منزل
+[775] More %@
+  = ‏%@ بڑھائیں
+[776] More of the sun
+  = سورج کے بارے میں مزید
+[777] Most Muslims in North America face north-east, along the shortest path over the globe. A minority face east or south-east, following a constant compass direction (rhumb line) as on a flat map. Urooj shows the shortest path by default.
+  = شمالی امریکہ میں زیادہ تر مسلمان شمال مشرق کی طرف رخ کرتے ہیں، یعنی کرۂ ارض پر مختصر ترین راستے کی سمت۔ ایک اقلیت مشرق یا جنوب مشرق کی طرف رخ کرتی ہے، اور چپٹے نقشے کی طرح کمپاس کی ایک مستقل سمت (مستقل سمت کی لکیر) پر چلتی ہے۔ Urooj پہلے سے طے شدہ طور پر مختصر ترین راستہ دکھاتا ہے۔
+[778] Move more slowly
+  = مزید آہستہ حرکت دیں
+[779] Move your iPhone slowly to start
+  = شروع کرنے کے لیے اپنا iPhone آہستہ آہستہ حرکت دیں
+[780] Move your phone in a figure-eight to calibrate the compass.
+  = کمپاس کیلیبریٹ کرنے کے لیے اپنے فون کو 8 کی شکل میں گھمائیں۔
+[781] Moved to 5 minutes before sunrise
+  = طلوعِ آفتاب سے 5 منٹ پہلے پر منتقل کر دیا گیا
+[782] Moved to 5 minutes before sunrise.
+  = طلوعِ آفتاب سے 5 منٹ پہلے پر منتقل کر دیا گیا۔
+[783] Moved to the start of Fajr.
+  = فجر کے آغاز پر منتقل کر دیا گیا۔
+[784] Moved to when Fajr begins
+  = فجر شروع ہونے کے وقت پر منتقل کر دیا گیا
+[785] Mushaf style
+  = مصحف کا انداز
+[786] My Fajr adhan recording
+  = فجر کی اذان کی میری ریکارڈنگ
+[787] My adhan recording
+  = اذان کی میری ریکارڈنگ
+[788] My masjids
+  = میری مساجد
+[789] NEXT
+  = اگلی
+[790] Nafilah after
+  = بعد کی نافلہ
+[791] Nafilah before
+  = پہلے کی نافلہ
+[792] Najaf
+  = نجف
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = نجف، لیوا یا تہران کے طریقے، سرخی زائل ہونے کے بعد مغرب، نصف شب اور امساک
+[794] Name
+  = نام
+[795] Nearby
+  = قریبی
+[796] Necessary madd
+  = مدِ لازم
+[797] New day begins at Maghrib
+  = نیا دن مغرب سے شروع ہوتا ہے
+[798] Next Prayer
+  = اگلی نماز
+[799] Next iqamah
+  = اگلی جماعت
+[800] Next page
+  = اگلا صفحہ
+[801] Next phrase
+  = اگلے الفاظ
+[802] Night Crescent
+  = رات کا ہلال
+[803] No Supporter purchases were found for this account.
+  = اس اکاؤنٹ کے لیے معاون کی کوئی خریداری نہیں ملی۔
+[804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
+  = دنوں کے نمبر نہیں ملے، اس لیے قطاروں کو مہینے کی 1، 2، 3 … تاریخ مانا گیا ہے۔
+[805] No make-up
+  = قضا نہیں
+[806] No masjids found nearby on Apple Maps.
+  = ‏Apple Maps پر قریب کوئی مسجد نہیں ملی۔
+[807] No masjids found.
+  = کوئی مسجد نہیں ملی۔
+[808] No one has shared this masjid's times yet. Add its timetable and share it to help others.
+  = ابھی تک کسی نے اس مسجد کے اوقات شیئر نہیں کیے۔ دوسروں کی مدد کے لیے اس کا نظام الاوقات شامل کریں اور شیئر کریں۔
+[809] No places found. Try adding the province or country.
+  = کوئی جگہ نہیں ملی۔ صوبہ یا ملک شامل کر کے دیکھیں۔
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = کوئی اوقاتِ نماز پہچانے نہیں جا سکے۔ پورے جدول کے ساتھ زیادہ واضح تصویر آزمائیں۔
+[811] No prayers logged yet
+  = ابھی کوئی نماز درج نہیں
+[812] No purchases were found for this Google account.
+  = اس Google اکاؤنٹ کے لیے کوئی خریداری نہیں ملی۔
+[813] No text was found. Try a sharper, well-lit photo of the whole table.
+  = کوئی متن نہیں ملا۔ پورے جدول کی زیادہ واضح اور اچھی روشنی والی تصویر آزمائیں۔
+[814] No times entered yet
+  = ابھی کوئی اوقات درج نہیں کیے گئے
+[815] None
+  = کوئی نہیں
+[816] Noon
+  = دوپہر
+[817] Not now
+  = ابھی نہیں
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = یہ اذان یا اقامت کا حصہ نہیں؛ دوسری شہادت کے بعد قربتِ الٰہی کی نیت سے کہنا مستحب ہے (سیستانی، Islamic Laws، مسئلہ 905؛ منہاج الصالحین)۔
+[819] Not pronounced
+  = پڑھا نہیں جاتا
+[820] Not set
+  = مقرر نہیں
+[821] Not used
+  = استعمال نہیں
+[822] Not yet time
+  = ابھی وقت نہیں ہوا
+[823] Notifications
+  = اطلاعات
+[824] Notifications are off for Urooj. Open Settings
+  = ‏Urooj کے لیے اطلاعات بند ہیں۔ ترتیبات کھولیں
+[825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
+  = ‏Urooj کے لیے اطلاعات بند ہیں۔ انہیں سسٹم ترتیبات › اطلاعات › Urooj میں آن کریں۔
+[826] Now
+  = ابھی
+[827] Number
+  = تعداد
+[828] Nun or tanwin read as a mim before ba, with a nasal sound.
+  = با سے پہلے نون ساکن یا تنوین کو میم پڑھا جاتا ہے، غنہ کے ساتھ۔
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = اے اللہ، محمد اور آلِ محمد پر رحمتیں نازل فرما
+[830] OK
+  = ٹھیک ہے
+[831] Off
+  = بند
+[832] On
+  = آن
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = جمعہ کے دن جمعہ کا پہلا وقت ظہر کی جماعت کی جگہ لیتا ہے۔
+[834] On the day
+  = اسی دن
+[835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = ‏iOS کے اس ورژن پر جگانے کا الارم ایک اطلاع ہوتا ہے اور فون سائلنٹ پر ہو تو نہیں بجے گا۔
+[836] On time
+  = وقت پر
+[837] One set of iqamah times
+  = جماعت کے اوقات کا ایک سیٹ
+[838] Ongoing
+  = جاری
+[839] Open Urooj
+  = ‏Urooj کھولیں
+[840] Open Urooj on your iPhone to sync your location and settings.
+  = اپنا مقام اور ترتیبات ہم آہنگ کرنے کے لیے اپنے iPhone پر Urooj کھولیں۔
+[841] Open Urooj to set your location
+  = اپنا مقام مقرر کرنے کے لیے Urooj کھولیں
+[842] Open Urooj to set your location first.
+  = پہلے اپنا مقام مقرر کرنے کے لیے Urooj کھولیں۔
+[843] Open Urooj to set your location.
+  = اپنا مقام مقرر کرنے کے لیے Urooj کھولیں۔
+[844] Open Urooj when I log in
+  = لاگ ان پر Urooj کھولیں
+[845] Open in Calendar
+  = کیلنڈر میں کھولیں
+[846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
+  = اوقات کیلنڈر میں شامل کرنے کے لیے فائل کھولیں۔ مشورہ: انہیں ایک نئے کیلنڈر میں درآمد کریں تاکہ بعد میں سب کو ایک ساتھ چھپا یا حذف کر سکیں۔
+[847] Opens Ask the guides, to find what Urooj's guides say about a question.
+  = ”رہنمائی سے پوچھیں“ کھولتا ہے، تاکہ معلوم ہو کہ Urooj کی رہنمائی کسی سوال کے بارے میں کیا کہتی ہے۔
+[848] Opens the tasbeeh counter.
+  = تسبیح کاؤنٹر کھولتا ہے۔
+[849] Options
+  = اختیارات
+[850] Other Urooj users who add %@ get these times automatically. Your name isn't shared.
+  = ‏Urooj کے جو دوسرے صارفین %@ شامل کریں گے، انہیں یہ اوقات خودبخود مل جائیں گے۔ آپ کا نام شیئر نہیں کیا جاتا۔
+[851] Out of date
+  = پرانے
+[852] Page %lld
+  = صفحہ %lld
+[853] Page colour
+  = صفحے کا رنگ
+[854] Paste image or table
+  = تصویر یا جدول پیسٹ کریں
+[855] Pause prayer alerts while excused
+  = عذر کے دنوں میں نماز کے الرٹس روک دیں
+[856] Period
+  = مدت
+[857] Phrase
+  = الفاظ
+[858] Phrase %lld of %lld
+  = الفاظ: %2$lld میں سے %1$lld
+[859] Pick a date
+  = تاریخ منتخب کریں
+[860] Pick a date…
+  = تاریخ منتخب کریں…
+[861] Play from %@
+  = ‏%@ سے چلائیں
+[862] Play from here
+  = یہاں سے چلائیں
+[863] Play surah from the start
+  = سورت شروع سے چلائیں
+[864] Playback position
+  = چلانے کا مقام
+[865] Playback speed
+  = چلانے کی رفتار
+[866] Point at something with more detail, then at the sky
+  = پہلے کسی زیادہ تفصیل والی چیز کی طرف، پھر آسمان کی طرف رخ کریں
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = قطبی رات: سورج طلوع نہیں ہوتا، دوپہر کو صرف شفق ہوتی ہے
+[868] Pray before Maghrib (%@).
+  = مغرب (%@) سے پہلے نماز پڑھ لیں۔
+[869] Prayed
+  = ادا کی
+[870] Prayed together
+  = جمع کر کے ادا کیں
+[871] Prayer
+  = نماز
+[872] Prayer Countdown
+  = نماز کی الٹی گنتی
+[873] Prayer Time
+  = نماز کا وقت
+[874] Prayer Time Ring
+  = نماز کے وقت کا دائرہ
+[875] Prayer times by the four schools' methods
+  = چاروں فقہی مسالک کے طریقوں کے مطابق نماز کے اوقات
+[876] Prayer times could not be calculated for this place and date.
+  = اس جگہ اور تاریخ کے لیے اوقاتِ نماز کا حساب نہیں ہو سکا۔
+[877] Prayer times provided by Masjidbox
+  = اوقاتِ نماز Masjidbox کی جانب سے
+[878] Prayer times through %@
+  = ‏%@ بھر کے اوقاتِ نماز
+[879] Prayer times – %@
+  = اوقاتِ نماز – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = اوقاتِ نماز، سورج کا راستہ اور قبلہ، آپ کے Mac پر حساب شدہ۔
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = ٹریکر میں «چھوٹ گئی، قضا نہیں» کے طور پر درج نمازیں یہاں شامل نہیں ہوتیں۔
+[882] Prayers on these days are not counted as missed.
+  = ان دنوں کی نمازیں چھوٹی ہوئی شمار نہیں ہوتیں۔
+[883] Preset
+  = طرز
+[884] Preview Urooj chime
+  = ‏Urooj ٹون سنیں
+[885] Previous page
+  = پچھلا صفحہ
+[886] Previous phrase
+  = پچھلے الفاظ
+[887] Prices couldn't be loaded right now. Check your connection, then try again.
+  = ابھی قیمتیں لوڈ نہیں ہو سکیں۔ اپنا کنکشن چیک کریں، پھر دوبارہ کوشش کریں۔
+[888] Purchases couldn't be restored. Please try again.
+  = خریداریاں بحال نہیں ہو سکیں۔ براہِ کرم دوبارہ کوشش کریں۔
+[889] Purchases need the Google Play Store.
+  = خریداری کے لیے Google Play Store ضروری ہے۔
+[890] Qalqalah
+  = قلقلہ
+[891] Qibla · Makkah
+  = قبلہ · مکہ
+[892] Quit
+  = بند کریں
+[893] Ramadan · this month
+  = رمضان · اس مہینے
+[894] Reading options
+  = پڑھنے کے اختیارات
+[895] Reading timetable…
+  = نظام الاوقات پڑھا جا رہا ہے…
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = تلاوتیں mp3quran.net سے چلتی ہیں، یا ان سورتوں سے جو آپ آف لائن سننے کے لیے محفوظ کریں۔ mp3quran.net اس درخواست کو کسی بھی ویب سائٹ پر جانے کی طرح دیکھتا ہے؛ Urooj آپ کے بارے میں کچھ شامل نہیں کرتا۔
+[897] Reciters and saved surahs
+  = قاری حضرات اور محفوظ سورتیں
+[898] Reminder before
+  = پیشگی یاد دہانی
+[899] Reminders
+  = یاد دہانیاں
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = دونوں نمازوں کی یاد دہانی ظہر اور مغرب کے وقت آتی ہے۔
+[901] Remove
+  = ہٹائیں
+[902] Remove masjid
+  = مسجد ہٹائیں
+[903] Remove timetable
+  = نظام الاوقات ہٹائیں
+[904] Replace recording…
+  = ریکارڈنگ تبدیل کریں…
+[905] Report a problem
+  = مسئلہ رپورٹ کریں
+[906] Report an error
+  = غلطی کی اطلاع دیں
+[907] Reset
+  = ری سیٹ کریں
+[908] Reset all
+  = سب ری سیٹ کریں
+[909] Reset the count?
+  = گنتی ری سیٹ کریں؟
+[910] Reset the counter?
+  = کاؤنٹر ری سیٹ کریں؟
+[911] Restore purchases
+  = خریداریاں بحال کریں
+[912] Results
+  = نتائج
+[913] Rhumb line: %@
+  = مستقل سمت کی لکیر: %@
+[914] Right %lld°
+  = دائیں %lld°
+[915] Rings even when your phone is on silent.
+  = فون سائلنٹ پر ہو تب بھی بجتا ہے۔
+[916] Rounds: %@
+  = چکر: %@
+[917] Rounds: %lld
+  = چکر: %lld
+[918] Salat al-Layl
+  = نمازِ شب
+[919] Save
+  = محفوظ کریں
+[920] Save for offline listening
+  = آف لائن سننے کے لیے محفوظ کریں
+[921] Saved for offline listening
+  = آف لائن سننے کے لیے محفوظ ہے
+[922] Saved surahs: %lld
+  = محفوظ سورتیں: %lld
+[923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
+  = مسجد کا ماہانہ نظام الاوقات اسکین کریں یا اس کی تصویر لیں، یا اس کی PDF یا کوئی اسکرین شاٹ منتخب کریں۔ Urooj اسے آپ کے آلے پر پڑھتا ہے اور ہر دن کی اذان اور جماعت کے اوقات بھر دیتا ہے تاکہ آپ انہیں چیک کر لیں۔
+[924] Scan with camera
+  = کیمرے سے اسکین کریں
+[925] Scanned timetable
+  = اسکین شدہ نظام الاوقات
+[926] Searching Apple Maps…
+  = ‏Apple Maps میں تلاش جاری ہے…
+[927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
+  = جن تلاوتوں میں الفاظ کے اوقات موجود ہیں، ان میں ہر لفظ کو تلاوت کے ساتھ نمایاں ہوتے دیکھیں، اور کسی لفظ پر ٹیپ کر کے وہیں سے چلائیں۔ ہر تلاوت اور آیت کو نمایاں کرنا سب کے لیے مفت رہتا ہے۔
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = اپنے کیمرے کے ذریعے سورج کا راستہ دیکھیں، سال کا کوئی بھی دن دیکھیں، اور دیکھیں کہ سال بھر میں اوقاتِ نماز کیسے بدلتے ہیں۔ آج کا سورج ڈائل سب کے لیے مفت ہے۔
+[929] Selected
+  = منتخب
+[930] Separate alert for %@
+  = ‏%@ کے لیے الگ الرٹ
+[931] Set %@ as home
+  = ‏%@ کو گھر مقرر کریں
+[932] Set regular times
+  = معمول کے اوقات مقرر کریں
+[933] Settings…
+  = ترتیبات…
+[934] Shadow
+  = سایہ
+[935] Share with others at this masjid
+  = اس مسجد کے دوسرے نمازیوں کے ساتھ شیئر کریں
+[936] Shared by the community
+  = کمیونٹی کی جانب سے شیئر کردہ
+[937] Shared times need their iCloud indexes set up (see README, Community-shared masjid times).
+  = شیئر کیے گئے اوقات کے لیے iCloud انڈیکسز کا سیٹ اپ ضروری ہے (دیکھیں README، Community-shared masjid times)۔
+[938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
+  = کسی بھی وقت کو 30 منٹ تک آگے پیچھے کریں، مثلاً اپنی مسجد کے نظام الاوقات سے ملانے کے لیے۔
+[939] Show beyond
+  = اس فاصلے سے آگے دکھائیں
+[940] Show translation
+  = ترجمہ دکھائیں
+[941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
+  = ٹریکر میں پانچ نمازوں کے نیچے دکھائی جاتی ہیں۔ اسی ڈیوائس پر، اور اگر بیک اپ ہو تو اس میں بھی، محفوظ رہتی ہیں۔
+[942] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island each time you open Urooj. To start it automatically, add “Start Prayer Countdown” to a Shortcuts automation.
+  = جب بھی آپ Urooj کھولیں، لاک اسکرین اور Dynamic Island میں اگلی نماز کی الٹی گنتی دکھاتا ہے۔ اسے خودبخود شروع کرنے کے لیے Shortcuts کی کسی آٹومیشن میں “نماز کی الٹی گنتی شروع کریں” شامل کریں۔
+[943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
+  = لاک اسکرین اور Dynamic Island میں اگلی نماز کی الٹی گنتی دکھاتا ہے۔
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = جب آپ گھر سے دور ہوں تو “آج” پر ایک نوٹ دکھاتا ہے۔ Urooj نمازوں کو قصر یا جمع کرنے کے بارے میں کوئی شرعی حکم نہیں دیتا۔
+[945] Sign in to iCloud in Settings to share times.
+  = اوقات شیئر کرنے کے لیے ترتیبات میں iCloud میں سائن ان کریں۔
+[946] Since %@
+  = ‏%@ سے
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = سیستانی کے امریکی دفتر (I.M.A.M.) کے مطابق جو چاہے وہ احتیاطاً فجر کو تقریباً 15 منٹ مؤخر کر سکتا ہے۔
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = سیستانی، Islamic Laws، مسئلہ 904 (https://www.sistani.org/english/book/48/2228/) اور منہاج الصالحین، جلد 1 (https://www.sistani.org/arabic/book/23720/4637/)
+[949] Sky
+  = آسمان
+[950] Sky, Minimal and Calligraphic designs for the widgets.
+  = ویجٹس کے لیے آسمان، سادہ اور خوش خط ڈیزائن۔
+[951] Smaller Arabic text
+  = عربی متن چھوٹا کریں
+[952] Snooze 5 min
+  = 5 منٹ اسنوز
+[953] Some
+  = کچھ
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = کچھ مساجد اپنے اوقاتِ نماز ایسے کیلنڈر کی صورت میں شائع کرتی ہیں جسے آپ سبسکرائب کر سکتے ہیں؛ MasjidBox استعمال کرنے والی مساجد اپنے ڈیش بورڈ سے ایسا کیلنڈر بنا سکتی ہیں۔ اپنی مسجد سے لنک مانگیں۔ Urooj نئے اوقات کے لیے دن میں دو بار اسے چیک کرتا ہے۔
+[955] Sound
+  = آواز
+[956] Start
+  = آغاز
+[957] Start Prayer Countdown
+  = نماز کی الٹی گنتی شروع کریں
+[958] Start counting
+  = گنتی شروع کریں
+[959] Start excused days
+  = عذر کے دن شروع کریں
+[960] Starts in
+  = آغاز کا مہینہ
+[961] Startup
+  = آغاز
+[962] Statistics
+  = اعداد و شمار
+[963] Stop
+  = بند کریں
+[964] Stop following the calendar link
+  = کیلنڈر لنک کی پیروی بند کریں
+[965] SubhanAllah
+  = سبحان اللہ
+[966] SubhanAllahi wa bihamdihi
+  = سبحان اللہ وبحمدہ
+[967] SubhanAllahil-ʿAzim
+  = سبحان اللہ العظیم
+[968] Subscribe
+  = سبسکرائب کریں
+[969] Subscribe to the masjid's calendar link
+  = مسجد کے کیلنڈر لنک کو سبسکرائب کریں
+[970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
+  = سبسکرپشنز منسوخ کیے جانے تک ہر سال خود بخود تجدید ہوتی رہتی ہیں۔ آپ کسی بھی وقت اپنے App Store اکاؤنٹ کی ترتیبات میں انہیں منسوخ کر سکتے ہیں۔
+[971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
+  = سبسکرپشنز منسوخ کیے جانے تک ہر سال خود بخود تجدید ہوتی رہتی ہیں۔ آپ کسی بھی وقت اپنے Google Play اکاؤنٹ کی ترتیبات میں انہیں منسوخ کر سکتے ہیں۔
+[972] Suggest this topic
+  = یہ موضوع تجویز کریں
+[973] Sun Height
+  = سورج کی بلندی
+[974] Sun at noon
+  = دوپہر کو سورج
+[975] Sun data unavailable
+  = سورج کا ڈیٹا دستیاب نہیں
+[976] Sun down
+  = سورج غروب
+[977] Sun now
+  = سورج ابھی
+[978] Sun path · %@
+  = سورج کا راستہ · %@
+[979] Sun up
+  = سورج طلوع
+[980] Sun's angle below the horizon
+  = افق سے نیچے سورج کا زاویہ
+[981] Sun's path, hourly
+  = سورج کا راستہ، ہر گھنٹے
+[982] Sunnah prayers
+  = سنت نمازیں
+[983] Sunrise is at %@.
+  = طلوعِ آفتاب %@ پر ہے۔
+[984] Sunrise · %@
+  = طلوعِ آفتاب · %@
+[985] Sunset is at %@.
+  = غروبِ آفتاب %@ پر ہے۔
+[986] Support Urooj
+  = ‏Urooj کا ساتھ دیں
+[987] Supporter
+  = معاون
+[988] Supporter Family · yearly
+  = خاندانی معاون · سالانہ
+[989] Supporter extras
+  = معاونین کے لیے اضافی چیزیں
+[990] Supporter · yearly
+  = معاون · سالانہ
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = معاونین سال کا کوئی بھی دن دیکھ سکتے ہیں اور دیکھ سکتے ہیں کہ سال بھر میں اوقاتِ نماز کیسے بدلتے ہیں۔
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = معاونین کیمرے کے ذریعے سورج کا راستہ دیکھ سکتے ہیں، سال کا کوئی بھی دن دیکھ سکتے ہیں، اور دیکھ سکتے ہیں کہ سال بھر میں اوقاتِ نماز کیسے بدلتے ہیں۔
+[993] Switch
+  = بدلیں
+[994] Switch to %@ defaults?
+  = طے شدہ ترتیبات %@ کے مطابق کر دیں؟
+[995] Sync to Apple Watch now
+  = ابھی Apple Watch سے ہم آہنگ کریں
+[996] System default
+  = سسٹم ڈیفالٹ
+[997] Tahajjud and Witr
+  = تہجد اور وتر
+[998] Tajweed colour key
+  = تجوید کے رنگوں کی کلید
+[999] Tajweed colours
+  = تجوید کے رنگ
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = نماز نشان زد کرنے کے لیے دائرے کو ٹیپ کریں؛ باجماعت، تاخیر سے یا چھوٹ گئی کے لیے دبا کر رکھیں۔ ٹریکر آپ کی Apple Watch سے ہم آہنگ ہوتا ہے۔
+[1001] Tap an extra to try it for 30 seconds.
+  = کسی اضافی چیز کو 30 سیکنڈ آزمانے کے لیے اسے ٹیپ کریں۔
+[1002] Tap anywhere to count
+  = گننے کے لیے کہیں بھی ٹیپ کریں
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = تراویح کی ریکارڈنگز اسی طرح QuranicAudio.com (Quran Foundation) سے چلتی ہیں۔
+[1004] Target
+  = ہدف
+[1005] Tasbeeh
+  = تسبیح
+[1006] Tasbeeh · %lld
+  = تسبیح · %lld
+[1007] Tasbih al-Zahraʾ
+  = تسبیحِ زہرا
+[1008] Tells you the next prayer and how long until it.
+  = اگلی نماز اور اس میں باقی وقت بتاتا ہے۔
+[1009] Tells you today's time for a prayer.
+  = کسی نماز کا آج کا وقت بتاتا ہے۔
+[1010] Terms of Use
+  = شرائطِ استعمال
+[1011] Text size
+  = متن کا سائز
+[1012] Thank you for supporting Urooj.
+  = ‏Urooj کا ساتھ دینے کا شکریہ۔
+[1013] Thank you. Your timetable is now shared with others at this masjid.
+  = شکریہ۔ آپ کا نظام الاوقات اب اس مسجد کے دوسرے نمازیوں کے ساتھ شیئر ہو گیا ہے۔
+[1014] Thanks for confirming.
+  = تصدیق کا شکریہ۔
+[1015] Thanks. Times with several reports are hidden from others.
+  = شکریہ۔ جن اوقات کے بارے میں کئی رپورٹس ہوں وہ دوسروں سے چھپا دیے جاتے ہیں۔
+[1016] That audio file is empty.
+  = یہ آڈیو فائل خالی ہے۔
+[1017] That calendar isn't available over a secure (https) connection, which Apple requires.
+  = یہ کیلنڈر محفوظ (https) کنکشن پر دستیاب نہیں، جو Apple کی شرط ہے۔
+[1018] That doesn't look like a calendar link. It should start with webcal:// or https://.
+  = یہ کیلنڈر لنک نہیں لگتا۔ اسے webcal:// یا https:// سے شروع ہونا چاہیے۔
+[1019] That file could not be read as audio. Try an MP3, M4A, WAV or AIFF file.
+  = یہ فائل آڈیو کے طور پر نہیں پڑھی جا سکی۔ MP3، M4A، WAV یا AIFF فائل آزمائیں۔
+[1020] That file couldn't be opened as an image or PDF.
+  = یہ فائل تصویر یا PDF کے طور پر نہیں کھل سکی۔
+[1021] That link didn't return a calendar.
+  = اس لنک سے کوئی کیلنڈر نہیں ملا۔
+[1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
+  = ابھی App Store تک رسائی نہیں ہو پا رہی، اس لیے پلان نہیں دکھائے جا سکتے۔ اوپر دی گئی سب چیزیں تعاون میں شامل ہیں۔
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = انڈو پاک متن Ayman Siddiqui اور R. Siddiqua کا ہے، جو Quranic Universal Library (Tarteel) سے لیا گیا ہے۔ اس کا فونٹ AlQuran IndoPak by QuranWBW Ayman Siddiqui نے Al Qalam فونٹس کی بنیاد پر بنایا ہے۔ Urooj دونوں کو بغیر کسی تبدیلی کے اور سب کے لیے مفت دکھاتا ہے۔
+[1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
+  = مدینہ کے مصحف کے صفحات مجمع الملک فہد لطباعۃ المصحف الشریف (شاہ فہد قرآن پرنٹنگ کمپلیکس) کے ہیں، جو ہر کسی کو انہیں مفت استعمال کرنے کی اجازت دیتا ہے۔
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = نبی کریم ﷺ نے فرمایا کہ جس کے ساتھ کوئی بھلائی کی جائے اور وہ بھلائی کرنے والے سے کہے “اللہ آپ کو جزائے خیر دے”، تو اس نے پوری طرح اس کی تعریف کر دی۔
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = قرآن کا متن اور ترجمہ بالکل ویسے ہی دکھائے جاتے ہیں جیسے شائع ہوئے ہیں۔ Urooj ان میں کوئی تبدیلی نہیں کرتا۔
+[1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
+  = “آج” اسکرین کا آسمان آپ کے مقام پر سورج کی اصل بلندی کے ساتھ منٹ بہ منٹ بدلتا ہے۔
+[1028] The ayah timings couldn't be loaded.
+  = آیات کے اوقات کی معلومات لوڈ نہیں ہو سکیں۔
+[1029] The calendar has no prayer times Urooj could recognise.
+  = اس کیلنڈر میں ایسے اوقاتِ نماز نہیں جنہیں Urooj پہچان سکے۔
+[1030] The camera view stopped: %@
+  = کیمرا ویو رک گیا: %@
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = رنگ حفص عن عاصم کی روایت، بطریقِ شاطبیہ، کے مطابق ہیں۔ عام مد والے حروف رنگین نہیں ہیں۔ یہ پڑھنے میں مدد کے لیے ہیں، استاد سے سیکھنے کا متبادل نہیں۔
+[1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
+  = زمین کی سطح پر کعبہ تک مختصر ترین راستے کی سمت۔
+[1033] The evening before
+  = ایک شام پہلے
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = سبز لکیر کرۂ ارض پر سب سے چھوٹا راستہ ہے، اسی لیے یہ ہموار نقشے پر خم دار نظر آتی ہے۔ آپ کے Mac میں کمپاس نہیں، اس لیے یہ زاویۂ سمت کسی کمپاس کے ساتھ یا اپنے iPhone یا واچ پر Urooj کی قبلہ اسکرین کے ساتھ استعمال کریں۔
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = رہنمائی میں پہلے آپ کے مسلک کی رائے اور اس کے نیچے باقی مسالک کی آرا دکھائی جاتی ہیں۔ حنفی مسلک منتخب کرنے سے عصر کا وقت بھی بعد والا مقرر ہو جاتا ہے۔ آپ اسے کسی بھی وقت ترتیبات میں بدل سکتے ہیں۔
+[1036] The last third of the night has begun.
+  = رات کا آخری تہائی حصہ شروع ہو گیا ہے۔
+[1037] The middle of the night is at %@.
+  = نصف شب %@ پر ہے۔
+[1038] The next iqamah at your masjid, from Masjidbox.
+  = آپ کی مسجد میں اگلی جماعت، Masjidbox سے۔
+[1039] The next prayer with a live countdown.
+  = اگلی نماز، براہِ راست الٹی گنتی کے ساتھ۔
+[1040] The purchase couldn't be completed. Please try again.
+  = خریداری مکمل نہیں ہو سکی۔ براہِ کرم دوبارہ کوشش کریں۔
+[1041] The purchase didn't go through. Please try again.
+  = خریداری نہیں ہو سکی۔ براہِ کرم دوبارہ کوشش کریں۔
+[1042] The sun's path in the sky
+  = آسمان میں سورج کا راستہ
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = تجوید کے رنگ quran-tajweed (CC BY 4.0) سے لیے گئے ہیں، جنہیں Urooj نے چند تصحیحات کے ساتھ اس متن کے مطابق کیا ہے۔
+[1044] The text could not be loaded.
+  = متن لوڈ نہیں ہو سکا۔
+[1045] The timetable has run out. Add the new month's.
+  = نظام الاوقات ختم ہو گیا ہے۔ نئے مہینے کا نظام الاوقات شامل کریں۔
+[1046] The translation couldn't be saved on this device.
+  = ترجمہ اس آلے پر محفوظ نہیں ہو سکا۔
+[1047] Then %@ at %@
+  = پھر %1$@ %2$@ پر
+[1048] There is no god but Allah
+  = اللہ کے سوا کوئی معبود نہیں
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں۔ بادشاہی اسی کی ہے اور حمد اسی کی ہے، اور وہ ہر چیز پر قادر ہے۔
+[1050] There is no god but Allah.
+  = اللہ کے سوا کوئی معبود نہیں۔
+[1051] There is no power and no strength except through Allah
+  = نہ کوئی طاقت ہے نہ قوت، مگر اللہ ہی کے ذریعے
+[1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
+  = کلپ بورڈ پر کوئی تصویر یا جدول نہیں ہے۔ پہلے کسی ویب صفحے یا اسکرین شاٹ سے نظام الاوقات کاپی کریں۔
+[1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
+  = یہ تاریخیں ماضی میں ہیں یا دو ماہ سے زیادہ آگے ہیں، اس لیے محفوظ نہیں رکھی جائیں گی۔ مہینہ اور سال چیک کریں۔
+[1054] These may not answer your question exactly; the guides may not cover it yet.
+  = ممکن ہے یہ نتائج آپ کے سوال کا ٹھیک جواب نہ ہوں؛ شاید رہنمائی میں یہ موضوع ابھی شامل نہیں۔
+[1055] They're right
+  = یہ درست ہیں
+[1056] Third testimony
+  = تیسری شہادت
+[1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
+  = اس سے حساب کا طریقہ اور دکھائے جانے والے اوقات بدل جائیں گے۔ منٹوں میں کی گئی آپ کی ترامیم برقرار رہیں گی۔
+[1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
+  = اس سے حساب کا طریقہ اور دکھائے جانے والے اوقات بدل جائیں گے۔ اوقات میں آپ کی ترامیم برقرار رہیں گی۔
+[1059] This device can't show the camera view.
+  = یہ آلہ کیمرا ویو نہیں دکھا سکتا۔
+[1060] This guide doesn't record a %@ position on this.
+  = اس رہنمائی میں اس مسئلے پر %@ مسلک کی رائے درج نہیں۔
+[1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
+  = یہ ڈیولپر کے کام کے لیے ایک اختیاری تحفہ ہے۔ یہ نہ صدقہ ہے اور نہ زکوٰۃ۔
+[1062] This is an optional gift to the developer for his work. It is not zakat.
+  = یہ ڈیولپر کے کام کے لیے ایک اختیاری تحفہ ہے۔ یہ زکوٰۃ نہیں ہے۔
+[1063] This is my masjid
+  = یہ میری مسجد ہے
+[1064] This masjid is no longer on Masjidbox.
+  = یہ مسجد اب Masjidbox پر نہیں ہے۔
+[1065] This month
+  = اس مہینے
+[1066] This translation couldn't be verified, so it isn't shown.
+  = اس ترجمے کی تصدیق نہیں ہو سکی، اس لیے اسے نہیں دکھایا جا رہا۔
+[1067] This year
+  = اس سال
+[1068] Three more designs for the Home Screen widgets.
+  = ہوم اسکرین ویجٹس کے لیے تین مزید ڈیزائن۔
+[1069] Time
+  = وقت
+[1070] Time for Fajr
+  = فجر کا وقت ہو گیا
+[1071] Times are wrong
+  = اوقات غلط ہیں
+[1072] Times from Masjidbox
+  = اوقات Masjidbox سے
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = وہ اوقات جو Urooj کے دوسرے صارفین نے اس مسجد کے لیے شیئر کیے۔ آپ کے اپنے نظام الاوقات کو ہمیشہ ترجیح حاصل ہے۔ شیئر کیے گئے اوقات کی تصدیق یا رپورٹ کر کے انہیں درست رکھنے میں مدد کریں۔
+[1074] Times shared
+  = اوقات شیئر کیے گئے
+[1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
+  = اس بلڈ میں کمیونٹی شیئرنگ فعال ہونے کے بعد Urooj کے دوسرے صارفین کے شیئر کیے گئے اوقات یہاں نظر آئیں گے۔
+[1076] Times unavailable
+  = اوقات دستیاب نہیں
+[1077] Times until
+  = اوقات اس تاریخ تک
+[1078] Times: Masjidbox
+  = اوقات: Masjidbox
+[1079] Timetable until %@
+  = ‏%@ تک کا نظام الاوقات
+[1080] Tips unlock nothing; they are simply thanks.
+  = ٹپ سے کچھ نہیں کھلتا؛ یہ محض شکریہ ہے۔
+[1081] To make up
+  = قضا باقی
+[1082] Today's Prayers
+  = آج کی نمازیں
+[1083] Today's date in the Islamic calendar.
+  = اسلامی کیلنڈر میں آج کی تاریخ۔
+[1084] Today's sky follows the real sun where you are, minute by minute.
+  = “آج” کا آسمان آپ کے مقام پر اصل سورج کے ساتھ منٹ بہ منٹ چلتا ہے۔
+[1085] Today's total is kept.
+  = آج کا کل مجموعہ محفوظ رہے گا۔
+[1086] Today, %@
+  = آج، %@
+[1087] Today: %@
+  = آج: %@
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = آج: %@ (فجر %@، طلوعِ آفتاب %@)
+[1089] Today: %lld
+  = آج: %lld
+[1090] Tomorrow is an excused day, so the alarm won't ring.
+  = کل عذر کا دن ہے، اس لیے الارم نہیں بجے گا۔
+[1091] Tomorrow, %@
+  = کل، %@
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = کل: %@ (فجر %@، طلوعِ آفتاب %@)
+[1093] Tonight's moon and how much of it is lit.
+  = آج رات کا چاند، اور اس کا کتنا حصہ روشن ہے۔
+[1094] Top: adhan · bottom: iqamah.
+  = اوپر: اذان · نیچے: جماعت۔
+[1095] Total
+  = مجموعی تعداد
+[1096] Tracking is limited
+  = ٹریکنگ محدود ہے
+[1097] Traditional (rhumb line)
+  = روایتی (مستقل سمت کی لکیر)
+[1098] Translator's notes
+  = مترجم کے حواشی
+[1099] Travel
+  = سفر
+[1100] Travel notice
+  = سفر کی اطلاع
+[1101] Turn left %lld°
+  = ‏%lld° بائیں مڑیں
+[1102] Turn right %lld°
+  = ‏%lld° دائیں مڑیں
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = اپنے الفاظ میں سوال لکھیں۔ Urooj رہنمائی کے وہ حصے تلاش کرے گا جن میں اس کا جواب ہے، اور آپ کے مسلک کی رائے پہلے دکھائے گا۔ رہنمائی خود سب کے لیے مفت رہتی ہے۔
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = اپنے الفاظ میں سوال لکھیں، جیسے ”کیا سونے سے وضو ٹوٹ جاتا ہے؟“۔ Urooj رہنمائی کے وہ حصے تلاش کرے گا جن میں اس کا جواب ہے، اور آپ کے مسلک کی رائے پہلے دکھائے گا۔
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = جب تک الارمز کی اجازت نہ دی جائے، جگانے کا الارم ایک اطلاع ہوگا اور فون سائلنٹ پر ہو تو نہیں بجے گا۔
+[1106] Urooj chime
+  = ‏Urooj ٹون
+[1107] Urooj guides: topic suggestion
+  = ‏Urooj رہنمائی: موضوع کی تجویز
+[1108] Urooj is free, with no ads, ever, and everything that helps you pray stays free. If it helps you, you can support its development and get a few extras as thanks.
+  = ‏Urooj مفت ہے، اس میں کبھی کوئی اشتہار نہیں ہوگا، اور نماز میں مدد دینے والی ہر چیز مفت ہی رہے گی۔ اگر یہ آپ کے کام آتا ہے تو آپ اس کی تیاری میں تعاون کر سکتے ہیں اور شکریے کے طور پر چند اضافی چیزیں پا سکتے ہیں۔
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = ‏Urooj مفت ہے، اس میں کبھی کوئی اشتہار نہیں ہوگا۔ نماز کے لیے درکار ہر چیز، مکمل رہنمائی اور قرآن سمیت، سب کے لیے مفت ہی رہے گی۔ اگر یہ آپ کے کام آتا ہے تو آپ اس کی تیاری میں تعاون کر سکتے ہیں اور شکریے کے طور پر چند اضافی چیزیں پا سکتے ہیں۔
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = ‏Urooj (عروج) سمت الراس ہے، یعنی سورج کا سب سے بلند مقام۔ ظہر زوال پر شروع ہوتی ہے، جب سورج اس چوٹی سے گزر جاتا ہے، اسی لیے “عروج و زوال” اس لمحے کا نام ہے جو ایک نماز کا وقت متعین کرتا ہے۔ اس لفظ کے معنی بلندی کی طرف چڑھنا بھی ہیں، اور اس کا مادہ معراج سے مشترک ہے، وہ رات کا سفر جس میں پانچ وقت کی نمازیں فرض کی گئیں۔
+[1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
+  = ‏Urooj نے ہر کالم کا حساب شدہ اوقات سے موازنہ کر کے اسے کسی نماز سے ملایا ہے۔ جو غلط لگے اسے تبدیل کریں۔
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = ‏Urooj اس مسجد کے نظام الاوقات میں درج اذان کے اوقات استعمال کرتا ہے اور باقی اوقات حساب سے نکالتا ہے۔ اگر نظام الاوقات میں درج کوئی وقت حساب شدہ وقت سے بہت مختلف ہو تو اسے استعمال نہیں کیا جاتا۔
+[1113] Urooj · zawāl %@
+  = ‏Urooj · زوال %@
+[1114] Use
+  = استعمال کریں
+[1115] Use My Location
+  = میرا مقام استعمال کریں
+[1116] Use my current location
+  = میرا موجودہ مقام استعمال کریں
+[1117] Use this masjid's adhan times  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = اس مسجد کی اذان کے اوقات استعمال کریں
+[1118] Use times
+  = اوقات استعمال کریں
+[1119] Use watch location
+  = واچ کا مقام استعمال کریں
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = جب فجر کے لیے “اذان کی میری ریکارڈنگ” منتخب ہو تو یہ فجر میں استعمال ہوتی ہے۔ اگر آپ یہ درآمد نہ کریں تو عمومی ریکارڈنگ استعمال ہوتی ہے۔
+[1121] Used on days the timetable doesn't cover.
+  = ان دنوں میں استعمال ہوتا ہے جو نظام الاوقات میں شامل نہیں۔
+[1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.
+  = مقام دستیاب نہ ہونے کی وجہ سے مقناطیسی شمال استعمال ہو رہا ہے؛ سمت میں چند درجے کا فرق ہو سکتا ہے۔
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = قریب ترین جگہ کا طریقہ سعودی عرب کی ہیئتِ کبار العلماء، AMJA اور آیت اللہ سیستانی سمیت دیگر علما و اداروں کی رائے کے مطابق ہے۔ بلند عرضِ بلد کی گائیڈ میں درج ہے کہ کون سے علما اور ادارے کس طریقے کے قائل ہیں۔
+[1124] Uthmani
+  = عثمانی
+[1125] Uthmani with tajweed
+  = عثمانی، تجوید کے رنگوں کے ساتھ
+[1126] Version
+  = ورژن
+[1127] Wake me
+  = مجھے جگائیں
+[1128] Wake-up alarm
+  = جگانے کا الارم
+[1129] What supporting includes
+  = تعاون میں کیا شامل ہے
+[1130] When the sun doesn't rise or set
+  = جب سورج نہ نکلے یا نہ ڈوبے
+[1131] Where do you pray?
+  = آپ کہاں نماز پڑھتے ہیں؟
+[1132] White
+  = سفید
+[1133] Why another prayer app?
+  = نماز کی ایک اور ایپ کیوں؟
+[1134] Why “Urooj”?
+  = ‏“Urooj” کیوں؟
+[1135] Widget designs
+  = ویجٹ ڈیزائن
+[1136] Widget style
+  = ویجٹ کا انداز
+[1137] Widgets & Apple Watch
+  = ویجٹس اور Apple Watch
+[1138] Widgets & complications
+  = ویجٹس اور کمپلیکیشنز
+[1139] Word-by-word highlighting
+  = لفظ بہ لفظ نمایاں کرنا
+[1140] Word-by-word highlighting is a Supporter extra.
+  = لفظ بہ لفظ نمایاں کرنا معاونین کے لیے ہے۔
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = سورج کی پوزیشن سے آپ کے طریقے کے %@° شفق کے زاویے کے ساتھ براہِ راست حساب کیا گیا۔ آج کے اوقات آپ کے بلند عرض بلد کے قاعدے (%@) کے مطابق ہیں۔
+[1142] Written, but not pronounced when you read on.
+  = لکھا ہوتا ہے، مگر ملا کر پڑھنے میں پڑھا نہیں جاتا۔
+[1143] Wrong masjid
+  = غلط مسجد
+[1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
+  = یاسر الدوسری کی 1425 کی تراویح کی ریکارڈنگز بھی اسی طرح yaldosry.com کے سرور (media.altilawat.com) سے چلتی ہیں۔
+[1145] Year
+  = سال
+[1146] Year overview
+  = سال کا جائزہ
+[1147] You can choose your own adhan recording in Settings › Notifications.
+  = آپ ترتیبات › اطلاعات میں اذان کی اپنی ریکارڈنگ منتخب کر سکتے ہیں۔
+[1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
+  = آپ یہ نماز %@ کے بعد نشان زد کر سکتے ہیں
+[1149] You can suggest it as a topic for a future update.
+  = آپ اسے آئندہ اپڈیٹ کے لیے موضوع کے طور پر تجویز کر سکتے ہیں۔
+[1150] You're a Supporter
+  = آپ معاون ہیں
+[1151] You're travelling
+  = آپ سفر میں ہیں
+[1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
+  = ہو سکتا ہے آپ کے لانچر کو نیا آئیکن دکھانے میں کچھ لمحے لگیں۔ اگر Urooj آپ کی ہوم اسکرین سے غائب ہو جائے تو اسے ایپس کی فہرست سے دوبارہ شامل کریں۔
+[1153] Your location
+  = آپ کا مقام
+[1154] Your location could not be found right now. Try again, or choose a city.
+  = ابھی آپ کا مقام معلوم نہیں ہو سکا۔ دوبارہ کوشش کریں، یا شہر منتخب کریں۔
+[1155] Your purchase is pending. The extras unlock as soon as it's complete.
+  = آپ کی خریداری زیرِ التوا ہے۔ مکمل ہوتے ہی اضافی چیزیں کھل جائیں گی۔
+[1156] Your purchase is waiting for approval. The extras unlock as soon as it's approved.
+  = آپ کی خریداری منظوری کی منتظر ہے۔ منظوری ملتے ہی اضافی چیزیں کھل جائیں گی۔
+[1157] Your purchases have been restored.
+  = آپ کی خریداریاں بحال ہو گئی ہیں۔
+[1158] Zenith today %.0f°
+  = آج زیادہ سے زیادہ بلندی %.0f°
+[1159] e.g. women's entrance, parking
+  = مثلاً خواتین کا دروازہ، پارکنگ
+[1160] from %@
+  = ‏%@ سے
+[1161] full darkness %@
+  = مکمل اندھیرا %@
+[1162] of %@
+  = ‏%@ میں سے
+[1163] of %lld
+  = ‏%lld میں سے
+[1164] twilight never ends
+  = شفق ختم نہیں ہوتی
+[1165] webcal:// or https:// link
+  = ‏webcal:// یا https:// لنک
+[1166] ×%@
+  = ‏×%@
+[1167] ×%lld
+  = ‏×%lld
+[1168] “Leave for the masjid” reminders
+  = “مسجد کے لیے روانہ ہوں” یاد دہانیاں
+[1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
+  = ★ آپ کی مسجد کی نشانی ہے: اس کے جماعت کے اوقات “آج” پر نظر آتے ہیں اور انہی سے “روانگی” کی یاد دہانیاں طے ہوتی ہیں۔

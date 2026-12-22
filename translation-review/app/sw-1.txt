@@ -1,0 +1,1360 @@
+[1] %.1f° from true north (%@)
+  = %1$.1f° kutoka kaskazini halisi (%2$@)
+[2] %.1f° high
+  = Mwinuko %.1f°
+[3] %.2f× height (Asr at %.2f×)
+  = %1$.2f× ya urefu wa kitu (Alasiri kwenye %2$.2f×)
+[4] %1$@ %2$@ %3$@ AH
+  = %1$@ %2$@ %3$@ H
+[5] %@ Asr
+  = Alasiri ya %@
+[6] %@ km to Makkah
+  = km %@ hadi Makka
+[7] %@ lit · %@ days old
+  = %1$@ yenye mwanga · umri wa siku %2$@
+[8] %@ time
+  = Wakati wa %@
+[9] %@ · Ramadan
+  = %@ · Ramadhani
+[10] %@ · day %lld of the lunar month
+  = %1$@ · siku ya %2$lld ya mwezi mwandamo
+[11] %d h %02d min
+  = saa %1$d dk %2$02d
+[12] %lld Ramadan
+  = %lld Ramadhani
+[13] %lld day streak
+  = Siku %lld mfululizo
+[14] %lld min
+  = dk %lld
+[15] %lld of 5 prayers logged today
+  = Swala %lld kati ya 5 zimerekodiwa leo
+[16] %lld prayers · %lld fasts
+  = Swala: %lld · Saumu: %lld
+[17] 1 Muharram
+  = 1 Muharram
+[18] 1 Shawwal
+  = 1 Shawwal
+[19] 1/7 night rule
+  = Kanuni ya 1/7 ya usiku
+[20] 10 Dhu al-Hijjah
+  = 10 Dhul Hijja
+[21] 11–13 Dhu al-Hijjah
+  = 11–13 Dhul Hijja
+[22] A precaution before Fajr
+  = Tahadhari kabla ya Alfajiri
+[23] About
+  = Kuhusu
+[24] Add bookmark
+  = Weka alamisho
+[25] Add missed prayers from my tracker (%lld)
+  = Ongeza swala zilizopitwa kutoka kifuatiliaji changu (%lld)
+[26] Add one
+  = Ongeza moja
+[27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
+  = Huongeza swala zilizowekwa alama ya kupitwa kwenye kifuatiliaji chako, hadi jana. Kila moja huongezwa mara moja tu.
+[28] Adjust times (minutes)
+  = Rekebisha nyakati (dakika)
+[29] After Maghrib
+  = Baada ya Magharibi
+[30] Alert sound
+  = Sauti ya arifa
+[31] Altitude %.1f°  ·  Direction %.0f° %@
+  = Mwinuko %1$.1f°  ·  Mwelekeo %2$.0f° %3$@
+[32] Approaching Dhuhr
+  = Adhuhuri inakaribia
+[33] Arbaʿīn of Imam al-Ḥusayn
+  = Arbaini ya Imam Hussein
+[34] Asr
+  = Alasiri
+[35] Asr (prime time)
+  = Alasiri (wakati bora)
+[36] Asr time
+  = Wakati wa Alasiri
+[37] Automatic
+  = Kiotomatiki
+[38] Available to download
+  = Zinazoweza kupakuliwa
+[39] Ayahs
+  = Aya
+[40] Ayahs: %lld
+  = Aya: %lld
+[41] Begins in %lld days, in shā’ Allāh
+  = Inaanza baada ya siku %lld, In shaa Allah
+[42] Begins tomorrow, in shā’ Allāh
+  = Inaanza kesho, In shaa Allah
+[43] Below the horizon
+  = Chini ya upeo wa macho
+[44] Birth of Fāṭima al-Zahrāʾ
+  = Kuzaliwa kwa Fatima Zahra
+[45] Birth of Imam Muḥammad al-Bāqir
+  = Kuzaliwa kwa Imam Muhammad al-Baqir
+[46] Birth of Imam Muḥammad al-Jawād
+  = Kuzaliwa kwa Imam Muhammad al-Jawad
+[47] Birth of Imam Mūsā al-Kāẓim
+  = Kuzaliwa kwa Imam Musa al-Kadhim
+[48] Birth of Imam al-Mahdī
+  = Kuzaliwa kwa Imam al-Mahdi
+[49] Birth of Imam al-Ḥasan
+  = Kuzaliwa kwa Imam Hassan
+[50] Birth of Imam al-Ḥasan al-ʿAskarī
+  = Kuzaliwa kwa Imam Hassan al-Askari
+[51] Birth of Imam al-Ḥusayn
+  = Kuzaliwa kwa Imam Hussein
+[52] Birth of Imam ʿAlī al-Hādī
+  = Kuzaliwa kwa Imam Ali al-Hadi
+[53] Birth of Imam ʿAlī al-Riḍā
+  = Kuzaliwa kwa Imam Ali ar-Ridha
+[54] Birth of Imam ʿAlī al-Sajjād
+  = Kuzaliwa kwa Imam Ali as-Sajjad
+[55] Birth of Imam ʿAlī ibn Abī Ṭālib
+  = Kuzaliwa kwa Imam Ali bin Abi Talib
+[56] Birth of al-ʿAbbās ibn ʿAlī
+  = Kuzaliwa kwa Abbas bin Ali
+[57] Birth of the Prophet ﷺ and of Imam Jaʿfar al-Ṣādiq
+  = Kuzaliwa kwa Mtume ﷺ na kwa Imam Ja'far as-Sadiq
+[58] Bookmarked
+  = Imewekewa alamisho
+[59] Bookmarks
+  = Alamisho
+[60] By the method's angle
+  = Kwa pembe ya mbinu
+[61] Calculations: Adhan library (MIT)
+  = Hesabu: maktaba ya Adhan (MIT)
+[62] Calendar
+  = Kalenda
+[63] Cancel
+  = Ghairi
+[64] Change
+  = Badilisha
+[65] Choose a city
+  = Chagua mji
+[66] Choose a city instead
+  = Chagua mji badala yake
+[67] Close
+  = Funga
+[68] Continue reading
+  = Endelea kusoma
+[69] Continue to the next surah  (note: Toggle in the Quran reader's recitation menu: when a surah's recitation ends, the next surah plays automatically.)
+  = Endelea na sura inayofuata
+[70] Current location
+  = Mahali ulipo sasa
+[71] Custom angles
+  = Pembe maalum
+[72] Date adjustment
+  = Marekebisho ya tarehe
+[73] Dates differ between sources
+  = Tarehe zinatofautiana kati ya vyanzo
+[74] Day of ʿArafah
+  = Siku ya Arafa
+[75] Daylight
+  = Muda wa mchana
+[76] Days of Tashriq
+  = Siku za Tashriq
+[77] Delete
+  = Futa
+[78] Dhu al-Hijjah
+  = Dhul Hijja
+[79] Dhu al-Qaʿdah
+  = Dhul Qaada
+[80] Dhuhr
+  = Adhuhuri
+[81] Didn't fast
+  = Sikufunga
+[82] Differences between schools
+  = Tofauti kati ya madhehebu
+[83] Directions come from the compass; keep away from metal and magnets.
+  = Mwelekeo unatoka kwenye dira; kaa mbali na vyuma na sumaku.
+[84] Diyanet (Turkey, approx.)
+  = Diyanet (Uturuki, takriban)
+[85] Download
+  = Pakua
+[86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
+  = Buruta kwenye piga ili kupitia siku nzima. Vitone vinaonyesha kila swala mahali inapoangukia kwenye njia ya jua; kilele ni zeniti (urooj), na Adhuhuri huanza mara tu baada yake.
+[87] Dubai (UAE)
+  = Dubai (UAE)
+[88] Duha
+  = Dhuha
+[89] E
+  = M
+[90] Egyptian General Authority
+  = Egyptian General Authority
+[91] Eid al-Adha
+  = Idd el-Adha
+[92] Eid al-Fitr
+  = Idd el-Fitr
+[93] Eid al-Ghadīr
+  = Idd el-Ghadir
+[94] Estimated times
+  = Nyakati za makadirio
+[95] Excused
+  = Udhuru
+[96] Excused (to make up)
+  = Udhuru (ya kulipa)
+[97] Fajr
+  = Alfajiri
+[98] Fajr 15°, Isha 15°
+  = Alfajiri 15°, Isha 15°
+[99] Fajr 16°, Isha 14°, Maghrib 4°
+  = Alfajiri 16°, Isha 14°, Magharibi 4°
+[100] Fajr 17.7°, Isha 14°, Maghrib 4.5°
+  = Alfajiri 17.7°, Isha 14°, Magharibi 4.5°
+[101] Fajr 18.2°, Isha 18.2°
+  = Alfajiri 18.2°, Isha 18.2°
+[102] Fajr 18.5°, Isha 90 min after Maghrib
+  = Alfajiri 18.5°, Isha dk 90 baada ya Magharibi
+[103] Fajr 18°, Isha 17.5°
+  = Alfajiri 18°, Isha 17.5°
+[104] Fajr 18°, Isha 17°
+  = Alfajiri 18°, Isha 17°
+[105] Fajr 18°, Isha 17°, Diyanet offsets
+  = Alfajiri 18°, Isha 17°, marekebisho ya Diyanet
+[106] Fajr 18°, Isha 18°
+  = Alfajiri 18°, Isha 18°
+[107] Fajr 18°, Isha 18°, seasonal adjustment
+  = Alfajiri 18°, Isha 18°, marekebisho ya msimu
+[108] Fajr 18°, Isha 90 min after Maghrib
+  = Alfajiri 18°, Isha dk 90 baada ya Magharibi
+[109] Fajr 18°, Maghrib 4.5°
+  = Alfajiri 18°, Magharibi 4.5°
+[110] Fajr 19.5°, Isha 17.5°
+  = Alfajiri 19.5°, Isha 17.5°
+[111] Fajr 20°, Isha 18°
+  = Alfajiri 20°, Isha 18°
+[112] Fajr and Isha never cross the midpoint of the night
+  = Alfajiri na Isha kamwe havivuki katikati ya usiku
+[113] Fajr angle
+  = Pembe ya Alfajiri
+[114] Fajr ends at sunrise
+  = Wakati wa Alfajiri unaisha jua linapochomoza
+[115] Fajr no earlier than the last seventh; Isha no later than the first seventh
+  = Alfajiri isiwe mapema kuliko sehemu ya saba ya mwisho; Isha isiwe baadaye kuliko sehemu ya saba ya kwanza
+[116] Fajr precaution
+  = Tahadhari ya Alfajiri
+[117] Fajr time
+  = Wakati wa Alfajiri
+[118] Farḍ
+  = Faradhi
+[119] Fasted
+  = Nilifunga
+[120] Fasts
+  = Saumu
+[121] Fasts to make up
+  = Saumu za kulipa
+[122] First Night of Qadr
+  = Usiku wa Kwanza wa Qadr
+[123] First day of fasting
+  = Siku ya kwanza ya kufunga
+[124] First quarter
+  = Robo ya kwanza
+[125] First ten days of Dhu al-Hijjah
+  = Siku kumi za kwanza za Dhul Hijja
+[126] First third of the night
+  = Theluthi ya kwanza ya usiku
+[127] Follows your location
+  = Hufuata mahali ulipo
+[128] Full moon
+  = Mwezi mpevu
+[129] Guide unavailable
+  = Mwongozo haupatikani
+[130] Guides
+  = Miongozo
+[131] Hanafi
+  = Hanafi
+[132] Hanbali
+  = Hanbali
+[133] High-latitude rule
+  = Kanuni ya latitudo za juu
+[134] Hijri Calendar
+  = Kalenda ya Hijria
+[135] Hijri date
+  = Tarehe ya Hijria
+[136] Hijri date changes at Maghrib
+  = Tarehe ya Hijria hubadilika Magharibi
+[137] Hijri dates follow the Umm al-Qura calculation; adjust them in Settings to match local moon sighting.
+  = Tarehe za Hijria zinafuata hesabu ya Umm al-Qura; zirekebishe katika Mipangilio ili zilingane na kuandama kwa mwezi katika eneo lako.
+[138] ISNA
+  = ISNA
+[139] ISNA (North America)
+  = ISNA (Amerika Kaskazini)
+[140] Iftar
+  = Futari
+[141] Imam ʿAlī was struck
+  = Imam Ali alishambuliwa
+[142] Imsak
+  = Imsak
+[143] In congregation
+  = Kwa jamaa
+[144] Include Shia guides
+  = Jumuisha miongozo ya Shia
+[145] Include Sunni guides
+  = Jumuisha miongozo ya Sunni
+[146] Isha
+  = Isha
+[147] Isha angle
+  = Pembe ya Isha
+[148] Isha time
+  = Wakati wa Isha
+[149] Islamic New Year
+  = Mwaka Mpya wa Kiislamu
+[150] Islamic midnight
+  = Katikati ya usiku kisharia
+[151] It is time for %1$@ (%2$@).
+  = Ni wakati wa %1$@ (%2$@).
+[152] Jaʿfari
+  = Jaafari
+[153] Jumada al-Akhirah
+  = Jumadal Akhira
+[154] Jumada al-Ula
+  = Jumadal Ula
+[155] Jumuʿah
+  = Ijumaa
+[156] Juz
+  = Juzuu
+[157] Juz %lld
+  = Juzuu %lld
+[158] Karachi (Islamic Sciences)
+  = Karachi (Elimu za Kiislamu)
+[159] Keep count of prayers and fasts owed from the past.
+  = Hesabu swala na saumu unazodaiwa kutoka zamani.
+[160] Kuwait
+  = Kuwait
+[161] Language
+  = Lugha
+[162] Last 30 days
+  = Siku 30 zilizopita
+[163] Last 30 days by prayer
+  = Siku 30 zilizopita kwa kila swala
+[164] Last 7 days
+  = Siku 7 zilizopita
+[165] Last quarter
+  = Robo ya mwisho
+[166] Last ten nights
+  = Masiku kumi ya mwisho
+[167] Last third begins
+  = Theluthi ya mwisho ya usiku inaanza
+[168] Last third of the night
+  = Theluthi ya mwisho ya usiku
+[169] Leva Institute, Qum
+  = Taasisi ya Leva, Qum
+[170] Loading the Quran…
+  = Inapakia Qur'ani…
+[171] Location
+  = Mahali
+[172] Mabʿath: the beginning of the Prophet's ﷺ mission
+  = Mab'ath: mwanzo wa utume wa Mtume ﷺ
+[173] Maghrib
+  = Magharibi
+[174] Maghrib angle
+  = Pembe ya Magharibi
+[175] Maghrib time
+  = Wakati wa Magharibi
+[176] Make-up prayers
+  = Swala za kulipa
+[177] Maliki
+  = Maliki
+[178] Mark %@ as prayed
+  = Weka alama kwamba %@ imeswaliwa
+[179] Martyrdom of Fāṭima al-Zahrāʾ
+  = Kifo cha kishahidi cha Fatima Zahra
+[180] Martyrdom of Imam Jaʿfar al-Ṣādiq
+  = Kifo cha kishahidi cha Imam Ja'far as-Sadiq
+[181] Martyrdom of Imam Muḥammad al-Bāqir
+  = Kifo cha kishahidi cha Imam Muhammad al-Baqir
+[182] Martyrdom of Imam Muḥammad al-Jawād
+  = Kifo cha kishahidi cha Imam Muhammad al-Jawad
+[183] Martyrdom of Imam Mūsā al-Kāẓim
+  = Kifo cha kishahidi cha Imam Musa al-Kadhim
+[184] Martyrdom of Imam al-Ḥasan
+  = Kifo cha kishahidi cha Imam Hassan
+[185] Martyrdom of Imam al-Ḥasan al-ʿAskarī
+  = Kifo cha kishahidi cha Imam Hassan al-Askari
+[186] Martyrdom of Imam ʿAlī
+  = Kifo cha kishahidi cha Imam Ali
+[187] Martyrdom of Imam ʿAlī al-Hādī
+  = Kifo cha kishahidi cha Imam Ali al-Hadi
+[188] Martyrdom of Imam ʿAlī al-Riḍā
+  = Kifo cha kishahidi cha Imam Ali ar-Ridha
+[189] Martyrdom of Imam ʿAlī al-Sajjād
+  = Kifo cha kishahidi cha Imam Ali as-Sajjad
+[190] Meccan
+  = Ya Makka
+[191] Medinan
+  = Ya Madina
+[192] Method
+  = Mbinu
+[193] Middle of the night
+  = Katikati ya usiku
+[194] Midnight sun: the sun doesn't set
+  = Jua la usiku wa manane: jua halitui
+[195] Minutes after Maghrib
+  = Dakika baada ya Magharibi
+[196] Minutes after sunset
+  = Dakika baada ya machweo
+[197] Missed
+  = Imepitwa
+[198] Missed, no make-up owed
+  = Imepitwa, hakuna kulipa
+[199] Moonsighting Committee
+  = Moonsighting Committee
+[200] More
+  = Zaidi
+[201] Morning (ḍuḥā)
+  = Asubuhi (dhuha)
+[202] Most virtuous days of the year
+  = Siku bora zaidi za mwaka
+[203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
+  = Sogeza kielekezi kwenye piga ili kuona jua liko wapi wakati wowote. Kilele ni zeniti (urooj); Adhuhuri huanza mara tu baada yake.
+[204] Mubāhala
+  = Mubahala
+[205] Muharram
+  = Muharram
+[206] Muslim World League
+  = Muslim World League
+[207] N
+  = K
+[208] NE
+  = KM
+[209] NW
+  = KMg
+[210] Najaf (Sistani's office)
+  = Najaf (ofisi ya Sistani)
+[211] Nearest day with a sunrise and sunset
+  = Siku iliyo karibu zaidi yenye macheo na machweo
+[212] Nearest place with a day and a night
+  = Mahali palipo karibu zaidi penye mchana na usiku
+[213] New moon
+  = Mwezi mpya
+[214] Next
+  = Inayofuata
+[215] Next prayer
+  = Swala inayofuata
+[216] Next surah
+  = Sura inayofuata
+[217] Night portion derived from the twilight angle (angle ÷ 60)
+  = Sehemu ya usiku inayotokana na pembe ya mwanga wa jioni (pembe ÷ 60)
+[218] Night · Isha time
+  = Usiku · wakati wa Isha
+[219] No ads, now or ever. No account is needed, and your prayer times are worked out on your device.
+  = Hakuna matangazo, si sasa wala kamwe. Huhitaji akaunti, na nyakati zako za swala huhesabiwa kwenye kifaa chako.
+[220] No particular school
+  = Hakuna madhehebu mahususi
+[221] Noon shadow
+  = Kivuli cha mchana
+[222] Not in this recitation
+  = Haipo katika kisomo hiki
+[223] Not logged
+  = Haijarekodiwa
+[224] Notes
+  = Maelezo
+[225] On this device
+  = Kwenye kifaa hiki
+[226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
+  = Mojawapo ya siku nyeupe (al-Ayyām al-Bīḍ), zinazopendekezwa kufunga
+[227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
+  = Sura moja ya seti hii, al-Mu'minun (23), inatoka Assabile na huchezwa kutoka nakala ya Urooj iliyo GitHub.
+[228] One-seventh above 48°, middle of the night below
+  = Sehemu ya saba juu ya 48°, katikati ya usiku chini yake
+[229] One-seventh of the night
+  = Sehemu ya saba ya usiku
+[230] Passing of the Prophet ﷺ
+  = Kufariki kwa Mtume ﷺ
+[231] Pause
+  = Sitisha
+[232] Pause recitation
+  = Sitisha kisomo
+[233] Play
+  = Cheza
+[234] Play from this ayah
+  = Cheza kuanzia aya hii
+[235] Play recitation
+  = Cheza kisomo
+[236] Polar night: the sun doesn't rise
+  = Usiku wa ncha ya dunia: jua halichomozi
+[237] Prayed in congregation
+  = Imeswaliwa kwa jamaa
+[238] Prayed late (qadaʾ)
+  = Imeswaliwa kwa kuchelewa (qadhaa)
+[239] Prayed on time
+  = Imeswaliwa kwa wakati
+[240] Prayer Tracker
+  = Kifuatiliaji cha Swala
+[241] Prayer While Travelling
+  = Swala Safarini
+[242] Prayer alerts
+  = Arifa za swala
+[243] Prayer at High Latitudes
+  = Swala Katika Latitudo za Juu
+[244] Prayer times
+  = Nyakati za swala
+[245] Prayers
+  = Swala
+[246] Preview
+  = Hakiki
+[247] Previous
+  = Iliyotangulia
+[248] Previous surah
+  = Sura iliyotangulia
+[249] Privacy Policy
+  = Sera ya Faragha
+[250] Qatar
+  = Qatar
+[251] Qibla
+  = Kibla
+[252] Quran
+  = Qur'ani
+[253] Quran text
+  = Maandishi ya Qur'ani
+[254] Rabiʿ al-Awwal
+  = Rabiul Awwal
+[255] Rabiʿ al-Thani
+  = Rabiul Akhir
+[256] Rajab
+  = Rajab
+[257] Ramadan
+  = Ramadhani
+[258] Ramadan %@
+  = Ramadhani %@
+[259] Ramadan begins
+  = Ramadhani inaanza
+[260] Recitations
+  = Visomo
+[261] Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.
+  = Visomo vinatoka mp3quran.net, ambayo inamruhusu mtu yeyote kushiriki rekodi zake. Urooj huvicheza bila mabadiliko.
+[262] Reciter
+  = Msomaji
+[263] Recommended fast
+  = Funga inayopendekezwa
+[264] Recommended fast before ʿAshura
+  = Funga inayopendekezwa kabla ya Ashura
+[265] Recommended fast for non-pilgrims
+  = Funga inayopendekezwa kwa wasiokuwa mahujaji
+[266] References
+  = Marejeo
+[267] Remove bookmark
+  = Ondoa alamisho
+[268] Remove one
+  = Punguza moja
+[269] Repeat %lld times
+  = Rudia mara %lld
+[270] Report an error in the translation
+  = Ripoti kosa katika tafsiri
+[271] S
+  = Ks
+[272] SE
+  = KsM
+[273] SW
+  = KsMg
+[274] Safar
+  = Safar
+[275] Salafi (Ahl al-Hadith)
+  = Salafi (Ahlul Hadith)
+[276] Same as device
+  = Sawa na kifaa
+[277] School (madhhab)
+  = Madhehebu
+[278] Search
+  = Tafuta
+[279] Search surahs and ayahs
+  = Tafuta sura na aya
+[280] Second Night of Qadr
+  = Usiku wa Pili wa Qadr
+[281] See the sun's path in the sky
+  = Ona njia ya jua angani
+[282] Seek Laylat al-Qadr on the odd nights
+  = Itafute Laylatul Qadr katika masiku ya witiri
+[283] Set location
+  = Weka mahali
+[284] Settings
+  = Mipangilio
+[285] Shadow = 2× object (later Asr)
+  = Kivuli = 2× ya kitu (Alasiri ya baadaye)
+[286] Shafiʿi
+  = Shafii
+[287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
+  = Shafii, Maliki, Hanbali: kivuli = 1× ya kitu
+[288] Shawwal
+  = Shawwal
+[289] Shaʿban
+  = Shaaban
+[290] Shia (Jaʿfari)
+  = Shia (Ja'fari)
+[291] Shia guides
+  = Miongozo ya Shia
+[292] Shia times
+  = Nyakati za Shia
+[293] Show Asr (prime time)
+  = Onyesha Alasiri (wakati bora)
+[294] Show Isha
+  = Onyesha Isha
+[295] Show all
+  = Onyesha zote
+[296] Show fewer
+  = Onyesha chache
+[297] Show no times
+  = Usionyeshe nyakati
+[298] Singapore (MUIS)
+  = Singapore (MUIS)
+[299] Standard
+  = Kawaida
+[300] Suhoor ends
+  = Daku inaisha
+[301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
+  = Daku inaisha Alfajiri na futari ni Magharibi, kulingana na mipangilio yako ya hesabu. Mwanzo na mwisho wa Ramadhani hufuata kalenda ya Hijria; irekebishe katika Mipangilio ili ilingane na kuandama kwa mwezi katika jamii yako.
+[302] Sun
+  = Jua
+[303] Sun %.0f degrees above the horizon. %@.
+  = Jua liko nyuzi %1$.0f juu ya upeo wa macho. %2$@.
+[304] Sun %.0f degrees below the horizon. %@.
+  = Jua liko nyuzi %1$.0f chini ya upeo wa macho. %2$@.
+[305] Sun at its zenith (zawāl)
+  = Jua katika kilele chake (zawāl)
+[306] Sunnah after
+  = Sunna ya baada
+[307] Sunnah before
+  = Sunna ya kabla
+[308] Sunnah of Prayer
+  = Sunna za Swala
+[309] Sunni
+  = Sunni
+[310] Sunni guides
+  = Miongozo ya Sunni
+[311] Sunrise
+  = Macheo
+[312] Sunset
+  = Machweo
+[313] Support
+  = Saidia
+[314] Surahs
+  = Sura
+[315] Tahajjud (night prayer)
+  = Tahajjud (swala ya usiku)
+[316] Taraweeh
+  = Tarawehe
+[317] Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.
+  = Rekodi za tarawehe zinatoka QuranicAudio.com (Quran Foundation). Urooj huzicheza bila mabadiliko.
+[318] Tasuʿa
+  = Tasua
+[319] Tehran (Geophysics)
+  = Tehran (Jiofizikia)
+[320] The Prayer in Jaʿfari Practice
+  = Swala katika Desturi ya Ja'fari
+[321] The Quran text could not be loaded.
+  = Maandishi ya Qur'ani hayakuweza kupakiwa.
+[322] The Sun
+  = Jua
+[323] The download didn't finish. Check your connection and try again.
+  = Upakuaji haukukamilika. Angalia muunganisho wako kisha ujaribu tena.
+[324] The downloaded file didn't match the published translation, so it wasn't kept.
+  = Faili iliyopakuliwa haikulingana na tafsiri iliyochapishwa, kwa hivyo haikuhifadhiwa.
+[325] The guide's content couldn't be loaded.
+  = Maudhui ya mwongozo hayakuweza kupakiwa.
+[326] The guides don't cover this yet
+  = Miongozo bado haijashughulikia hili
+[327] The method's conventional Isha angle
+  = Pembe ya kawaida ya Isha ya mbinu hii
+[328] The recitation couldn't be loaded. Check your connection and try again.
+  = Kisomo hakikuweza kupakiwa. Angalia muunganisho wako kisha ujaribu tena.
+[329] Third Night of Qadr
+  = Usiku wa Tatu wa Qadr
+[330] This ayah doesn't exist
+  = Aya hii haipo
+[331] This device has no compass. Face %lld° from north.
+  = Kifaa hiki hakina dira. Elekea %lld° kutoka kaskazini.
+[332] Times are computed on your device from the sun's position. For congregational prayers, follow your masjid's timetable.
+  = Nyakati zinahesabiwa kwenye kifaa chako kutokana na mahali jua lilipo. Kwa swala za jamaa, fuata ratiba ya msikiti wako.
+[333] Times shown
+  = Nyakati zinazoonyeshwa
+[334] Timetable
+  = Ratiba
+[335] Today
+  = Leo
+[336] Tomorrow
+  = Kesho
+[337] Tracker
+  = Kifuatiliaji
+[338] Tradition
+  = Madhehebu
+[339] Translation
+  = Tafsiri
+[340] Translations
+  = Tafsiri
+[341] Translations download from QuranEnc.com exactly as published. QuranEnc sees the request like any website visit; Urooj adds nothing about you.
+  = Tafsiri hupakuliwa kutoka QuranEnc.com kama zilivyochapishwa, bila mabadiliko. QuranEnc huona ombi hili kama ziara yoyote ya tovuti; Urooj haiongezi chochote kukuhusu.
+[342] Try again
+  = Jaribu tena
+[343] Turn on prayer alerts
+  = Washa arifa za swala
+[344] Twilight angle
+  = Pembe ya mwanga wa jioni
+[345] Type a number
+  = Andika namba
+[346] Umm al-Qura (Makkah)
+  = Umm al-Qura (Makka)
+[347] Until shortly before Dhuhr
+  = Hadi muda mfupi kabla ya Adhuhuri
+[348] Up now: %.0f° high, %@
+  = Sasa: mwinuko %1$.0f°, %2$@
+[349] Upcoming
+  = Zijazo
+[350] Update to version %@
+  = Sasisha hadi toleo %@
+[351] Urooj
+  = Urooj
+[352] Urooj %@
+  = Urooj %@
+[353] Use my location
+  = Tumia mahali nilipo
+[354] Version %@
+  = Toleo %@
+[355] W
+  = Mg
+[356] Waning crescent
+  = Hilali inayopungua
+[357] Waning gibbous
+  = Mwezi mkubwa unaopungua
+[358] Waxing crescent
+  = Hilali inayokua
+[359] Waxing gibbous
+  = Mwezi mkubwa unaokua
+[360] What the schools say
+  = Rai za madhehebu
+[361] Which school (madhhab) do you follow?
+  = Unafuata madhehebu gani?
+[362] Which tradition do you follow?
+  = Unafuata madhehebu gani?
+[363] Witr
+  = Witiri
+[364] Witr is listed for those who make it up; schools differ on whether it is required.
+  = Witiri imeorodheshwa kwa wanaoilipa; madhehebu yanatofautiana kuhusu kama ni wajibu.
+[365] Wudu and Tayammum
+  = Udhu na Tayamamu
+[366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
+  = Rekodi za tarawehe za 1425 za Yasser al-Dosari zimetolewa kwa idhini ya %@. Urooj huzicheza bila mabadiliko.
+[367] You are facing the Qibla
+  = Umeelekea kibla
+[368] You can change this any time in Settings.
+  = Unaweza kubadilisha hili wakati wowote katika Mipangilio.
+[369] Your own Fajr, Isha and Maghrib settings
+  = Mipangilio yako mwenyewe ya Alfajiri, Isha na Magharibi
+[370] Your school
+  = Madhehebu yako
+[371] Zenith
+  = Zeniti
+[372] at %@
+  = saa %@
+[373] in %lld days
+  = baada ya siku %lld
+[374] ʿAshura
+  = Ashura
+[375] ʿĀshūrāʾ: martyrdom of Imam al-Ḥusayn
+  = Ashura: kifo cha kishahidi cha Imam Hussein
+[376] %+ld min
+  = dk %+ld
+[377] %.0f° high · %.0f° %@
+  = Mwinuko %1$.0f° · %2$.0f° %3$@
+[378] %.1f km away
+  = km %.1f kutoka hapa
+[379] %.1f× height
+  = %.1f× ya urefu wa kitu
+[380] %1$@ begin at %2$@.
+  = %1$@ zinaanza saa %2$@.
+[381] %1$@ begins at %2$@.
+  = %1$@ inaanza saa %2$@.
+[382] %1$@ ends in %2$@ minutes
+  = %1$@ inaisha baada ya dakika %2$@
+[383] %1$@ in %2$@ min
+  = %1$@ baada ya dk %2$@
+[384] %1$@ · %2$@ parts
+  = %1$@ · sehemu %2$@
+[385] %@ a year · just you, on all your devices
+  = %@ kwa mwaka · wewe tu, kwenye vifaa vyako vyote
+[386] %@ a year · up to 6 family members
+  = %@ kwa mwaka · hadi wanafamilia 6
+[387] %@ adhan
+  = Adhana ya %@
+[388] %@ after
+  = %@ baada ya
+[389] %@ after sunrise
+  = %@ baada ya macheo
+[390] %@ before Fajr
+  = %@ kabla ya Alfajiri
+[391] %@ has no recording of this surah. Choose another reciter in Reading options.
+  = %@ hana rekodi ya sura hii. Chagua msomaji mwingine katika Chaguo za kusoma.
+[392] %@ iqamah
+  = Iqama ya %@
+[393] %@ iqamah %@
+  = Iqama ya %1$@ %2$@
+[394] %@ is at %@, in %@.
+  = %1$@ ni saa %2$@, baada ya %3$@.
+[395] %@ km
+  = km %@
+[396] %@ once · extras for life
+  = %@ mara moja · ziada za maisha yote
+[397] %@ once · extras for life, for up to 6 family members
+  = %@ mara moja · ziada za maisha yote, kwa hadi wanafamilia 6
+[398] %@ today is at %@.
+  = %1$@ leo ni saa %2$@.
+[399] %@ today is at %@. Iqamah at %@ is at %@.
+  = %1$@ leo ni saa %2$@. Iqama katika %3$@ ni saa %4$@.
+[400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = %@. Juu ya latitudo 48°, mwanga wa machweo na wa alfajiri unaoashiria Isha na Alfajiri unaweza kutoweka wakati wa majira ya joto; kanuni ya latitudo za juu huweka nyakati hizo katika hali ya kuridhisha.
+[401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
+  = %@. Imehesabiwa kwenye Mac yako; ratiba ya msikiti wako inaweza kutofautiana kwa dakika chache.
+[402] %@: %@ (Fajr %@, sunrise %@)
+  = %@: %@ (Alfajiri %@, macheo %@)
+[403] %@: %@. Click to toggle; open the menu for more.
+  = %1$@: %2$@. Bofya kubadilisha; fungua menyu kwa chaguo zaidi.
+[404] %@° N
+  = %@° Kaskazini
+[405] %@° S
+  = %@° Kusini
+[406] %@’s timetable is running out
+  = Ratiba ya %@ inakaribia kwisha
+[407] %lld adjusted
+  = %lld zimerekebishwa
+[408] %lld days
+  = siku %lld
+[409] %lld days · shared %@
+  = siku %1$lld · zilishirikiwa %2$@
+[410] %lld days · shared %@ · %lld confirmed
+  = siku %1$lld · zilishirikiwa %2$@ · uthibitisho %3$lld
+[411] %lld km
+  = km %lld
+[412] %lld m away
+  = m %lld kutoka hapa
+[413] %lld min after Fajr begins
+  = dk %lld baada ya Alfajiri kuingia
+[414] %lld min after Maghrib
+  = dk %lld baada ya Magharibi
+[415] %lld min after sunrise
+  = dk %lld baada ya macheo
+[416] %lld min after sunset
+  = dk %lld baada ya machweo
+[417] %lld min before Fajr
+  = dk %lld kabla ya Alfajiri
+[418] %lld min before sunrise
+  = dk %lld kabla ya macheo
+[419] %lld of %lld
+  = %lld kati ya %lld
+[420] %lld of 5
+  = %lld kati ya 5
+[421] %lld of these days are in the past or more than two months ahead and won't be kept.
+  = Siku %lld kati ya hizi zimeshapita au ziko zaidi ya miezi miwili mbele, hivyo hazitahifadhiwa.
+[422] %lld on time, %lld late, %lld missed
+  = %lld kwa wakati, %lld zimechelewa, %lld zimepitwa
+[423] %lld other events (talks, classes and the like) were left out.
+  = Matukio mengine %lld (mawaidha, darsa na mengineyo) yameachwa.
+[424] %lld parts
+  = sehemu %lld
+[425] %lld times
+  = nyakati %lld
+[426] %lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.
+  = Nyakati %lld hazikuchapishwa kwa kila siku (seli zilizounganishwa), hivyo zimejazwa kutoka siku za jirani. Zinaonyeshwa kwa rangi ya kijivu hapa chini.
+[427] %lldh %@m
+  = saa %1$lld dk %2$@
+[428] %lldm
+  = dk %lld
+[429] (estimated: twilight lasts all night)
+  = (makadirio: mwanga wa jioni unadumu usiku kucha)
+[430] +%lld days
+  = siku +%lld
+[431] +%lld minutes
+  = +dakika %lld
+[432] -%lld days
+  = siku -%lld
+[433] 0 min
+  = dk 0
+[434] 2, 4 or 6 counts when you stop at the end of the ayah.
+  = Haraka 2, 4 au 6 unaposimama mwishoni mwa aya.
+[435] 30 days
+  = Siku 30
+[436] 4 or 5 counts.
+  = Haraka 4 au 5.
+[437] 6 counts (the letter ayn: 4 or 6).
+  = Haraka 6 (herufi ayn: 4 au 6).
+[438] 7 days
+  = Siku 7
+[439] A constant compass bearing, as drawn on a flat map. A minority practice, shown for information.
+  = Mwelekeo thabiti wa dira, kama unavyochorwa kwenye ramani bapa. Ni desturi ya wachache, inaonyeshwa kwa taarifa.
+[440] A free trial becomes a paid subscription unless you cancel at least 24 hours before it ends.
+  = Kipindi cha majaribio bila malipo hugeuka kuwa usajili unaolipiwa usipoughairi angalau saa 24 kabla hakijaisha.
+[441] A nasal sound held for 2 counts.
+  = Sauti ya puani inayovutwa kwa haraka 2.
+[442] A note of thanks after you support, and a small Supporter mark in Settings.
+  = Ujumbe wa shukrani baada ya kufadhili, na alama ndogo ya Mfadhili katika Mipangilio.
+[443] A precaution before dawn for fasting, not a ruling.
+  = Tahadhari kabla ya alfajiri kwa ajili ya funga, si hukumu.
+[444] A real alarm each morning that moves with the time of Fajr.
+  = Kengele halisi kila asubuhi inayosogea pamoja na wakati wa Alfajiri.
+[445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
+  = Kengele halisi inayosogea pamoja na Alfajiri kila siku. Hulia kwa sauti ya kengele, hata simu yako ikiwa kimya.
+[446] A reminder to read Sūrat al-Kahf today.
+  = Ukumbusho wa kusoma Surat al-Kahf leo.
+[447] A thank-you and a Supporter mark
+  = Shukrani na alama ya Mfadhili
+[448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Takriban km %1$@ kutoka %2$@. Iwapo na jinsi ya kupunguza au kuchanganya swala ukiwa safarini hutofautiana kati ya madhehebu; fuata madhehebu yako au muulize imamu wako.
+[449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Takriban km %@ kutoka nyumbani. Iwapo na jinsi ya kupunguza au kuchanganya swala ukiwa safarini hutofautiana kati ya madhehebu; fuata madhehebu yako au muulize imamu wako.
+[450] About this text
+  = Kuhusu maandishi haya
+[451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = Juu ya latitudo 48°, mwanga wa machweo na wa alfajiri unaoashiria Isha na Alfajiri unaweza kutoweka wakati wa majira ya joto; kanuni ya latitudo za juu huweka nyakati hizo katika hali ya kuridhisha.
+[452] Accent colours for the app, the widgets and Apple Watch.
+  = Rangi kuu za programu, wijeti na Apple Watch.
+[453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
+  = Nyakati sahihi za swala, kibla na kifuatiliaji cha swala kwa iPhone na Apple Watch, zinazohesabiwa kwenye kifaa chako.
+[454] Actions for %@
+  = Vitendo vya %@
+[455] Add
+  = Ongeza
+[456] Add Urooj to your Home Screen or Lock Screen, and to any watch face as a complication.
+  = Ongeza Urooj kwenye Skrini ya Mwanzo au Skrini Iliyofungwa, na kwenye uso wowote wa saa kama kipengele cha saa.
+[457] Add a Jumuʿah time
+  = Ongeza wakati wa Ijumaa
+[458] Add a masjid from the list below, then scan its monthly timetable, subscribe to its calendar link, or enter its times.
+  = Ongeza msikiti kutoka kwenye orodha iliyo hapa chini, kisha changanua ratiba yake ya mwezi, jisajili kwenye kiungo cha kalenda yake, au weka nyakati zake.
+[459] Add a timetable
+  = Ongeza ratiba
+[460] Add masjid
+  = Ongeza msikiti
+[461] Add next month’s timetable to keep its iqamah times.
+  = Ongeza ratiba ya mwezi ujao ili kuendelea kupata nyakati zake za iqama.
+[462] Add your mosque
+  = Ongeza msikiti wako
+[463] Adhan
+  = Adhana
+[464] Adhan and iqamah
+  = Adhana na iqama
+[465] Adhan sound
+  = Sauti ya adhana
+[466] Adhan times from %@  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Nyakati za adhana kutoka %@
+[467] Adjust times
+  = Rekebisha nyakati
+[468] Adjustment
+  = Marekebisho
+[469] After Fajr begins
+  = Baada ya Alfajiri kuingia
+[470] After prayer
+  = Baada ya swala
+[471] Alarm
+  = Kengele
+[472] Alarms are off for Urooj. Open Settings
+  = Kengele za Urooj zimezimwa. Fungua Mipangilio
+[473] Alerts
+  = Arifa
+[474] Alerts are scheduled through %@, %@. iOS allows 64 pending alerts per app, so Urooj tops them up whenever you open it and in the background.
+  = Arifa zimepangwa hadi %1$@, %2$@. iOS inaruhusu arifa 64 zinazosubiri kwa kila programu, hivyo Urooj huziongeza tena kila unapoifungua na ikiwa chinichini.
+[475] Alerts mirror to your Apple Watch when your iPhone is locked.
+  = Arifa huonekana pia kwenye Apple Watch yako iPhone ikiwa imefungwa.
+[476] Alhamdulillah
+  = Alhamdulillah
+[477] All five
+  = Zote tano
+[478] All of today's times. Tap a circle to log a prayer.
+  = Nyakati zote za leo. Gusa duara ili kurekodi swala.
+[479] All praise is for Allah
+  = Sifa zote njema ni za Allah
+[480] Allah is greater [than what He is described as].
+  = Allah ni Mkubwa zaidi [kuliko vile anavyosifiwa].
+[481] Allah is sufficient for us, and He is the best Guardian
+  = Allah anatutosha, naye ndiye Mlinzi bora
+[482] Allah is the Greatest
+  = Allah ni Mkubwa zaidi
+[483] Allahu Akbar
+  = Allahu Akbar
+[484] Allahumma salli ʿala Muhammadin wa āli Muhammad
+  = Allahumma salli 'ala Muhammadin wa ali Muhammad
+[485] Allahumma salli ʿala Muhammadin wa ʿala āli Muhammad
+  = Allahumma salli 'ala Muhammadin wa 'ala ali Muhammad
+[486] Allow Notifications
+  = Ruhusu Arifa
+[487] Allow alarms
+  = Ruhusu kengele
+[488] Allow notifications
+  = Ruhusu arifa
+[489] Alternate app icons
+  = Aikoni mbadala za programu
+[490] Altitude
+  = Mwinuko
+[491] An echoing bounce on the letter.
+  = Mdundo wenye mwangwi kwenye herufi.
+[492] Angle
+  = Pembe
+[493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
+  = Majibu ni maandishi halisi ya miongozo yaliyokaguliwa, huku rai ya madhehebu yako ikionyeshwa kwanza. Maswali yako yanabaki kwenye kifaa hiki.
+[494] App Group not enabled: widgets can't read your location
+  = App Group haijawashwa: wijeti haziwezi kusoma mahali ulipo
+[495] App icon
+  = Aikoni ya programu
+[496] App icons
+  = Aikoni za programu
+[497] Appearance
+  = Mwonekano
+[498] Applies to the Next Prayer, Today's Prayers and Hijri Date widgets.
+  = Inatumika kwa wijeti za Swala Inayofuata, Swala za Leo na Tarehe ya Hijria.
+[499] Ask a question, e.g. Does sleeping break wudu?
+  = Andika swali, k.m. Je, usingizi unavunja udhu?
+[500] Ask the Guides
+  = Uliza Miongozo
+[501] Ask the guides
+  = Uliza miongozo
+[502] Ask the guides is a Supporter feature. The guides themselves stay free for everyone to read.
+  = Uliza miongozo ni kipengele cha wafadhili. Miongozo yenyewe inabaki bure kwa kila mtu.
+[503] Asr at %.2f×
+  = Alasiri kwenye %.2f×
+[504] Asr begins at %@.
+  = Alasiri inaanza saa %@.
+[505] Astaghfirullah
+  = Astaghfirullah
+[506] At a glance
+  = Kwa muhtasari
+[507] At sunset
+  = Wakati wa machweo
+[508] Aurora
+  = Nuru ya Kaskazini
+[509] Ayah timings aren't available for %@.
+  = Alama za muda za aya hazipatikani kwa %@.
+[510] Banner only
+  = Bango pekee
+[511] Based on the Umm al-Qura calendar. Shift it by a day or two to match your community's moon sighting.
+  = Inategemea kalenda ya Umm al-Qura. Isogeze kwa siku moja au mbili ili ilingane na kuandama kwa mwezi katika jamii yako.
+[512] Bearing
+  = Pembe ya mwelekeo
+[513] Become a Supporter
+  = Kuwa Mfadhili
+[514] Before sunrise
+  = Kabla ya macheo
+[515] Before the time ends
+  = Kabla wakati haujaisha
+[516] Beige
+  = Kahawia hafifu
+[517] Best around %1$@, until %2$@
+  = Bora karibu %1$@, hadi %2$@
+[518] Best around %@, until %@
+  = Bora karibu %@, hadi %@
+[519] Best matches
+  = Yanayolingana zaidi
+[520] Best streak
+  = Mfululizo bora
+[521] Between %lld and %lld.
+  = Kati ya %lld na %lld.
+[522] Between clear and merged, with a held nasal sound.
+  = Kati ya kudhihirisha na kuunganisha, kwa sauti ya puani inayovutwa.
+[523] By prayer
+  = Kwa kila swala
+[524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
+  = Imehesabiwa kwenye kifaa chako. Ratiba ya msikiti wa eneo lako inaweza kutofautiana kwa dakika chache.
+[525] Calculated time
+  = Wakati uliohesabiwa
+[526] Calculation
+  = Hesabu
+[527] Calendar events
+  = Matukio ya kalenda
+[528] Calligraphic
+  = Kaligrafia
+[529] Calligraphy
+  = Hati ya Kiarabu
+[530] Camera access is off. Allow it for Urooj in Settings › Privacy & Security › Camera.
+  = Ufikiaji wa kamera umezimwa. Uruhusu kwa Urooj katika Mipangilio › Faragha na Usalama › Kamera.
+[531] Camera tracking isn't available
+  = Ufuatiliaji wa kamera haupatikani
+[532] Certainly, the prayer has been established.
+  = Hakika, swala imesimama.
+[533] Change calendar link
+  = Badilisha kiungo cha kalenda
+[534] Check for updates to the text
+  = Angalia masasisho ya maandishi
+[535] Check link
+  = Kagua kiungo
+[536] Check the month and year; they're read from the timetable when it shows them.
+  = Kagua mwezi na mwaka; vinasomwa kutoka kwenye ratiba ikiwa vimeonyeshwa humo.
+[537] Check the times
+  = Kagua nyakati
+[538] Choose a City…
+  = Chagua Mji…
+[539] Choose an audio file (MP3, M4A, WAV or AIFF) that you have the right to use. iOS limits notification sounds to 30 seconds, so Urooj keeps the first 29½ seconds and fades out the end. The full adhan isn't possible as a notification sound.
+  = Chagua faili ya sauti (MP3, M4A, WAV au AIFF) ambayo una haki ya kuitumia. iOS inaweka kikomo cha sekunde 30 kwa sauti za arifa, hivyo Urooj huhifadhi sekunde 29½ za kwanza na kufifisha mwisho wake. Adhana kamili haiwezekani kama sauti ya arifa.
+[540] Choose file (PDF, image, CSV, .ics)
+  = Chagua faili (PDF, picha, CSV, .ics)
+[541] Choose photo or screenshot
+  = Chagua picha au picha ya skrini
+[542] Choose reciter
+  = Chagua msomaji
+[543] City or address
+  = Mji au anwani
+[544] Claim this masjid
+  = Omba kusimamia ukurasa wa msikiti huu
+[545] Classic
+  = Asili
+[546] Clear
+  = Futa
+[547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
+  = Bofya duara ili kuweka alama kwamba swala imeswaliwa, au fungua menyu yake kwa jamaa, kuchelewa au kukosa. Mac huhifadhi kumbukumbu zake yenyewe; kusawazisha na iPhone yako kunahitaji iCloud, inayokuja na uanachama wa msanidi programu unaolipiwa.
+[548] Closest matches
+  = Yaliyo karibu zaidi
+[549] Collapsed
+  = Imekunjwa
+[550] Colour theme
+  = Mandhari ya rangi
+[551] Colour themes
+  = Mandhari ya rangi
+[552] Columns
+  = Safu wima
+[553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
+  = Kuunganisha swala kunaruhusiwa katika fiqhi ya Ja'fari; kuswali kila swala katika wakati wake bora kunaelezwa kuwa bora zaidi.
+[554] Community sharing isn't switched on in this build.
+  = Kushiriki kwa jamii hakujawashwa katika toleo hili.
+[555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
+  = Usahihi wa dira ni mdogo. Kaa mbali na vyuma na vifaa vya kielektroniki, kisha zungusha iPhone yako kwa umbo la nane.
+[556] Connected
+  = Imeunganishwa
+[557] Continue on your iPhone
+  = Endelea kwenye iPhone yako
+[558] Copied
+  = Imenakiliwa
+[559] Copy
+  = Nakili
+[560] Couldn't reach Masjidbox. Check your connection and try again.
+  = Imeshindwa kufikia Masjidbox. Angalia muunganisho wako kisha ujaribu tena.
+[561] Couldn't reach iCloud right now.
+  = Imeshindwa kufikia iCloud kwa sasa.
+[562] Couldn't share: %@
+  = Imeshindwa kushiriki: %@
+[563] Count
+  = Hesabu
+[564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
+  = Huhesabu swala zilizowekwa alama ya kupitwa kwenye kifuatiliaji chako, hadi jana. Kila moja huongezwa mara moja.
+[565] Current
+  = Sasa
+[566] Current streak
+  = Mfululizo wa sasa
+[567] Custom
+  = Maalum
+[568] Date
+  = Tarehe
+[569] Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.
+  = Tarehe zinafuata hesabu ya Umm al-Qura kwa marekebisho ya siku %+ld. Kuandama kwa mwezi katika eneo lako kunaweza kutofautiana; rekebisha katika Mipangilio.
+[570] Dates follow the Umm al-Qura calculation. Local moon sighting may differ; adjust in Settings.
+  = Tarehe zinafuata hesabu ya Umm al-Qura. Kuandama kwa mwezi katika eneo lako kunaweza kutofautiana; rekebisha katika Mipangilio.
+[571] Day
+  = Siku
+[572] Day %1$@ · night %2$@
+  = Mchana %1$@ · usiku %2$@
+[573] Days found
+  = Siku zilizopatikana
+[574] Days with times
+  = Siku zenye nyakati
+[575] December solstice
+  = Solstisi ya Desemba
+[576] Default
+  = Chaguomsingi
+[577] Delete saved surahs
+  = Futa sura zilizohifadhiwa
+[578] Delete these excused days?
+  = Ufute siku hizi za udhuru?
+[579] Desert
+  = Jangwa
+[580] Dhikr
+  = Dhikri
+[581] Dhuhr and Asr
+  = Adhuhuri na Alasiri
+[582] Direction
+  = Mwelekeo
+[583] Directions in Maps
+  = Maelekezo katika Ramani
+[584] Dismiss
+  = Ondoa
+[585] Distance to Makkah
+  = Umbali hadi Makka
+[586] Don't show again
+  = Usionyeshe tena
+[587] Done
+  = Imekamilika
+[588] Download a translation in your language
+  = Pakua tafsiri katika lugha yako
+[589] Download again
+  = Pakua tena
+[590] Each prayer
+  = Kila swala
+[591] Edit
+  = Hariri
+[592] Edit excused days
+  = Hariri siku za udhuru
+[593] Edit phrase and target
+  = Hariri maneno na lengo
+[594] Edit target
+  = Hariri lengo
+[595] Edit…
+  = Hariri…
+[596] End
+  = Mwisho
+[597] End excused days
+  = Maliza siku za udhuru
+[598] End today
+  = Maliza leo
+[599] Enjoying Urooj? It's free and ad-free. Support it if you can.
+  = Unafurahia Urooj? Ni bure na haina matangazo. Isaidie ukiweza.
+[600] Estimated times: the sun doesn't rise or set here on this day. These are the times at latitude %@, the nearest with a day and a night.
+  = Nyakati za makadirio: siku hii jua halichomozi au halizami hapa. Hizi ni nyakati za latitudo %@, iliyo karibu zaidi yenye mchana na usiku.
+[601] Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.
+  = Nyakati za makadirio: siku hii jua halichomozi au halizami hapa. Hizi ni nyakati za %@, siku iliyo karibu zaidi yenye macheo na machweo.
+[602] Event notifications
+  = Arifa za matukio
+[603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
+  = Kila rejea ya hadithi imehakikiwa dhidi ya ukurasa wake kwenye Sunnah.com; gusa rejea ili kusoma maandishi kamili na daraja lake huko.
+[604] Every phrase uses this target. Swipe left or right on the phrase to change it.
+  = Maneno yote yanatumia lengo hili. Telezesha kushoto au kulia kwenye maneno ili kuyabadilisha.
+[605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
+  = Kila rejea imehakikiwa dhidi ya ukurasa inaouunganisha. Hukumu ni za Sayyid al-Sistani; ukimfuata marjaa mwingine, angalia hukumu zake.
+[606] Every reference was checked against the page it links to; tap a reference to read it in full.
+  = Kila rejeo limehakikiwa dhidi ya ukurasa linalouelekeza; gusa rejeo ili kulisoma lote.
+[607] Excused days
+  = Siku za udhuru
+[608] Excused since %@
+  = Udhuru tangu %@
+[609] Expanded
+  = Imepanuliwa
+[610] Export Prayer Times
+  = Hamisha Nyakati za Swala
+[611] Export Prayer Times to Calendar…
+  = Hamisha Nyakati za Swala kwenda Kalenda…
+[612] Export to Calendar…
+  = Hamisha kwenda Kalenda…
+[613] Exported %lld days of prayer times
+  = Nyakati za swala za siku %lld zimehamishwa
+[614] Extra prayers
+  = Swala za ziada
+[615] Extra widget designs
+  = Miundo ya ziada ya wijeti
+[616] FAJR ENDS
+  = ALFAJIRI INAISHA
+[617] Face %lld° %@
+  = Elekea %1$lld° %2$@
+[618] Fajr 18°, Maghrib 4.5° (Sistani's office)
+  = Alfajiri 18°, Magharibi 4.5° (ofisi ya Sistani)
+[619] Fajr adhan
+  = Adhana ya Alfajiri
+[620] Fajr began at %1$@. Sunrise is at %2$@.
+  = Alfajiri imeingia saa %1$@. Macheo ni saa %2$@.
+[621] Fajr begins at %@.
+  = Alfajiri inaanza saa %@.
+[622] Fajr ends
+  = Alfajiri inaisha
+[623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
+  = Alfajiri inaisha jua linapochomoza. Adhuhuri inaisha Alasiri inapoingia, Alasiri inaisha Magharibi na Isha katikati ya usiku (Sunni), au kama ilivyowekwa na madhehebu yako.
+[624] Fajr sound
+  = Sauti ya Alfajiri
+[625] Fajr time has ended.
+  = Wakati wa Alfajiri umekwisha.
+[626] Fajr wake-up alarm
+  = Kengele ya kuamka Alfajiri
+[627] Fasts to make up: %lld
+  = Saumu za kulipa: %lld
+[628] Fewer %@
+  = Punguza %@
+[629] Find on Masjidbox
+  = Tafuta kwenye Masjidbox
+[630] Finding direction…
+  = Inatafuta mwelekeo…
+[631] Finding north…
+  = Inatafuta kaskazini…
+[632] Finding your position…
+  = Inatafuta mahali ulipo…
+[633] First day
+  = Siku ya kwanza
+[634] Five alternate app icons on iPhone and iPad.
+  = Aikoni tano mbadala za programu kwenye iPhone na iPad.
+[635] Five more accent colours for the app and its widgets.
+  = Rangi kuu tano zaidi za programu na wijeti zake.
+[636] Five more designs for Urooj's icon.
+  = Miundo mitano zaidi ya aikoni ya Urooj.
+[637] Fixed time
+  = Wakati maalum
+[638] Following your location keeps times correct when you travel.
+  = Kufuata mahali ulipo huweka nyakati sahihi unaposafiri.
+[639] Follows along ayah by ayah
+  = Hufuata aya kwa aya
+[640] Font
+  = Fonti
+[641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
+  = Kwa siku za hedhi au nifasi, ambapo swala haziswaliwi. Siku hizi haziingizwi kwenye swala zilizopitwa na mfululizo wako unaendelea. Huhifadhiwa kwenye kifaa hiki na kwenye nakala rudufu yake, ikiwa ipo.
+[642] For now, that is Yasser al-Dosari's Taraweeh 1425.
+  = Kwa sasa, hiyo ni tarawehe ya 1425 ya Yasser al-Dosari.
+[643] Found
+  = Imepatikana
+[644] Free for %lld days, then %@ a year.
+  = Bure kwa siku %lld, kisha %@ kwa mwaka.
+[645] Friday: Sūrat al-Kahf
+  = Ijumaa: Surat al-Kahf
+[646] From
+  = Kipindi
+[647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
+  = Kengele za skrini nzima za Urooj zimezimwa, kwa hivyo kengele huonekana kama arifa tu. Ziruhusu
+[648] Full-width reminder banner at prayer time
+  = Bango la ukumbusho la upana kamili wakati wa swala
+[649] General
+  = Jumla
+[650] Get an alert at each prayer time, with the option to add your own adhan recording later.
+  = Pata arifa kila wakati wa swala, pamoja na chaguo la kuongeza rekodi yako ya adhana baadaye.
+[651] Get new months automatically
+  = Pata miezi mipya kiotomatiki
+[652] Ghunnah
+  = Ghunna
+[653] Glory be to Allah
+  = Ametakasika Allah
+[654] Glory be to Allah, and praise be to Him
+  = Ametakasika Allah, na sifa njema ni Zake
+[655] Glory be to Allah, the Magnificent
+  = Ametakasika Allah Aliye Mtukufu
+[656] Gold
+  = Dhahabu
+[657] Great circle (shortest path)
+  = Duara kuu (njia fupi zaidi)
+[658] Great circle: %@
+  = Duara kuu: %@
+[659] Haptics
+  = Mtetemo
+[660] Hasbunallahu wa niʿmal-wakil
+  = Hasbunallahu wa ni'mal-wakil
+[661] Hasten to success.
+  = Njooni kwenye kufaulu.
+[662] Hasten to the best act.
+  = Njooni kwenye amali bora.
+[663] Hasten to the prayer.
+  = Njooni kwenye swala.
+[664] Held for 2 counts.
+  = Huvutwa kwa haraka 2.
+[665] Hijri Date
+  = Tarehe ya Hijria
+[666] History
+  = Historia
+[667] Hold your iPhone flat, away from magnets and metal.
+  = Shika iPhone yako ikiwa bapa, mbali na sumaku na vyuma.
+[668] Home
+  = Nyumbani
+[669] How high the sun is right now, and its direction.
+  = Jua liko juu kiasi gani sasa hivi, na mwelekeo wake.
+[670] How much of the current prayer's time has passed.
+  = Kiasi cha muda wa swala ya sasa kilichokwisha pita.
+[671] I combine my prayers
+  = Ninaunganisha swala zangu
+[672] I seek Allah's forgiveness
+  = Naomba msamaha kwa Allah
+[673] I testify that Muhammad is the Messenger of Allah.
+  = Nashuhudia kwamba Muhammad ni Mtume wa Allah.
+[674] I testify that there is no god but Allah.
+  = Nashuhudia kwamba hapana mungu ila Allah.
+[675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
+  = Nashuhudia kwamba Ali ni Amiri wa Waumini na walii wa Allah.
+[676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
+  = Ibn Taymiyya, Ibn Baz na Ibn Uthaymin walikuwa na rai kwamba swala iliyoachwa kwa makusudi hadi wakati wake ukaisha hailipwi: mtu hutubu na huswali swala nyingi zaidi za nafila. Swala iliyompita mtu kwa sababu ya usingizi au kusahau hulipwa. Hesabu tu swala ambazo una wajibu wa kuzilipa kwa mujibu wa rai unayoifuata.
+[677] Idgham with ghunnah
+  = Idgham yenye ghunna
+[678] Idgham without ghunnah
+  = Idgham bila ghunna
+[679] Ikhfa
+  = Ikhfa
+[680] Import recording…
+  = Leta rekodi…

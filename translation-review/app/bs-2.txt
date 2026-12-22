@@ -1,0 +1,984 @@
+[678] Idgham without ghunnah
+  = Idgam bez gunneta
+[679] Ikhfa
+  = Ihfa
+[680] Import recording…
+  = Uvezi snimak…
+[681] Imported %.0f seconds.
+  = Uvezeno %.0f s.
+[682] Imported timetable
+  = Uvezeni raspored
+[683] Importing your own adhan recording is available on the iPhone.
+  = Uvoz vlastitog snimka ezana dostupan je na iPhoneu.
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Na urdu jeziku urooj znači zenit, najvišu tačku sunca. Podne počinje u zeval, kad sunce prođe taj vrh, pa urooj-o-zawāl označava trenutak koji određuje namasko vrijeme. Riječ znači i uzdizanje, a dijeli korijen s Miradžom, noćnim putovanjem tokom kojeg je propisano pet dnevnih namaza.
+[685] In the Arabic text
+  = U arapskom tekstu
+[686] In the translation
+  = U prijevodu
+[687] IndoPak
+  = IndoPak
+[688] Iqamah
+  = Ikamet
+[689] Iqamah %@
+  = Ikamet %@
+[690] Iqamah at %1$@ is at %2$@.
+  = Ikamet (%1$@): %2$@.
+[691] Iqamah for the whole period
+  = Ikamet za cijeli period
+[692] Iqamah times
+  = Vremena ikameta
+[693] Iqamah times at %@
+  = Vremena ikameta: %@
+[694] Iqlab
+  = Iklab
+[695] Isha begins after Maghrib, which today is at %@.
+  = Jacija počinje nakon akšama, a akšam je danas u %@.
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = Jacija počinje nakon akšama, a akšam je danas u %1$@. Ikamet (%2$@): %3$@.
+[697] Isha begins at %@.
+  = Jacija počinje u %@.
+[698] Isha ends at
+  = Jacija završava u
+[699] Islamic midnight is at %@.
+  = Islamska ponoć je u %@.
+[700] It is time for %@ · %@
+  = Nastupilo je vrijeme: %1$@ · %2$@
+[701] It is time for %@ · %@ · Iqamah at %@ %@
+  = Nastupilo je vrijeme: %1$@ · %2$@ · Ikamet (%3$@): %4$@
+[702] It isn't time for %@ yet.
+  = %@: vrijeme još nije nastupilo.
+[703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
+  = Džamiʿ et-Tirmizi 2035, ocijenjen kao hasen (Darussalam)
+[704] Jamāʿah
+  = Džemat
+[705] Journey time
+  = Vrijeme putovanja
+[706] Journey time sets the “leave by” reminder before each iqamah.
+  = Vrijeme putovanja određuje podsjetnik „vrijeme je za polazak“ prije svakog ikameta.
+[707] Jumuʿah %@
+  = Džuma %@
+[708] Jumuʿah %lld
+  = Džuma %lld
+[709] Jumuʿah and Asr
+  = Džuma i ikindija
+[710] June solstice
+  = Junski solsticij
+[711] Keep while excused
+  = Zadrži tokom opravdanih dana
+[712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
+  = Održava odbrojavanje u traci menija i obavještenja o namazu na vrijeme.
+[713] La hawla wa la quwwata illa billah
+  = La havle ve la kuvvete illa billah
+[714] La ilaha illallah
+  = La ilahe illallah
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = La ilahe illallahu vahdehu la šerike leh, lehul-mulku ve lehul-hamdu, ve huve ala kulli šej'in kadir
+[716] Large
+  = Velika
+[717] Larger
+  = Veća
+[718] Larger Arabic text
+  = Povećaj arapski tekst
+[719] Largest
+  = Najveća
+[720] Last day
+  = Posljednji dan
+[721] Late
+  = Zakašnjelo
+[722] Leave a tip
+  = Ostavite napojnicu
+[723] Leave for %@
+  = Krenite u džamiju: %@
+[724] Left %lld°
+  = Lijevo %lld°
+[725] Lifetime Family
+  = Doživotno za porodicu
+[726] Lifetime Supporter
+  = Doživotni podržavalac
+[727] Living Sky
+  = Živo nebo
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = Lokalno vrijeme po satu, pa linije skaču pri prelasku na ljetno ili zimsko računanje vremena. Na %@° geografske širine pravilo za visoke širine drži ljetni sabah i jaciju u razumnim granicama.
+[729] Locating…
+  = Lociranje…
+[730] Location access is off. You can turn it on in Settings, or choose a city instead.
+  = Pristup lokaciji je isključen. Možete ga uključiti u Postavkama ili umjesto toga odabrati grad.
+[731] Lock Screen countdown
+  = Odbrojavanje na zaključanom ekranu
+[732] Log prayer
+  = Zabilježi namaz
+[733] Logs one of today's prayers as prayed on time.
+  = Bilježi jedan od današnjih namaza kao klanjan na vrijeme.
+[734] Logs the current prayer as prayed on time.
+  = Bilježi trenutni namaz kao klanjan na vrijeme.
+[735] Logs the current prayer in Urooj.
+  = Bilježi trenutni namaz u aplikaciji Urooj.
+[736] Looking for shared times…
+  = Traženje podijeljenih vremena…
+[737] Madani pages
+  = Stranice medinskog mushafa
+[738] Madd before a hamza
+  = Med prije hemzeta
+[739] Madd before a stop
+  = Med prije stajanja
+[740] Madd with a small letter
+  = Med s malim slovom
+[741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
+  = Izradio Maaz Ahmad Shaikh iz Edmontona u Kanadi.
+[742] Made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada.
+  = Izradio Maaz Ahmad Shaikh, nezavisni programer iz Edmontona u Kanadi.
+[743] Maghrib and Isha
+  = Akšam i jacija
+[744] Makkah
+  = Mekka
+[745] Manage subscription
+  = Upravljaj pretplatom
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = Mnoge aplikacije za namaz isplate se reklamama ili prikupljanjem podataka. Urooj nema ni jedno ni drugo: besplatan je, ne traži račun i čuva vaša namaska vremena i podatke praćenja na vašem uređaju. Namijenjen je muslimanima sunnijama i šiijama, dostupan je na 32 jezika, a njegovi vodiči navode svoje izvore. Održavaju ga podržavaoci.
+[747] Mark Current Prayer as Prayed
+  = Označi trenutni namaz kao klanjan
+[748] Mark Prayed
+  = Označi kao klanjano
+[749] Mark Prayer as Prayed
+  = Označi namaz kao klanjan
+[750] Mark as prayed
+  = Označi kao klanjano
+[751] Mark prayed
+  = Označi
+[752] Mark your prayers in the tracker and your statistics will appear here.
+  = Označite namaze u praćenju i ovdje će se pojaviti vaša statistika.
+[753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
+  = Označite namaze na ekranu Danas ili u praćenju i ovdje će se pojaviti vaša statistika.
+[754] Marked %@ as prayed.
+  = Označeno kao klanjano: %@.
+[755] Marked %@ as prayed. May Allah accept it.
+  = Označeno kao klanjano: %@. Neka Allah primi.
+[756] Masjid
+  = Džamija
+[757] Masjid calendar link
+  = Link kalendara džamije
+[758] Masjid data provided by Masjidbox
+  = Podatke o džamiji osigurava Masjidbox
+[759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
+  = Lokacije džamija dolaze iz Apple Maps. Dodajte vremena svake džamije skeniranjem njenog rasporeda ili pretplatom na njen link kalendara.
+[760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
+  = Lokacije džamija dolaze iz Apple Maps. Vremena dolaze iz rasporeda džamije ili njenog linka kalendara, ili od drugih korisnika aplikacije Urooj koji su ih podijelili.
+[761] Masjid name or city
+  = Naziv džamije ili grad
+[762] Masjids
+  = Džamije
+[763] May Allah reward you with good
+  = Allah vas nagradio dobrom
+[764] Meaning given in summary; see the reference for a full translation.
+  = Značenje je dato ukratko; za puni prijevod pogledajte referencu.
+[765] Merged into the next letter with a nasal sound.
+  = Spaja se sa sljedećim slovom uz nosni glas.
+[766] Merged into the next letter with no nasal sound.
+  = Spaja se sa sljedećim slovom bez nosnog glasa.
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = Metode se razlikuju po uglovima za sabah i akšam. Slijedite svog merdžu ili svoj lokalni centar.
+[768] Middle of the night in %@ minutes
+  = Polovina noći za %@ min
+[769] Minimal
+  = Minimalni
+[770] Minutes after adhan
+  = Minuta nakon ezana
+[771] Minutes after start
+  = Minuta nakon početka
+[772] Moon
+  = Mjesec
+[773] Moon %lld%%
+  = Mjesec %lld%%
+[774] Moon Phase
+  = Faza Mjeseca
+[775] More %@
+  = %@: više
+[776] More of the sun
+  = Više o suncu
+[777] Most Muslims in North America face north-east, along the shortest path over the globe. A minority face east or south-east, following a constant compass direction (rhumb line) as on a flat map. Urooj shows the shortest path by default.
+  = Većina muslimana u Sjevernoj Americi okreće se prema sjeveroistoku, najkraćim putem preko zemaljske kugle. Manjina se okreće prema istoku ili jugoistoku, prateći stalni smjer kompasa (loksodromu) kao na ravnoj karti. Urooj prema zadanim postavkama prikazuje najkraći put.
+[778] Move more slowly
+  = Pomjerajte sporije
+[779] Move your iPhone slowly to start
+  = Polako pomjerajte iPhone da počnete
+[780] Move your phone in a figure-eight to calibrate the compass.
+  = Pomjerajte telefon u obliku osmice da kalibrirate kompas.
+[781] Moved to 5 minutes before sunrise
+  = Pomjereno na 5 minuta prije izlaska sunca
+[782] Moved to 5 minutes before sunrise.
+  = Pomjereno na 5 minuta prije izlaska sunca.
+[783] Moved to the start of Fajr.
+  = Pomjereno na početak Sabaha.
+[784] Moved to when Fajr begins
+  = Pomjereno na početak Sabaha
+[785] Mushaf style
+  = Izgled mushafa
+[786] My Fajr adhan recording
+  = Moj snimak ezana za sabah
+[787] My adhan recording
+  = Moj snimak ezana
+[788] My masjids
+  = Moje džamije
+[789] NEXT
+  = SLJEDEĆE
+[790] Nafilah after
+  = Nafila poslije
+[791] Nafilah before
+  = Nafila prije
+[792] Najaf
+  = Nedžef
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = Metode Nedžef, Leva ili Teheran, akšam nakon nestanka crvenila, ponoć i imsak
+[794] Name
+  = Naziv
+[795] Nearby
+  = U blizini
+[796] Necessary madd
+  = Meddi-lazim
+[797] New day begins at Maghrib
+  = Novi dan počinje akšamom
+[798] Next Prayer
+  = Sljedeći namaz
+[799] Next iqamah
+  = Sljedeći ikamet
+[800] Next page
+  = Sljedeća stranica
+[801] Next phrase
+  = Sljedeći izraz
+[802] Night Crescent
+  = Noćni polumjesec
+[803] No Supporter purchases were found for this account.
+  = Za ovaj račun nisu pronađene kupovine podržavaoca.
+[804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
+  = Brojevi dana nisu pronađeni, pa se redovi uzimaju kao 1., 2., 3. … dan mjeseca.
+[805] No make-up
+  = Bez nadoknade
+[806] No masjids found nearby on Apple Maps.
+  = U Apple Maps nisu pronađene džamije u blizini.
+[807] No masjids found.
+  = Nije pronađena nijedna džamija.
+[808] No one has shared this masjid's times yet. Add its timetable and share it to help others.
+  = Niko još nije podijelio vremena ove džamije. Dodajte njen raspored i podijelite ga da pomognete drugima.
+[809] No places found. Try adding the province or country.
+  = Nema pronađenih mjesta. Pokušajte dodati regiju ili državu.
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = Namaska vremena nisu prepoznata. Pokušajte s oštrijom fotografijom na kojoj se vidi cijela tabela.
+[811] No prayers logged yet
+  = Još nema zabilježenih namaza
+[812] No purchases were found for this Google account.
+  = Za ovaj Google račun nisu pronađene kupovine.
+[813] No text was found. Try a sharper, well-lit photo of the whole table.
+  = Tekst nije pronađen. Pokušajte s oštrijom, dobro osvijetljenom fotografijom cijele tabele.
+[814] No times entered yet
+  = Vremena još nisu unesena
+[815] None
+  = Ništa
+[816] Noon
+  = Sunčevo podne
+[817] Not now
+  = Ne sada
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = Nije dio ezana ni ikameta; preporučeno ga je izgovoriti nakon drugog svjedočenja, s namjerom približavanja Allahu (Sistani, Islamic Laws, pravilo 905; Minhaj al-Salihin).
+[819] Not pronounced
+  = Ne izgovara se
+[820] Not set
+  = Nije postavljeno
+[821] Not used
+  = Ne koristi se
+[822] Not yet time
+  = Još nije vrijeme
+[823] Notifications
+  = Obavještenja
+[824] Notifications are off for Urooj. Open Settings
+  = Obavještenja za Urooj su isključena. Otvorite Postavke
+[825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
+  = Obavještenja za Urooj su isključena. Uključite ih u Postavke sistema › Obavještenja › Urooj.
+[826] Now
+  = Sada
+[827] Number
+  = Broj
+[828] Nun or tanwin read as a mim before ba, with a nasal sound.
+  = Nun ili tenvin ispred slova ba uči se kao mim, uz nosni glas.
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = Allahu, blagoslovi Muhammeda i porodicu Muhammedovu
+[830] OK
+  = OK
+[831] Off
+  = Isključeno
+[832] On
+  = Uključeno
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = Petkom prvo vrijeme džume zamjenjuje ikamet za podne.
+[834] On the day
+  = Na dan
+[835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Na ovoj verziji iOS-a budilica je obavještenje i neće zvoniti kada je telefon na nečujnom.
+[836] On time
+  = Na vrijeme
+[837] One set of iqamah times
+  = Jedan skup vremena ikameta
+[838] Ongoing
+  = U toku
+[839] Open Urooj
+  = Otvori Urooj
+[840] Open Urooj on your iPhone to sync your location and settings.
+  = Otvorite Urooj na iPhoneu da sinhronizujete lokaciju i postavke.
+[841] Open Urooj to set your location
+  = Otvorite Urooj da postavite lokaciju
+[842] Open Urooj to set your location first.
+  = Prvo otvorite Urooj da postavite lokaciju.
+[843] Open Urooj to set your location.
+  = Otvorite Urooj da postavite lokaciju.
+[844] Open Urooj when I log in
+  = Otvori Urooj pri prijavi
+[845] Open in Calendar
+  = Otvori u Kalendaru
+[846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
+  = Otvorite datoteku da dodate vremena u Kalendar. Savjet: uvezite ih u novi kalendar kako biste ih kasnije mogli zajedno sakriti ili izbrisati.
+[847] Opens Ask the guides, to find what Urooj's guides say about a question.
+  = Otvara „Pitajte vodiče“ da saznate šta vodiči u Urooju kažu o nekom pitanju.
+[848] Opens the tasbeeh counter.
+  = Otvara brojač tespiha.
+[849] Options
+  = Opcije
+[850] Other Urooj users who add %@ get these times automatically. Your name isn't shared.
+  = Drugi korisnici aplikacije Urooj koji dodaju %@ automatski dobijaju ova vremena. Vaše ime se ne dijeli.
+[851] Out of date
+  = Zastarjelo
+[852] Page %lld
+  = Stranica %lld
+[853] Page colour
+  = Boja stranice
+[854] Paste image or table
+  = Zalijepi sliku ili tabelu
+[855] Pause prayer alerts while excused
+  = Pauziraj obavještenja o namazu tokom opravdanih dana
+[856] Period
+  = Period
+[857] Phrase
+  = Izraz
+[858] Phrase %lld of %lld
+  = Izraz %lld od %lld
+[859] Pick a date
+  = Odaberi datum
+[860] Pick a date…
+  = Odaberi datum…
+[861] Play from %@
+  = Pusti od %@
+[862] Play from here
+  = Pusti odavde
+[863] Play surah from the start
+  = Pusti suru od početka
+[864] Playback position
+  = Položaj reprodukcije
+[865] Playback speed
+  = Brzina reprodukcije
+[866] Point at something with more detail, then at the sky
+  = Usmjerite kameru na nešto s više detalja, a zatim prema nebu
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = Polarna noć: sunce ne izlazi, u podne je samo sumrak
+[868] Pray before Maghrib (%@).
+  = Klanjajte prije akšama (%@).
+[869] Prayed
+  = Klanjano
+[870] Prayed together
+  = Klanjano spojeno
+[871] Prayer
+  = Namaz
+[872] Prayer Countdown
+  = Odbrojavanje do namaza
+[873] Prayer Time
+  = Namasko vrijeme
+[874] Prayer Time Ring
+  = Prsten namaskog vremena
+[875] Prayer times by the four schools' methods
+  = Namaska vremena po metodama četiri mezheba
+[876] Prayer times could not be calculated for this place and date.
+  = Namaska vremena nije bilo moguće izračunati za ovo mjesto i datum.
+[877] Prayer times provided by Masjidbox
+  = Namaska vremena osigurava Masjidbox
+[878] Prayer times through %@
+  = Namaska vremena tokom %@. godine
+[879] Prayer times – %@
+  = Namaska vremena – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = Namaska vremena, putanja sunca i kibla, izračunato na vašem Macu.
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = Namazi označeni kao „Propušteno, bez nadoknade” u vašem praćenju ne dodaju se ovdje.
+[882] Prayers on these days are not counted as missed.
+  = Namazi u ovim danima se ne računaju kao propušteni.
+[883] Preset
+  = Predložak
+[884] Preview Urooj chime
+  = Preslušaj zvuk Urooj
+[885] Previous page
+  = Prethodna stranica
+[886] Previous phrase
+  = Prethodni izraz
+[887] Prices couldn't be loaded right now. Check your connection, then try again.
+  = Cijene se trenutno ne mogu učitati. Provjerite vezu, pa pokušajte ponovo.
+[888] Purchases couldn't be restored. Please try again.
+  = Kupovine nisu mogle biti vraćene. Pokušajte ponovo.
+[889] Purchases need the Google Play Store.
+  = Za kupovine je potrebna Trgovina Google Play.
+[890] Qalqalah
+  = Kalkala
+[891] Qibla · Makkah
+  = Kibla · Mekka
+[892] Quit
+  = Izađi
+[893] Ramadan · this month
+  = Ramazan · ovaj mjesec
+[894] Reading options
+  = Opcije čitanja
+[895] Reading timetable…
+  = Čitanje rasporeda…
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = Učenja se puštaju s mp3quran.net ili iz sura koje sačuvate za slušanje bez interneta. mp3quran.net vidi zahtjev kao svaku posjetu web-stranici; Urooj ne dodaje ništa o vama.
+[897] Reciters and saved surahs
+  = Učači i sačuvane sure
+[898] Reminder before
+  = Podsjetnik prije
+[899] Reminders
+  = Podsjetnici
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = Podsjetnici za oba namaza stižu u podne i akšam.
+[901] Remove
+  = Ukloni
+[902] Remove masjid
+  = Ukloni džamiju
+[903] Remove timetable
+  = Ukloni raspored
+[904] Replace recording…
+  = Zamijeni snimak…
+[905] Report a problem
+  = Prijavi problem
+[906] Report an error
+  = Prijavi grešku
+[907] Reset
+  = Poništi
+[908] Reset all
+  = Poništi sve
+[909] Reset the count?
+  = Poništiti brojanje?
+[910] Reset the counter?
+  = Poništiti brojač?
+[911] Restore purchases
+  = Vrati kupovine
+[912] Results
+  = Rezultati
+[913] Rhumb line: %@
+  = Loksodroma: %@
+[914] Right %lld°
+  = Desno %lld°
+[915] Rings even when your phone is on silent.
+  = Zvoni čak i kada je telefon na nečujnom.
+[916] Rounds: %@
+  = Krugovi: %@
+[917] Rounds: %lld
+  = Krugovi: %lld
+[918] Salat al-Layl
+  = Salatul-lejl
+[919] Save
+  = Sačuvaj
+[920] Save for offline listening
+  = Sačuvaj za slušanje bez interneta
+[921] Saved for offline listening
+  = Sačuvano za slušanje bez interneta
+[922] Saved surahs: %lld
+  = Sačuvane sure: %lld
+[923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
+  = Skenirajte ili fotografišite mjesečni raspored džamije ili odaberite njegov PDF ili snimak ekrana. Urooj ga čita na vašem uređaju i popunjava ezan i ikamet za svaki dan da ih provjerite.
+[924] Scan with camera
+  = Skeniraj kamerom
+[925] Scanned timetable
+  = Skenirani raspored
+[926] Searching Apple Maps…
+  = Pretraživanje Apple Maps…
+[927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
+  = Gledajte kako se svaka riječ ističe dok se uči i dodirnite riječ da pustite odatle, u učenjima koja imaju vremena riječi. Sva učenja i isticanje ajeta ostaju besplatni za sve.
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = Pogledajte putanju sunca kroz kameru, pogledajte bilo koji dan u godini i vidite kako se namaska vremena mijenjaju tokom godine. Današnji sunčani brojčanik besplatan je za sve.
+[929] Selected
+  = Odabrano
+[930] Separate alert for %@
+  = Posebno obavještenje: %@
+[931] Set %@ as home
+  = Postavi %@ kao dom
+[932] Set regular times
+  = Postavi stalna vremena
+[933] Settings…
+  = Postavke…
+[934] Shadow
+  = Sjena
+[935] Share with others at this masjid
+  = Podijeli s drugima u ovoj džamiji
+[936] Shared by the community
+  = Podijelila zajednica
+[937] Shared times need their iCloud indexes set up (see README, Community-shared masjid times).
+  = Za podijeljena vremena potrebno je postaviti iCloud indekse (pogledajte README, Community-shared masjid times).
+[938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
+  = Pomjerite bilo koje vrijeme do 30 minuta, na primjer da odgovara rasporedu vaše džamije.
+[939] Show beyond
+  = Prikaži od
+[940] Show translation
+  = Prikaži prijevod
+[941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
+  = Prikazuje se ispod pet namaza u praćenju. Čuva se na ovom uređaju i u njegovoj sigurnosnoj kopiji, ako postoji.
+[942] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island each time you open Urooj. To start it automatically, add “Start Prayer Countdown” to a Shortcuts automation.
+  = Prikazuje odbrojavanje do sljedećeg namaza na zaključanom ekranu i u Dynamic Islandu svaki put kad otvorite Urooj. Da se pokreće automatski, dodajte „Pokreni odbrojavanje do namaza“ u automatizaciju u aplikaciji Prečice.
+[943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
+  = Prikazuje odbrojavanje do sljedećeg namaza na zaključanom ekranu i u Dynamic Islandu.
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = Prikazuje napomenu na ekranu Danas kad ste daleko od kuće. Urooj ne daje propise o skraćivanju ili spajanju namaza.
+[945] Sign in to iCloud in Settings to share times.
+  = Prijavite se na iCloud u Postavkama da dijelite vremena.
+[946] Since %@
+  = Od %@
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = Sistanijev ured u SAD-u (I.M.A.M.) navodi da oni koji žele mogu iz opreza odgoditi sabah za oko 15 minuta.
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = Sistani, Islamic Laws, pravilo 904 (https://www.sistani.org/english/book/48/2228/) i Minhaj al-Salihin, tom 1 (https://www.sistani.org/arabic/book/23720/4637/)
+[949] Sky
+  = Nebo
+[950] Sky, Minimal and Calligraphic designs for the widgets.
+  = Dizajni Nebo, Minimalni i Kaligrafski za widgete.
+[951] Smaller Arabic text
+  = Smanji arapski tekst
+[952] Snooze 5 min
+  = Odgodi 5 min
+[953] Some
+  = Neki
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = Neke džamije objavljuju namaska vremena kao kalendar na koji se možete pretplatiti; džamije koje koriste MasjidBox mogu ga napraviti na svojoj kontrolnoj ploči. Zatražite link od svoje džamije. Urooj ga dvaput dnevno provjerava zbog novih vremena.
+[955] Sound
+  = Zvuk
+[956] Start
+  = Početak
+[957] Start Prayer Countdown
+  = Pokreni odbrojavanje do namaza
+[958] Start counting
+  = Počni brojati
+[959] Start excused days
+  = Započni opravdane dane
+[960] Starts in
+  = Početni mjesec
+[961] Startup
+  = Pokretanje
+[962] Statistics
+  = Statistika
+[963] Stop
+  = Zaustavi
+[964] Stop following the calendar link
+  = Prestani pratiti link kalendara
+[965] SubhanAllah
+  = Subhanallah
+[966] SubhanAllahi wa bihamdihi
+  = Subhanallahi ve bihamdihi
+[967] SubhanAllahil-ʿAzim
+  = Subhanallahil-azim
+[968] Subscribe
+  = Pretplati se
+[969] Subscribe to the masjid's calendar link
+  = Pretplati se na link kalendara džamije
+[970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
+  = Pretplate se automatski obnavljaju svake godine dok ih ne otkažete. Možete ih otkazati u bilo kojem trenutku u postavkama svog App Store računa.
+[971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
+  = Pretplate se automatski obnavljaju svake godine dok ih ne otkažete. Možete ih otkazati u bilo kojem trenutku u postavkama svog Google Play računa.
+[972] Suggest this topic
+  = Predložite ovu temu
+[973] Sun Height
+  = Visina sunca
+[974] Sun at noon
+  = Sunce u podne
+[975] Sun data unavailable
+  = Podaci o suncu nisu dostupni
+[976] Sun down
+  = Sunce je zašlo
+[977] Sun now
+  = Sunce sada
+[978] Sun path · %@
+  = Putanja sunca · %@
+[979] Sun up
+  = Sunce je izašlo
+[980] Sun's angle below the horizon
+  = Ugao sunca ispod horizonta
+[981] Sun's path, hourly
+  = Putanja sunca po satima
+[982] Sunnah prayers
+  = Sunneti
+[983] Sunrise is at %@.
+  = Izlazak sunca je u %@.
+[984] Sunrise · %@
+  = Izlazak sunca · %@
+[985] Sunset is at %@.
+  = Zalazak sunca je u %@.
+[986] Support Urooj
+  = Podržite Urooj
+[987] Supporter
+  = Podržavalac
+[988] Supporter Family · yearly
+  = Podržavalac za porodicu · godišnje
+[989] Supporter extras
+  = Dodaci za podržavaoce
+[990] Supporter · yearly
+  = Podržavalac · godišnje
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = Podržavaoci mogu pogledati bilo koji dan u godini i vidjeti kako se namaska vremena mijenjaju tokom godine.
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = Podržavaoci mogu vidjeti putanju sunca kroz kameru, pogledati bilo koji dan u godini i vidjeti kako se namaska vremena mijenjaju tokom godine.
+[993] Switch
+  = Promijeni
+[994] Switch to %@ defaults?
+  = Preći na zadane postavke (%@)?
+[995] Sync to Apple Watch now
+  = Sinhronizuj s Apple Watchom sada
+[996] System default
+  = Zadano sistemom
+[997] Tahajjud and Witr
+  = Tehedždžud i vitr
+[998] Tajweed colour key
+  = Legenda boja tedžvida
+[999] Tajweed colours
+  = Boje tedžvida
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = Dodirnite krug da označite namaz; dodirnite i držite za opcije: u džematu, zakašnjelo ili propušteno. Praćenje se sinhronizuje s vašim Apple Watchom.
+[1001] Tap an extra to try it for 30 seconds.
+  = Dodirnite dodatak da ga isprobate 30 sekundi.
+[1002] Tap anywhere to count
+  = Dodirnite bilo gdje za brojanje
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = Snimci teravije puštaju se na isti način s QuranicAudio.com (Quran Foundation).
+[1004] Target
+  = Cilj
+[1005] Tasbeeh
+  = Tespih
+[1006] Tasbeeh · %lld
+  = Tespih · %lld
+[1007] Tasbih al-Zahraʾ
+  = Tesbih ez-Zehre
+[1008] Tells you the next prayer and how long until it.
+  = Kaže vam koji je sljedeći namaz i koliko je vremena do njega.
+[1009] Tells you today's time for a prayer.
+  = Kaže vam današnje vrijeme za namaz.
+[1010] Terms of Use
+  = Uslovi korištenja
+[1011] Text size
+  = Veličina teksta
+[1012] Thank you for supporting Urooj.
+  = Hvala što podržavate Urooj.
+[1013] Thank you. Your timetable is now shared with others at this masjid.
+  = Hvala. Vaš raspored je sada podijeljen s drugima u ovoj džamiji.
+[1014] Thanks for confirming.
+  = Hvala na potvrdi.
+[1015] Thanks. Times with several reports are hidden from others.
+  = Hvala. Vremena s više prijava skrivaju se od drugih.
+[1016] That audio file is empty.
+  = Ta audio datoteka je prazna.
+[1017] That calendar isn't available over a secure (https) connection, which Apple requires.
+  = Taj kalendar nije dostupan putem sigurne (https) veze, koju Apple zahtijeva.
+[1018] That doesn't look like a calendar link. It should start with webcal:// or https://.
+  = To ne izgleda kao link kalendara. Treba počinjati s webcal:// ili https://.
+[1019] That file could not be read as audio. Try an MP3, M4A, WAV or AIFF file.
+  = Tu datoteku nije moguće pročitati kao audio. Pokušajte s datotekom MP3, M4A, WAV ili AIFF.
+[1020] That file couldn't be opened as an image or PDF.
+  = Tu datoteku nije moguće otvoriti kao sliku ili PDF.
+[1021] That link didn't return a calendar.
+  = Taj link nije vratio kalendar.
+[1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
+  = App Store trenutno nije dostupan, pa se planovi ne mogu prikazati. Iznad je sve što podrška uključuje.
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = IndoPak tekst su priredili Ayman Siddiqui i R. Siddiqua, a preuzet je iz biblioteke Quranic Universal Library (Tarteel). Njegov font, AlQuran IndoPak by QuranWBW, izradio je Ayman Siddiqui na osnovu fontova Al Qalam. Urooj prikazuje oboje bez izmjena i besplatno za sve.
+[1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
+  = Stranice medinskog mushafa potiču iz kompleksa King Fahd Glorious Qur'an Printing Complex, koji svakome dozvoljava da ih besplatno koristi.
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = Poslanik ﷺ je rekao da je onaj kome je učinjeno dobro, pa kaže onome ko mu ga je učinio: „Allah te nagradio dobrom“, time ga u potpunosti pohvalio.
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = Tekst Kur'ana i prijevod prikazani su tačno onako kako su objavljeni. Urooj ih ne mijenja.
+[1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
+  = Nebo na ekranu Danas iz minute u minutu prati stvarnu visinu sunca tamo gdje se nalazite.
+[1028] The ayah timings couldn't be loaded.
+  = Vremenske oznake ajeta nisu se mogle učitati.
+[1029] The calendar has no prayer times Urooj could recognise.
+  = Kalendar ne sadrži namaska vremena koja bi Urooj mogao prepoznati.
+[1030] The camera view stopped: %@
+  = Prikaz kamere je zaustavljen: %@
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = Boje slijede Hafsov rivajet od Asima, putem Šatibijje. Obični dugi vokali nisu obojeni. Boje su pomoć pri čitanju, a ne zamjena za učenje uz učitelja.
+[1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
+  = Smjer najkraćeg puta po površini Zemlje do Kabe.
+[1033] The evening before
+  = Večer prije
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = Zelena linija je najkraći put preko globusa, zato je zakrivljena na ravnoj karti. Vaš Mac nema kompas, pa koristite ovaj azimut s kompasom ili s ekranom kible u aplikaciji Urooj na iPhoneu ili satu.
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = Vodiči prvo prikazuju mišljenje vašeg mezheba, a ispod ostala. Izbor hanefijskog mezheba postavlja i kasnije vrijeme ikindije. To možete promijeniti bilo kada u Postavkama.
+[1036] The last third of the night has begun.
+  = Počela je posljednja trećina noći.
+[1037] The middle of the night is at %@.
+  = Polovina noći je u %@.
+[1038] The next iqamah at your masjid, from Masjidbox.
+  = Sljedeći ikamet u vašoj džamiji, s Masjidboxa.
+[1039] The next prayer with a live countdown.
+  = Sljedeći namaz s odbrojavanjem uživo.
+[1040] The purchase couldn't be completed. Please try again.
+  = Kupovina nije mogla biti završena. Pokušajte ponovo.
+[1041] The purchase didn't go through. Please try again.
+  = Kupovina nije uspjela. Pokušajte ponovo.
+[1042] The sun's path in the sky
+  = Putanja sunca na nebu
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = Boje tedžvida potječu iz quran-tajweed (CC BY 4.0), a Urooj ih je uz nekoliko ispravki prilagodio ovom tekstu.
+[1044] The text could not be loaded.
+  = Tekst nije moguće učitati.
+[1045] The timetable has run out. Add the new month's.
+  = Raspored je istekao. Dodajte raspored za novi mjesec.
+[1046] The translation couldn't be saved on this device.
+  = Prijevod nije bilo moguće sačuvati na ovom uređaju.
+[1047] Then %@ at %@
+  = Zatim %1$@ u %2$@
+[1048] There is no god but Allah
+  = Nema boga osim Allaha
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = Nema boga osim Allaha, Jedinoga, Koji nema sudruga. Njemu pripada vlast i Njemu pripada hvala, i On sve može.
+[1050] There is no god but Allah.
+  = Nema boga osim Allaha.
+[1051] There is no power and no strength except through Allah
+  = Nema snage ni moći osim s Allahom
+[1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
+  = U međuspremniku nema slike ni tabele. Prvo kopirajte raspored s web-stranice ili snimak ekrana.
+[1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
+  = Ovi datumi su u prošlosti ili više od dva mjeseca unaprijed, pa neće biti sačuvani. Provjerite mjesec i godinu.
+[1054] These may not answer your question exactly; the guides may not cover it yet.
+  = Ovi rezultati možda ne odgovaraju tačno na vaše pitanje; vodiči ga možda još ne obrađuju.
+[1055] They're right
+  = Tačna su
+[1056] Third testimony
+  = Treće svjedočenje
+[1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
+  = Ovo mijenja metodu proračuna i prikazana vremena. Vaša podešavanja u minutama se čuvaju.
+[1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
+  = Ovo mijenja metodu proračuna i prikazana vremena. Vaša podešavanja vremena se čuvaju.
+[1059] This device can't show the camera view.
+  = Ovaj uređaj ne može prikazati sliku s kamere.
+[1060] This guide doesn't record a %@ position on this.
+  = Ovaj vodič ne navodi mišljenje mezheba (%@) o ovom pitanju.
+[1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
+  = Ovo je dobrovoljan poklon programeru za njegov rad. To nije sadaka niti zekat.
+[1062] This is an optional gift to the developer for his work. It is not zakat.
+  = Ovo je dobrovoljan poklon programeru za njegov rad. To nije zekat.
+[1063] This is my masjid
+  = Ovo je moja džamija
+[1064] This masjid is no longer on Masjidbox.
+  = Ova džamija više nije na Masjidboxu.
+[1065] This month
+  = Ovaj mjesec
+[1066] This translation couldn't be verified, so it isn't shown.
+  = Ovaj prijevod nije bilo moguće provjeriti, pa se ne prikazuje.
+[1067] This year
+  = Ova godina
+[1068] Three more designs for the Home Screen widgets.
+  = Još tri dizajna za widgete na početnom ekranu.
+[1069] Time
+  = Vrijeme
+[1070] Time for Fajr
+  = Vrijeme je za Sabah
+[1071] Times are wrong
+  = Vremena su netačna
+[1072] Times from Masjidbox
+  = Vremena s Masjidboxa
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = Vremena koja su drugi korisnici aplikacije Urooj podijelili za ovu džamiju. Vaši vlastiti rasporedi uvijek imaju prednost. Potvrdite ili prijavite podijeljena vremena kako bi ostala tačna.
+[1074] Times shared
+  = Vremena podijeljena
+[1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
+  = Vremena koja podijele drugi korisnici aplikacije Urooj pojavit će se ovdje kad se u ovoj verziji uključi dijeljenje sa zajednicom.
+[1076] Times unavailable
+  = Vremena nisu dostupna
+[1077] Times until
+  = Vremena do
+[1078] Times: Masjidbox
+  = Vremena: Masjidbox
+[1079] Timetable until %@
+  = Raspored do %@
+[1080] Tips unlock nothing; they are simply thanks.
+  = Napojnice ništa ne otključavaju; one su samo zahvala.
+[1081] To make up
+  = Za nadoknadu
+[1082] Today's Prayers
+  = Današnji namazi
+[1083] Today's date in the Islamic calendar.
+  = Današnji datum po islamskom kalendaru.
+[1084] Today's sky follows the real sun where you are, minute by minute.
+  = Nebo na ekranu Danas iz minute u minutu prati stvarno sunce tamo gdje se nalazite.
+[1085] Today's total is kept.
+  = Današnji zbir se čuva.
+[1086] Today, %@
+  = Danas, %@
+[1087] Today: %@
+  = Danas: %@
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = Danas: %@ (Sabah %@, izlazak sunca %@)
+[1089] Today: %lld
+  = Danas: %lld
+[1090] Tomorrow is an excused day, so the alarm won't ring.
+  = Sutra je opravdan dan, pa budilica neće zvoniti.
+[1091] Tomorrow, %@
+  = Sutra, %@
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = Sutra: %@ (Sabah %@, izlazak sunca %@)
+[1093] Tonight's moon and how much of it is lit.
+  = Večerašnji Mjesec i koliki je njegov osvijetljeni dio.
+[1094] Top: adhan · bottom: iqamah.
+  = Gore: ezan · dolje: ikamet.
+[1095] Total
+  = Ukupno
+[1096] Tracking is limited
+  = Praćenje je ograničeno
+[1097] Traditional (rhumb line)
+  = Tradicionalno (loksodroma)
+[1098] Translator's notes
+  = Bilješke prevodioca
+[1099] Travel
+  = Putovanje
+[1100] Travel notice
+  = Obavijest o putovanju
+[1101] Turn left %lld°
+  = Okrenite se lijevo %lld°
+[1102] Turn right %lld°
+  = Okrenite se desno %lld°
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = Napišite pitanje svojim riječima, a Urooj će pronaći dijelove vodiča koji na njega odgovaraju, s mišljenjem vašeg mezheba na prvom mjestu. Sami vodiči ostaju besplatni za sve.
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = Napišite pitanje svojim riječima, npr. „Da li spavanje kvari abdest?“, a Urooj će pronaći dijelove vodiča koji na njega odgovaraju, s mišljenjem vašeg mezheba na prvom mjestu.
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Dok budilice ne budu dozvoljene, budilica je obavještenje i neće zvoniti kada je telefon na nečujnom.
+[1106] Urooj chime
+  = Zvuk Urooj
+[1107] Urooj guides: topic suggestion
+  = Urooj vodiči: prijedlog teme
+[1108] Urooj is free, with no ads, ever, and everything that helps you pray stays free. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj je besplatan, zauvijek bez reklama, a sve što vam pomaže da klanjate ostaje besplatno. Ako vam koristi, možete podržati njegov razvoj i kao zahvalu dobiti nekoliko dodataka.
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj je besplatan i zauvijek bez reklama. Sve što vam treba za namaz, uključujući cijele vodiče i Kur'an, ostaje besplatno za sve. Ako vam koristi, možete podržati njegov razvoj i kao zahvalu dobiti nekoliko dodataka.
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Urooj je zenit, najviša tačka sunca. Podne počinje u zeval, kad sunce prođe taj vrh, pa urooj-o-zawāl označava trenutak koji određuje namasko vrijeme. Riječ znači i uzdizanje, a dijeli korijen s Miradžom, noćnim putovanjem tokom kojeg je propisano pet dnevnih namaza.
+[1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
+  = Urooj je svaku kolonu povezao s namazom poređenjem s izračunatim vremenima. Promijenite one koje izgledaju pogrešno.
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Urooj koristi vremena ezana ove džamije tamo gdje ih njen raspored navodi, a ostalo izračunava. Navedeno vrijeme koje je daleko od izračunatog ne koristi se.
+[1113] Urooj · zawāl %@
+  = Urooj · zeval %@
+[1114] Use
+  = Koristi
+[1115] Use My Location
+  = Koristi moju lokaciju
+[1116] Use my current location
+  = Koristi moju trenutnu lokaciju
+[1117] Use this masjid's adhan times  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Koristi vremena ezana ove džamije
+[1118] Use times
+  = Koristi vremena
+[1119] Use watch location
+  = Koristi lokaciju sata
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = Koristi se za sabah kad je za sabah postavljeno „Moj snimak ezana“. Ako ga ne uvezete, koristi se opći snimak.
+[1121] Used on days the timetable doesn't cover.
+  = Koristi se za dane koje raspored ne pokriva.
+[1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.
+  = Koristi se magnetski sjever jer lokacija nije dostupna; smjer može odstupati nekoliko stepeni.
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = Metodu korištenja namaskih vremena najbližeg mjesta zastupaju, između ostalih, Vijeće velikih učenjaka Saudijske Arabije, AMJA i sejjid Sistani. Vodič za visoke geografske širine navodi ko zastupa koju metodu.
+[1124] Uthmani
+  = Osmanski
+[1125] Uthmani with tajweed
+  = Osmanski s bojama tedžvida
+[1126] Version
+  = Verzija
+[1127] Wake me
+  = Probudi me
+[1128] Wake-up alarm
+  = Budilica
+[1129] What supporting includes
+  = Šta podrška uključuje
+[1130] When the sun doesn't rise or set
+  = Kada sunce ne izlazi ili ne zalazi
+[1131] Where do you pray?
+  = Gdje klanjate?
+[1132] White
+  = Bijela
+[1133] Why another prayer app?
+  = Zašto još jedna aplikacija za namaz?
+[1134] Why “Urooj”?
+  = Zašto „Urooj“?
+[1135] Widget designs
+  = Dizajni widgeta
+[1136] Widget style
+  = Stil widgeta
+[1137] Widgets & Apple Watch
+  = Widgeti i Apple Watch
+[1138] Widgets & complications
+  = Widgeti i komplikacije
+[1139] Word-by-word highlighting
+  = Isticanje riječ po riječ
+[1140] Word-by-word highlighting is a Supporter extra.
+  = Isticanje riječ po riječ je dodatak za podržavaoce.
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = Izračunato uživo prema položaju sunca, s uglom sumraka vaše metode od %@°. Današnja vremena koriste vaše pravilo za visoke geografske širine (%@).
+[1142] Written, but not pronounced when you read on.
+  = Piše se, ali se ne izgovara kada nastavite učiti bez stajanja.
+[1143] Wrong masjid
+  = Pogrešna džamija
+[1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
+  = Snimci teravije Yassera al-Dosarija iz 1425. puštaju se na isti način sa servera stranice yaldosry.com (media.altilawat.com).
+[1145] Year
+  = Godina
+[1146] Year overview
+  = Pregled godine
+[1147] You can choose your own adhan recording in Settings › Notifications.
+  = Vlastiti snimak ezana možete odabrati u Postavke › Obavještenja.
+[1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
+  = Ovaj namaz moći ćete označiti nakon %@
+[1149] You can suggest it as a topic for a future update.
+  = Možete je predložiti kao temu za neko buduće ažuriranje.
+[1150] You're a Supporter
+  = Vi ste podržavalac
+[1151] You're travelling
+  = Na putovanju ste
+[1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
+  = Vašem pokretaču aplikacija može trebati trenutak da prikaže novu ikonu. Ako Urooj nestane s početnog ekrana, ponovo ga dodajte s liste aplikacija.
+[1153] Your location
+  = Vaša lokacija
+[1154] Your location could not be found right now. Try again, or choose a city.
+  = Vaša lokacija trenutno nije pronađena. Pokušajte ponovo ili odaberite grad.
+[1155] Your purchase is pending. The extras unlock as soon as it's complete.
+  = Vaša kupovina je na čekanju. Dodaci se otključavaju čim bude završena.
+[1156] Your purchase is waiting for approval. The extras unlock as soon as it's approved.
+  = Vaša kupovina čeka odobrenje. Dodaci se otključavaju čim bude odobrena.
+[1157] Your purchases have been restored.
+  = Vaše kupovine su vraćene.
+[1158] Zenith today %.0f°
+  = Zenit danas %.0f°
+[1159] e.g. women's entrance, parking
+  = npr. ženski ulaz, parking
+[1160] from %@
+  = od %@
+[1161] full darkness %@
+  = potpuna tama %@
+[1162] of %@
+  = od %@
+[1163] of %lld
+  = od %lld
+[1164] twilight never ends
+  = sumrak nikad ne prestaje
+[1165] webcal:// or https:// link
+  = webcal:// ili https:// link
+[1166] ×%@
+  = ×%@
+[1167] ×%lld
+  = ×%lld
+[1168] “Leave for the masjid” reminders
+  = Podsjetnici „Krenite u džamiju“
+[1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
+  = ★ označava vašu džamiju: njena vremena ikameta prikazuju se na ekranu Danas i pokreću podsjetnike „vrijeme je za polazak“.

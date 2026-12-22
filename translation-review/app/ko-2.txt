@@ -1,0 +1,978 @@
+[681] Imported %.0f seconds.
+  = %.0f초를 가져왔습니다.
+[682] Imported timetable
+  = 가져온 시간표
+[683] Importing your own adhan recording is available on the iPhone.
+  = 자신의 아잔 녹음은 iPhone에서 가져올 수 있습니다.
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = 우르두어에서 urooj는 천정, 즉 태양의 가장 높은 지점을 뜻합니다. 주흐르는 태양이 그 정점을 지나는 zawāl에 시작되므로, urooj-o-zawāl은 예배 시간을 정하는 순간을 가리킵니다. 이 단어는 ‘상승’이라는 뜻도 있으며, 미으라즈(Miʿrāj)와 어근이 같습니다. 미으라즈는 하루 다섯 번의 예배가 정해진 밤의 여정입니다.
+[685] In the Arabic text
+  = 아랍어 본문에서
+[686] In the translation
+  = 번역에서
+[687] IndoPak
+  = 인도·파키스탄체 (IndoPak)
+[688] Iqamah
+  = 이까마
+[689] Iqamah %@
+  = 이까마 %@
+[690] Iqamah at %1$@ is at %2$@.
+  = %1$@의 이까마는 %2$@입니다.
+[691] Iqamah for the whole period
+  = 전체 기간의 이까마
+[692] Iqamah times
+  = 이까마 시간
+[693] Iqamah times at %@
+  = %@의 이까마 시간
+[694] Iqlab
+  = 이끌랍
+[695] Isha begins after Maghrib, which today is at %@.
+  = 이샤는 마그립 이후에 시작됩니다. 오늘 마그립 시간은 %@입니다.
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = 이샤는 마그립 이후에 시작됩니다. 오늘 마그립 시간은 %1$@입니다. %2$@의 이까마는 %3$@입니다.
+[697] Isha begins at %@.
+  = 이샤는 %@에 시작됩니다.
+[698] Isha ends at
+  = 이샤 종료 시점
+[699] Islamic midnight is at %@.
+  = 이슬람식 자정은 %@입니다.
+[700] It is time for %@ · %@
+  = %1$@ 시간입니다 · %2$@
+[701] It is time for %@ · %@ · Iqamah at %@ %@
+  = %1$@ 시간입니다 · %2$@ · %3$@ 이까마 %4$@
+[702] It isn't time for %@ yet.
+  = 아직 %@ 시간이 아닙니다.
+[703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
+  = 자미 앗티르미디 2035, 하산 등급 (Darussalam)
+[704] Jamāʿah
+  = 자마아
+[705] Journey time
+  = 이동 시간
+[706] Journey time sets the “leave by” reminder before each iqamah.
+  = 이동 시간에 따라 각 이까마 전의 ‘출발’ 리마인더가 설정됩니다.
+[707] Jumuʿah %@
+  = 주마 %@
+[708] Jumuʿah %lld
+  = 주마 %lld
+[709] Jumuʿah and Asr
+  = 주마와 아스르
+[710] June solstice
+  = 6월 지점
+[711] Keep while excused
+  = 면제 기간에도 유지
+[712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
+  = 메뉴 막대의 카운트다운과 예배 알림이 제때 작동하도록 유지합니다.
+[713] La hawla wa la quwwata illa billah
+  = 라 하울라 와 라 꾸와타 일라 빌라
+[714] La ilaha illallah
+  = 라 일라하 일랄라
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = 라 일라하 일랄라후 와흐다후 라 샤리카 라흐, 라훌 물쿠 와 라훌 함드, 와 후와 알라 쿨리 샤이인 까디르
+[716] Large
+  = 크게
+[717] Larger
+  = 더 크게
+[718] Larger Arabic text
+  = 아랍어 글자 크게
+[719] Largest
+  = 가장 크게
+[720] Last day
+  = 마지막 날
+[721] Late
+  = 늦음
+[722] Leave a tip
+  = 팁 남기기
+[723] Leave for %@
+  = 모스크로 출발: %@
+[724] Left %lld°
+  = 왼쪽 %lld°
+[725] Lifetime Family
+  = 평생 가족
+[726] Lifetime Supporter
+  = 평생 후원자
+[727] Living Sky
+  = 실시간 하늘
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = 현지 시계 시간이므로 일광 절약 시간이 바뀔 때 선이 끊어집니다. 위도 %@°에서는 고위도 규칙이 여름철 파즈르와 이샤를 무리 없는 시간으로 유지합니다.
+[729] Locating…
+  = 위치 찾는 중…
+[730] Location access is off. You can turn it on in Settings, or choose a city instead.
+  = 위치 접근이 꺼져 있습니다. 설정에서 켜거나 대신 도시를 선택할 수 있습니다.
+[731] Lock Screen countdown
+  = 잠금 화면 카운트다운
+[732] Log prayer
+  = 예배 기록
+[733] Logs one of today's prayers as prayed on time.
+  = 오늘의 예배 중 하나를 제시간에 드린 것으로 기록합니다.
+[734] Logs the current prayer as prayed on time.
+  = 현재 예배를 제시간에 드린 것으로 기록합니다.
+[735] Logs the current prayer in Urooj.
+  = Urooj에 현재 예배를 기록합니다.
+[736] Looking for shared times…
+  = 공유된 시간 찾는 중…
+[737] Madani pages
+  = 마디나 무스하프 페이지
+[738] Madd before a hamza
+  = 함자 앞의 마드
+[739] Madd before a stop
+  = 멈춤 앞의 마드
+[740] Madd with a small letter
+  = 작은 글자가 있는 마드
+[741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
+  = 제작: 캐나다 에드먼턴의 Maaz Ahmad Shaikh
+[742] Made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada.
+  = 제작: 캐나다 에드먼턴의 독립 개발자 Maaz Ahmad Shaikh
+[743] Maghrib and Isha
+  = 마그립과 이샤
+[744] Makkah
+  = 메카
+[745] Manage subscription
+  = 구독 관리
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = 많은 예배 앱은 광고나 데이터 수집으로 운영 비용을 충당합니다. Urooj에는 둘 다 없습니다. 무료이고 계정이 필요 없으며, 예배 시간과 기록을 기기에 보관합니다. 수니파와 시아파 무슬림 모두를 위한 앱으로, 32개 언어로 제공되며 가이드에는 출처가 밝혀져 있습니다. Urooj는 후원자들 덕분에 계속 운영됩니다.
+[747] Mark Current Prayer as Prayed
+  = 현재 예배를 드림으로 표시
+[748] Mark Prayed
+  = 드림으로 표시
+[749] Mark Prayer as Prayed
+  = 예배를 드림으로 표시
+[750] Mark as prayed
+  = 드림으로 표시
+[751] Mark prayed
+  = 드림으로 표시
+[752] Mark your prayers in the tracker and your statistics will appear here.
+  = 기록에서 예배를 표시하면 여기에 통계가 나타납니다.
+[753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
+  = 오늘 화면이나 기록에서 예배를 표시하면 여기에 통계가 나타납니다.
+[754] Marked %@ as prayed.
+  = %@ 예배를 드림으로 표시했습니다.
+[755] Marked %@ as prayed. May Allah accept it.
+  = %@ 예배를 드림으로 표시했습니다. 알라께서 받아 주시기를.
+[756] Masjid
+  = 모스크
+[757] Masjid calendar link
+  = 모스크 캘린더 링크
+[758] Masjid data provided by Masjidbox
+  = 모스크 정보 제공: Masjidbox
+[759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
+  = 모스크 위치는 Apple Maps에서 가져옵니다. 각 모스크의 시간은 시간표를 스캔하거나 캘린더 링크를 구독하여 추가하십시오.
+[760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
+  = 모스크 위치는 Apple Maps에서 가져옵니다. 시간은 모스크의 시간표나 캘린더 링크, 또는 시간을 공유한 다른 Urooj 사용자로부터 가져옵니다.
+[761] Masjid name or city
+  = 모스크 이름 또는 도시
+[762] Masjids
+  = 모스크
+[763] May Allah reward you with good
+  = 알라께서 좋은 것으로 보상해 주시기를
+[764] Meaning given in summary; see the reference for a full translation.
+  = 의미를 요약하여 제공합니다. 전체 번역은 출처를 참조하십시오.
+[765] Merged into the next letter with a nasal sound.
+  = 콧소리와 함께 다음 글자에 합쳐집니다.
+[766] Merged into the next letter with no nasal sound.
+  = 콧소리 없이 다음 글자에 합쳐집니다.
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = 방식마다 파즈르와 마그립에 쓰는 각도가 다릅니다. 따르는 마르자나 지역 이슬람 센터를 따르십시오.
+[768] Middle of the night in %@ minutes
+  = %@분 후 밤의 중간
+[769] Minimal
+  = 미니멀
+[770] Minutes after adhan
+  = 아잔 후 분
+[771] Minutes after start
+  = 시작 후 분
+[772] Moon
+  = 달
+[773] Moon %lld%%
+  = 달 %lld%%
+[774] Moon Phase
+  = 달의 위상
+[775] More %@
+  = %@ 늘리기
+[776] More of the sun
+  = 태양 더 보기
+[777] Most Muslims in North America face north-east, along the shortest path over the globe. A minority face east or south-east, following a constant compass direction (rhumb line) as on a flat map. Urooj shows the shortest path by default.
+  = 북미의 무슬림 대부분은 지구 위의 최단 경로를 따라 북동쪽을 향합니다. 소수는 평면 지도에서처럼 일정한 나침반 방향(항정선)을 따라 동쪽이나 남동쪽을 향합니다. Urooj는 기본적으로 최단 경로를 표시합니다.
+[778] Move more slowly
+  = 더 천천히 움직이십시오
+[779] Move your iPhone slowly to start
+  = 시작하려면 iPhone을 천천히 움직이십시오
+[780] Move your phone in a figure-eight to calibrate the compass.
+  = 나침반을 보정하려면 휴대폰을 8자 모양으로 움직이십시오.
+[781] Moved to 5 minutes before sunrise
+  = 일출 5분 전으로 옮겼습니다
+[782] Moved to 5 minutes before sunrise.
+  = 일출 5분 전으로 옮겼습니다.
+[783] Moved to the start of Fajr.
+  = 파즈르 시작 시간으로 옮겼습니다.
+[784] Moved to when Fajr begins
+  = 파즈르 시작 시간으로 옮겼습니다
+[785] Mushaf style
+  = 무스하프 양식
+[786] My Fajr adhan recording
+  = 나의 파즈르 아잔 녹음
+[787] My adhan recording
+  = 나의 아잔 녹음
+[788] My masjids
+  = 나의 모스크
+[789] NEXT
+  = 다음
+[790] Nafilah after
+  = 이후의 나필라
+[791] Nafilah before
+  = 이전의 나필라
+[792] Najaf
+  = 나자프
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = 나자프, 레바, 테헤란 방식, 붉은 기가 사라진 뒤의 마그립, 자정과 임삭
+[794] Name
+  = 이름
+[795] Nearby
+  = 주변
+[796] Necessary madd
+  = 마드 라짐
+[797] New day begins at Maghrib
+  = 새로운 날은 마그립에 시작됩니다
+[798] Next Prayer
+  = 다음 예배
+[799] Next iqamah
+  = 다음 이까마
+[800] Next page
+  = 다음 페이지
+[801] Next phrase
+  = 다음 문구
+[802] Night Crescent
+  = 밤의 초승달
+[803] No Supporter purchases were found for this account.
+  = 이 계정에서 후원자 구입 내역을 찾을 수 없습니다.
+[804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
+  = 날짜 숫자를 찾을 수 없어 각 행을 그 달의 1일, 2일, 3일 …로 간주합니다.
+[805] No make-up
+  = 보충 없음
+[806] No masjids found nearby on Apple Maps.
+  = Apple Maps에서 주변 모스크를 찾을 수 없습니다.
+[807] No masjids found.
+  = 모스크를 찾을 수 없습니다.
+[808] No one has shared this masjid's times yet. Add its timetable and share it to help others.
+  = 아직 이 모스크의 시간을 공유한 사람이 없습니다. 시간표를 추가하고 공유하여 다른 사람을 도와주십시오.
+[809] No places found. Try adding the province or country.
+  = 장소를 찾을 수 없습니다. 주(도)나 국가를 추가해 보십시오.
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = 예배 시간을 인식하지 못했습니다. 표 전체가 보이는 더 선명한 사진으로 다시 시도하십시오.
+[811] No prayers logged yet
+  = 아직 기록된 예배가 없습니다
+[812] No purchases were found for this Google account.
+  = 이 Google 계정에서 구입 내역을 찾을 수 없습니다.
+[813] No text was found. Try a sharper, well-lit photo of the whole table.
+  = 텍스트를 찾을 수 없습니다. 표 전체가 담긴 더 선명하고 밝은 사진으로 다시 시도하십시오.
+[814] No times entered yet
+  = 아직 입력된 시간 없음
+[815] None
+  = 없음
+[816] Noon
+  = 정오
+[817] Not now
+  = 나중에
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = 아잔이나 이까마의 일부가 아닙니다. 알라께 가까워지려는 의도로 두 번째 증언 뒤에 말하는 것이 권장됩니다(시스타니, 『Islamic Laws』 규정 905; 『민하즈 알살리힌』).
+[819] Not pronounced
+  = 발음하지 않음
+[820] Not set
+  = 설정 안 됨
+[821] Not used
+  = 사용 안 함
+[822] Not yet time
+  = 아직 시간 아님
+[823] Notifications
+  = 알림
+[824] Notifications are off for Urooj. Open Settings
+  = Urooj 알림이 꺼져 있습니다. 설정 열기
+[825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
+  = Urooj 알림이 꺼져 있습니다. 시스템 설정 › 알림 › Urooj에서 켜십시오.
+[826] Now
+  = 지금
+[827] Number
+  = 개수
+[828] Nun or tanwin read as a mim before ba, with a nasal sound.
+  = 바 앞의 눈 또는 탄윈을 콧소리와 함께 밈으로 읽습니다.
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = 알라시여, 무함마드와 무함마드의 가문에 축복을 내리소서
+[830] OK
+  = 확인
+[831] Off
+  = 끔
+[832] On
+  = 켬
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = 금요일에는 첫 번째 주마 시간이 주흐르 이까마를 대신합니다.
+[834] On the day
+  = 당일
+[835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = 이 iOS 버전에서는 기상 알람이 알림으로 표시되며, 휴대폰이 무음 모드일 때는 울리지 않습니다.
+[836] On time
+  = 제시간
+[837] One set of iqamah times
+  = 이까마 시간 한 세트
+[838] Ongoing
+  = 진행 중
+[839] Open Urooj
+  = Urooj 열기
+[840] Open Urooj on your iPhone to sync your location and settings.
+  = 위치와 설정을 동기화하려면 iPhone에서 Urooj를 여십시오.
+[841] Open Urooj to set your location
+  = Urooj를 열어 위치 설정
+[842] Open Urooj to set your location first.
+  = 먼저 Urooj를 열어 위치를 설정하십시오.
+[843] Open Urooj to set your location.
+  = Urooj를 열어 위치를 설정하십시오.
+[844] Open Urooj when I log in
+  = 로그인 시 Urooj 열기
+[845] Open in Calendar
+  = 캘린더에서 열기
+[846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
+  = 파일을 열면 시간이 캘린더에 추가됩니다. 팁: 새 캘린더로 가져오면 나중에 한꺼번에 가리거나 삭제할 수 있습니다.
+[847] Opens Ask the guides, to find what Urooj's guides say about a question.
+  = ‘가이드에 묻기’를 열어 질문에 대한 Urooj 가이드의 내용을 확인합니다.
+[848] Opens the tasbeeh counter.
+  = 타스비흐 카운터를 엽니다.
+[849] Options
+  = 옵션
+[850] Other Urooj users who add %@ get these times automatically. Your name isn't shared.
+  = %@ 모스크를 추가한 다른 Urooj 사용자는 이 시간을 자동으로 받습니다. 이름은 공유되지 않습니다.
+[851] Out of date
+  = 오래됨
+[852] Page %lld
+  = %lld페이지
+[853] Page colour
+  = 페이지 색
+[854] Paste image or table
+  = 이미지 또는 표 붙여넣기
+[855] Pause prayer alerts while excused
+  = 면제 기간에는 예배 알림 일시 정지
+[856] Period
+  = 기간
+[857] Phrase
+  = 문구
+[858] Phrase %lld of %lld
+  = 문구 %lld/%lld
+[859] Pick a date
+  = 날짜 선택
+[860] Pick a date…
+  = 날짜 선택…
+[861] Play from %@
+  = %@부터 재생
+[862] Play from here
+  = 여기부터 재생
+[863] Play surah from the start
+  = 수라 처음부터 재생
+[864] Playback position
+  = 재생 위치
+[865] Playback speed
+  = 재생 속도
+[866] Point at something with more detail, then at the sky
+  = 세부가 많은 물체를 비춘 다음 하늘을 비추십시오
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = 극야: 해가 뜨지 않고 정오에 박명만 있음
+[868] Pray before Maghrib (%@).
+  = 마그립(%@) 전에 예배하십시오.
+[869] Prayed
+  = 예배 드림
+[870] Prayed together
+  = 합쳐서 예배 드림
+[871] Prayer
+  = 예배
+[872] Prayer Countdown
+  = 예배 카운트다운
+[873] Prayer Time
+  = 예배 시간
+[874] Prayer Time Ring
+  = 예배 시간 링
+[875] Prayer times by the four schools' methods
+  = 4대 학파의 방식에 따른 예배 시간
+[876] Prayer times could not be calculated for this place and date.
+  = 이 장소와 날짜의 예배 시간을 계산할 수 없습니다.
+[877] Prayer times provided by Masjidbox
+  = 예배 시간 제공: Masjidbox
+[878] Prayer times through %@
+  = %@까지의 예배 시간
+[879] Prayer times – %@
+  = 예배 시간 – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = Mac에서 계산한 예배 시간, 태양의 경로 및 끼블라.
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = 기록에서 ‘놓침(보충 의무 없음)’으로 표시한 예배는 여기에 추가되지 않습니다.
+[882] Prayers on these days are not counted as missed.
+  = 이 날들의 예배는 놓친 것으로 계산되지 않습니다.
+[883] Preset
+  = 프리셋
+[884] Preview Urooj chime
+  = Urooj 차임 미리 듣기
+[885] Previous page
+  = 이전 페이지
+[886] Previous phrase
+  = 이전 문구
+[887] Prices couldn't be loaded right now. Check your connection, then try again.
+  = 지금은 가격을 불러올 수 없습니다. 연결 상태를 확인한 후 다시 시도하십시오.
+[888] Purchases couldn't be restored. Please try again.
+  = 구입 항목을 복원할 수 없습니다. 다시 시도하십시오.
+[889] Purchases need the Google Play Store.
+  = 구입하려면 Google Play 스토어가 필요합니다.
+[890] Qalqalah
+  = 깔깔라
+[891] Qibla · Makkah
+  = 끼블라 · 메카
+[892] Quit
+  = 종료
+[893] Ramadan · this month
+  = 라마단 · 이번 달
+[894] Reading options
+  = 읽기 옵션
+[895] Reading timetable…
+  = 시간표 읽는 중…
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = 낭송은 mp3quran.net에서 재생되거나, 오프라인 청취용으로 저장한 수라에서 재생됩니다. mp3quran.net은 이 요청을 일반적인 웹사이트 방문처럼 보며, Urooj는 사용자에 관한 정보를 추가하지 않습니다.
+[897] Reciters and saved surahs
+  = 낭송자 및 저장된 수라
+[898] Reminder before
+  = 사전 리마인더
+[899] Reminders
+  = 리마인더
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = 두 예배 모두에 대한 리마인더가 주흐르와 마그립 시간에 옵니다.
+[901] Remove
+  = 제거
+[902] Remove masjid
+  = 모스크 제거
+[903] Remove timetable
+  = 시간표 제거
+[904] Replace recording…
+  = 녹음 교체…
+[905] Report a problem
+  = 문제 신고
+[906] Report an error
+  = 오류 신고
+[907] Reset
+  = 재설정
+[908] Reset all
+  = 모두 재설정
+[909] Reset the count?
+  = 횟수를 재설정하시겠습니까?
+[910] Reset the counter?
+  = 카운터를 재설정하시겠습니까?
+[911] Restore purchases
+  = 구입 항목 복원
+[912] Results
+  = 결과
+[913] Rhumb line: %@
+  = 항정선: %@
+[914] Right %lld°
+  = 오른쪽 %lld°
+[915] Rings even when your phone is on silent.
+  = 휴대폰이 무음 모드여도 울립니다.
+[916] Rounds: %@
+  = 회차: %@
+[917] Rounds: %lld
+  = 회차: %lld
+[918] Salat al-Layl
+  = 살라트 알라일
+[919] Save
+  = 저장
+[920] Save for offline listening
+  = 오프라인 청취용으로 저장
+[921] Saved for offline listening
+  = 오프라인 청취용으로 저장됨
+[922] Saved surahs: %lld
+  = 저장된 수라: %lld
+[923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
+  = 모스크의 월별 시간표를 스캔 또는 촬영하거나, PDF나 스크린샷을 선택하십시오. Urooj가 기기에서 읽어 각 날짜의 아잔과 이까마를 채워 주며, 사용자가 이를 확인할 수 있습니다.
+[924] Scan with camera
+  = 카메라로 스캔
+[925] Scanned timetable
+  = 스캔한 시간표
+[926] Searching Apple Maps…
+  = Apple Maps 검색 중…
+[927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
+  = 단어 타이밍이 있는 낭송에서는 낭송되는 단어가 강조되고, 단어를 탭하면 그 부분부터 재생됩니다. 모든 낭송과 아야 강조는 누구나 무료로 이용할 수 있습니다.
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = 카메라로 태양의 경로를 보고, 1년 중 어느 날이든 살펴보고, 예배 시간이 1년 동안 어떻게 변하는지 볼 수 있습니다. 오늘의 태양 다이얼은 누구나 무료로 사용할 수 있습니다.
+[929] Selected
+  = 선택됨
+[930] Separate alert for %@
+  = %@ 별도 알림
+[931] Set %@ as home
+  = %@을(를) 집으로 설정
+[932] Set regular times
+  = 정규 시간 설정
+[933] Settings…
+  = 설정…
+[934] Shadow
+  = 그림자
+[935] Share with others at this masjid
+  = 이 모스크의 다른 사람과 공유
+[936] Shared by the community
+  = 커뮤니티에서 공유됨
+[937] Shared times need their iCloud indexes set up (see README, Community-shared masjid times).
+  = 공유된 시간을 사용하려면 iCloud 인덱스를 설정해야 합니다(README의 ‘Community-shared masjid times’ 참조).
+[938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
+  = 다니는 모스크의 시간표에 맞추는 등의 목적으로 각 시간을 최대 30분까지 옮길 수 있습니다.
+[939] Show beyond
+  = 표시 기준 거리
+[940] Show translation
+  = 번역 보기
+[941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
+  = 기록에서 다섯 번의 예배 아래에 표시됩니다. 이 기기와, 백업이 있으면 그 백업에 저장됩니다.
+[942] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island each time you open Urooj. To start it automatically, add “Start Prayer Countdown” to a Shortcuts automation.
+  = Urooj를 열 때마다 잠금 화면과 Dynamic Island에 다음 예배까지의 카운트다운을 표시합니다. 자동으로 시작하려면 단축어 자동화에 ‘예배 카운트다운 시작’을 추가하십시오.
+[943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
+  = 잠금 화면과 Dynamic Island에 다음 예배까지의 카운트다운을 표시합니다.
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = 집에서 멀리 떨어져 있을 때 오늘 화면에 안내를 표시합니다. Urooj는 예배를 줄이거나 합치는 것에 대한 판단(율법적 판정)을 제시하지 않습니다.
+[945] Sign in to iCloud in Settings to share times.
+  = 시간을 공유하려면 설정에서 iCloud에 로그인하십시오.
+[946] Since %@
+  = %@부터
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = 시스타니의 미국 사무소(I.M.A.M.)는 원하는 사람은 예방 조치로 파즈르를 약 15분 늦출 수 있다고 말합니다.
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = 시스타니, 『Islamic Laws』 규정 904 (https://www.sistani.org/english/book/48/2228/) 및 『민하즈 알살리힌』 제1권 (https://www.sistani.org/arabic/book/23720/4637/)
+[949] Sky
+  = 하늘
+[950] Sky, Minimal and Calligraphic designs for the widgets.
+  = 위젯용 하늘, 미니멀, 캘리그래피 디자인.
+[951] Smaller Arabic text
+  = 아랍어 글자 작게
+[952] Snooze 5 min
+  = 5분 후 다시 알림
+[953] Some
+  = 일부
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = 일부 모스크는 예배 시간을 구독 가능한 캘린더로 게시합니다. MasjidBox를 사용하는 모스크는 대시보드에서 캘린더를 만들 수 있습니다. 다니는 모스크에 링크를 문의하십시오. Urooj는 하루에 두 번 새로운 시간을 확인합니다.
+[955] Sound
+  = 사운드
+[956] Start
+  = 시작
+[957] Start Prayer Countdown
+  = 예배 카운트다운 시작
+[958] Start counting
+  = 세기 시작
+[959] Start excused days
+  = 면제일 시작
+[960] Starts in
+  = 시작까지
+[961] Startup
+  = 시동
+[962] Statistics
+  = 통계
+[963] Stop
+  = 중지
+[964] Stop following the calendar link
+  = 캘린더 링크 따라가기 중단
+[965] SubhanAllah
+  = 수브하날라
+[966] SubhanAllahi wa bihamdihi
+  = 수브하날라히 와 비함디히
+[967] SubhanAllahil-ʿAzim
+  = 수브하날라힐 아짐
+[968] Subscribe
+  = 구독
+[969] Subscribe to the masjid's calendar link
+  = 모스크의 캘린더 링크 구독
+[970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
+  = 구독은 취소할 때까지 매년 자동으로 갱신됩니다. App Store 계정 설정에서 언제든지 취소할 수 있습니다.
+[971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
+  = 구독은 취소할 때까지 매년 자동으로 갱신됩니다. Google Play 계정 설정에서 언제든지 취소할 수 있습니다.
+[972] Suggest this topic
+  = 이 주제 제안하기
+[973] Sun Height
+  = 태양 고도
+[974] Sun at noon
+  = 정오의 태양
+[975] Sun data unavailable
+  = 태양 데이터를 사용할 수 없음
+[976] Sun down
+  = 해 짐
+[977] Sun now
+  = 현재 태양
+[978] Sun path · %@
+  = 태양 경로 · %@
+[979] Sun up
+  = 해 떠 있음
+[980] Sun's angle below the horizon
+  = 지평선 아래 태양의 각도
+[981] Sun's path, hourly
+  = 태양 경로(매시간)
+[982] Sunnah prayers
+  = 순나 예배
+[983] Sunrise is at %@.
+  = 일출은 %@입니다.
+[984] Sunrise · %@
+  = 일출 · %@
+[985] Sunset is at %@.
+  = 일몰은 %@입니다.
+[986] Support Urooj
+  = Urooj 후원하기
+[987] Supporter
+  = 후원자
+[988] Supporter Family · yearly
+  = 후원자 가족 · 연간
+[989] Supporter extras
+  = 후원자 추가 기능
+[990] Supporter · yearly
+  = 후원자 · 연간
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = 후원자는 1년 중 어느 날이든 살펴보고, 예배 시간이 1년 동안 어떻게 변하는지 볼 수 있습니다.
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = 후원자는 카메라로 태양의 경로를 보고, 1년 중 어느 날이든 살펴보고, 예배 시간이 1년 동안 어떻게 변하는지 볼 수 있습니다.
+[993] Switch
+  = 전환
+[994] Switch to %@ defaults?
+  = %@ 기본 설정으로 전환하시겠습니까?
+[995] Sync to Apple Watch now
+  = 지금 Apple Watch로 동기화
+[996] System default
+  = 시스템 기본값
+[997] Tahajjud and Witr
+  = 타핫주드와 위트르
+[998] Tajweed colour key
+  = 타즈위드 색상 범례
+[999] Tajweed colours
+  = 타즈위드 색상
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = 원을 탭하여 예배를 표시하고, 길게 눌러 합동 예배, 늦음 또는 놓침을 선택하십시오. 기록은 Apple Watch와 동기화됩니다.
+[1001] Tap an extra to try it for 30 seconds.
+  = 추가 기능을 탭하면 30초 동안 체험할 수 있습니다.
+[1002] Tap anywhere to count
+  = 아무 곳이나 탭하여 세기
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = 타라위흐 녹음도 같은 방식으로 QuranicAudio.com (Quran Foundation)에서 재생됩니다.
+[1004] Target
+  = 목표
+[1005] Tasbeeh
+  = 타스비흐
+[1006] Tasbeeh · %lld
+  = 타스비흐 · %lld
+[1007] Tasbih al-Zahraʾ
+  = 자흐라의 타스비흐
+[1008] Tells you the next prayer and how long until it.
+  = 다음 예배와 그때까지 남은 시간을 알려 줍니다.
+[1009] Tells you today's time for a prayer.
+  = 오늘의 예배 시간을 알려 줍니다.
+[1010] Terms of Use
+  = 이용 약관
+[1011] Text size
+  = 텍스트 크기
+[1012] Thank you for supporting Urooj.
+  = Urooj를 후원해 주셔서 감사합니다.
+[1013] Thank you. Your timetable is now shared with others at this masjid.
+  = 감사합니다. 시간표가 이제 이 모스크의 다른 사람들과 공유됩니다.
+[1014] Thanks for confirming.
+  = 확인해 주셔서 감사합니다.
+[1015] Thanks. Times with several reports are hidden from others.
+  = 감사합니다. 여러 번 신고된 시간은 다른 사람에게 표시되지 않습니다.
+[1016] That audio file is empty.
+  = 해당 오디오 파일이 비어 있습니다.
+[1017] That calendar isn't available over a secure (https) connection, which Apple requires.
+  = 해당 캘린더는 보안(https) 연결로 사용할 수 없습니다. Apple은 보안 연결을 요구합니다.
+[1018] That doesn't look like a calendar link. It should start with webcal:// or https://.
+  = 캘린더 링크가 아닌 것 같습니다. webcal:// 또는 https://로 시작해야 합니다.
+[1019] That file could not be read as audio. Try an MP3, M4A, WAV or AIFF file.
+  = 해당 파일을 오디오로 읽을 수 없습니다. MP3, M4A, WAV 또는 AIFF 파일을 사용해 보십시오.
+[1020] That file couldn't be opened as an image or PDF.
+  = 해당 파일을 이미지 또는 PDF로 열 수 없습니다.
+[1021] That link didn't return a calendar.
+  = 해당 링크에서 캘린더를 가져오지 못했습니다.
+[1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
+  = 지금은 App Store에 연결할 수 없어 플랜을 표시할 수 없습니다. 후원 혜택은 위에 나와 있는 내용과 같습니다.
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = IndoPak(인도·파키스탄체) 본문은 Ayman Siddiqui와 R. Siddiqua가 만든 것으로, Quranic Universal Library (Tarteel)에서 가져왔습니다. 그 서체 AlQuran IndoPak by QuranWBW는 Ayman Siddiqui가 Al Qalam 서체를 바탕으로 만들었습니다. Urooj는 둘 다 바꾸지 않고 모두에게 무료로 보여 줍니다.
+[1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
+  = 마디나 무스하프 페이지는 누구나 무료로 사용할 수 있도록 허락하는 파흐드 국왕 꾸란 인쇄 단지(King Fahd Glorious Qur'an Printing Complex)의 것입니다.
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = 예언자 ﷺ께서는 친절을 받은 사람이 그 친절을 베푼 이에게 “알라께서 좋은 것으로 보상해 주시기를”이라고 말하면, 그를 충분히 칭송한 것이라고 말씀하셨습니다.
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = 꾸란 본문과 번역은 출판된 그대로 표시됩니다. Urooj는 이를 변경하지 않습니다.
+[1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
+  = 오늘 화면의 하늘이 현재 위치에서 태양의 실제 고도를 따라 분 단위로 바뀝니다.
+[1028] The ayah timings couldn't be loaded.
+  = 아야 시간 정보를 불러올 수 없습니다.
+[1029] The calendar has no prayer times Urooj could recognise.
+  = 캘린더에 Urooj가 인식할 수 있는 예배 시간이 없습니다.
+[1030] The camera view stopped: %@
+  = 카메라 보기가 중단됨: %@
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = 색상은 아심에게서 전해진 하프스 독법을 샤티비야 경로로 따릅니다. 일반 장모음에는 색을 넣지 않았습니다. 색상은 읽기를 돕기 위한 것이며, 선생님에게 배우는 것을 대신하지 않습니다.
+[1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
+  = 지구 표면을 따라 카바까지 가는 최단 경로의 방향.
+[1033] The evening before
+  = 전날 저녁
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = 초록색 선은 지구 표면의 최단 경로이므로 평면 지도에서는 곡선으로 보입니다. Mac에는 나침반이 없으므로 이 방위각을 나침반과 함께 사용하거나, iPhone 또는 Apple Watch에서 Urooj의 끼블라 화면을 사용하십시오.
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = 가이드는 먼저 선택한 학파 견해를 보여 주고, 그 아래에 다른 견해를 보여 줍니다. 하나피를 선택하면 더 늦은 아스르 시간도 설정됩니다. 설정에서 언제든지 바꿀 수 있습니다.
+[1036] The last third of the night has begun.
+  = 밤의 마지막 3분의 1이 시작되었습니다.
+[1037] The middle of the night is at %@.
+  = 밤의 중간은 %@입니다.
+[1038] The next iqamah at your masjid, from Masjidbox.
+  = 내 모스크의 다음 이까마, Masjidbox 제공.
+[1039] The next prayer with a live countdown.
+  = 다음 예배와 실시간 카운트다운.
+[1040] The purchase couldn't be completed. Please try again.
+  = 구입을 완료할 수 없습니다. 다시 시도하십시오.
+[1041] The purchase didn't go through. Please try again.
+  = 구입이 처리되지 않았습니다. 다시 시도하십시오.
+[1042] The sun's path in the sky
+  = 하늘의 태양 경로
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = 타즈위드 색상은 quran-tajweed (CC BY 4.0)에서 가져왔으며, Urooj가 몇 가지를 수정하여 이 본문에 맞추었습니다.
+[1044] The text could not be loaded.
+  = 텍스트를 불러올 수 없습니다.
+[1045] The timetable has run out. Add the new month's.
+  = 시간표가 끝났습니다. 새로운 달의 시간표를 추가하십시오.
+[1046] The translation couldn't be saved on this device.
+  = 이 기기에 번역을 저장할 수 없습니다.
+[1047] Then %@ at %@
+  = 이어서 %2$@에 %1$@
+[1048] There is no god but Allah
+  = 알라 외에는 신이 없습니다
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = 알라 외에는 신이 없으며, 그분은 홀로 계시고 동반자가 없습니다. 주권도 그분의 것이요 찬양도 그분의 것이며, 그분은 모든 것에 전능하십니다.
+[1050] There is no god but Allah.
+  = 알라 외에는 신이 없습니다.
+[1051] There is no power and no strength except through Allah
+  = 알라로 말미암지 않고는 힘도 능력도 없습니다
+[1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
+  = 클립보드에 이미지나 표가 없습니다. 먼저 웹 페이지나 스크린샷에서 시간표를 복사하십시오.
+[1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
+  = 이 날짜들은 지났거나 두 달 이상 이후이므로 보관되지 않습니다. 월과 연도를 확인하십시오.
+[1054] These may not answer your question exactly; the guides may not cover it yet.
+  = 이 결과가 질문에 정확히 답하지 않을 수 있습니다. 가이드에서 아직 다루지 않는 내용일 수 있습니다.
+[1055] They're right
+  = 맞습니다
+[1056] Third testimony
+  = 세 번째 증언
+[1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
+  = 계산 방법과 표시되는 시간이 바뀝니다. 분 단위 조정 값은 유지됩니다.
+[1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
+  = 계산 방법과 표시되는 시간이 바뀝니다. 시간 조정 값은 유지됩니다.
+[1059] This device can't show the camera view.
+  = 이 기기에서는 카메라 보기를 표시할 수 없습니다.
+[1060] This guide doesn't record a %@ position on this.
+  = 이 가이드에는 이 문제에 대한 %@ 학파의 견해가 기록되어 있지 않습니다.
+[1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
+  = 이것은 개발자의 노고에 대한 선택적인 선물입니다. 사다카(자선)도, 자카트도 아닙니다.
+[1062] This is an optional gift to the developer for his work. It is not zakat.
+  = 이것은 개발자의 노고에 대한 선택적인 선물입니다. 자카트가 아닙니다.
+[1063] This is my masjid
+  = 나의 모스크로 지정
+[1064] This masjid is no longer on Masjidbox.
+  = 이 모스크는 더 이상 Masjidbox에 없습니다.
+[1065] This month
+  = 이번 달
+[1066] This translation couldn't be verified, so it isn't shown.
+  = 이 번역을 확인할 수 없어 표시하지 않습니다.
+[1067] This year
+  = 올해
+[1068] Three more designs for the Home Screen widgets.
+  = 홈 화면 위젯용 추가 디자인 3종.
+[1069] Time
+  = 시간
+[1070] Time for Fajr
+  = 파즈르 시간입니다
+[1071] Times are wrong
+  = 시간이 틀립니다
+[1072] Times from Masjidbox
+  = Masjidbox 제공 시간
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = 다른 Urooj 사용자가 이 모스크에 대해 공유한 시간입니다. 자신의 시간표가 항상 우선합니다. 공유된 시간을 확인하거나 신고하여 정확성 유지에 도움을 주십시오.
+[1074] Times shared
+  = 시간 공유됨
+[1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
+  = 이 빌드에서 커뮤니티 공유가 켜지면 다른 Urooj 사용자가 공유한 시간이 여기에 표시됩니다.
+[1076] Times unavailable
+  = 시간을 사용할 수 없음
+[1077] Times until
+  = 시간 제공 기한
+[1078] Times: Masjidbox
+  = 시간: Masjidbox
+[1079] Timetable until %@
+  = %@까지의 시간표
+[1080] Tips unlock nothing; they are simply thanks.
+  = 팁으로 잠금 해제되는 기능은 없습니다. 순수한 감사의 표시입니다.
+[1081] To make up
+  = 보충 필요
+[1082] Today's Prayers
+  = 오늘의 예배
+[1083] Today's date in the Islamic calendar.
+  = 이슬람력으로 오늘의 날짜.
+[1084] Today's sky follows the real sun where you are, minute by minute.
+  = 오늘 화면의 하늘이 현재 위치의 실제 태양을 따라 분 단위로 바뀝니다.
+[1085] Today's total is kept.
+  = 오늘의 합계는 유지됩니다.
+[1086] Today, %@
+  = 오늘, %@
+[1087] Today: %@
+  = 오늘: %@
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = 오늘: %@ (파즈르 %@, 일출 %@)
+[1089] Today: %lld
+  = 오늘: %lld
+[1090] Tomorrow is an excused day, so the alarm won't ring.
+  = 내일은 면제일이라 알람이 울리지 않습니다.
+[1091] Tomorrow, %@
+  = 내일, %@
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = 내일: %@ (파즈르 %@, 일출 %@)
+[1093] Tonight's moon and how much of it is lit.
+  = 오늘 밤의 달과 밝은 부분의 비율.
+[1094] Top: adhan · bottom: iqamah.
+  = 위: 아잔 · 아래: 이까마
+[1095] Total
+  = 합계
+[1096] Tracking is limited
+  = 추적이 제한됨
+[1097] Traditional (rhumb line)
+  = 전통 방식(항정선)
+[1098] Translator's notes
+  = 번역자 주석
+[1099] Travel
+  = 여행
+[1100] Travel notice
+  = 여행 안내
+[1101] Turn left %lld°
+  = 왼쪽으로 %lld° 회전
+[1102] Turn right %lld°
+  = 오른쪽으로 %lld° 회전
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = 자신의 말로 질문을 입력하면 Urooj가 그에 답하는 가이드 항목을 찾아 선택한 학파 견해를 먼저 보여 줍니다. 가이드 자체는 누구나 무료로 볼 수 있습니다.
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = "잠을 자면 우두가 깨지나요?"처럼 자신의 말로 질문을 입력하면, Urooj가 그에 답하는 가이드 항목을 찾아 선택한 학파 견해를 먼저 보여 줍니다.
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = 알람을 허용할 때까지 기상 알람은 알림으로 표시되며, 휴대폰이 무음 모드일 때는 울리지 않습니다.
+[1106] Urooj chime
+  = Urooj 차임
+[1107] Urooj guides: topic suggestion
+  = Urooj 가이드: 주제 제안
+[1108] Urooj is free, with no ads, ever, and everything that helps you pray stays free. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj는 무료이며 앞으로도 광고가 없고, 예배에 도움이 되는 모든 기능은 계속 무료입니다. 도움이 되셨다면 개발을 후원하고 감사의 뜻으로 몇 가지 추가 기능을 받으실 수 있습니다.
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj는 무료이며 앞으로도 광고가 없습니다. 가이드 전체와 꾸란을 포함해 예배에 필요한 모든 것은 누구에게나 계속 무료입니다. 도움이 되셨다면 개발을 후원하고 감사의 뜻으로 몇 가지 추가 기능을 받으실 수 있습니다.
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Urooj는 천정, 즉 태양의 가장 높은 지점을 뜻합니다. 주흐르는 태양이 그 정점을 지나는 zawāl에 시작되므로, urooj-o-zawāl은 예배 시간을 정하는 순간을 가리킵니다. 이 단어는 ‘상승’이라는 뜻도 있으며, 미으라즈(Miʿrāj)와 어근이 같습니다. 미으라즈는 하루 다섯 번의 예배가 정해진 밤의 여정입니다.
+[1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
+  = Urooj가 계산된 시간과 비교하여 각 열을 예배에 연결했습니다. 잘못된 것이 있으면 변경하십시오.
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Urooj는 이 모스크의 시간표에 표시된 아잔 시간을 사용하고, 나머지 시간은 계산합니다. 시간표에 표시된 시간이 계산된 시간과 크게 다르면 해당 시간은 사용하지 않습니다.
+[1113] Urooj · zawāl %@
+  = Urooj · zawāl %@
+[1114] Use
+  = 사용
+[1115] Use My Location
+  = 나의 위치 사용
+[1116] Use my current location
+  = 나의 현재 위치 사용
+[1117] Use this masjid's adhan times  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = 이 모스크의 아잔 시간 사용
+[1118] Use times
+  = 이 시간 사용
+[1119] Use watch location
+  = Apple Watch 위치 사용
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = 파즈르가 ‘나의 아잔 녹음’으로 설정되어 있을 때 파즈르에 사용됩니다. 가져오지 않으면 일반 녹음이 사용됩니다.
+[1121] Used on days the timetable doesn't cover.
+  = 시간표에 포함되지 않은 날에 사용됩니다.
+[1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.
+  = 위치를 사용할 수 없어 자북을 사용하고 있습니다. 방향이 몇 도 어긋날 수 있습니다.
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = 가장 가까운 곳의 예배 시간을 사용하는 방법은 사우디 원로 학자 위원회, AMJA, 사이이드 알시스타니 등이 지지하는 견해입니다. 고위도 가이드에 각 방법을 누가 지지하는지 나와 있습니다.
+[1124] Uthmani
+  = 우스마니
+[1125] Uthmani with tajweed
+  = 우스마니 (타즈위드 색상)
+[1126] Version
+  = 버전
+[1127] Wake me
+  = 깨울 시간
+[1128] Wake-up alarm
+  = 기상 알람
+[1129] What supporting includes
+  = 후원 혜택
+[1130] When the sun doesn't rise or set
+  = 해가 뜨지 않거나 지지 않을 때
+[1131] Where do you pray?
+  = 어디에서 예배하십니까?
+[1132] White
+  = 흰색
+[1133] Why another prayer app?
+  = 왜 또 하나의 예배 앱인가요?
+[1134] Why “Urooj”?
+  = 왜 ‘Urooj’인가요?
+[1135] Widget designs
+  = 위젯 디자인
+[1136] Widget style
+  = 위젯 스타일
+[1137] Widgets & Apple Watch
+  = 위젯 및 Apple Watch
+[1138] Widgets & complications
+  = 위젯 및 컴플리케이션
+[1139] Word-by-word highlighting
+  = 단어별 강조
+[1140] Word-by-word highlighting is a Supporter extra.
+  = 단어별 강조는 후원자 전용 기능입니다.
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = 태양의 위치를 바탕으로 실시간 계산했습니다(계산 방법의 박명 각도: %@°). 오늘 시간에는 고위도 규칙(%@)이 적용됩니다.
+[1142] Written, but not pronounced when you read on.
+  = 표기되어 있지만 이어서 읽을 때는 발음하지 않습니다.
+[1143] Wrong masjid
+  = 다른 모스크임
+[1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
+  = 야세르 알도사리의 1425년 타라위흐 녹음도 같은 방식으로 yaldosry.com 서버(media.altilawat.com)에서 재생됩니다.
+[1145] Year
+  = 연도
+[1146] Year overview
+  = 연간 개요
+[1147] You can choose your own adhan recording in Settings › Notifications.
+  = 설정 › 알림에서 원하는 아잔 녹음을 선택할 수 있습니다.
+[1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
+  = 이 예배는 %@ 이후에 기록할 수 있습니다
+[1149] You can suggest it as a topic for a future update.
+  = 향후 업데이트의 주제로 제안할 수 있습니다.
+[1150] You're a Supporter
+  = 후원자이십니다
+[1151] You're travelling
+  = 여행 중입니다
+[1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
+  = 런처에 새 아이콘이 표시되기까지 잠시 걸릴 수 있습니다. 홈 화면에서 Urooj가 사라지면 앱 목록에서 다시 추가하십시오.
+[1153] Your location
+  = 내 위치
+[1154] Your location could not be found right now. Try again, or choose a city.
+  = 지금은 위치를 찾을 수 없습니다. 다시 시도하거나 도시를 선택하십시오.
+[1155] Your purchase is pending. The extras unlock as soon as it's complete.
+  = 구입이 대기 중입니다. 완료되는 즉시 추가 기능이 잠금 해제됩니다.
+[1156] Your purchase is waiting for approval. The extras unlock as soon as it's approved.
+  = 구입이 승인을 기다리고 있습니다. 승인되는 즉시 추가 기능이 잠금 해제됩니다.
+[1157] Your purchases have been restored.
+  = 구입 항목이 복원되었습니다.
+[1158] Zenith today %.0f°
+  = 오늘 최고 고도 %.0f°
+[1159] e.g. women's entrance, parking
+  = 예: 여성 출입구, 주차
+[1160] from %@
+  = %@부터
+[1161] full darkness %@
+  = 완전한 어둠 %@
+[1162] of %@
+  = / %@
+[1163] of %lld
+  = / %lld
+[1164] twilight never ends
+  = 박명이 끝나지 않음
+[1165] webcal:// or https:// link
+  = webcal:// 또는 https:// 링크
+[1166] ×%@
+  = ×%@
+[1167] ×%lld
+  = ×%lld
+[1168] “Leave for the masjid” reminders
+  = ‘모스크로 출발’ 리마인더
+[1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
+  = ★는 나의 모스크를 표시합니다. 해당 모스크의 이까마 시간이 오늘 화면에 표시되고 ‘출발’ 리마인더에 사용됩니다.

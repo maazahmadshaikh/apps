@@ -1,0 +1,1370 @@
+[1] %.1f° from true north (%@)
+  = %1$.1f° od geografskog sjevera (%2$@)
+[2] %.1f° high
+  = Visina %.1f°
+[3] %.2f× height (Asr at %.2f×)
+  = %1$.2f× visine (ikindija pri %2$.2f×)
+[4] %1$@ %2$@ %3$@ AH
+  = %1$@. %2$@ %3$@. h. g.
+[5] %@ Asr
+  = %@ ikindija
+[6] %@ km to Makkah
+  = %@ km do Mekke
+[7] %@ lit · %@ days old
+  = Osvijetljeno %1$@ · starost %2$@ dana
+[8] %@ time
+  = Vrijeme: %@
+[9] %@ · Ramadan
+  = %@ · Ramazan
+[10] %@ · day %lld of the lunar month
+  = %1$@ · %2$lld. dan lunarnog mjeseca
+[11] %d h %02d min
+  = %1$d h %2$02d min
+[12] %lld Ramadan
+  = %lld. ramazan
+[13] %lld day streak
+  one: %lld dan zaredom
+  few: %lld dana zaredom
+  other: %lld dana zaredom
+[14] %lld min
+  = %lld min
+[15] %lld of 5 prayers logged today
+  = Danas zabilježeno namaza: %lld od 5
+[16] %lld prayers · %lld fasts
+  = Namazi: %lld · Dani posta: %lld
+[17] 1 Muharram
+  = 1. muharrem
+[18] 1 Shawwal
+  = 1. ševval
+[19] 1/7 night rule
+  = Pravilo 1/7 noći
+[20] 10 Dhu al-Hijjah
+  = 10. zul-hidždže
+[21] 11–13 Dhu al-Hijjah
+  = 11.–13. zul-hidždže
+[22] A precaution before Fajr
+  = Mjera opreza prije sabaha
+[23] About
+  = O aplikaciji
+[24] Add bookmark
+  = Dodaj oznaku
+[25] Add missed prayers from my tracker (%lld)
+  = Dodaj propuštene namaze iz praćenja (%lld)
+[26] Add one
+  = Dodaj jedan
+[27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
+  = Dodaje namaze označene kao propuštene u praćenju, do jučer. Svaki se dodaje samo jednom.
+[28] Adjust times (minutes)
+  = Podešavanje vremena (minute)
+[29] After Maghrib
+  = Nakon akšama
+[30] Alert sound
+  = Zvuk obavještenja
+[31] Altitude %.1f°  ·  Direction %.0f° %@
+  = Visina %1$.1f°  ·  Smjer %2$.0f° %3$@
+[32] Approaching Dhuhr
+  = Približava se podne
+[33] Arbaʿīn of Imam al-Ḥusayn
+  = Erbein Imama Husejna
+[34] Asr
+  = Ikindija
+[35] Asr (prime time)
+  = Ikindija (najbolje vrijeme)
+[36] Asr time
+  = Vrijeme ikindije
+[37] Automatic
+  = Automatski
+[38] Available to download
+  = Dostupno za preuzimanje
+[39] Ayahs
+  = Ajeti
+[40] Ayahs: %lld
+  = Broj ajeta: %lld
+[41] Begins in %lld days, in shā’ Allāh
+  one: Počinje za %lld dan, inša-Allah
+  few: Počinje za %lld dana, inša-Allah
+  other: Počinje za %lld dana, inša-Allah
+[42] Begins tomorrow, in shā’ Allāh
+  = Počinje sutra, inša-Allah
+[43] Below the horizon
+  = Ispod horizonta
+[44] Birth of Fāṭima al-Zahrāʾ
+  = Rođenje Fatime ez-Zehre
+[45] Birth of Imam Muḥammad al-Bāqir
+  = Rođenje Imama Muhammeda el-Bakira
+[46] Birth of Imam Muḥammad al-Jawād
+  = Rođenje Imama Muhammeda el-Dževada
+[47] Birth of Imam Mūsā al-Kāẓim
+  = Rođenje Imama Muse el-Kazima
+[48] Birth of Imam al-Mahdī
+  = Rođenje Imama el-Mehdija
+[49] Birth of Imam al-Ḥasan
+  = Rođenje Imama Hasana
+[50] Birth of Imam al-Ḥasan al-ʿAskarī
+  = Rođenje Imama Hasana el-Askerija
+[51] Birth of Imam al-Ḥusayn
+  = Rođenje Imama Husejna
+[52] Birth of Imam ʿAlī al-Hādī
+  = Rođenje Imama Alije el-Hadija
+[53] Birth of Imam ʿAlī al-Riḍā
+  = Rođenje Imama Alije er-Ride
+[54] Birth of Imam ʿAlī al-Sajjād
+  = Rođenje Imama Alije es-Sedžada
+[55] Birth of Imam ʿAlī ibn Abī Ṭālib
+  = Rođenje Imama Alije ibn Ebu Taliba
+[56] Birth of al-ʿAbbās ibn ʿAlī
+  = Rođenje Abbasa ibn Alije
+[57] Birth of the Prophet ﷺ and of Imam Jaʿfar al-Ṣādiq
+  = Rođenje Poslanika ﷺ i Imama Džafera es-Sadika
+[58] Bookmarked
+  = Označeno
+[59] Bookmarks
+  = Oznake
+[60] By the method's angle
+  = Po uglu metode
+[61] Calculations: Adhan library (MIT)
+  = Proračuni: biblioteka Adhan (MIT)
+[62] Calendar
+  = Kalendar
+[63] Cancel
+  = Otkaži
+[64] Change
+  = Promijeni
+[65] Choose a city
+  = Odaberite grad
+[66] Choose a city instead
+  = Umjesto toga odaberi grad
+[67] Close
+  = Zatvori
+[68] Continue reading
+  = Nastavi čitanje
+[69] Continue to the next surah  (note: Toggle in the Quran reader's recitation menu: when a surah's recitation ends, the next surah plays automatically.)
+  = Nastavi sa sljedećom surom
+[70] Current location
+  = Trenutna lokacija
+[71] Custom angles
+  = Vlastiti uglovi
+[72] Date adjustment
+  = Podešavanje datuma
+[73] Dates differ between sources
+  = Datumi se razlikuju u izvorima
+[74] Day of ʿArafah
+  = Dan Arefata
+[75] Daylight
+  = Trajanje dana
+[76] Days of Tashriq
+  = Dani tešrika
+[77] Delete
+  = Izbriši
+[78] Dhu al-Hijjah
+  = Zul-hidždže
+[79] Dhu al-Qaʿdah
+  = Zul-ka'de
+[80] Dhuhr
+  = Podne
+[81] Didn't fast
+  = Bez posta
+[82] Differences between schools
+  = Razlike među mezhebima
+[83] Directions come from the compass; keep away from metal and magnets.
+  = Smjer se određuje kompasom; držite se dalje od metala i magneta.
+[84] Diyanet (Turkey, approx.)
+  = Diyanet (Turska, približno)
+[85] Download
+  = Preuzmi
+[86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
+  = Prevucite preko brojčanika da se krećete kroz dan. Tačke označavaju gdje svaki namaz pada na putanji sunca; vrh je zenit (urooj), a podne počinje odmah nakon njega.
+[87] Dubai (UAE)
+  = Dubai (UAE)
+[88] Duha
+  = Duha
+[89] E
+  = I
+[90] Egyptian General Authority
+  = Egyptian General Authority
+[91] Eid al-Adha
+  = Kurban-bajram
+[92] Eid al-Fitr
+  = Ramazanski bajram
+[93] Eid al-Ghadīr
+  = Gadirski bajram
+[94] Estimated times
+  = Procijenjena vremena
+[95] Excused
+  = Opravdano
+[96] Excused (to make up)
+  = Opravdano (za nadoknadu)
+[97] Fajr
+  = Sabah
+[98] Fajr 15°, Isha 15°
+  = Sabah 15°, Jacija 15°
+[99] Fajr 16°, Isha 14°, Maghrib 4°
+  = Sabah 16°, jacija 14°, akšam 4°
+[100] Fajr 17.7°, Isha 14°, Maghrib 4.5°
+  = Sabah 17,7°, Jacija 14°, Akšam 4,5°
+[101] Fajr 18.2°, Isha 18.2°
+  = Sabah 18,2°, Jacija 18,2°
+[102] Fajr 18.5°, Isha 90 min after Maghrib
+  = Sabah 18,5°, Jacija 90 min nakon akšama
+[103] Fajr 18°, Isha 17.5°
+  = Sabah 18°, Jacija 17,5°
+[104] Fajr 18°, Isha 17°
+  = Sabah 18°, Jacija 17°
+[105] Fajr 18°, Isha 17°, Diyanet offsets
+  = Sabah 18°, Jacija 17°, Diyanet korekcije
+[106] Fajr 18°, Isha 18°
+  = Sabah 18°, Jacija 18°
+[107] Fajr 18°, Isha 18°, seasonal adjustment
+  = Sabah 18°, Jacija 18°, sezonsko podešavanje
+[108] Fajr 18°, Isha 90 min after Maghrib
+  = Sabah 18°, Jacija 90 min nakon akšama
+[109] Fajr 18°, Maghrib 4.5°
+  = Sabah 18°, akšam 4,5°
+[110] Fajr 19.5°, Isha 17.5°
+  = Sabah 19,5°, Jacija 17,5°
+[111] Fajr 20°, Isha 18°
+  = Sabah 20°, Jacija 18°
+[112] Fajr and Isha never cross the midpoint of the night
+  = Sabah i jacija nikad ne prelaze polovinu noći
+[113] Fajr angle
+  = Ugao za sabah
+[114] Fajr ends at sunrise
+  = Sabah završava izlaskom sunca
+[115] Fajr no earlier than the last seventh; Isha no later than the first seventh
+  = Sabah ne ranije od posljednje sedmine noći; jacija ne kasnije od prve sedmine
+[116] Fajr precaution
+  = Oprez za sabah
+[117] Fajr time
+  = Vrijeme sabaha
+[118] Farḍ
+  = Farz
+[119] Fasted
+  = Ispošćeno
+[120] Fasts
+  = Dani posta
+[121] Fasts to make up
+  = Dani posta za nadoknadu
+[122] First Night of Qadr
+  = Prva noć Kadra
+[123] First day of fasting
+  = Prvi dan posta
+[124] First quarter
+  = Prva četvrt
+[125] First ten days of Dhu al-Hijjah
+  = Prvih deset dana mjeseca zul-hidždže
+[126] First third of the night
+  = Prva trećina noći
+[127] Follows your location
+  = Prati vašu lokaciju
+[128] Full moon
+  = Uštap
+[129] Guide unavailable
+  = Vodič nije dostupan
+[130] Guides
+  = Vodiči
+[131] Hanafi
+  = Hanefijska
+[132] Hanbali
+  = Hanbelijska
+[133] High-latitude rule
+  = Pravilo za visoke geografske širine
+[134] Hijri Calendar
+  = Hidžretski kalendar
+[135] Hijri date
+  = Hidžretski datum
+[136] Hijri date changes at Maghrib
+  = Hidžretski datum se mijenja akšamom
+[137] Hijri dates follow the Umm al-Qura calculation; adjust them in Settings to match local moon sighting.
+  = Hidžretski datumi slijede proračun Umm al-Qura; podesite ih u Postavkama prema lokalnom viđenju mlađaka.
+[138] ISNA
+  = ISNA
+[139] ISNA (North America)
+  = ISNA (Sjeverna Amerika)
+[140] Iftar
+  = Iftar
+[141] Imam ʿAlī was struck
+  = Ranjavanje Imama Alije
+[142] Imsak
+  = Imsak
+[143] In congregation
+  = U džematu
+[144] Include Shia guides
+  = Uključi šiijske vodiče
+[145] Include Sunni guides
+  = Uključi sunnijske vodiče
+[146] Isha
+  = Jacija
+[147] Isha angle
+  = Ugao za jaciju
+[148] Isha time
+  = Vrijeme jacije
+[149] Islamic New Year
+  = Nova hidžretska godina
+[150] Islamic midnight
+  = Islamska ponoć
+[151] It is time for %1$@ (%2$@).
+  = Nastupilo je vrijeme: %1$@ (%2$@).
+[152] Jaʿfari
+  = Džaferijska
+[153] Jumada al-Akhirah
+  = Džumadel-ahira
+[154] Jumada al-Ula
+  = Džumadel-ula
+[155] Jumuʿah
+  = Džuma
+[156] Juz
+  = Džuzovi
+[157] Juz %lld
+  = Džuz %lld
+[158] Karachi (Islamic Sciences)
+  = Karači (islamske nauke)
+[159] Keep count of prayers and fasts owed from the past.
+  = Vodi evidenciju o namazima i postu koje duguješ iz prošlosti.
+[160] Kuwait
+  = Kuvajt
+[161] Language
+  = Jezik
+[162] Last 30 days
+  = Posljednjih 30 dana
+[163] Last 30 days by prayer
+  = Posljednjih 30 dana po namazima
+[164] Last 7 days
+  = Posljednjih 7 dana
+[165] Last quarter
+  = Posljednja četvrt
+[166] Last ten nights
+  = Posljednjih deset noći
+[167] Last third begins
+  = Počinje posljednja trećina noći
+[168] Last third of the night
+  = Posljednja trećina noći
+[169] Leva Institute, Qum
+  = Institut Leva, Kom
+[170] Loading the Quran…
+  = Učitavanje Kur'ana…
+[171] Location
+  = Lokacija
+[172] Mabʿath: the beginning of the Prophet's ﷺ mission
+  = Mebas: početak misije Poslanika ﷺ
+[173] Maghrib
+  = Akšam
+[174] Maghrib angle
+  = Ugao za akšam
+[175] Maghrib time
+  = Vrijeme akšama
+[176] Make-up prayers
+  = Kada-namazi
+[177] Maliki
+  = Malikijska
+[178] Mark %@ as prayed
+  = Označi kao klanjano: %@
+[179] Martyrdom of Fāṭima al-Zahrāʾ
+  = Šehadet Fatime ez-Zehre
+[180] Martyrdom of Imam Jaʿfar al-Ṣādiq
+  = Šehadet Imama Džafera es-Sadika
+[181] Martyrdom of Imam Muḥammad al-Bāqir
+  = Šehadet Imama Muhammeda el-Bakira
+[182] Martyrdom of Imam Muḥammad al-Jawād
+  = Šehadet Imama Muhammeda el-Dževada
+[183] Martyrdom of Imam Mūsā al-Kāẓim
+  = Šehadet Imama Muse el-Kazima
+[184] Martyrdom of Imam al-Ḥasan
+  = Šehadet Imama Hasana
+[185] Martyrdom of Imam al-Ḥasan al-ʿAskarī
+  = Šehadet Imama Hasana el-Askerija
+[186] Martyrdom of Imam ʿAlī
+  = Šehadet Imama Alije
+[187] Martyrdom of Imam ʿAlī al-Hādī
+  = Šehadet Imama Alije el-Hadija
+[188] Martyrdom of Imam ʿAlī al-Riḍā
+  = Šehadet Imama Alije er-Ride
+[189] Martyrdom of Imam ʿAlī al-Sajjād
+  = Šehadet Imama Alije es-Sedžada
+[190] Meccan
+  = Mekanska
+[191] Medinan
+  = Medinska
+[192] Method
+  = Metoda
+[193] Middle of the night
+  = Polovina noći
+[194] Midnight sun: the sun doesn't set
+  = Ponoćno sunce: sunce ne zalazi
+[195] Minutes after Maghrib
+  = Minuta nakon akšama
+[196] Minutes after sunset
+  = Minuta nakon zalaska sunca
+[197] Missed
+  = Propušteno
+[198] Missed, no make-up owed
+  = Propušteno, bez nadoknade
+[199] Moonsighting Committee
+  = Moonsighting Committee
+[200] More
+  = Više
+[201] Morning (ḍuḥā)
+  = Jutro (duha)
+[202] Most virtuous days of the year
+  = Najvrjedniji dani u godini
+[203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
+  = Pomjerite pokazivač preko brojčanika da vidite gdje je sunce u bilo kojem trenutku. Vrh je zenit (urooj); podne počinje odmah nakon njega.
+[204] Mubāhala
+  = Mubahela
+[205] Muharram
+  = Muharrem
+[206] Muslim World League
+  = Muslim World League
+[207] N
+  = S
+[208] NE
+  = SI
+[209] NW
+  = SZ
+[210] Najaf (Sistani's office)
+  = Nedžef (Sistanijev ured)
+[211] Nearest day with a sunrise and sunset
+  = Najbliži dan s izlaskom i zalaskom sunca
+[212] Nearest place with a day and a night
+  = Najbliže mjesto s danom i noći
+[213] New moon
+  = Mlađak
+[214] Next
+  = Sljedeće
+[215] Next prayer
+  = Sljedeći namaz
+[216] Next surah
+  = Sljedeća sura
+[217] Night portion derived from the twilight angle (angle ÷ 60)
+  = Dio noći izveden iz ugla sumraka (ugao ÷ 60)
+[218] Night · Isha time
+  = Noć · vrijeme jacije
+[219] No ads, now or ever. No account is needed, and your prayer times are worked out on your device.
+  = Bez reklama, ni sada ni ikada. Račun nije potreban, a vaša namaska vremena izračunavaju se na vašem uređaju.
+[220] No particular school
+  = Bez određenog mezheba
+[221] Noon shadow
+  = Podnevna sjena
+[222] Not in this recitation
+  = Nije u ovom učenju
+[223] Not logged
+  = Nije zabilježeno
+[224] Notes
+  = Bilješke
+[225] On this device
+  = Na ovom uređaju
+[226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
+  = Jedan od bijelih dana (al-Ejjamul-bid), u kojima je preporučeno postiti
+[227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
+  = Jedna sura iz ovog kompleta, el-Mu'minun (23), potječe sa stranice Assabile i pušta se s kopije koju Urooj drži na GitHubu.
+[228] One-seventh above 48°, middle of the night below
+  = Sedmina iznad 48°, polovina noći ispod
+[229] One-seventh of the night
+  = Sedmina noći
+[230] Passing of the Prophet ﷺ
+  = Preseljenje Poslanika ﷺ
+[231] Pause
+  = Pauziraj
+[232] Pause recitation
+  = Pauziraj učenje
+[233] Play
+  = Pusti
+[234] Play from this ayah
+  = Pusti od ovog ajeta
+[235] Play recitation
+  = Pusti učenje
+[236] Polar night: the sun doesn't rise
+  = Polarna noć: sunce ne izlazi
+[237] Prayed in congregation
+  = Klanjano u džematu
+[238] Prayed late (qadaʾ)
+  = Klanjano zakašnjelo (kada)
+[239] Prayed on time
+  = Klanjano na vrijeme
+[240] Prayer Tracker
+  = Praćenje namaza
+[241] Prayer While Travelling
+  = Namaz na putovanju
+[242] Prayer alerts
+  = Obavještenja o namazu
+[243] Prayer at High Latitudes
+  = Namaz na visokim geografskim širinama
+[244] Prayer times
+  = Namaska vremena
+[245] Prayers
+  = Namazi
+[246] Preview
+  = Pregled
+[247] Previous
+  = Prethodno
+[248] Previous surah
+  = Prethodna sura
+[249] Privacy Policy
+  = Politika privatnosti
+[250] Qatar
+  = Katar
+[251] Qibla
+  = Kibla
+[252] Quran
+  = Kur'an
+[253] Quran text
+  = Tekst Kur'ana
+[254] Rabiʿ al-Awwal
+  = Rebiul-evvel
+[255] Rabiʿ al-Thani
+  = Rebiul-ahir
+[256] Rajab
+  = Redžeb
+[257] Ramadan
+  = Ramazan
+[258] Ramadan %@
+  = Ramazan %@.
+[259] Ramadan begins
+  = Početak ramazana
+[260] Recitations
+  = Učenja
+[261] Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.
+  = Učenja dolaze s mp3quran.net, koji svima dozvoljava da dijele njegove snimke. Urooj ih pušta bez izmjena.
+[262] Reciter
+  = Učač
+[263] Recommended fast
+  = Preporučeni post
+[264] Recommended fast before ʿAshura
+  = Preporučeni post prije Ašure
+[265] Recommended fast for non-pilgrims
+  = Preporučeni post za one koji nisu na hadžu
+[266] References
+  = Reference
+[267] Remove bookmark
+  = Ukloni oznaku
+[268] Remove one
+  = Ukloni jedan
+[269] Repeat %lld times
+  one: Ponovi %lld put
+  few: Ponovi %lld puta
+  other: Ponovi %lld puta
+[270] Report an error in the translation
+  = Prijavi grešku u prijevodu
+[271] S
+  = J
+[272] SE
+  = JI
+[273] SW
+  = JZ
+[274] Safar
+  = Safer
+[275] Salafi (Ahl al-Hadith)
+  = Selefijska (ehli-hadis)
+[276] Same as device
+  = Kao na uređaju
+[277] School (madhhab)
+  = Mezheb
+[278] Search
+  = Pretraži
+[279] Search surahs and ayahs
+  = Pretraži sure i ajete
+[280] Second Night of Qadr
+  = Druga noć Kadra
+[281] See the sun's path in the sky
+  = Pogledajte putanju sunca na nebu
+[282] Seek Laylat al-Qadr on the odd nights
+  = Tražite Lejletul-kadr u neparnim noćima
+[283] Set location
+  = Postavi lokaciju
+[284] Settings
+  = Postavke
+[285] Shadow = 2× object (later Asr)
+  = Sjena = 2× predmet (kasnija ikindija)
+[286] Shafiʿi
+  = Šafijska
+[287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
+  = Šafijski, malikijski, hanbelijski: sjena = 1× predmet
+[288] Shawwal
+  = Ševval
+[289] Shaʿban
+  = Šaban
+[290] Shia (Jaʿfari)
+  = Šiijska (džaferijska)
+[291] Shia guides
+  = Šiijski vodiči
+[292] Shia times
+  = Šiijska vremena
+[293] Show Asr (prime time)
+  = Prikaži ikindiju (najbolje vrijeme)
+[294] Show Isha
+  = Prikaži jaciju
+[295] Show all
+  = Prikaži sve
+[296] Show fewer
+  = Prikaži manje
+[297] Show no times
+  = Ne prikazuj vremena
+[298] Singapore (MUIS)
+  = Singapur (MUIS)
+[299] Standard
+  = Standardna
+[300] Suhoor ends
+  = Kraj sehura
+[301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
+  = Sehur završava u vrijeme sabaha, a iftar je u vrijeme akšama, prema vašim postavkama proračuna. Početak i kraj ramazana slijede hidžretski kalendar; podesite ga u Postavkama prema viđenju mlađaka u vašoj zajednici.
+[302] Sun
+  = Sunce
+[303] Sun %.0f degrees above the horizon. %@.
+  = Sunce je %1$.0f stepeni iznad horizonta. %2$@.
+[304] Sun %.0f degrees below the horizon. %@.
+  = Sunce je %1$.0f stepeni ispod horizonta. %2$@.
+[305] Sun at its zenith (zawāl)
+  = Sunce u zenitu (zeval)
+[306] Sunnah after
+  = Sunnet poslije
+[307] Sunnah before
+  = Sunnet prije
+[308] Sunnah of Prayer
+  = Sunneti namaza
+[309] Sunni
+  = Sunnijska
+[310] Sunni guides
+  = Sunnijski vodiči
+[311] Sunrise
+  = Izlazak sunca
+[312] Sunset
+  = Zalazak sunca
+[313] Support
+  = Podržite
+[314] Surahs
+  = Sure
+[315] Tahajjud (night prayer)
+  = Tehedždžud (noćni namaz)
+[316] Taraweeh
+  = Teravija
+[317] Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.
+  = Snimci teravije dolaze s QuranicAudio.com (Quran Foundation). Urooj ih pušta bez izmjena.
+[318] Tasuʿa
+  = Tasua
+[319] Tehran (Geophysics)
+  = Teheran (geofizika)
+[320] The Prayer in Jaʿfari Practice
+  = Namaz u džaferijskoj praksi
+[321] The Quran text could not be loaded.
+  = Tekst Kur'ana nije moguće učitati.
+[322] The Sun
+  = Sunce
+[323] The download didn't finish. Check your connection and try again.
+  = Preuzimanje nije završeno. Provjerite vezu i pokušajte ponovo.
+[324] The downloaded file didn't match the published translation, so it wasn't kept.
+  = Preuzeta datoteka nije odgovarala objavljenom prijevodu, pa nije sačuvana.
+[325] The guide's content couldn't be loaded.
+  = Sadržaj vodiča nije moguće učitati.
+[326] The guides don't cover this yet
+  = Vodiči još ne obrađuju ovu temu
+[327] The method's conventional Isha angle
+  = Uobičajeni ugao za jaciju u ovoj metodi
+[328] The recitation couldn't be loaded. Check your connection and try again.
+  = Učenje se nije moglo učitati. Provjerite vezu i pokušajte ponovo.
+[329] Third Night of Qadr
+  = Treća noć Kadra
+[330] This ayah doesn't exist
+  = Ovaj ajet ne postoji
+[331] This device has no compass. Face %lld° from north.
+  = Ovaj uređaj nema kompas. Okrenite se %lld° od sjevera.
+[332] Times are computed on your device from the sun's position. For congregational prayers, follow your masjid's timetable.
+  = Vremena se izračunavaju na vašem uređaju prema položaju sunca. Za namaze u džematu slijedite raspored svoje džamije.
+[333] Times shown
+  = Prikazana vremena
+[334] Timetable
+  = Raspored
+[335] Today
+  = Danas
+[336] Tomorrow
+  = Sutra
+[337] Tracker
+  = Praćenje
+[338] Tradition
+  = Tradicija
+[339] Translation
+  = Prijevod
+[340] Translations
+  = Prijevodi
+[341] Translations download from QuranEnc.com exactly as published. QuranEnc sees the request like any website visit; Urooj adds nothing about you.
+  = Prijevodi se preuzimaju s QuranEnc.com tačno onako kako su objavljeni. QuranEnc vidi zahtjev kao svaku posjetu web-stranici; Urooj ne dodaje ništa o vama.
+[342] Try again
+  = Pokušajte ponovo
+[343] Turn on prayer alerts
+  = Uključi obavještenja o namazu
+[344] Twilight angle
+  = Ugao sumraka
+[345] Type a number
+  = Upiši broj
+[346] Umm al-Qura (Makkah)
+  = Umm al-Qura (Mekka)
+[347] Until shortly before Dhuhr
+  = Do malo prije podne
+[348] Up now: %.0f° high, %@
+  = Sada: visina %1$.0f°, %2$@
+[349] Upcoming
+  = Predstojeće
+[350] Update to version %@
+  = Ažuriraj na verziju %@
+[351] Urooj
+  = Urooj
+[352] Urooj %@
+  = Urooj %@
+[353] Use my location
+  = Koristi moju lokaciju
+[354] Version %@
+  = Verzija %@
+[355] W
+  = Z
+[356] Waning crescent
+  = Opadajući srp
+[357] Waning gibbous
+  = Opadajući Mjesec
+[358] Waxing crescent
+  = Rastući srp
+[359] Waxing gibbous
+  = Rastući Mjesec
+[360] What the schools say
+  = Šta kažu mezhebi
+[361] Which school (madhhab) do you follow?
+  = Koji mezheb slijedite?
+[362] Which tradition do you follow?
+  = Koju tradiciju slijedite?
+[363] Witr
+  = Vitr
+[364] Witr is listed for those who make it up; schools differ on whether it is required.
+  = Vitr je naveden za one koji ga naklanjavaju; mezhebi se razilaze o tome je li obavezan.
+[365] Wudu and Tayammum
+  = Abdest i tejemmum
+[366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
+  = Snimci teravije Yassera al-Dosarija iz 1425. ustupljeni su ljubaznošću stranice %@. Urooj ih pušta bez izmjena.
+[367] You are facing the Qibla
+  = Okrenuti ste prema kibli
+[368] You can change this any time in Settings.
+  = Ovo možete promijeniti bilo kada u Postavkama.
+[369] Your own Fajr, Isha and Maghrib settings
+  = Vaše postavke za sabah, jaciju i akšam
+[370] Your school
+  = Vaš mezheb
+[371] Zenith
+  = Zenit
+[372] at %@
+  = u %@
+[373] in %lld days
+  one: za %lld dan
+  few: za %lld dana
+  other: za %lld dana
+[374] ʿAshura
+  = Ašura
+[375] ʿĀshūrāʾ: martyrdom of Imam al-Ḥusayn
+  = Ašura: šehadet Imama Husejna
+[376] %+ld min
+  = %+ld min
+[377] %.0f° high · %.0f° %@
+  = Visina %1$.0f° · %2$.0f° %3$@
+[378] %.1f km away
+  = %.1f km od vas
+[379] %.1f× height
+  = %.1f× visine
+[380] %1$@ begin at %2$@.
+  = %1$@ počinju u %2$@.
+[381] %1$@ begins at %2$@.
+  = %1$@ počinje u %2$@.
+[382] %1$@ ends in %2$@ minutes
+  = %1$@ završava za %2$@ min
+[383] %1$@ in %2$@ min
+  = %1$@ za %2$@ min
+[384] %1$@ · %2$@ parts
+  = %1$@ · dijelova: %2$@
+[385] %@ a year · just you, on all your devices
+  = %@ godišnje · samo vi, na svim svojim uređajima
+[386] %@ a year · up to 6 family members
+  = %@ godišnje · do 6 članova porodice
+[387] %@ adhan
+  = %@ – ezan
+[388] %@ after
+  = %@ nakon
+[389] %@ after sunrise
+  = %@ nakon izlaska sunca
+[390] %@ before Fajr
+  = %@ prije sabaha
+[391] %@ has no recording of this surah. Choose another reciter in Reading options.
+  = %@ nema snimak ove sure. Odaberite drugog učača u Opcijama čitanja.
+[392] %@ iqamah
+  = %@ – ikamet
+[393] %@ iqamah %@
+  = %1$@: ikamet %2$@
+[394] %@ is at %@, in %@.
+  = %1$@ je u %2$@, za %3$@.
+[395] %@ km
+  = %@ km
+[396] %@ once · extras for life
+  = %@ jednokratno · dodaci doživotno
+[397] %@ once · extras for life, for up to 6 family members
+  = %@ jednokratno · dodaci doživotno, za do 6 članova porodice
+[398] %@ today is at %@.
+  = %1$@ je danas u %2$@.
+[399] %@ today is at %@. Iqamah at %@ is at %@.
+  = %1$@ je danas u %2$@. Ikamet (%3$@): %4$@.
+[400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = %@. Iznad 48° geografske širine sumrak za sabah i jaciju ljeti može izostati; pravilo za visoke geografske širine drži ta vremena u razumnim granicama.
+[401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
+  = %@. Izračunato na vašem Macu; raspored vaše džamije može se razlikovati za nekoliko minuta.
+[402] %@: %@ (Fajr %@, sunrise %@)
+  = %@: %@ (Sabah %@, izlazak sunca %@)
+[403] %@: %@. Click to toggle; open the menu for more.
+  = %1$@: %2$@. Kliknite za uključivanje ili isključivanje; više opcija je u meniju.
+[404] %@° N
+  = %@° SGŠ
+[405] %@° S
+  = %@° JGŠ
+[406] %@’s timetable is running out
+  = Raspored džamije %@ uskoro ističe
+[407] %lld adjusted
+  = Prilagođeno: %lld
+[408] %lld days
+  one: %lld dan
+  few: %lld dana
+  other: %lld dana
+[409] %lld days · shared %@
+  = Dana: %1$lld · podijeljeno %2$@
+[410] %lld days · shared %@ · %lld confirmed
+  = Dana: %1$lld · podijeljeno %2$@ · potvrda: %3$lld
+[411] %lld km
+  = %lld km
+[412] %lld m away
+  = %lld m od vas
+[413] %lld min after Fajr begins
+  = %lld min nakon početka Sabaha
+[414] %lld min after Maghrib
+  = %lld min nakon akšama
+[415] %lld min after sunrise
+  = %lld min nakon izlaska sunca
+[416] %lld min after sunset
+  = %lld min nakon zalaska sunca
+[417] %lld min before Fajr
+  = %lld min prije sabaha
+[418] %lld min before sunrise
+  = %lld min prije izlaska sunca
+[419] %lld of %lld
+  = %lld od %lld
+[420] %lld of 5
+  = %lld od 5
+[421] %lld of these days are in the past or more than two months ahead and won't be kept.
+  = Dana u prošlosti ili više od dva mjeseca unaprijed: %lld. Oni neće biti sačuvani.
+[422] %lld on time, %lld late, %lld missed
+  = Na vrijeme: %lld, zakašnjelo: %lld, propušteno: %lld
+[423] %lld other events (talks, classes and the like) were left out.
+  = Izostavljeno drugih događaja (predavanja, časovi i slično): %lld.
+[424] %lld parts
+  = Dijelova: %lld
+[425] %lld times
+  = Vremena: %lld
+[426] %lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.
+  = Broj vremena koja nisu odštampana za svaki dan (spojene ćelije): %lld. Popunjena su prema susjednim danima i prikazana sivom bojom ispod.
+[427] %lldh %@m
+  = %1$lld h %2$@ min
+[428] %lldm
+  = %lld min
+[429] (estimated: twilight lasts all night)
+  = (procjena: sumrak traje cijelu noć)
+[430] +%lld days
+  one: +%lld dan
+  few: +%lld dana
+  other: +%lld dana
+[431] +%lld minutes
+  = +%lld min
+[432] -%lld days
+  one: -%lld dan
+  few: -%lld dana
+  other: -%lld dana
+[433] 0 min
+  = 0 min
+[434] 2, 4 or 6 counts when you stop at the end of the ayah.
+  = 2, 4 ili 6 hareketa kada stanete na kraju ajeta.
+[435] 30 days
+  = 30 dana
+[436] 4 or 5 counts.
+  = 4 ili 5 hareketa.
+[437] 6 counts (the letter ayn: 4 or 6).
+  = 6 hareketa (slovo ajn: 4 ili 6).
+[438] 7 days
+  = 7 dana
+[439] A constant compass bearing, as drawn on a flat map. A minority practice, shown for information.
+  = Stalni smjer kompasa, kao na ravnoj karti. Praksa manjine, prikazana informativno.
+[440] A free trial becomes a paid subscription unless you cancel at least 24 hours before it ends.
+  = Besplatni probni period prelazi u plaćenu pretplatu ako ga ne otkažete najmanje 24 sata prije njegovog isteka.
+[441] A nasal sound held for 2 counts.
+  = Nosni glas koji traje 2 hareketa.
+[442] A note of thanks after you support, and a small Supporter mark in Settings.
+  = Poruka zahvale nakon podrške i mala oznaka podržavaoca u Postavkama.
+[443] A precaution before dawn for fasting, not a ruling.
+  = Mjera opreza prije zore za post, a ne propis.
+[444] A real alarm each morning that moves with the time of Fajr.
+  = Prava budilica svakog jutra koja se pomjera s vremenom Sabaha.
+[445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
+  = Prava budilica koja se svaki dan pomjera sa Sabahom. Zvoni jačinom zvuka budilice, čak i kada je telefon na nečujnom.
+[446] A reminder to read Sūrat al-Kahf today.
+  = Podsjetnik da danas proučiš suru El-Kehf.
+[447] A thank-you and a Supporter mark
+  = Zahvala i oznaka podržavaoca
+[448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Oko %1$@ km od kuće (%2$@). Da li i kako skraćivati ili spajati namaze na putovanju, razlikuje se među mezhebima; slijedite svoj mezheb ili pitajte svog imama.
+[449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Oko %@ km od kuće. Da li i kako skraćivati ili spajati namaze na putovanju, razlikuje se među mezhebima; slijedite svoj mezheb ili pitajte svog imama.
+[450] About this text
+  = O ovom tekstu
+[451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = Iznad 48° geografske širine ljeti može nestati sumrak za sabah i jaciju; pravilo za visoke geografske širine drži ta vremena razumnim.
+[452] Accent colours for the app, the widgets and Apple Watch.
+  = Akcentne boje za aplikaciju, widgete i Apple Watch.
+[453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
+  = Tačna namaska vremena, kibla i praćenje namaza za iPhone i Apple Watch, izračunato na vašem uređaju.
+[454] Actions for %@
+  = Radnje za %@
+[455] Add
+  = Dodaj
+[456] Add Urooj to your Home Screen or Lock Screen, and to any watch face as a complication.
+  = Dodajte Urooj na početni ili zaključani ekran, te na bilo koji brojčanik sata kao komplikaciju.
+[457] Add a Jumuʿah time
+  = Dodaj vrijeme džume
+[458] Add a masjid from the list below, then scan its monthly timetable, subscribe to its calendar link, or enter its times.
+  = Dodajte džamiju s liste ispod, zatim skenirajte njen mjesečni raspored, pretplatite se na njen link kalendara ili unesite vremena.
+[459] Add a timetable
+  = Dodaj raspored
+[460] Add masjid
+  = Dodaj džamiju
+[461] Add next month’s timetable to keep its iqamah times.
+  = Dodajte raspored za sljedeći mjesec da biste zadržali vremena ikameta.
+[462] Add your mosque
+  = Dodajte svoju džamiju
+[463] Adhan
+  = Ezan
+[464] Adhan and iqamah
+  = Ezan i ikamet
+[465] Adhan sound
+  = Zvuk ezana
+[466] Adhan times from %@  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Vremena ezana: %@
+[467] Adjust times
+  = Podesi vremena
+[468] Adjustment
+  = Podešavanje
+[469] After Fajr begins
+  = Nakon početka Sabaha
+[470] After prayer
+  = Nakon namaza
+[471] Alarm
+  = Zvuk budilice
+[472] Alarms are off for Urooj. Open Settings
+  = Budilice za Urooj su isključene. Otvorite Postavke
+[473] Alerts
+  = Obavještenja
+[474] Alerts are scheduled through %@, %@. iOS allows 64 pending alerts per app, so Urooj tops them up whenever you open it and in the background.
+  = Obavještenja su zakazana do %1$@, %2$@. iOS dozvoljava 64 obavještenja na čekanju po aplikaciji, pa ih Urooj dopunjava svaki put kad ga otvorite i u pozadini.
+[475] Alerts mirror to your Apple Watch when your iPhone is locked.
+  = Kad je iPhone zaključan, obavještenja se prikazuju i na Apple Watchu.
+[476] Alhamdulillah
+  = Elhamdulillah
+[477] All five
+  = Svih pet
+[478] All of today's times. Tap a circle to log a prayer.
+  = Sva današnja vremena. Dodirnite krug da zabilježite namaz.
+[479] All praise is for Allah
+  = Sva hvala pripada Allahu
+[480] Allah is greater [than what He is described as].
+  = Allah je veći [od onoga kako Ga opisuju].
+[481] Allah is sufficient for us, and He is the best Guardian
+  = Dovoljan nam je Allah, i On je najbolji Zaštitnik
+[482] Allah is the Greatest
+  = Allah je najveći
+[483] Allahu Akbar
+  = Allahu ekber
+[484] Allahumma salli ʿala Muhammadin wa āli Muhammad
+  = Allahumme salli ala Muhammedin ve ali Muhammed
+[485] Allahumma salli ʿala Muhammadin wa ʿala āli Muhammad
+  = Allahumme salli ala Muhammedin ve ala ali Muhammed
+[486] Allow Notifications
+  = Dozvoli obavještenja
+[487] Allow alarms
+  = Dozvoli budilice
+[488] Allow notifications
+  = Dozvoli obavještenja
+[489] Alternate app icons
+  = Alternativne ikone aplikacije
+[490] Altitude
+  = Visina
+[491] An echoing bounce on the letter.
+  = Odskok s odjekom na slovu.
+[492] Angle
+  = Ugao
+[493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
+  = Odgovori su sam provjereni tekst vodiča, s mišljenjem vašeg mezheba na prvom mjestu. Vaša pitanja ostaju na ovom uređaju.
+[494] App Group not enabled: widgets can't read your location
+  = App Group nije uključen: widgeti ne mogu očitati vašu lokaciju
+[495] App icon
+  = Ikona aplikacije
+[496] App icons
+  = Ikone aplikacije
+[497] Appearance
+  = Izgled
+[498] Applies to the Next Prayer, Today's Prayers and Hijri Date widgets.
+  = Odnosi se na widgete Sljedeći namaz, Današnji namazi i Hidžretski datum.
+[499] Ask a question, e.g. Does sleeping break wudu?
+  = Napišite pitanje, npr. Da li spavanje kvari abdest?
+[500] Ask the Guides
+  = Pitajte vodiče
+[501] Ask the guides
+  = Pitajte vodiče
+[502] Ask the guides is a Supporter feature. The guides themselves stay free for everyone to read.
+  = „Pitajte vodiče“ je funkcija za podržavaoce. Sami vodiči ostaju besplatni za sve.
+[503] Asr at %.2f×
+  = Ikindija pri %.2f×
+[504] Asr begins at %@.
+  = Ikindija počinje u %@.
+[505] Astaghfirullah
+  = Estagfirullah
+[506] At a glance
+  = Ukratko
+[507] At sunset
+  = Pri zalasku sunca
+[508] Aurora
+  = Polarna svjetlost
+[509] Ayah timings aren't available for %@.
+  = Vremenske oznake ajeta nisu dostupne za učača %@.
+[510] Banner only
+  = Samo baner
+[511] Based on the Umm al-Qura calendar. Shift it by a day or two to match your community's moon sighting.
+  = Zasnovano na kalendaru Umm al-Qura. Pomjerite ga za dan ili dva da odgovara viđenju mlađaka u vašoj zajednici.
+[512] Bearing
+  = Azimut
+[513] Become a Supporter
+  = Postanite podržavalac
+[514] Before sunrise
+  = Prije izlaska sunca
+[515] Before the time ends
+  = Prije isteka vremena
+[516] Beige
+  = Bež
+[517] Best around %1$@, until %2$@
+  = Najbolje oko %1$@, do %2$@
+[518] Best around %@, until %@
+  = Najbolje oko %@, do %@
+[519] Best matches
+  = Najbolja podudaranja
+[520] Best streak
+  = Najduži niz
+[521] Between %lld and %lld.
+  = Između %lld i %lld.
+[522] Between clear and merged, with a held nasal sound.
+  = Između jasnog i spojenog izgovora, uz zadržan nosni glas.
+[523] By prayer
+  = Po namazu
+[524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
+  = Izračunato na vašem uređaju. Raspored vaše lokalne džamije može se razlikovati za nekoliko minuta.
+[525] Calculated time
+  = Izračunato vrijeme
+[526] Calculation
+  = Proračun
+[527] Calendar events
+  = Događaji u kalendaru
+[528] Calligraphic
+  = Kaligrafski
+[529] Calligraphy
+  = Kaligrafija
+[530] Camera access is off. Allow it for Urooj in Settings › Privacy & Security › Camera.
+  = Pristup kameri je isključen. Dozvolite ga za Urooj u Postavke › Privatnost i sigurnost › Kamera.
+[531] Camera tracking isn't available
+  = Praćenje kamerom nije dostupno
+[532] Certainly, the prayer has been established.
+  = Zaista, namaz je započeo.
+[533] Change calendar link
+  = Promijeni link kalendara
+[534] Check for updates to the text
+  = Provjeri ažuriranja teksta
+[535] Check link
+  = Provjeri link
+[536] Check the month and year; they're read from the timetable when it shows them.
+  = Provjerite mjesec i godinu; preuzimaju se iz rasporeda kad su u njemu navedeni.
+[537] Check the times
+  = Provjerite vremena
+[538] Choose a City…
+  = Odaberi grad…
+[539] Choose an audio file (MP3, M4A, WAV or AIFF) that you have the right to use. iOS limits notification sounds to 30 seconds, so Urooj keeps the first 29½ seconds and fades out the end. The full adhan isn't possible as a notification sound.
+  = Odaberite audio datoteku (MP3, M4A, WAV ili AIFF) koju imate pravo koristiti. iOS ograničava zvukove obavještenja na 30 sekundi, pa Urooj zadržava prvih 29½ sekundi i postepeno utišava kraj. Cijeli ezan nije moguć kao zvuk obavještenja.
+[540] Choose file (PDF, image, CSV, .ics)
+  = Odaberi datoteku (PDF, slika, CSV, .ics)
+[541] Choose photo or screenshot
+  = Odaberi fotografiju ili snimak ekrana
+[542] Choose reciter
+  = Odaberi učača
+[543] City or address
+  = Grad ili adresa
+[544] Claim this masjid
+  = Preuzmi upravljanje profilom ove džamije
+[545] Classic
+  = Klasični
+[546] Clear
+  = Obriši
+[547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
+  = Kliknite krug da označite namaz kao klanjan ili otvorite njegov meni za opcije: u džematu, zakašnjelo ili propušteno. Mac vodi vlastitu evidenciju; za sinhronizaciju s iPhoneom potreban je iCloud, koji dolazi uz plaćeno članstvo za developere.
+[548] Closest matches
+  = Najbliža podudaranja
+[549] Collapsed
+  = Skupljeno
+[550] Colour theme
+  = Tema boja
+[551] Colour themes
+  = Teme boja
+[552] Columns
+  = Kolone
+[553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
+  = Spajanje je dozvoljeno u džaferijskom fikhu; klanjanje svakog namaza u njegovo najbolje vrijeme opisuje se kao bolje.
+[554] Community sharing isn't switched on in this build.
+  = Dijeljenje sa zajednicom nije uključeno u ovoj verziji.
+[555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
+  = Tačnost kompasa je niska. Udaljite se od metala i elektronike i pomjerajte iPhone u obliku osmice.
+[556] Connected
+  = Povezano
+[557] Continue on your iPhone
+  = Nastavite na iPhoneu
+[558] Copied
+  = Kopirano
+[559] Copy
+  = Kopiraj
+[560] Couldn't reach Masjidbox. Check your connection and try again.
+  = Nije moguće povezati se s Masjidboxom. Provjerite vezu i pokušajte ponovo.
+[561] Couldn't reach iCloud right now.
+  = Trenutno nije moguće pristupiti iCloudu.
+[562] Couldn't share: %@
+  = Dijeljenje nije uspjelo: %@
+[563] Count
+  = Broji
+[564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
+  = Broji namaze označene kao propuštene u praćenju, do jučer. Svaki se dodaje jednom.
+[565] Current
+  = Trenutna
+[566] Current streak
+  = Trenutni niz
+[567] Custom
+  = Prilagođeno
+[568] Date
+  = Datum
+[569] Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.
+  = Datumi slijede proračun Umm al-Qura uz pomak od %+ld dana. Lokalno viđenje mlađaka može se razlikovati; podesite u Postavkama.
+[570] Dates follow the Umm al-Qura calculation. Local moon sighting may differ; adjust in Settings.
+  = Datumi slijede proračun Umm al-Qura. Lokalno viđenje mlađaka može se razlikovati; podesite u Postavkama.
+[571] Day
+  = Dan
+[572] Day %1$@ · night %2$@
+  = Dan %1$@ · noć %2$@
+[573] Days found
+  = Pronađeno dana
+[574] Days with times
+  = Dana s vremenima
+[575] December solstice
+  = Decembarski solsticij
+[576] Default
+  = Standardna
+[577] Delete saved surahs
+  = Izbriši sačuvane sure
+[578] Delete these excused days?
+  = Izbrisati ove opravdane dane?
+[579] Desert
+  = Pustinja
+[580] Dhikr
+  = Zikr
+[581] Dhuhr and Asr
+  = Podne i ikindija
+[582] Direction
+  = Smjer
+[583] Directions in Maps
+  = Upute u Mapama
+[584] Dismiss
+  = Odbaci
+[585] Distance to Makkah
+  = Udaljenost do Mekke
+[586] Don't show again
+  = Ne prikazuj ponovo
+[587] Done
+  = Gotovo
+[588] Download a translation in your language
+  = Preuzmite prijevod na svom jeziku
+[589] Download again
+  = Preuzmi ponovo
+[590] Each prayer
+  = Svaki namaz
+[591] Edit
+  = Uredi
+[592] Edit excused days
+  = Uredi opravdane dane
+[593] Edit phrase and target
+  = Uredi izraz i cilj
+[594] Edit target
+  = Uredi cilj
+[595] Edit…
+  = Uredi…
+[596] End
+  = Kraj
+[597] End excused days
+  = Završi opravdane dane
+[598] End today
+  = Završi danas
+[599] Enjoying Urooj? It's free and ad-free. Support it if you can.
+  = Sviđa vam se Urooj? Besplatan je i bez reklama. Podržite ga ako možete.
+[600] Estimated times: the sun doesn't rise or set here on this day. These are the times at latitude %@, the nearest with a day and a night.
+  = Procijenjena vremena: sunce ovdje tog dana ne izlazi ili ne zalazi. Ovo su namaska vremena za geografsku širinu %@, najbližu geografsku širinu na kojoj ima dana i noći.
+[601] Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.
+  = Procijenjena vremena: sunce ovdje tog dana ne izlazi ili ne zalazi. Ovo su vremena za %@, najbliži dan s izlaskom i zalaskom sunca.
+[602] Event notifications
+  = Obavještenja o događajima
+[603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
+  = Svaka hadiska referenca provjerena je prema svojoj stranici na Sunnah.com; dodirnite referencu da tamo pročitate cijeli tekst i ocjenu vjerodostojnosti.
+[604] Every phrase uses this target. Swipe left or right on the phrase to change it.
+  = Svaki izraz koristi ovaj cilj. Prevucite izraz ulijevo ili udesno da ga promijenite.
+[605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
+  = Svaka referenca provjerena je na stranici na koju vodi. Propisi su prema sejjidu Sistaniju; ako slijedite drugog merdžu, provjerite njegove propise.
+[606] Every reference was checked against the page it links to; tap a reference to read it in full.
+  = Svaka referenca provjerena je na stranici na koju vodi; dodirnite referencu da je pročitate u cijelosti.
+[607] Excused days
+  = Opravdani dani
+[608] Excused since %@
+  = Opravdano od %@
+[609] Expanded
+  = Prošireno
+[610] Export Prayer Times
+  = Izvoz namaskih vremena
+[611] Export Prayer Times to Calendar…
+  = Izvezi namaska vremena u Kalendar…
+[612] Export to Calendar…
+  = Izvezi u Kalendar…
+[613] Exported %lld days of prayer times
+  one: Izvezena namaska vremena za %lld dan
+  few: Izvezena namaska vremena za %lld dana
+  other: Izvezena namaska vremena za %lld dana
+[614] Extra prayers
+  = Dodatni namazi
+[615] Extra widget designs
+  = Dodatni dizajni widgeta
+[616] FAJR ENDS
+  = KRAJ SABAHA
+[617] Face %lld° %@
+  = Okrenite se na %1$lld° %2$@
+[618] Fajr 18°, Maghrib 4.5° (Sistani's office)
+  = Sabah 18°, akšam 4,5° (Sistanijev ured)
+[619] Fajr adhan
+  = Sabahski ezan
+[620] Fajr began at %1$@. Sunrise is at %2$@.
+  = Sabah je nastupio u %1$@. Izlazak sunca je u %2$@.
+[621] Fajr begins at %@.
+  = Sabah počinje u %@.
+[622] Fajr ends
+  = Kraj sabaha
+[623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
+  = Sabah završava izlaskom sunca. Podne završava kada nastupi ikindija, ikindija s akšamom, a jacija na polovini noći (kod sunnija) ili kako je određeno vašom tradicijom.
+[624] Fajr sound
+  = Zvuk za sabah
+[625] Fajr time has ended.
+  = Vrijeme sabaha je isteklo.
+[626] Fajr wake-up alarm
+  = Budilica za Sabah
+[627] Fasts to make up: %lld
+  = Dani posta za nadoknadu: %lld
+[628] Fewer %@
+  = %@: manje
+[629] Find on Masjidbox
+  = Pretraži Masjidbox
+[630] Finding direction…
+  = Određivanje smjera…
+[631] Finding north…
+  = Traženje sjevera…
+[632] Finding your position…
+  = Određivanje vaše lokacije…
+[633] First day
+  = Prvi dan
+[634] Five alternate app icons on iPhone and iPad.
+  = Pet alternativnih ikona aplikacije na iPhoneu i iPadu.
+[635] Five more accent colours for the app and its widgets.
+  = Još pet akcentnih boja za aplikaciju i njene widgete.
+[636] Five more designs for Urooj's icon.
+  = Još pet dizajna za ikonu aplikacije Urooj.
+[637] Fixed time
+  = Fiksno vrijeme
+[638] Following your location keeps times correct when you travel.
+  = Praćenje vaše lokacije održava tačna vremena kad putujete.
+[639] Follows along ayah by ayah
+  = Prati ajet po ajet
+[640] Font
+  = Font
+[641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
+  = Za dane hajza ili nifasa (postporođajnog krvarenja), kada se ne klanja. Ne ubrajaju se u propuštene namaze i tvoj niz se nastavlja. Čuva se na ovom uređaju i u njegovoj sigurnosnoj kopiji, ako postoji.
+[642] For now, that is Yasser al-Dosari's Taraweeh 1425.
+  = Za sada je to teravija Yassera al-Dosarija iz 1425.
+[643] Found
+  = Pronađeno
+[644] Free for %lld days, then %@ a year.
+  = Besplatno %lld dana, zatim %@ godišnje.
+[645] Friday: Sūrat al-Kahf
+  = Petak: sura El-Kehf
+[646] From
+  = Period
+[647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
+  = Budilice preko cijelog ekrana su isključene za Urooj, pa se budilica prikazuje samo kao obavještenje. Dozvoli ih
+[648] Full-width reminder banner at prayer time
+  = Podsjetnik preko cijele širine ekrana u vrijeme namaza
+[649] General
+  = Općenito
+[650] Get an alert at each prayer time, with the option to add your own adhan recording later.
+  = Primajte obavještenje u svako namasko vrijeme, uz mogućnost da kasnije dodate vlastiti snimak ezana.
+[651] Get new months automatically
+  = Automatski preuzimaj nove mjesece
+[652] Ghunnah
+  = Gunne
+[653] Glory be to Allah
+  = Slavljen neka je Allah
+[654] Glory be to Allah, and praise be to Him
+  = Slavljen neka je Allah, i hvala neka je Njemu
+[655] Glory be to Allah, the Magnificent
+  = Slavljen neka je Allah, Veličanstveni
+[656] Gold
+  = Zlatna
+[657] Great circle (shortest path)
+  = Veliki krug (najkraći put)
+[658] Great circle: %@
+  = Veliki krug: %@
+[659] Haptics
+  = Vibracija
+[660] Hasbunallahu wa niʿmal-wakil
+  = Hasbunallahu ve ni'mel-vekil
+[661] Hasten to success.
+  = Hitajte ka spasu.
+[662] Hasten to the best act.
+  = Hitajte ka najboljem djelu.
+[663] Hasten to the prayer.
+  = Hitajte na namaz.
+[664] Held for 2 counts.
+  = Duži se 2 hareketa.
+[665] Hijri Date
+  = Hidžretski datum
+[666] History
+  = Historija
+[667] Hold your iPhone flat, away from magnets and metal.
+  = Držite iPhone vodoravno, dalje od magneta i metala.
+[668] Home
+  = Dom
+[669] How high the sun is right now, and its direction.
+  = Koliko je sunce trenutno visoko i u kojem smjeru.
+[670] How much of the current prayer's time has passed.
+  = Koliki je dio vremena trenutnog namaza protekao.
+[671] I combine my prayers
+  = Spajam namaze
+[672] I seek Allah's forgiveness
+  = Tražim oprost od Allaha
+[673] I testify that Muhammad is the Messenger of Allah.
+  = Svjedočim da je Muhammed Allahov Poslanik.
+[674] I testify that there is no god but Allah.
+  = Svjedočim da nema boga osim Allaha.
+[675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
+  = Svjedočim da je Alija vođa pravovjernih i Allahov veli.
+[676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
+  = Ibn Tejmijje, Ibn Baz i Ibn Usejmin smatrali su da se namaz koji je namjerno ostavljen dok mu ne prođe vrijeme ne naklanja: čovjek se pokaje i klanja više dobrovoljnih namaza. Namaz propušten zbog sna ili zaborava naklanja se. Računajte samo namaze koje ste dužni naklanjati prema mišljenju koje slijedite.
+[677] Idgham with ghunnah
+  = Idgam s gunnetom

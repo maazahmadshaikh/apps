@@ -1,0 +1,970 @@
+[685] In the Arabic text
+  = Dalam teks Arab
+[686] In the translation
+  = Dalam terjemahan
+[687] IndoPak
+  = IndoPak
+[688] Iqamah
+  = Iqamah
+[689] Iqamah %@
+  = Iqamah %@
+[690] Iqamah at %1$@ is at %2$@.
+  = Iqamah di %1$@ pada pukul %2$@.
+[691] Iqamah for the whole period
+  = Iqamah untuk seluruh tempoh
+[692] Iqamah times
+  = Waktu iqamah
+[693] Iqamah times at %@
+  = Waktu iqamah di %@
+[694] Iqlab
+  = Iqlab
+[695] Isha begins after Maghrib, which today is at %@.
+  = Isyak bermula selepas Maghrib, yang hari ini pada pukul %@.
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = Isyak bermula selepas Maghrib, yang hari ini pada pukul %1$@. Iqamah di %2$@ pada pukul %3$@.
+[697] Isha begins at %@.
+  = Isyak bermula pada %@.
+[698] Isha ends at
+  = Isyak tamat pada
+[699] Islamic midnight is at %@.
+  = Tengah malam syarie pada %@.
+[700] It is time for %@ · %@
+  = Telah masuk waktu %1$@ · %2$@
+[701] It is time for %@ · %@ · Iqamah at %@ %@
+  = Telah masuk waktu %1$@ · %2$@ · Iqamah di %3$@ %4$@
+[702] It isn't time for %@ yet.
+  = Belum masuk waktu %@.
+[703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
+  = Jamiʿ at-Tirmidhi 2035, dinilai hasan (Darussalam)
+[704] Jamāʿah
+  = Jemaah
+[705] Journey time
+  = Masa perjalanan
+[706] Journey time sets the “leave by” reminder before each iqamah.
+  = Masa perjalanan menentukan bila peringatan “masa untuk bertolak” muncul sebelum setiap iqamah.
+[707] Jumuʿah %@
+  = Jumaat %@
+[708] Jumuʿah %lld
+  = Jumaat %lld
+[709] Jumuʿah and Asr
+  = Jumaat dan Asar
+[710] June solstice
+  = Solstis Jun
+[711] Keep while excused
+  = Kekalkan semasa uzur
+[712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
+  = Memastikan kiraan detik dalam bar menu dan makluman solat anda kekal mengikut jadual.
+[713] La hawla wa la quwwata illa billah
+  = La haula wa la quwwata illa billah
+[714] La ilaha illallah
+  = La ilaha illallah
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = La ilaha illallahu wahdahu la syarika lah, lahul mulku wa lahul hamdu, wa huwa 'ala kulli syai'in qadir
+[716] Large
+  = Besar
+[717] Larger
+  = Lebih Besar
+[718] Larger Arabic text
+  = Besarkan teks Arab
+[719] Largest
+  = Terbesar
+[720] Last day
+  = Hari terakhir
+[721] Late
+  = Lewat
+[722] Leave a tip
+  = Beri tip
+[723] Leave for %@
+  = Bertolak untuk solat %@
+[724] Left %lld°
+  = Kiri %lld°
+[725] Lifetime Family
+  = Keluarga Seumur Hidup
+[726] Lifetime Supporter
+  = Penyokong Seumur Hidup
+[727] Living Sky
+  = Langit Hidup
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = Waktu jam tempatan, jadi garisan melompat apabila waktu jimat siang bertukar. Pada latitud %@°, peraturan latitud tinggi memastikan Subuh dan Isyak pada musim panas kekal munasabah.
+[729] Locating…
+  = Mengesan lokasi…
+[730] Location access is off. You can turn it on in Settings, or choose a city instead.
+  = Akses lokasi dimatikan. Anda boleh menghidupkannya dalam Seting, atau pilih bandar sahaja.
+[731] Lock Screen countdown
+  = Kiraan detik Skrin Kunci
+[732] Log prayer
+  = Rekod solat
+[733] Logs one of today's prayers as prayed on time.
+  = Merekodkan salah satu solat hari ini sebagai ditunaikan tepat pada waktunya.
+[734] Logs the current prayer as prayed on time.
+  = Merekodkan solat semasa sebagai ditunaikan tepat pada waktunya.
+[735] Logs the current prayer in Urooj.
+  = Merekodkan solat semasa dalam Urooj.
+[736] Looking for shared times…
+  = Mencari waktu yang dikongsi…
+[737] Madani pages
+  = Halaman mushaf Madinah
+[738] Madd before a hamza
+  = Mad sebelum hamzah
+[739] Madd before a stop
+  = Mad sebelum waqaf
+[740] Madd with a small letter
+  = Mad dengan huruf kecil
+[741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
+  = Dibuat oleh Maaz Ahmad Shaikh, Edmonton, Kanada.
+[742] Made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada.
+  = Dibuat oleh Maaz Ahmad Shaikh, seorang pembangun bebas di Edmonton, Kanada.
+[743] Maghrib and Isha
+  = Maghrib dan Isyak
+[744] Makkah
+  = Makkah
+[745] Manage subscription
+  = Urus langganan
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = Banyak aplikasi solat menampung kosnya dengan iklan atau dengan mengumpul data. Urooj tidak melakukan kedua-duanya: ia percuma, tidak memerlukan akaun, dan menyimpan waktu solat serta penjejak anda pada peranti anda. Ia melayani umat Islam Sunni dan Syiah, tersedia dalam 32 bahasa, dan panduannya menyatakan sumbernya. Para Penyokong memastikan ia terus berjalan.
+[747] Mark Current Prayer as Prayed
+  = Tanda Solat Semasa Sudah Ditunaikan
+[748] Mark Prayed
+  = Tanda Sudah Solat
+[749] Mark Prayer as Prayed
+  = Tanda Solat Sudah Ditunaikan
+[750] Mark as prayed
+  = Tanda sudah ditunaikan
+[751] Mark prayed
+  = Tanda sudah solat
+[752] Mark your prayers in the tracker and your statistics will appear here.
+  = Tandakan solat anda dalam penjejak, dan statistik anda akan dipaparkan di sini.
+[753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
+  = Tandakan solat anda pada Hari Ini atau dalam penjejak, dan statistik anda akan dipaparkan di sini.
+[754] Marked %@ as prayed.
+  = %@ ditanda sudah ditunaikan.
+[755] Marked %@ as prayed. May Allah accept it.
+  = %@ ditanda sudah ditunaikan. Semoga Allah menerimanya.
+[756] Masjid
+  = Masjid
+[757] Masjid calendar link
+  = Pautan kalendar masjid
+[758] Masjid data provided by Masjidbox
+  = Data masjid disediakan oleh Masjidbox
+[759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
+  = Lokasi masjid diperoleh daripada Apple Maps. Tambahkan waktu setiap masjid dengan mengimbas jadualnya atau melanggan pautan kalendarnya.
+[760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
+  = Lokasi masjid diperoleh daripada Apple Maps. Waktunya diperoleh daripada jadual atau pautan kalendar masjid, atau daripada pengguna Urooj lain yang berkongsinya.
+[761] Masjid name or city
+  = Nama masjid atau bandar
+[762] Masjids
+  = Masjid
+[763] May Allah reward you with good
+  = Semoga Allah membalas anda dengan kebaikan
+[764] Meaning given in summary; see the reference for a full translation.
+  = Maksud diberikan secara ringkas; lihat rujukan untuk terjemahan penuh.
+[765] Merged into the next letter with a nasal sound.
+  = Dimasukkan ke dalam huruf berikutnya dengan dengung.
+[766] Merged into the next letter with no nasal sound.
+  = Dimasukkan ke dalam huruf berikutnya tanpa dengung.
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = Kaedah berbeza pada sudut yang digunakan untuk Subuh dan Maghrib. Ikutlah marja' taklid anda atau pusat Islam tempatan anda.
+[768] Middle of the night in %@ minutes
+  = Tengah malam dalam %@ minit
+[769] Minimal
+  = Minimal
+[770] Minutes after adhan
+  = Minit selepas azan
+[771] Minutes after start
+  = Minit selepas masuk waktu
+[772] Moon
+  = Bulan
+[773] Moon %lld%%
+  = Bulan %lld%%
+[774] Moon Phase
+  = Fasa Bulan
+[775] More %@
+  = Tambah %@
+[776] More of the sun
+  = Lebih banyak tentang matahari
+[777] Most Muslims in North America face north-east, along the shortest path over the globe. A minority face east or south-east, following a constant compass direction (rhumb line) as on a flat map. Urooj shows the shortest path by default.
+  = Kebanyakan Muslim di Amerika Utara menghadap ke timur laut, mengikut laluan terpendek di atas permukaan glob. Sebilangan kecil menghadap ke timur atau tenggara, mengikut arah kompas yang tetap (garis rumb) seperti pada peta rata. Urooj memaparkan laluan terpendek secara lalai.
+[778] Move more slowly
+  = Gerakkan dengan lebih perlahan
+[779] Move your iPhone slowly to start
+  = Gerakkan iPhone anda perlahan-lahan untuk bermula
+[780] Move your phone in a figure-eight to calibrate the compass.
+  = Gerakkan telefon anda membentuk angka lapan untuk menentukur kompas.
+[781] Moved to 5 minutes before sunrise
+  = Dialihkan ke 5 minit sebelum Syuruk
+[782] Moved to 5 minutes before sunrise.
+  = Dialihkan ke 5 minit sebelum Syuruk.
+[783] Moved to the start of Fajr.
+  = Dialihkan ke awal waktu Subuh.
+[784] Moved to when Fajr begins
+  = Dialihkan ke waktu masuk Subuh
+[785] Mushaf style
+  = Gaya mushaf
+[786] My Fajr adhan recording
+  = Rakaman azan Subuh saya
+[787] My adhan recording
+  = Rakaman azan saya
+[788] My masjids
+  = Masjid saya
+[789] NEXT
+  = SETERUSNYA
+[790] Nafilah after
+  = Nafilah selepas
+[791] Nafilah before
+  = Nafilah sebelum
+[792] Najaf
+  = Najaf
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = Kaedah Najaf, Leva atau Tehran, Maghrib selepas mega merah hilang, tengah malam dan Imsak
+[794] Name
+  = Nama
+[795] Nearby
+  = Berdekatan
+[796] Necessary madd
+  = Mad lazim
+[797] New day begins at Maghrib
+  = Hari baharu bermula pada waktu Maghrib
+[798] Next Prayer
+  = Solat Seterusnya
+[799] Next iqamah
+  = Iqamah seterusnya
+[800] Next page
+  = Halaman seterusnya
+[801] Next phrase
+  = Bacaan seterusnya
+[802] Night Crescent
+  = Bulan Sabit Malam
+[803] No Supporter purchases were found for this account.
+  = Tiada pembelian Penyokong ditemui untuk akaun ini.
+[804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
+  = Tiada nombor hari ditemui, jadi baris dianggap sebagai hari ke-1, ke-2, ke-3 … bulan itu.
+[805] No make-up
+  = Tiada qada
+[806] No masjids found nearby on Apple Maps.
+  = Tiada masjid berdekatan ditemui dalam Apple Maps.
+[807] No masjids found.
+  = Tiada masjid ditemui.
+[808] No one has shared this masjid's times yet. Add its timetable and share it to help others.
+  = Belum ada sesiapa yang berkongsi waktu masjid ini. Tambahkan jadualnya dan kongsikan untuk membantu orang lain.
+[809] No places found. Try adding the province or country.
+  = Tiada tempat ditemui. Cuba tambah negeri atau negara.
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = Tiada waktu solat dikenal pasti. Cuba foto yang lebih jelas dengan seluruh jadual kelihatan.
+[811] No prayers logged yet
+  = Belum ada solat yang direkodkan
+[812] No purchases were found for this Google account.
+  = Tiada pembelian ditemui untuk akaun Google ini.
+[813] No text was found. Try a sharper, well-lit photo of the whole table.
+  = Tiada teks ditemui. Cuba foto seluruh jadual yang lebih jelas dan terang.
+[814] No times entered yet
+  = Belum ada waktu dimasukkan
+[815] None
+  = Tiada
+[816] Noon
+  = Tengah hari
+[817] Not now
+  = Bukan sekarang
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = Bukan sebahagian daripada azan atau iqamah; digalakkan untuk diucapkan selepas syahadah kedua, dengan niat mendekatkan diri kepada Allah (Sistani, Islamic Laws, Masalah 905; Minhaj al-Salihin).
+[819] Not pronounced
+  = Tidak dibaca
+[820] Not set
+  = Belum ditetapkan
+[821] Not used
+  = Tidak digunakan
+[822] Not yet time
+  = Belum masuk waktu
+[823] Notifications
+  = Pemberitahuan
+[824] Notifications are off for Urooj. Open Settings
+  = Pemberitahuan untuk Urooj dimatikan. Buka Seting
+[825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
+  = Pemberitahuan untuk Urooj dimatikan. Hidupkannya dalam Seting Sistem › Pemberitahuan › Urooj.
+[826] Now
+  = Sekarang
+[827] Number
+  = Bilangan
+[828] Nun or tanwin read as a mim before ba, with a nasal sound.
+  = Nun atau tanwin dibaca sebagai mim sebelum ba, dengan dengung.
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = Ya Allah, limpahkanlah selawat ke atas Muhammad dan keluarga Muhammad
+[830] OK
+  = OK
+[831] Off
+  = Mati
+[832] On
+  = Hidup
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = Pada hari Jumaat, waktu Jumaat yang pertama menggantikan iqamah Zohor.
+[834] On the day
+  = Pada hari itu
+[835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Pada versi iOS ini, penggera bangun ialah pemberitahuan dan tidak akan berbunyi apabila telefon anda dalam mod senyap.
+[836] On time
+  = Tepat pada waktunya
+[837] One set of iqamah times
+  = Satu set waktu iqamah
+[838] Ongoing
+  = Berterusan
+[839] Open Urooj
+  = Buka Urooj
+[840] Open Urooj on your iPhone to sync your location and settings.
+  = Buka Urooj pada iPhone anda untuk menyegerakkan lokasi dan tetapan anda.
+[841] Open Urooj to set your location
+  = Buka Urooj untuk menetapkan lokasi anda
+[842] Open Urooj to set your location first.
+  = Buka Urooj untuk menetapkan lokasi anda dahulu.
+[843] Open Urooj to set your location.
+  = Buka Urooj untuk menetapkan lokasi anda.
+[844] Open Urooj when I log in
+  = Buka Urooj apabila saya log masuk
+[845] Open in Calendar
+  = Buka dalam Kalendar
+[846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
+  = Buka fail untuk menambah waktu ke Kalendar. Petua: import ke dalam kalendar baharu supaya anda boleh menyembunyikan atau memadamnya sekali gus kemudian.
+[847] Opens Ask the guides, to find what Urooj's guides say about a question.
+  = Membuka Tanya panduan untuk mencari apa yang dikatakan panduan Urooj tentang sesuatu soalan.
+[848] Opens the tasbeeh counter.
+  = Membuka pengira tasbih.
+[849] Options
+  = Pilihan
+[850] Other Urooj users who add %@ get these times automatically. Your name isn't shared.
+  = Pengguna Urooj lain yang menambah %@ akan mendapat waktu ini secara automatik. Nama anda tidak dikongsi.
+[851] Out of date
+  = Lapuk
+[852] Page %lld
+  = Halaman %lld
+[853] Page colour
+  = Warna halaman
+[854] Paste image or table
+  = Tampal imej atau jadual
+[855] Pause prayer alerts while excused
+  = Jeda makluman solat semasa uzur
+[856] Period
+  = Tempoh
+[857] Phrase
+  = Bacaan
+[858] Phrase %lld of %lld
+  = Bacaan %lld daripada %lld
+[859] Pick a date
+  = Pilih tarikh
+[860] Pick a date…
+  = Pilih tarikh…
+[861] Play from %@
+  = Mainkan dari %@
+[862] Play from here
+  = Mainkan dari sini
+[863] Play surah from the start
+  = Mainkan surah dari awal
+[864] Playback position
+  = Kedudukan main balik
+[865] Playback speed
+  = Kelajuan main balik
+[866] Point at something with more detail, then at the sky
+  = Halakan ke sesuatu yang lebih terperinci, kemudian ke langit
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = Malam kutub: matahari tidak terbit, hanya senja pada tengah hari
+[868] Pray before Maghrib (%@).
+  = Solatlah sebelum Maghrib (%@).
+[869] Prayed
+  = Sudah ditunaikan
+[870] Prayed together
+  = Ditunaikan secara jamak
+[871] Prayer
+  = Solat
+[872] Prayer Countdown
+  = Kiraan Detik Solat
+[873] Prayer Time
+  = Waktu Solat
+[874] Prayer Time Ring
+  = Gelang Waktu Solat
+[875] Prayer times by the four schools' methods
+  = Waktu solat mengikut kaedah empat mazhab
+[876] Prayer times could not be calculated for this place and date.
+  = Waktu solat tidak dapat dikira untuk tempat dan tarikh ini.
+[877] Prayer times provided by Masjidbox
+  = Waktu solat disediakan oleh Masjidbox
+[878] Prayer times through %@
+  = Waktu solat hingga %@
+[879] Prayer times – %@
+  = Waktu solat – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = Waktu solat, laluan matahari dan kiblat, dikira pada Mac anda.
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = Solat yang ditanda “Tertinggal, tiada qada” dalam penjejak anda tidak ditambah di sini.
+[882] Prayers on these days are not counted as missed.
+  = Solat pada hari-hari ini tidak dikira tertinggal.
+[883] Preset
+  = Pratetap
+[884] Preview Urooj chime
+  = Pratonton nada Urooj
+[885] Previous page
+  = Halaman sebelumnya
+[886] Previous phrase
+  = Bacaan sebelumnya
+[887] Prices couldn't be loaded right now. Check your connection, then try again.
+  = Harga tidak dapat dimuatkan sekarang. Semak sambungan anda, kemudian cuba lagi.
+[888] Purchases couldn't be restored. Please try again.
+  = Pembelian tidak dapat dipulihkan. Sila cuba lagi.
+[889] Purchases need the Google Play Store.
+  = Pembelian memerlukan Gedung Google Play.
+[890] Qalqalah
+  = Qalqalah
+[891] Qibla · Makkah
+  = Kiblat · Makkah
+[892] Quit
+  = Keluar
+[893] Ramadan · this month
+  = Ramadan · bulan ini
+[894] Reading options
+  = Pilihan bacaan
+[895] Reading timetable…
+  = Membaca jadual…
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = Bacaan dimainkan dari mp3quran.net, atau daripada surah yang anda simpan untuk didengar di luar talian. mp3quran.net melihat permintaan ini seperti lawatan ke mana-mana laman web; Urooj tidak menambah apa-apa tentang anda.
+[897] Reciters and saved surahs
+  = Qari dan surah yang disimpan
+[898] Reminder before
+  = Peringatan sebelum
+[899] Reminders
+  = Peringatan
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = Peringatan datang pada waktu Zohor dan Maghrib untuk kedua-dua solat.
+[901] Remove
+  = Buang
+[902] Remove masjid
+  = Buang masjid
+[903] Remove timetable
+  = Buang jadual
+[904] Replace recording…
+  = Ganti rakaman…
+[905] Report a problem
+  = Laporkan masalah
+[906] Report an error
+  = Laporkan ralat
+[907] Reset
+  = Set semula
+[908] Reset all
+  = Set semula semua
+[909] Reset the count?
+  = Set semula kiraan?
+[910] Reset the counter?
+  = Set semula pengira?
+[911] Restore purchases
+  = Pulihkan pembelian
+[912] Results
+  = Hasil carian
+[913] Rhumb line: %@
+  = Garis rumb: %@
+[914] Right %lld°
+  = Kanan %lld°
+[915] Rings even when your phone is on silent.
+  = Berbunyi walaupun telefon anda dalam mod senyap.
+[916] Rounds: %@
+  = Pusingan: %@
+[917] Rounds: %lld
+  = Pusingan: %lld
+[918] Salat al-Layl
+  = Solat Lail
+[919] Save
+  = Simpan
+[920] Save for offline listening
+  = Simpan untuk didengar di luar talian
+[921] Saved for offline listening
+  = Disimpan untuk didengar di luar talian
+[922] Saved surahs: %lld
+  = Surah disimpan: %lld
+[923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
+  = Imbas atau ambil foto jadual bulanan masjid, atau pilih PDF atau syot layarnya. Urooj membacanya pada peranti anda dan mengisi waktu azan dan iqamah setiap hari untuk anda semak.
+[924] Scan with camera
+  = Imbas dengan kamera
+[925] Scanned timetable
+  = Jadual yang diimbas
+[926] Searching Apple Maps…
+  = Mencari dalam Apple Maps…
+[927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
+  = Lihat setiap kata diserlahkan semasa dibaca, dan ketik sesuatu kata untuk memainkan dari situ, dalam bacaan yang mempunyai masa bagi setiap kata. Semua bacaan dan penyerlahan ayat kekal percuma untuk semua.
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = Lihat laluan matahari melalui kamera anda, lihat mana-mana hari dalam setahun, dan lihat bagaimana waktu solat berubah sepanjang tahun. Dail matahari hari ini percuma untuk semua.
+[929] Selected
+  = Dipilih
+[930] Separate alert for %@
+  = Makluman berasingan untuk %@
+[931] Set %@ as home
+  = Tetapkan %@ sebagai rumah
+[932] Set regular times
+  = Tetapkan waktu biasa
+[933] Settings…
+  = Seting…
+[934] Shadow
+  = Bayang
+[935] Share with others at this masjid
+  = Kongsi dengan jemaah lain di masjid ini
+[936] Shared by the community
+  = Dikongsi oleh komuniti
+[937] Shared times need their iCloud indexes set up (see README, Community-shared masjid times).
+  = Waktu yang dikongsi memerlukan indeks iCloud disediakan (lihat README, bahagian Community-shared masjid times).
+[938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
+  = Anjakkan mana-mana waktu sehingga 30 minit, contohnya untuk menyamai jadual masjid anda.
+[939] Show beyond
+  = Tunjukkan jika melebihi
+[940] Show translation
+  = Tunjukkan terjemahan
+[941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
+  = Dipaparkan di bawah lima solat dalam penjejak. Disimpan pada peranti ini dan dalam sandarannya, jika ada.
+[942] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island each time you open Urooj. To start it automatically, add “Start Prayer Countdown” to a Shortcuts automation.
+  = Memaparkan kiraan detik ke solat seterusnya pada Skrin Kunci dan dalam Dynamic Island setiap kali anda membuka Urooj. Untuk memulakannya secara automatik, tambahkan “Mulakan Kiraan Detik Solat” pada automasi Pintasan.
+[943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
+  = Memaparkan kiraan detik ke solat seterusnya pada Skrin Kunci dan dalam Dynamic Island.
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = Memaparkan nota pada Hari Ini apabila anda jauh dari rumah. Urooj tidak memberikan hukum tentang qasar atau jamak solat.
+[945] Sign in to iCloud in Settings to share times.
+  = Daftar masuk ke iCloud dalam Seting untuk berkongsi waktu.
+[946] Since %@
+  = Sejak %@
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = Pejabat Sistani di AS (I.M.A.M.) menyatakan bahawa sesiapa yang mahu boleh melewatkan Subuh kira-kira 15 minit sebagai langkah berhati-hati.
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = Sistani, Islamic Laws, Masalah 904 (https://www.sistani.org/english/book/48/2228/) dan Minhaj al-Salihin jilid 1 (https://www.sistani.org/arabic/book/23720/4637/)
+[949] Sky
+  = Langit
+[950] Sky, Minimal and Calligraphic designs for the widgets.
+  = Reka bentuk Langit, Minimal dan Kaligrafik untuk widget.
+[951] Smaller Arabic text
+  = Kecilkan teks Arab
+[952] Snooze 5 min
+  = Tunda 5 min
+[953] Some
+  = Sebahagian
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = Sesetengah masjid menerbitkan waktu solat mereka sebagai kalendar yang boleh anda langgan; masjid yang menggunakan MasjidBox boleh menciptanya daripada papan pemuka mereka. Minta pautan daripada masjid anda. Urooj menyemaknya dua kali sehari untuk waktu baharu.
+[955] Sound
+  = Bunyi
+[956] Start
+  = Mula
+[957] Start Prayer Countdown
+  = Mulakan Kiraan Detik Solat
+[958] Start counting
+  = Mula mengira
+[959] Start excused days
+  = Mulakan hari uzur
+[960] Starts in
+  = Bermula dalam
+[961] Startup
+  = Permulaan
+[962] Statistics
+  = Statistik
+[963] Stop
+  = Henti
+[964] Stop following the calendar link
+  = Berhenti mengikuti pautan kalendar
+[965] SubhanAllah
+  = Subhanallah
+[966] SubhanAllahi wa bihamdihi
+  = Subhanallahi wa bihamdihi
+[967] SubhanAllahil-ʿAzim
+  = Subhanallahil 'azim
+[968] Subscribe
+  = Langgan
+[969] Subscribe to the masjid's calendar link
+  = Langgan pautan kalendar masjid
+[970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
+  = Langganan diperbaharui secara automatik setiap tahun sehingga dibatalkan. Anda boleh membatalkannya pada bila-bila masa dalam tetapan akaun App Store anda.
+[971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
+  = Langganan diperbaharui secara automatik setiap tahun sehingga dibatalkan. Anda boleh membatalkannya pada bila-bila masa dalam tetapan akaun Google Play anda.
+[972] Suggest this topic
+  = Cadangkan topik ini
+[973] Sun Height
+  = Ketinggian Matahari
+[974] Sun at noon
+  = Matahari tengah hari
+[975] Sun data unavailable
+  = Data matahari tidak tersedia
+[976] Sun down
+  = Matahari terbenam
+[977] Sun now
+  = Matahari sekarang
+[978] Sun path · %@
+  = Laluan matahari · %@
+[979] Sun up
+  = Matahari terbit
+[980] Sun's angle below the horizon
+  = Sudut matahari di bawah ufuk
+[981] Sun's path, hourly
+  = Laluan matahari, setiap jam
+[982] Sunnah prayers
+  = Solat sunat
+[983] Sunrise is at %@.
+  = Syuruk pada %@.
+[984] Sunrise · %@
+  = Syuruk · %@
+[985] Sunset is at %@.
+  = Matahari terbenam pada %@.
+[986] Support Urooj
+  = Sokong Urooj
+[987] Supporter
+  = Penyokong
+[988] Supporter Family · yearly
+  = Penyokong Keluarga · tahunan
+[989] Supporter extras
+  = Ciri tambahan Penyokong
+[990] Supporter · yearly
+  = Penyokong · tahunan
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = Penyokong boleh melihat mana-mana hari dalam setahun dan melihat bagaimana waktu solat berubah sepanjang tahun.
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = Penyokong boleh melihat laluan matahari melalui kamera, melihat mana-mana hari dalam setahun, dan melihat bagaimana waktu solat berubah sepanjang tahun.
+[993] Switch
+  = Tukar
+[994] Switch to %@ defaults?
+  = Tukar kepada tetapan lalai %@?
+[995] Sync to Apple Watch now
+  = Segerakkan ke Apple Watch sekarang
+[996] System default
+  = Lalai sistem
+[997] Tahajjud and Witr
+  = Tahajud dan Witir
+[998] Tajweed colour key
+  = Petunjuk warna tajwid
+[999] Tajweed colours
+  = Warna tajwid
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = Ketik bulatan untuk menanda solat; tekan dan tahan untuk berjemaah, lewat atau tertinggal. Penjejak disegerakkan dengan Apple Watch anda.
+[1001] Tap an extra to try it for 30 seconds.
+  = Ketik ciri tambahan untuk mencubanya selama 30 saat.
+[1002] Tap anywhere to count
+  = Ketik di mana-mana untuk mengira
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = Rakaman tarawih dimainkan dari QuranicAudio.com (Quran Foundation) dengan cara yang sama.
+[1004] Target
+  = Sasaran
+[1005] Tasbeeh
+  = Tasbih
+[1006] Tasbeeh · %lld
+  = Tasbih · %lld
+[1007] Tasbih al-Zahraʾ
+  = Tasbih az-Zahra
+[1008] Tells you the next prayer and how long until it.
+  = Memberitahu solat seterusnya dan berapa lama lagi.
+[1009] Tells you today's time for a prayer.
+  = Memberitahu waktu sesuatu solat hari ini.
+[1010] Terms of Use
+  = Terma Penggunaan
+[1011] Text size
+  = Saiz teks
+[1012] Thank you for supporting Urooj.
+  = Terima kasih kerana menyokong Urooj.
+[1013] Thank you. Your timetable is now shared with others at this masjid.
+  = Terima kasih. Jadual anda kini dikongsi dengan jemaah lain di masjid ini.
+[1014] Thanks for confirming.
+  = Terima kasih kerana mengesahkan.
+[1015] Thanks. Times with several reports are hidden from others.
+  = Terima kasih. Waktu yang menerima beberapa laporan disembunyikan daripada pengguna lain.
+[1016] That audio file is empty.
+  = Fail audio itu kosong.
+[1017] That calendar isn't available over a secure (https) connection, which Apple requires.
+  = Kalendar itu tidak tersedia melalui sambungan selamat (https), yang diwajibkan oleh Apple.
+[1018] That doesn't look like a calendar link. It should start with webcal:// or https://.
+  = Itu nampaknya bukan pautan kalendar. Pautan perlu bermula dengan webcal:// atau https://.
+[1019] That file could not be read as audio. Try an MP3, M4A, WAV or AIFF file.
+  = Fail itu tidak dapat dibaca sebagai audio. Cuba fail MP3, M4A, WAV atau AIFF.
+[1020] That file couldn't be opened as an image or PDF.
+  = Fail itu tidak dapat dibuka sebagai imej atau PDF.
+[1021] That link didn't return a calendar.
+  = Pautan itu tidak memberikan kalendar.
+[1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
+  = App Store tidak dapat dihubungi sekarang, jadi pelan tidak dapat dipaparkan. Semua yang di atas ialah apa yang anda dapat dengan menyokong.
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = Teks IndoPak disediakan oleh Ayman Siddiqui dan R. Siddiqua, daripada Quranic Universal Library (Tarteel). Fonnya, AlQuran IndoPak by QuranWBW, dihasilkan oleh Ayman Siddiqui berdasarkan fon Al Qalam. Urooj memaparkan kedua-duanya tanpa perubahan dan percuma untuk semua.
+[1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
+  = Halaman mushaf Madinah adalah daripada King Fahd Glorious Qur'an Printing Complex (Kompleks Percetakan Al-Quran Raja Fahd), yang membenarkan sesiapa sahaja menggunakannya secara percuma.
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = Nabi ﷺ bersabda bahawa sesiapa yang diberikan kebaikan lalu berkata kepada orang yang melakukannya, “Semoga Allah membalas anda dengan kebaikan,” maka dia telah memujinya dengan sempurna.
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = Teks Al-Quran dan terjemahannya dipaparkan tepat seperti yang diterbitkan. Urooj tidak mengubahnya.
+[1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
+  = Langit pada skrin Hari Ini mengikut ketinggian sebenar matahari di tempat anda, minit demi minit.
+[1028] The ayah timings couldn't be loaded.
+  = Penanda masa ayat tidak dapat dimuatkan.
+[1029] The calendar has no prayer times Urooj could recognise.
+  = Kalendar itu tiada waktu solat yang dapat dikenal pasti oleh Urooj.
+[1030] The camera view stopped: %@
+  = Paparan kamera berhenti: %@
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = Warna mengikut riwayat Hafs daripada Asim melalui tariq asy-Syatibiyyah. Vokal panjang biasa tidak diwarnakan. Warna ini alat bantu membaca, bukan pengganti belajar dengan guru.
+[1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
+  = Arah laluan terpendek di atas permukaan Bumi ke Kaabah.
+[1033] The evening before
+  = Malam sebelumnya
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = Garisan hijau ialah laluan terpendek di atas permukaan bumi, sebab itulah ia melengkung pada peta rata. Mac anda tiada kompas, jadi gunakan azimut ini dengan kompas atau skrin Kiblat Urooj pada iPhone atau jam anda.
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = Panduan memaparkan pandangan mazhab anda dahulu, diikuti pandangan lain di bawahnya. Memilih Hanafi juga menetapkan waktu Asar yang lebih lewat. Anda boleh menukarnya bila-bila masa dalam Seting.
+[1036] The last third of the night has begun.
+  = Sepertiga malam terakhir telah bermula.
+[1037] The middle of the night is at %@.
+  = Tengah malam pada %@.
+[1038] The next iqamah at your masjid, from Masjidbox.
+  = Iqamah seterusnya di masjid anda, daripada Masjidbox.
+[1039] The next prayer with a live countdown.
+  = Solat seterusnya dengan kiraan detik langsung.
+[1040] The purchase couldn't be completed. Please try again.
+  = Pembelian tidak dapat diselesaikan. Sila cuba lagi.
+[1041] The purchase didn't go through. Please try again.
+  = Pembelian tidak berjaya. Sila cuba lagi.
+[1042] The sun's path in the sky
+  = Laluan matahari di langit
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = Warna tajwid diperoleh daripada quran-tajweed (CC BY 4.0), disesuaikan dengan teks ini oleh Urooj dengan beberapa pembetulan.
+[1044] The text could not be loaded.
+  = Teks tidak dapat dimuatkan.
+[1045] The timetable has run out. Add the new month's.
+  = Jadual telah tamat. Tambahkan jadual bulan baharu.
+[1046] The translation couldn't be saved on this device.
+  = Terjemahan tidak dapat disimpan pada peranti ini.
+[1047] Then %@ at %@
+  = Kemudian %1$@ pada %2$@
+[1048] There is no god but Allah
+  = Tiada tuhan melainkan Allah
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = Tiada tuhan melainkan Allah semata-mata, tiada sekutu bagi-Nya. Bagi-Nya kerajaan dan bagi-Nya segala puji, dan Dia Maha Berkuasa atas segala sesuatu.
+[1050] There is no god but Allah.
+  = Tiada Tuhan melainkan Allah.
+[1051] There is no power and no strength except through Allah
+  = Tiada daya dan tiada kekuatan melainkan dengan pertolongan Allah
+[1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
+  = Tiada imej atau jadual pada papan keratan. Salin jadual daripada halaman web atau syot layar dahulu.
+[1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
+  = Tarikh-tarikh ini sudah berlalu atau lebih daripada dua bulan ke hadapan, jadi ia tidak akan disimpan. Semak bulan dan tahun.
+[1054] These may not answer your question exactly; the guides may not cover it yet.
+  = Hasil ini mungkin tidak menjawab soalan anda dengan tepat; panduan mungkin belum membincangkannya.
+[1055] They're right
+  = Waktunya betul
+[1056] Third testimony
+  = Syahadah ketiga
+[1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
+  = Ini menukar kaedah pengiraan dan waktu yang dipaparkan. Pelarasan minit anda dikekalkan.
+[1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
+  = Ini menukar kaedah pengiraan dan waktu yang dipaparkan. Pelarasan waktu anda dikekalkan.
+[1059] This device can't show the camera view.
+  = Peranti ini tidak dapat memaparkan paparan kamera.
+[1060] This guide doesn't record a %@ position on this.
+  = Panduan ini tidak merekodkan pandangan mazhab %@ tentang perkara ini.
+[1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
+  = Ini ialah hadiah pilihan kepada pembangun atas usahanya. Ia bukan sedekah dan bukan zakat.
+[1062] This is an optional gift to the developer for his work. It is not zakat.
+  = Ini ialah hadiah pilihan kepada pembangun atas usahanya. Ia bukan zakat.
+[1063] This is my masjid
+  = Ini masjid saya
+[1064] This masjid is no longer on Masjidbox.
+  = Masjid ini tiada lagi di Masjidbox.
+[1065] This month
+  = Bulan ini
+[1066] This translation couldn't be verified, so it isn't shown.
+  = Terjemahan ini tidak dapat disahkan, jadi ia tidak dipaparkan.
+[1067] This year
+  = Tahun ini
+[1068] Three more designs for the Home Screen widgets.
+  = Tiga lagi reka bentuk untuk widget Skrin Utama.
+[1069] Time
+  = Waktu
+[1070] Time for Fajr
+  = Sudah masuk waktu Subuh
+[1071] Times are wrong
+  = Waktunya salah
+[1072] Times from Masjidbox
+  = Waktu daripada Masjidbox
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = Waktu yang dikongsi oleh pengguna Urooj lain untuk masjid ini. Jadual anda sendiri sentiasa diutamakan. Sahkan atau laporkan waktu yang dikongsi untuk membantu memastikannya tepat.
+[1074] Times shared
+  = Waktu dikongsi
+[1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
+  = Waktu yang dikongsi oleh pengguna Urooj lain akan dipaparkan di sini sebaik sahaja perkongsian komuniti dihidupkan dalam binaan ini.
+[1076] Times unavailable
+  = Waktu tidak tersedia
+[1077] Times until
+  = Waktu hingga
+[1078] Times: Masjidbox
+  = Waktu: Masjidbox
+[1079] Timetable until %@
+  = Jadual hingga %@
+[1080] Tips unlock nothing; they are simply thanks.
+  = Tip tidak membuka apa-apa; ia hanyalah tanda terima kasih.
+[1081] To make up
+  = Perlu diganti
+[1082] Today's Prayers
+  = Solat Hari Ini
+[1083] Today's date in the Islamic calendar.
+  = Tarikh hari ini dalam kalendar Hijrah.
+[1084] Today's sky follows the real sun where you are, minute by minute.
+  = Langit pada skrin Hari Ini mengikut matahari sebenar di tempat anda, minit demi minit.
+[1085] Today's total is kept.
+  = Jumlah hari ini dikekalkan.
+[1086] Today, %@
+  = Hari ini, %@
+[1087] Today: %@
+  = Hari ini: %@
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = Hari ini: %@ (Subuh %@, Syuruk %@)
+[1089] Today: %lld
+  = Hari ini: %lld
+[1090] Tomorrow is an excused day, so the alarm won't ring.
+  = Esok hari uzur, jadi penggera tidak akan berbunyi.
+[1091] Tomorrow, %@
+  = Esok, %@
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = Esok: %@ (Subuh %@, Syuruk %@)
+[1093] Tonight's moon and how much of it is lit.
+  = Bulan malam ini dan berapa banyak bahagiannya yang bercahaya.
+[1094] Top: adhan · bottom: iqamah.
+  = Atas: azan · bawah: iqamah.
+[1095] Total
+  = Jumlah
+[1096] Tracking is limited
+  = Penjejakan terhad
+[1097] Traditional (rhumb line)
+  = Tradisional (garis rumb)
+[1098] Translator's notes
+  = Nota penterjemah
+[1099] Travel
+  = Musafir
+[1100] Travel notice
+  = Notis musafir
+[1101] Turn left %lld°
+  = Pusing ke kiri %lld°
+[1102] Turn right %lld°
+  = Pusing ke kanan %lld°
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = Tulis soalan dengan kata-kata anda sendiri dan Urooj akan mencari bahagian panduan yang menjawabnya, dengan pandangan mazhab anda dahulu. Panduan itu sendiri kekal percuma untuk semua.
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = Tulis soalan dengan kata-kata anda sendiri, seperti "Adakah tidur membatalkan wuduk?", dan Urooj akan mencari bahagian panduan yang menjawabnya, dengan pandangan mazhab anda dahulu.
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Sehingga penggera dibenarkan, penggera bangun ialah pemberitahuan dan tidak akan berbunyi apabila telefon anda dalam mod senyap.
+[1106] Urooj chime
+  = Nada Urooj
+[1107] Urooj guides: topic suggestion
+  = Panduan Urooj: cadangan topik
+[1108] Urooj is free, with no ads, ever, and everything that helps you pray stays free. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj percuma, tanpa iklan, selama-lamanya, dan semua yang membantu anda bersolat kekal percuma. Jika aplikasi ini bermanfaat kepada anda, anda boleh menyokong pembangunannya dan mendapat beberapa ciri tambahan sebagai tanda terima kasih.
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj percuma dan tanpa iklan, selama-lamanya. Semua yang anda perlukan untuk bersolat, termasuk panduan penuh dan Al-Quran, kekal percuma untuk semua. Jika aplikasi ini bermanfaat kepada anda, anda boleh menyokong pembangunannya dan mendapat beberapa ciri tambahan sebagai tanda terima kasih.
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Urooj ialah zenit, titik tertinggi matahari. Zohor bermula pada zawal, ketika matahari melepasi puncak itu, maka urooj-o-zawāl menamakan saat yang menentukan sesuatu waktu solat. Perkataan ini juga bermaksud naik, berkongsi akar kata dengan Mikraj, perjalanan malam ketika solat lima waktu difardukan.
+[1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
+  = Urooj memadankan setiap lajur dengan solat dengan membandingkannya dengan waktu kiraan. Tukar mana-mana yang kelihatan salah.
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Urooj menggunakan waktu azan masjid ini jika jadualnya menyenaraikannya, dan mengira selebihnya. Waktu tersenarai yang jauh daripada waktu kiraan tidak digunakan.
+[1113] Urooj · zawāl %@
+  = Urooj · zawal %@
+[1114] Use
+  = Guna
+[1115] Use My Location
+  = Guna Lokasi Saya
+[1116] Use my current location
+  = Guna lokasi semasa saya
+[1117] Use this masjid's adhan times  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Gunakan waktu azan masjid ini
+[1118] Use times
+  = Guna waktu ini
+[1119] Use watch location
+  = Guna lokasi jam
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = Digunakan untuk Subuh apabila Subuh ditetapkan kepada “Rakaman azan saya”. Jika anda tidak mengimport satu, rakaman umum akan digunakan.
+[1121] Used on days the timetable doesn't cover.
+  = Digunakan pada hari yang tidak diliputi oleh jadual.
+[1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.
+  = Menggunakan utara magnet kerana lokasi tidak tersedia; arah mungkin tersasar beberapa darjah.
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = Kaedah menggunakan tempat terdekat merupakan pandangan yang dipegang antara lain oleh Majlis Ulama Kanan Arab Saudi, AMJA dan Sayyid al-Sistani. Panduan latitud tinggi menyatakan pihak yang berpegang pada setiap kaedah.
+[1124] Uthmani
+  = Uthmani
+[1125] Uthmani with tajweed
+  = Uthmani dengan warna tajwid
+[1126] Version
+  = Versi
+[1127] Wake me
+  = Kejutkan saya
+[1128] Wake-up alarm
+  = Penggera bangun
+[1129] What supporting includes
+  = Apa yang anda dapat dengan menyokong
+[1130] When the sun doesn't rise or set
+  = Apabila matahari tidak terbit atau tidak terbenam
+[1131] Where do you pray?
+  = Di mana anda solat?
+[1132] White
+  = Putih
+[1133] Why another prayer app?
+  = Mengapa satu lagi aplikasi solat?
+[1134] Why “Urooj”?
+  = Mengapa “Urooj”?
+[1135] Widget designs
+  = Reka bentuk widget
+[1136] Widget style
+  = Gaya widget
+[1137] Widgets & Apple Watch
+  = Widget & Apple Watch
+[1138] Widgets & complications
+  = Widget & komplikasi
+[1139] Word-by-word highlighting
+  = Penyerlahan kata demi kata
+[1140] Word-by-word highlighting is a Supporter extra.
+  = Penyerlahan kata demi kata ialah ciri tambahan untuk Penyokong.
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = Dikira secara langsung daripada kedudukan matahari dengan sudut senja kaedah anda, iaitu %@°. Waktu hari ini menggunakan peraturan latitud tinggi anda (%@).
+[1142] Written, but not pronounced when you read on.
+  = Ditulis, tetapi tidak dibaca apabila bacaan diteruskan.
+[1143] Wrong masjid
+  = Masjid salah
+[1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
+  = Rakaman tarawih 1425 Yasser al-Dosari dimainkan dari pelayan yaldosry.com (media.altilawat.com) dengan cara yang sama.
+[1145] Year
+  = Tahun
+[1146] Year overview
+  = Gambaran tahunan
+[1147] You can choose your own adhan recording in Settings › Notifications.
+  = Anda boleh memilih rakaman azan anda sendiri dalam Seting › Pemberitahuan.
+[1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
+  = Anda boleh menandanya selepas %@
+[1149] You can suggest it as a topic for a future update.
+  = Anda boleh mencadangkannya sebagai topik untuk kemas kini akan datang.
+[1150] You're a Supporter
+  = Anda seorang Penyokong
+[1151] You're travelling
+  = Anda sedang bermusafir
+[1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
+  = Pelancar anda mungkin mengambil sedikit masa untuk memaparkan ikon baharu. Jika Urooj hilang daripada skrin utama anda, tambahkannya semula daripada senarai aplikasi.
+[1153] Your location
+  = Lokasi anda
+[1154] Your location could not be found right now. Try again, or choose a city.
+  = Lokasi anda tidak dapat dikesan sekarang. Cuba lagi, atau pilih bandar.
+[1155] Your purchase is pending. The extras unlock as soon as it's complete.
+  = Pembelian anda belum selesai. Ciri tambahan akan dibuka sebaik sahaja ia selesai.
+[1156] Your purchase is waiting for approval. The extras unlock as soon as it's approved.
+  = Pembelian anda sedang menunggu kelulusan. Ciri tambahan akan dibuka sebaik sahaja ia diluluskan.
+[1157] Your purchases have been restored.
+  = Pembelian anda telah dipulihkan.
+[1158] Zenith today %.0f°
+  = Zenit hari ini %.0f°
+[1159] e.g. women's entrance, parking
+  = cth. pintu masuk wanita, tempat letak kereta
+[1160] from %@
+  = dari %@
+[1161] full darkness %@
+  = gelap sepenuhnya %@
+[1162] of %@
+  = daripada %@
+[1163] of %lld
+  = daripada %lld
+[1164] twilight never ends
+  = senja tidak pernah berakhir
+[1165] webcal:// or https:// link
+  = Pautan webcal:// atau https://
+[1166] ×%@
+  = ×%@
+[1167] ×%lld
+  = ×%lld
+[1168] “Leave for the masjid” reminders
+  = Peringatan “Bertolak ke masjid”
+[1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
+  = ★ menandakan masjid anda: waktu iqamahnya dipaparkan pada Hari Ini dan menjadi asas peringatan “masa untuk bertolak”.

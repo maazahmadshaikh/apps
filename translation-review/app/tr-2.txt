@@ -1,0 +1,972 @@
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Urducada urooj, zenit yani güneşin en yüksek noktası demektir. Öğle, güneşin bu noktayı geçtiği zeval anında başlar; bu yüzden urooj-o-zawāl bir namaz vaktini belirleyen anın adıdır. Kelime aynı zamanda yükseliş anlamına gelir ve beş vakit namazın farz kılındığı gece yolculuğu Miraç ile aynı kökten gelir.
+[685] In the Arabic text
+  = Arapça metinde
+[686] In the translation
+  = Mealde
+[687] IndoPak
+  = IndoPak
+[688] Iqamah
+  = Kamet
+[689] Iqamah %@
+  = Kamet %@
+[690] Iqamah at %1$@ is at %2$@.
+  = Kamet (%1$@): %2$@.
+[691] Iqamah for the whole period
+  = Tüm dönem için kamet
+[692] Iqamah times
+  = Kamet vakitleri
+[693] Iqamah times at %@
+  = Kamet vakitleri: %@
+[694] Iqlab
+  = İklâb
+[695] Isha begins after Maghrib, which today is at %@.
+  = Yatsı vakti Akşamdan sonra başlar. Bugün Akşam vakti: %@.
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = Yatsı vakti Akşamdan sonra başlar. Bugün Akşam vakti: %1$@. Kamet (%2$@): %3$@.
+[697] Isha begins at %@.
+  = Yatsı vaktinin başlangıcı: %@.
+[698] Isha ends at
+  = Yatsı vaktinin bitişi
+[699] Islamic midnight is at %@.
+  = Şer’î gece yarısı: %@.
+[700] It is time for %@ · %@
+  = %1$@ vakti · %2$@
+[701] It is time for %@ · %@ · Iqamah at %@ %@
+  = %1$@ vakti · %2$@ · Kamet: %3$@ %4$@
+[702] It isn't time for %@ yet.
+  = %@ vakti henüz girmedi.
+[703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
+  = Tirmizî 2035, derecesi hasen (Darussalam)
+[704] Jamāʿah
+  = Cemaat
+[705] Journey time
+  = Yol süresi
+[706] Journey time sets the “leave by” reminder before each iqamah.
+  = Yol süresi, her kametten önceki “yola çık” hatırlatmasının zamanını belirler.
+[707] Jumuʿah %@
+  = Cuma %@
+[708] Jumuʿah %lld
+  = Cuma %lld
+[709] Jumuʿah and Asr
+  = Cuma ve İkindi
+[710] June solstice
+  = Haziran gündönümü
+[711] Keep while excused
+  = Mazeretliyken de açık kalsın
+[712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
+  = Menü çubuğunuzdaki geri sayımı ve namaz uyarılarınızı zamanında tutar.
+[713] La hawla wa la quwwata illa billah
+  = Lâ havle ve lâ kuvvete illâ billah
+[714] La ilaha illallah
+  = Lâ ilâhe illallah
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = Lâ ilâhe illallahu vahdehu lâ şerike leh, lehül-mülkü ve lehül-hamdü ve hüve alâ külli şey’in kadîr
+[716] Large
+  = Büyük
+[717] Larger
+  = Daha büyük
+[718] Larger Arabic text
+  = Arapça metni büyüt
+[719] Largest
+  = En büyük
+[720] Last day
+  = Son gün
+[721] Late
+  = Geç
+[722] Leave a tip
+  = Bahşiş bırakın
+[723] Leave for %@
+  = Yola çıkın: %@
+[724] Left %lld°
+  = Sola %lld°
+[725] Lifetime Family
+  = Ömür Boyu Aile
+[726] Lifetime Supporter
+  = Ömür Boyu Destekçi
+[727] Living Sky
+  = Canlı Gökyüzü
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = Yerel saatler kullanıldığı için çizgiler yaz saati geçişlerinde sıçrar. %@° enlemde yüksek enlem kuralı, yaz aylarında Sabah ve Yatsı vakitlerini makul sınırlarda tutar.
+[729] Locating…
+  = Konum bulunuyor…
+[730] Location access is off. You can turn it on in Settings, or choose a city instead.
+  = Konum erişimi kapalı. Ayarlar’dan açabilir veya bunun yerine bir şehir seçebilirsiniz.
+[731] Lock Screen countdown
+  = Kilitli Ekran geri sayımı
+[732] Log prayer
+  = Namazı kaydet
+[733] Logs one of today's prayers as prayed on time.
+  = Bugünkü namazlardan birini vaktinde kılındı olarak kaydeder.
+[734] Logs the current prayer as prayed on time.
+  = Geçerli namazı vaktinde kılındı olarak kaydeder.
+[735] Logs the current prayer in Urooj.
+  = Geçerli namazı Urooj’a kaydeder.
+[736] Looking for shared times…
+  = Paylaşılan vakitler aranıyor…
+[737] Madani pages
+  = Medine mushafının sayfaları
+[738] Madd before a hamza
+  = Hemze öncesi med
+[739] Madd before a stop
+  = Duruş öncesi med
+[740] Madd with a small letter
+  = Küçük harfle med
+[741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
+  = Kanada’nın Edmonton şehrinden Maaz Ahmad Shaikh tarafından yapıldı.
+[742] Made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada.
+  = Kanada’nın Edmonton şehrinde bağımsız bir geliştirici olan Maaz Ahmad Shaikh tarafından yapıldı.
+[743] Maghrib and Isha
+  = Akşam ve Yatsı
+[744] Makkah
+  = Mekke
+[745] Manage subscription
+  = Aboneliği yönet
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = Birçok namaz uygulaması masraflarını reklamlarla veya veri toplayarak karşılar. Urooj’da ikisi de yoktur: ücretsizdir, hesap gerektirmez ve namaz vakitlerinizi ve takip kayıtlarınızı cihazınızda tutar. Sünni ve Şii Müslümanlara hizmet eder, 32 dilde kullanılabilir ve rehberleri kaynaklarını gösterir. Onu destekçiler ayakta tutar.
+[747] Mark Current Prayer as Prayed
+  = Geçerli Namazı Kılındı Olarak İşaretle
+[748] Mark Prayed
+  = Kılındı Olarak İşaretle
+[749] Mark Prayer as Prayed
+  = Namazı Kılındı Olarak İşaretle
+[750] Mark as prayed
+  = Kılındı olarak işaretle
+[751] Mark prayed
+  = Kılındı işaretle
+[752] Mark your prayers in the tracker and your statistics will appear here.
+  = Namazlarınızı takipte işaretleyin, istatistikleriniz burada görünecek.
+[753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
+  = Namazlarınızı Bugün ekranında veya takipte işaretleyin, istatistikleriniz burada görünecek.
+[754] Marked %@ as prayed.
+  = %@ namazı kılındı olarak işaretlendi.
+[755] Marked %@ as prayed. May Allah accept it.
+  = %@ namazı kılındı olarak işaretlendi. Allah kabul etsin.
+[756] Masjid
+  = Cami
+[757] Masjid calendar link
+  = Cami takvim bağlantısı
+[758] Masjid data provided by Masjidbox
+  = Cami bilgileri Masjidbox tarafından sağlanmaktadır
+[759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
+  = Cami konumları Apple Maps’ten alınır. Her caminin vakitlerini, vakit çizelgesini tarayarak veya takvim bağlantısına abone olarak ekleyin.
+[760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
+  = Cami konumları Apple Maps’ten alınır. Vakitler caminin vakit çizelgesinden veya takvim bağlantısından ya da bunları paylaşan diğer Urooj kullanıcılarından gelir.
+[761] Masjid name or city
+  = Cami adı veya şehir
+[762] Masjids
+  = Camiler
+[763] May Allah reward you with good
+  = Allah seni hayırla mükâfatlandırsın
+[764] Meaning given in summary; see the reference for a full translation.
+  = Anlam özet olarak verilmiştir; tam çeviri için kaynağa bakın.
+[765] Merged into the next letter with a nasal sound.
+  = Geniz sesiyle sonraki harfe katılır.
+[766] Merged into the next letter with no nasal sound.
+  = Geniz sesi olmadan sonraki harfe katılır.
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = Yöntemler, Sabah ve Akşam için kullanılan açılarda farklılık gösterir. Taklit merciinize veya bölgenizdeki merkeze uyun.
+[768] Middle of the night in %@ minutes
+  = Gecenin ortasına %@ dakika
+[769] Minimal
+  = Sade
+[770] Minutes after adhan
+  = Ezandan sonra (dakika)
+[771] Minutes after start
+  = Başlangıçtan sonra (dakika)
+[772] Moon
+  = Ay
+[773] Moon %lld%%
+  = Ay %%%lld
+[774] Moon Phase
+  = Ay Evresi
+[775] More %@
+  = %@: artır
+[776] More of the sun
+  = Güneşle ilgili daha fazlası
+[777] Most Muslims in North America face north-east, along the shortest path over the globe. A minority face east or south-east, following a constant compass direction (rhumb line) as on a flat map. Urooj shows the shortest path by default.
+  = Kuzey Amerika’daki Müslümanların çoğu, yerküre üzerindeki en kısa yolu izleyerek kuzeydoğuya yönelir. Bir azınlık ise düz bir haritadaki gibi sabit bir pusula yönünü (loksodrom) izleyerek doğuya veya güneydoğuya yönelir. Urooj varsayılan olarak en kısa yolu gösterir.
+[778] Move more slowly
+  = Daha yavaş hareket ettirin
+[779] Move your iPhone slowly to start
+  = Başlamak için iPhone’unuzu yavaşça hareket ettirin
+[780] Move your phone in a figure-eight to calibrate the compass.
+  = Pusulayı kalibre etmek için telefonunuzu havada sekiz çizerek hareket ettirin.
+[781] Moved to 5 minutes before sunrise
+  = Güneş doğmadan 5 dakika önceye alındı
+[782] Moved to 5 minutes before sunrise.
+  = Güneş doğmadan 5 dakika önceye alındı.
+[783] Moved to the start of Fajr.
+  = İmsak vaktine alındı.
+[784] Moved to when Fajr begins
+  = İmsak vaktine alındı
+[785] Mushaf style
+  = Mushaf stili
+[786] My Fajr adhan recording
+  = Sabah ezanı kaydım
+[787] My adhan recording
+  = Ezan kaydım
+[788] My masjids
+  = Camilerim
+[789] NEXT
+  = SIRADAKİ
+[790] Nafilah after
+  = Sonrasında nafile
+[791] Nafilah before
+  = Öncesinde nafile
+[792] Najaf
+  = Necef
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = Necef, Leva veya Tahran yöntemleri; kızıllık kaybolduktan sonra Akşam, gece yarısı ve ihtiyati imsak
+[794] Name
+  = Ad
+[795] Nearby
+  = Yakındakiler
+[796] Necessary madd
+  = Medd-i lâzım
+[797] New day begins at Maghrib
+  = Yeni gün Akşam vaktinde başlar
+[798] Next Prayer
+  = Sıradaki Namaz
+[799] Next iqamah
+  = Sonraki kamet
+[800] Next page
+  = Sonraki sayfa
+[801] Next phrase
+  = Sonraki zikir
+[802] Night Crescent
+  = Gece Hilali
+[803] No Supporter purchases were found for this account.
+  = Bu hesapta Destekçi satın alımı bulunamadı.
+[804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
+  = Gün numarası bulunamadı; bu yüzden satırlar ayın 1., 2., 3. … günü olarak alındı.
+[805] No make-up
+  = Kaza yok
+[806] No masjids found nearby on Apple Maps.
+  = Apple Maps’te yakında cami bulunamadı.
+[807] No masjids found.
+  = Cami bulunamadı.
+[808] No one has shared this masjid's times yet. Add its timetable and share it to help others.
+  = Bu caminin vakitlerini henüz kimse paylaşmadı. Vakit çizelgesini ekleyip paylaşarak başkalarına yardımcı olun.
+[809] No places found. Try adding the province or country.
+  = Yer bulunamadı. İl veya ülke eklemeyi deneyin.
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = Hiç namaz vakti tanınamadı. Tablonun tamamının göründüğü daha net bir fotoğraf deneyin.
+[811] No prayers logged yet
+  = Henüz kayıtlı namaz yok
+[812] No purchases were found for this Google account.
+  = Bu Google hesabında satın alım bulunamadı.
+[813] No text was found. Try a sharper, well-lit photo of the whole table.
+  = Metin bulunamadı. Tablonun tamamını gösteren, daha net ve iyi aydınlatılmış bir fotoğraf deneyin.
+[814] No times entered yet
+  = Henüz vakit girilmedi
+[815] None
+  = Yok
+[816] Noon
+  = Gün ortası
+[817] Not now
+  = Şimdi değil
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = Ezanın veya kametin bir parçası değildir; Allah’a yakınlık niyetiyle ikinci şahadetten sonra söylenmesi müstehaptır (Sistani, Islamic Laws, Mesele 905; Minhaj al-Salihin).
+[819] Not pronounced
+  = Okunmaz
+[820] Not set
+  = Ayarlanmadı
+[821] Not used
+  = Kullanılmıyor
+[822] Not yet time
+  = Vakit henüz girmedi
+[823] Notifications
+  = Bildirimler
+[824] Notifications are off for Urooj. Open Settings
+  = Urooj için bildirimler kapalı. Ayarlar’ı açın
+[825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
+  = Urooj için bildirimler kapalı. Sistem Ayarları › Bildirimler › Urooj bölümünden açın.
+[826] Now
+  = Şimdi
+[827] Number
+  = Sayı
+[828] Nun or tanwin read as a mim before ba, with a nasal sound.
+  = Nun veya tenvin, be harfinden önce geniz sesiyle mim olarak okunur.
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = Allah’ım, Muhammed’e ve Muhammed’in ailesine salât eyle
+[830] OK
+  = Tamam
+[831] Off
+  = Kapalı
+[832] On
+  = Açık
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = Cuma günleri ilk Cuma vakti, Öğle kametinin yerini alır.
+[834] On the day
+  = O gün
+[835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Bu iOS sürümünde uyandırma alarmı bir bildirimdir ve telefonunuz sessizdeyken çalmaz.
+[836] On time
+  = Vaktinde
+[837] One set of iqamah times
+  = Tek bir kamet vakti dizisi
+[838] Ongoing
+  = Devam ediyor
+[839] Open Urooj
+  = Urooj’u Aç
+[840] Open Urooj on your iPhone to sync your location and settings.
+  = Konumunuzu ve ayarlarınızı eşzamanlamak için iPhone’unuzda Urooj’u açın.
+[841] Open Urooj to set your location
+  = Konumunuzu ayarlamak için Urooj’u açın
+[842] Open Urooj to set your location first.
+  = Önce konumunuzu ayarlamak için Urooj’u açın.
+[843] Open Urooj to set your location.
+  = Konumunuzu ayarlamak için Urooj’u açın.
+[844] Open Urooj when I log in
+  = Oturum açtığımda Urooj’u aç
+[845] Open in Calendar
+  = Takvim’de aç
+[846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
+  = Vakitleri Takvim’e eklemek için dosyayı açın. İpucu: Vakitleri yeni bir takvime aktarırsanız daha sonra hepsini birlikte gizleyebilir veya silebilirsiniz.
+[847] Opens Ask the guides, to find what Urooj's guides say about a question.
+  = Urooj rehberlerinin bir soru hakkında ne dediğini bulmak için Rehberlere sorun ekranını açar.
+[848] Opens the tasbeeh counter.
+  = Tesbih sayacını açar.
+[849] Options
+  = Seçenekler
+[850] Other Urooj users who add %@ get these times automatically. Your name isn't shared.
+  = Bu camiyi (%@) ekleyen diğer Urooj kullanıcıları bu vakitleri otomatik olarak alır. Adınız paylaşılmaz.
+[851] Out of date
+  = Güncel değil
+[852] Page %lld
+  = Sayfa %lld
+[853] Page colour
+  = Sayfa rengi
+[854] Paste image or table
+  = Görüntü veya tablo yapıştır
+[855] Pause prayer alerts while excused
+  = Mazeretliyken namaz uyarılarını duraklat
+[856] Period
+  = Dönem
+[857] Phrase
+  = Zikir metni
+[858] Phrase %lld of %lld
+  = Zikir %lld (toplam %lld)
+[859] Pick a date
+  = Tarih seçin
+[860] Pick a date…
+  = Tarih seçin…
+[861] Play from %@
+  = %@ ayetinden itibaren oynat
+[862] Play from here
+  = Buradan oynat
+[863] Play surah from the start
+  = Sureyi baştan oynat
+[864] Playback position
+  = Oynatma konumu
+[865] Playback speed
+  = Oynatma hızı
+[866] Point at something with more detail, then at the sky
+  = Önce daha ayrıntılı bir şeye, sonra gökyüzüne doğrultun
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = Kutup gecesi: Güneş doğmuyor, öğle vakti yalnızca alacakaranlık var
+[868] Pray before Maghrib (%@).
+  = Akşamdan önce kılın (%@).
+[869] Prayed
+  = Kılındı
+[870] Prayed together
+  = Cem edilerek kılındı
+[871] Prayer
+  = Namaz
+[872] Prayer Countdown
+  = Namaz Geri Sayımı
+[873] Prayer Time
+  = Namaz Vakti
+[874] Prayer Time Ring
+  = Namaz Vakti Halkası
+[875] Prayer times by the four schools' methods
+  = Dört mezhebin yöntemlerine göre namaz vakitleri
+[876] Prayer times could not be calculated for this place and date.
+  = Bu yer ve tarih için namaz vakitleri hesaplanamadı.
+[877] Prayer times provided by Masjidbox
+  = Namaz vakitleri Masjidbox tarafından sağlanmaktadır
+[878] Prayer times through %@
+  = %@ tarihine kadar namaz vakitleri
+[879] Prayer times – %@
+  = Namaz vakitleri – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = Namaz vakitleri, güneşin yolu ve kıble; Mac’inizde hesaplanır.
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = Takip’te “Kaçırıldı, kazası yok” olarak işaretlenen namazlar buraya eklenmez.
+[882] Prayers on these days are not counted as missed.
+  = Bu günlerdeki namazlar kaçırılmış sayılmaz.
+[883] Preset
+  = Hazır ayar
+[884] Preview Urooj chime
+  = Urooj zil sesini önizle
+[885] Previous page
+  = Önceki sayfa
+[886] Previous phrase
+  = Önceki zikir
+[887] Prices couldn't be loaded right now. Check your connection, then try again.
+  = Fiyatlar şu anda yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.
+[888] Purchases couldn't be restored. Please try again.
+  = Satın alımlar geri yüklenemedi. Lütfen tekrar deneyin.
+[889] Purchases need the Google Play Store.
+  = Satın alımlar için Google Play Store gereklidir.
+[890] Qalqalah
+  = Kalkale
+[891] Qibla · Makkah
+  = Kıble · Mekke
+[892] Quit
+  = Çık
+[893] Ramadan · this month
+  = Ramazan · bu ay
+[894] Reading options
+  = Okuma seçenekleri
+[895] Reading timetable…
+  = Vakit çizelgesi okunuyor…
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = Tilavetler mp3quran.net'ten ya da çevrimdışı dinlemek için kaydettiğiniz surelerden çalınır. mp3quran.net bu isteği herhangi bir web sitesi ziyareti gibi görür; Urooj sizinle ilgili hiçbir şey eklemez.
+[897] Reciters and saved surahs
+  = Kâriler ve kaydedilen sureler
+[898] Reminder before
+  = Önceden hatırlat
+[899] Reminders
+  = Hatırlatıcılar
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = Hatırlatmalar, her iki namaz için Öğle ve Akşam vaktinde gelir.
+[901] Remove
+  = Kaldır
+[902] Remove masjid
+  = Camiyi kaldır
+[903] Remove timetable
+  = Çizelgeyi kaldır
+[904] Replace recording…
+  = Kaydı değiştir…
+[905] Report a problem
+  = Sorun bildir
+[906] Report an error
+  = Hata bildir
+[907] Reset
+  = Sıfırla
+[908] Reset all
+  = Tümünü sıfırla
+[909] Reset the count?
+  = Sayı sıfırlansın mı?
+[910] Reset the counter?
+  = Sayaç sıfırlansın mı?
+[911] Restore purchases
+  = Satın alımları geri yükle
+[912] Results
+  = Sonuçlar
+[913] Rhumb line: %@
+  = Loksodrom: %@
+[914] Right %lld°
+  = Sağa %lld°
+[915] Rings even when your phone is on silent.
+  = Telefonunuz sessizdeyken bile çalar.
+[916] Rounds: %@
+  = Tur: %@
+[917] Rounds: %lld
+  = Tur: %lld
+[918] Salat al-Layl
+  = Salâtü’l-leyl
+[919] Save
+  = Kaydet
+[920] Save for offline listening
+  = Çevrimdışı dinlemek için kaydet
+[921] Saved for offline listening
+  = Çevrimdışı dinlemek için kaydedildi
+[922] Saved surahs: %lld
+  = Kaydedilen sureler: %lld
+[923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
+  = Caminin aylık vakit çizelgesini tarayın veya fotoğrafını çekin ya da PDF’ini veya bir ekran görüntüsünü seçin. Urooj çizelgeyi cihazınızda okur ve kontrol etmeniz için her günün ezan ve kamet vakitlerini doldurur.
+[924] Scan with camera
+  = Kamerayla tara
+[925] Scanned timetable
+  = Taranan çizelge
+[926] Searching Apple Maps…
+  = Apple Maps’te aranıyor…
+[927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
+  = Kelime zamanlaması olan tilavetlerde her kelimenin okunurken vurgulandığını görün ve bir kelimeye dokunarak oradan oynatın. Tüm tilavetler ve ayet vurgulama herkes için ücretsiz kalır.
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = Güneşin yolunu kameranızla görün, yılın herhangi bir gününe bakın ve namaz vakitlerinin yıl boyunca nasıl değiştiğini görün. Bugünün güneş kadranı herkes için ücretsizdir.
+[929] Selected
+  = Seçili
+[930] Separate alert for %@
+  = %@ için ayrı uyarı
+[931] Set %@ as home
+  = %@ konumunu ev olarak ayarla
+[932] Set regular times
+  = Düzenli vakitleri ayarla
+[933] Settings…
+  = Ayarlar…
+[934] Shadow
+  = Gölge
+[935] Share with others at this masjid
+  = Bu camideki diğer kişilerle paylaş
+[936] Shared by the community
+  = Topluluk tarafından paylaşıldı
+[937] Shared times need their iCloud indexes set up (see README, Community-shared masjid times).
+  = Paylaşılan vakitler için iCloud dizinlerinin kurulması gerekir (bkz. README, Community-shared masjid times).
+[938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
+  = Herhangi bir vakti 30 dakikaya kadar kaydırın; örneğin caminizin vakit çizelgesine uydurmak için.
+[939] Show beyond
+  = Şu mesafeden itibaren göster
+[940] Show translation
+  = Meali göster
+[941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
+  = Takipte beş vakit namazın altında gösterilir. Bu cihazda ve varsa cihazın yedeğinde saklanır.
+[942] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island each time you open Urooj. To start it automatically, add “Start Prayer Countdown” to a Shortcuts automation.
+  = Urooj’u her açtığınızda Kilitli Ekran’da ve Dynamic Island’da sıradaki namaza geri sayım gösterir. Otomatik olarak başlatmak için bir Kestirmeler otomasyonuna “Namaz Geri Sayımını Başlat” eylemini ekleyin.
+[943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
+  = Kilitli Ekran’da ve Dynamic Island’da sıradaki namaza geri sayım gösterir.
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = Evden uzaktayken Bugün ekranında bir not gösterir. Urooj, namazların kısaltılması veya birleştirilmesi hakkında hüküm vermez.
+[945] Sign in to iCloud in Settings to share times.
+  = Vakitleri paylaşmak için Ayarlar’da iCloud’a giriş yapın.
+[946] Since %@
+  = %@ tarihinden beri
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = Sistani’nin ABD bürosu (I.M.A.M.), isteyenlerin ihtiyaten Sabah namazını yaklaşık 15 dakika geciktirebileceğini belirtiyor.
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = Sistani, Islamic Laws, Mesele 904 (https://www.sistani.org/english/book/48/2228/) ve Minhaj al-Salihin, 1. cilt (https://www.sistani.org/arabic/book/23720/4637/)
+[949] Sky
+  = Gökyüzü
+[950] Sky, Minimal and Calligraphic designs for the widgets.
+  = Widget’lar için Gökyüzü, Sade ve Hat tasarımları.
+[951] Smaller Arabic text
+  = Arapça metni küçült
+[952] Snooze 5 min
+  = 5 dk ertele
+[953] Some
+  = Bazıları
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = Bazı camiler namaz vakitlerini abone olabileceğiniz bir takvim olarak yayımlar; MasjidBox kullanan camiler kendi panellerinden böyle bir takvim oluşturabilir. Bağlantıyı caminizden isteyin. Urooj yeni vakitler için bağlantıyı günde iki kez kontrol eder.
+[955] Sound
+  = Ses
+[956] Start
+  = Başlangıç
+[957] Start Prayer Countdown
+  = Namaz Geri Sayımını Başlat
+[958] Start counting
+  = Saymaya başla
+[959] Start excused days
+  = Mazeretli günleri başlat
+[960] Starts in
+  = Başlamasına
+[961] Startup
+  = Başlangıç
+[962] Statistics
+  = İstatistikler
+[963] Stop
+  = Durdur
+[964] Stop following the calendar link
+  = Takvim bağlantısını takip etmeyi bırak
+[965] SubhanAllah
+  = Sübhanallah
+[966] SubhanAllahi wa bihamdihi
+  = Sübhanallahi ve bihamdihi
+[967] SubhanAllahil-ʿAzim
+  = Sübhanallahil-azîm
+[968] Subscribe
+  = Abone ol
+[969] Subscribe to the masjid's calendar link
+  = Caminin takvim bağlantısına abone ol
+[970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
+  = Abonelikler iptal edilene kadar her yıl otomatik olarak yenilenir. App Store hesap ayarlarınızdan istediğiniz zaman iptal edebilirsiniz.
+[971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
+  = Abonelikler iptal edilene kadar her yıl otomatik olarak yenilenir. Google Play hesap ayarlarınızdan istediğiniz zaman iptal edebilirsiniz.
+[972] Suggest this topic
+  = Bu konuyu önerin
+[973] Sun Height
+  = Güneş Yüksekliği
+[974] Sun at noon
+  = Gün ortasında güneş
+[975] Sun data unavailable
+  = Güneş verileri kullanılamıyor
+[976] Sun down
+  = Güneş battı
+[977] Sun now
+  = Güneş şu an
+[978] Sun path · %@
+  = Güneşin yolu · %@
+[979] Sun up
+  = Güneş doğdu
+[980] Sun's angle below the horizon
+  = Güneşin ufkun altındaki açısı
+[981] Sun's path, hourly
+  = Güneşin yolu, saatlik
+[982] Sunnah prayers
+  = Sünnet namazlar
+[983] Sunrise is at %@.
+  = Güneş doğuşu: %@.
+[984] Sunrise · %@
+  = Güneş · %@
+[985] Sunset is at %@.
+  = Gün batımı: %@.
+[986] Support Urooj
+  = Urooj’u Destekleyin
+[987] Supporter
+  = Destekçi
+[988] Supporter Family · yearly
+  = Destekçi Aile · yıllık
+[989] Supporter extras
+  = Destekçi ekstraları
+[990] Supporter · yearly
+  = Destekçi · yıllık
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = Destekçiler yılın herhangi bir gününe bakabilir ve namaz vakitlerinin yıl boyunca nasıl değiştiğini görebilir.
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = Destekçiler güneşin yolunu kamerayla görebilir, yılın herhangi bir gününe bakabilir ve namaz vakitlerinin yıl boyunca nasıl değiştiğini görebilir.
+[993] Switch
+  = Geç
+[994] Switch to %@ defaults?
+  = %@ varsayılanlarına geçilsin mi?
+[995] Sync to Apple Watch now
+  = Apple Watch ile şimdi eşzamanla
+[996] System default
+  = Sistem varsayılanı
+[997] Tahajjud and Witr
+  = Teheccüd ve Vitir
+[998] Tajweed colour key
+  = Tecvid renk anahtarı
+[999] Tajweed colours
+  = Tecvid renkleri
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = Bir namazı işaretlemek için daireye dokunun; cemaatle, geç veya kaçırıldı için basılı tutun. Takip, Apple Watch’unuzla eşzamanlanır.
+[1001] Tap an extra to try it for 30 seconds.
+  = Bir ekstrayı 30 saniye denemek için ona dokunun.
+[1002] Tap anywhere to count
+  = Saymak için herhangi bir yere dokunun
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = Teravih kayıtları da aynı şekilde QuranicAudio.com (Quran Foundation)'dan çalınır.
+[1004] Target
+  = Hedef
+[1005] Tasbeeh
+  = Tesbih
+[1006] Tasbeeh · %lld
+  = Tesbih · %lld
+[1007] Tasbih al-Zahraʾ
+  = Zehra tesbihi
+[1008] Tells you the next prayer and how long until it.
+  = Sıradaki namazı ve ona ne kadar kaldığını söyler.
+[1009] Tells you today's time for a prayer.
+  = Bir namazın bugünkü vaktini söyler.
+[1010] Terms of Use
+  = Kullanım Koşulları
+[1011] Text size
+  = Metin boyutu
+[1012] Thank you for supporting Urooj.
+  = Urooj’u desteklediğiniz için teşekkürler.
+[1013] Thank you. Your timetable is now shared with others at this masjid.
+  = Teşekkürler. Vakit çizelgeniz artık bu camideki diğer kişilerle paylaşılıyor.
+[1014] Thanks for confirming.
+  = Onayladığınız için teşekkürler.
+[1015] Thanks. Times with several reports are hidden from others.
+  = Teşekkürler. Birden fazla kez bildirilen vakitler diğer kullanıcılardan gizlenir.
+[1016] That audio file is empty.
+  = Bu ses dosyası boş.
+[1017] That calendar isn't available over a secure (https) connection, which Apple requires.
+  = Bu takvim, Apple’ın zorunlu tuttuğu güvenli (https) bağlantı üzerinden sunulmuyor.
+[1018] That doesn't look like a calendar link. It should start with webcal:// or https://.
+  = Bu bir takvim bağlantısına benzemiyor. Bağlantı webcal:// veya https:// ile başlamalıdır.
+[1019] That file could not be read as audio. Try an MP3, M4A, WAV or AIFF file.
+  = Bu dosya ses olarak okunamadı. MP3, M4A, WAV veya AIFF dosyası deneyin.
+[1020] That file couldn't be opened as an image or PDF.
+  = Bu dosya görüntü veya PDF olarak açılamadı.
+[1021] That link didn't return a calendar.
+  = Bu bağlantı bir takvim döndürmedi.
+[1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
+  = Şu anda App Store’a ulaşılamıyor, bu yüzden planlar gösterilemiyor. Destekçilere sunulanların tümü yukarıda yer alıyor.
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = IndoPak metni Ayman Siddiqui ve R. Siddiqua tarafından hazırlanmıştır ve Quranic Universal Library (Tarteel) kaynağındandır. Yazı tipi AlQuran IndoPak by QuranWBW, Ayman Siddiqui tarafından Al Qalam yazı tiplerine dayanarak yapılmıştır. Urooj ikisini de değiştirmeden ve herkes için ücretsiz gösterir.
+[1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
+  = Medine mushafının sayfaları, herkesin bunları ücretsiz kullanmasına izin veren Kral Fahd Kur'an-ı Kerim Basım Kompleksi'ne (King Fahd Glorious Qur'an Printing Complex) aittir.
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = Hz. Peygamber ﷺ, kendisine bir iyilik yapılan kimse iyilik yapana “Allah seni hayırla mükâfatlandırsın” derse onu tam anlamıyla övmüş olacağını buyurmuştur.
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = Kur'an metni ve meal, yayımlandığı gibi aynen gösterilir. Urooj bunları değiştirmez.
+[1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
+  = Bugün ekranındaki gökyüzü, bulunduğunuz yerde güneşin gerçek yüksekliğini dakika dakika takip eder.
+[1028] The ayah timings couldn't be loaded.
+  = Ayet zamanlamaları yüklenemedi.
+[1029] The calendar has no prayer times Urooj could recognise.
+  = Takvimde Urooj’un tanıyabileceği namaz vakti yok.
+[1030] The camera view stopped: %@
+  = Kamera görüntüsü durdu: %@
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = Renkler, Şâtıbiyye tarikiyle Âsım'dan Hafs rivayetine göredir. Sıradan uzun ünlüler renklendirilmez. Renkler okumaya yardımcıdır, bir hocadan öğrenmenin yerini tutmaz.
+[1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
+  = Yeryüzü üzerinden Kâbe’ye giden en kısa yolun yönü.
+[1033] The evening before
+  = Önceki akşam
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = Yeşil çizgi, küre üzerindeki en kısa yoldur; bu yüzden düz haritada eğri görünür. Mac’inizde pusula olmadığından bu açıyı bir pusulayla ya da iPhone’unuzdaki veya saatinizdeki Urooj kıble ekranıyla kullanın.
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = Rehberler önce mezhebinizin görüşünü, altında da diğerlerini gösterir. Hanefi seçimi ikindi için daha geç vakti de ayarlar. Bunu istediğiniz zaman Ayarlar'dan değiştirebilirsiniz.
+[1036] The last third of the night has begun.
+  = Gecenin son üçte biri başladı.
+[1037] The middle of the night is at %@.
+  = Gecenin ortası: %@.
+[1038] The next iqamah at your masjid, from Masjidbox.
+  = Caminizdeki sonraki kamet, Masjidbox’tan.
+[1039] The next prayer with a live countdown.
+  = Canlı geri sayımla sıradaki namaz.
+[1040] The purchase couldn't be completed. Please try again.
+  = Satın alma işlemi tamamlanamadı. Lütfen tekrar deneyin.
+[1041] The purchase didn't go through. Please try again.
+  = Satın alma gerçekleşmedi. Lütfen tekrar deneyin.
+[1042] The sun's path in the sky
+  = Güneşin gökyüzündeki yolu
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = Tecvid renkleri quran-tajweed (CC BY 4.0) kaynağından alınmış, Urooj tarafından birkaç düzeltmeyle bu metne uyarlanmıştır.
+[1044] The text could not be loaded.
+  = Metin yüklenemedi.
+[1045] The timetable has run out. Add the new month's.
+  = Vakit çizelgesinin süresi doldu. Yeni ayın çizelgesini ekleyin.
+[1046] The translation couldn't be saved on this device.
+  = Meal bu cihaza kaydedilemedi.
+[1047] Then %@ at %@
+  = Ardından %1$@: %2$@
+[1048] There is no god but Allah
+  = Allah’tan başka ilah yoktur
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = Allah’tan başka ilah yoktur; O tektir, ortağı yoktur. Mülk O’nundur, hamd O’na mahsustur ve O her şeye kadirdir.
+[1050] There is no god but Allah.
+  = Allah’tan başka ilah yoktur.
+[1051] There is no power and no strength except through Allah
+  = Güç ve kuvvet ancak Allah’ın yardımıyladır
+[1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
+  = Panoda görüntü veya tablo yok. Önce bir web sayfasından ya da ekran görüntüsünden bir vakit çizelgesi kopyalayın.
+[1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
+  = Bu tarihler geçmişte veya iki aydan daha ileride olduğu için saklanmayacak. Ayı ve yılı kontrol edin.
+[1054] These may not answer your question exactly; the guides may not cover it yet.
+  = Bunlar sorunuzu tam olarak yanıtlamayabilir; rehberler bu konuyu henüz kapsamıyor olabilir.
+[1055] They're right
+  = Doğru
+[1056] Third testimony
+  = Üçüncü şahadet
+[1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
+  = Bu işlem hesaplama yöntemini ve gösterilen vakitleri değiştirir. Dakika ayarlamalarınız korunur.
+[1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
+  = Bu işlem hesaplama yöntemini ve gösterilen vakitleri değiştirir. Vakit ayarlamalarınız korunur.
+[1059] This device can't show the camera view.
+  = Bu cihaz kamera görüntüsünü gösteremiyor.
+[1060] This guide doesn't record a %@ position on this.
+  = Bu rehberde bu konuda %@ mezhebinin görüşü yer almıyor.
+[1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
+  = Bu, geliştiriciye emeği için isteğe bağlı bir hediyedir. Sadaka değildir, zekât da değildir.
+[1062] This is an optional gift to the developer for his work. It is not zakat.
+  = Bu, geliştiriciye emeği için isteğe bağlı bir hediyedir. Zekât değildir.
+[1063] This is my masjid
+  = Bu benim camim
+[1064] This masjid is no longer on Masjidbox.
+  = Bu cami artık Masjidbox’ta yok.
+[1065] This month
+  = Bu ay
+[1066] This translation couldn't be verified, so it isn't shown.
+  = Bu meal doğrulanamadığı için gösterilmiyor.
+[1067] This year
+  = Bu yıl
+[1068] Three more designs for the Home Screen widgets.
+  = Ana Ekran widget’ları için üç tasarım daha.
+[1069] Time
+  = Saat
+[1070] Time for Fajr
+  = Sabah namazı vakti
+[1071] Times are wrong
+  = Vakitler yanlış
+[1072] Times from Masjidbox
+  = Vakitler Masjidbox’tan
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = Diğer Urooj kullanıcılarının bu cami için paylaştığı vakitler. Kendi vakit çizelgeleriniz her zaman önceliklidir. Paylaşılan vakitlerin doğru kalmasına yardımcı olmak için onları onaylayın veya bildirin.
+[1074] Times shared
+  = Paylaşılan vakitler
+[1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
+  = Bu sürümde topluluk paylaşımı açıldığında diğer Urooj kullanıcılarının paylaştığı vakitler burada görünecek.
+[1076] Times unavailable
+  = Vakitler kullanılamıyor
+[1077] Times until
+  = Vakitlerin bitişi
+[1078] Times: Masjidbox
+  = Vakitler: Masjidbox
+[1079] Timetable until %@
+  = %@ tarihine kadar vakit çizelgesi
+[1080] Tips unlock nothing; they are simply thanks.
+  = Bahşişler hiçbir şeyin kilidini açmaz; yalnızca bir teşekkürdür.
+[1081] To make up
+  = Kaza edilecek
+[1082] Today's Prayers
+  = Bugünün Namazları
+[1083] Today's date in the Islamic calendar.
+  = Hicri takvimde bugünün tarihi.
+[1084] Today's sky follows the real sun where you are, minute by minute.
+  = Bugün ekranındaki gökyüzü, bulunduğunuz yerdeki gerçek güneşi dakika dakika takip eder.
+[1085] Today's total is kept.
+  = Bugünkü toplam korunur.
+[1086] Today, %@
+  = Bugün, %@
+[1087] Today: %@
+  = Bugün: %@
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = Bugün: %@ (İmsak %@, Güneş %@)
+[1089] Today: %lld
+  = Bugün: %lld
+[1090] Tomorrow is an excused day, so the alarm won't ring.
+  = Yarın mazeretli bir gün, bu yüzden alarm çalmayacak.
+[1091] Tomorrow, %@
+  = Yarın, %@
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = Yarın: %@ (İmsak %@, Güneş %@)
+[1093] Tonight's moon and how much of it is lit.
+  = Bu geceki ay ve ne kadarının aydınlık olduğu.
+[1094] Top: adhan · bottom: iqamah.
+  = Üst: ezan · alt: kamet.
+[1095] Total
+  = Toplam
+[1096] Tracking is limited
+  = Takip sınırlı
+[1097] Traditional (rhumb line)
+  = Geleneksel (loksodrom)
+[1098] Translator's notes
+  = Mütercimin notları
+[1099] Travel
+  = Yolculuk
+[1100] Travel notice
+  = Yolculuk notu
+[1101] Turn left %lld°
+  = %lld° sola dönün
+[1102] Turn right %lld°
+  = %lld° sağa dönün
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = Sorunuzu kendi cümlelerinizle yazın; Urooj, rehberlerde buna cevap veren bölümleri mezhebinizin görüşü önde olacak şekilde bulur. Rehberlerin kendisi herkes için ücretsiz kalır.
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = Sorunuzu kendi cümlelerinizle yazın, örneğin "Uyumak abdesti bozar mı?"; Urooj, rehberlerde buna cevap veren bölümleri mezhebinizin görüşü önde olacak şekilde bulur.
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Alarmlara izin verilene kadar uyandırma alarmı bir bildirimdir ve telefonunuz sessizdeyken çalmaz.
+[1106] Urooj chime
+  = Urooj zil sesi
+[1107] Urooj guides: topic suggestion
+  = Urooj rehberleri: konu önerisi
+[1108] Urooj is free, with no ads, ever, and everything that helps you pray stays free. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj ücretsizdir, hiçbir zaman reklam içermez ve namaz kılmanıza yardımcı olan her şey ücretsiz kalır. İşinize yarıyorsa geliştirilmesine destek olabilir, teşekkür olarak birkaç ekstra alabilirsiniz.
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj ücretsizdir ve hiçbir zaman reklam içermez. Rehberlerin tamamı ve Kur'an dahil, namaz için gereken her şey herkes için ücretsiz kalır. İşinize yarıyorsa geliştirilmesine destek olabilir, teşekkür olarak birkaç ekstra alabilirsiniz.
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Urooj, zenit yani güneşin en yüksek noktası demektir. Öğle, güneşin bu noktayı geçtiği zeval anında başlar; bu yüzden urooj-o-zawāl bir namaz vaktini belirleyen anın adıdır. Kelime aynı zamanda yükseliş anlamına gelir ve beş vakit namazın farz kılındığı gece yolculuğu Miraç ile aynı kökten gelir.
+[1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
+  = Urooj her sütunu hesaplanan vakitlerle karşılaştırarak bir namazla eşleştirdi. Yanlış görünenleri değiştirin.
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Urooj, bu caminin vakit çizelgesinde yer alan ezan vakitlerini kullanır, kalan vakitleri hesaplar. Çizelgede yer alan bir vakit, hesaplanan vakitten büyük ölçüde farklıysa kullanılmaz.
+[1113] Urooj · zawāl %@
+  = Urooj · zeval %@
+[1114] Use
+  = Kullan
+[1115] Use My Location
+  = Konumumu Kullan
+[1116] Use my current location
+  = Geçerli konumumu kullan
+[1117] Use this masjid's adhan times  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Bu caminin ezan vakitlerini kullan
+[1118] Use times
+  = Vakitleri kullan
+[1119] Use watch location
+  = Saatin konumunu kullan
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = Sabah için “Ezan kaydım” seçildiğinde Sabah vaktinde kullanılır. Bir kayıt içe aktarmazsanız genel kayıt kullanılır.
+[1121] Used on days the timetable doesn't cover.
+  = Vakit çizelgesinin kapsamadığı günlerde kullanılır.
+[1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.
+  = Konum kullanılamadığı için manyetik kuzey kullanılıyor; yön birkaç derece sapabilir.
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = En yakın yeri esas alan yöntemi benimseyenler arasında Suudi Arabistan Büyük Âlimler Heyeti, AMJA ve Seyyid Sîstânî de vardır. Yüksek enlem rehberinde hangi yöntemi kimlerin benimsediği belirtilir.
+[1124] Uthmani
+  = Osmanî
+[1125] Uthmani with tajweed
+  = Osmanî, tecvid renkleriyle
+[1126] Version
+  = Sürüm
+[1127] Wake me
+  = Beni uyandır
+[1128] Wake-up alarm
+  = Uyandırma alarmı
+[1129] What supporting includes
+  = Destekçilere sunulanlar
+[1130] When the sun doesn't rise or set
+  = Güneş doğmadığında veya batmadığında
+[1131] Where do you pray?
+  = Nerede namaz kılıyorsunuz?
+[1132] White
+  = Beyaz
+[1133] Why another prayer app?
+  = Neden bir namaz uygulaması daha?
+[1134] Why “Urooj”?
+  = Neden “Urooj”?
+[1135] Widget designs
+  = Widget tasarımları
+[1136] Widget style
+  = Widget stili
+[1137] Widgets & Apple Watch
+  = Widget’lar ve Apple Watch
+[1138] Widgets & complications
+  = Widget’lar ve komplikasyonlar
+[1139] Word-by-word highlighting
+  = Kelime kelime vurgulama
+[1140] Word-by-word highlighting is a Supporter extra.
+  = Kelime kelime vurgulama, bir Destekçi ayrıcalığıdır.
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = Güneşin konumundan, yönteminizin %@° alacakaranlık açısıyla anlık olarak hesaplandı. Bugünün vakitleri yüksek enlem kuralınızı (%@) kullanır.
+[1142] Written, but not pronounced when you read on.
+  = Yazılıdır, ancak durmadan okumaya devam edildiğinde okunmaz.
+[1143] Wrong masjid
+  = Yanlış cami
+[1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
+  = Yasser al-Dosari'nin 1425 teravih kayıtları da aynı şekilde yaldosry.com'un sunucusundan (media.altilawat.com) çalınır.
+[1145] Year
+  = Yıl
+[1146] Year overview
+  = Yıllık genel bakış
+[1147] You can choose your own adhan recording in Settings › Notifications.
+  = Kendi ezan kaydınızı Ayarlar › Bildirimler’den seçebilirsiniz.
+[1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
+  = Bu namazı %@ sonrasında işaretleyebilirsiniz
+[1149] You can suggest it as a topic for a future update.
+  = Bunu gelecek bir güncelleme için konu olarak önerebilirsiniz.
+[1150] You're a Supporter
+  = Bir Destekçisiniz
+[1151] You're travelling
+  = Yolculuktasınız
+[1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
+  = Başlatıcınızın yeni simgeyi göstermesi biraz zaman alabilir. Urooj ana ekranınızdan kaybolursa uygulama listesinden yeniden ekleyin.
+[1153] Your location
+  = Konumunuz
+[1154] Your location could not be found right now. Try again, or choose a city.
+  = Konumunuz şu anda bulunamadı. Tekrar deneyin veya bir şehir seçin.
+[1155] Your purchase is pending. The extras unlock as soon as it's complete.
+  = Satın alımınız beklemede. Tamamlanır tamamlanmaz ekstraların kilidi açılır.
+[1156] Your purchase is waiting for approval. The extras unlock as soon as it's approved.
+  = Satın alımınız onay bekliyor. Onaylanır onaylanmaz ekstraların kilidi açılır.
+[1157] Your purchases have been restored.
+  = Satın alımlarınız geri yüklendi.
+[1158] Zenith today %.0f°
+  = Bugün zenit %.0f°
+[1159] e.g. women's entrance, parking
+  = ör. kadınlar girişi, otopark
+[1160] from %@
+  = %@ itibarıyla
+[1161] full darkness %@
+  = tam karanlık %@
+[1162] of %@
+  = Hedef: %@
+[1163] of %lld
+  = Hedef: %lld
+[1164] twilight never ends
+  = alacakaranlık hiç bitmiyor
+[1165] webcal:// or https:// link
+  = webcal:// veya https:// bağlantısı
+[1166] ×%@
+  = ×%@
+[1167] ×%lld
+  = ×%lld
+[1168] “Leave for the masjid” reminders
+  = “Camiye doğru yola çık” hatırlatmaları
+[1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
+  = ★ caminizi gösterir: kamet vakitleri Bugün ekranında görünür ve “yola çık” hatırlatmalarını belirler.

@@ -1,0 +1,970 @@
+[685] In the Arabic text
+  = Араб мәтінінде
+[686] In the translation
+  = Аудармада
+[687] IndoPak
+  = IndoPak
+[688] Iqamah
+  = Қамат
+[689] Iqamah %@
+  = Қамат %@
+[690] Iqamah at %1$@ is at %2$@.
+  = Қамат (%1$@): %2$@.
+[691] Iqamah for the whole period
+  = Бүкіл кезеңге арналған қамат
+[692] Iqamah times
+  = Қамат уақыттары
+[693] Iqamah times at %@
+  = Қамат уақыттары: %@
+[694] Iqlab
+  = Иқлаб
+[695] Isha begins after Maghrib, which today is at %@.
+  = Құптан Ақшамнан кейін басталады. Бүгін Ақшам уақыты — %@.
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = Құптан Ақшамнан кейін басталады. Бүгін Ақшам уақыты — %1$@. Қамат (%2$@): %3$@.
+[697] Isha begins at %@.
+  = Құптан басталу уақыты: %@.
+[698] Isha ends at
+  = Құптан аяқталатын уақыт
+[699] Islamic midnight is at %@.
+  = Шариғи түн ортасы: %@.
+[700] It is time for %@ · %@
+  = %1$@ уақыты кірді · %2$@
+[701] It is time for %@ · %@ · Iqamah at %@ %@
+  = %1$@ уақыты кірді · %2$@ · Қамат (%3$@): %4$@
+[702] It isn't time for %@ yet.
+  = %@ уақыты әлі кірген жоқ.
+[703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
+  = Тирмизи 2035, дәрежесі хасан (Darussalam)
+[704] Jamāʿah
+  = Жамағат
+[705] Journey time
+  = Жол уақыты
+[706] Journey time sets the “leave by” reminder before each iqamah.
+  = Жол уақыты әр қамат алдындағы «шығатын уақыт» еске салғышын белгілейді.
+[707] Jumuʿah %@
+  = Жұма %@
+[708] Jumuʿah %lld
+  = Жұма %lld
+[709] Jumuʿah and Asr
+  = Жұма мен Екінті
+[710] June solstice
+  = Маусымдағы күн тоқырауы
+[711] Keep while excused
+  = Себепті күндерде де қалдыру
+[712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
+  = Мәзір жолағындағы кері санақты және намаз хабарландыруларын кестеге сай ұстайды.
+[713] La hawla wa la quwwata illa billah
+  = Лә хәулә уә лә қууәтә иллә билләһ
+[714] La ilaha illallah
+  = Лә иләһә иллаллаһ
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = Лә иләһә иллаллаһу уахдаһу лә шарикә ләһ, ләһул-мулку уә ләһул-хамд, уә һуә ғалә кулли шәй-ин қадир
+[716] Large
+  = Үлкен
+[717] Larger
+  = Үлкенірек
+[718] Larger Arabic text
+  = Араб мәтінін үлкейту
+[719] Largest
+  = Ең үлкен
+[720] Last day
+  = Соңғы күн
+[721] Late
+  = Кешігіп
+[722] Leave a tip
+  = Шайпұл қалдыру
+[723] Leave for %@
+  = Мешітке шығыңыз: %@
+[724] Left %lld°
+  = Солға %lld°
+[725] Lifetime Family
+  = Өмірлік Отбасылық
+[726] Lifetime Supporter
+  = Өмірлік Демеуші
+[727] Living Sky
+  = Тірі аспан
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = Жергілікті сағат уақыты, сондықтан жазғы/қысқы уақытқа ауысқанда сызықтар секіреді. %@° ендікте жоғары ендік ережесі жазғы Таң мен Құптанды қисынды шекте ұстайды.
+[729] Locating…
+  = Орналасу анықталуда…
+[730] Location access is off. You can turn it on in Settings, or choose a city instead.
+  = Орналасуға рұқсат өшірулі. Оны Параметрлерде қоса аласыз немесе оның орнына қаланы таңдаңыз.
+[731] Lock Screen countdown
+  = Құлып экранындағы кері санақ
+[732] Log prayer
+  = Намазды белгілеу
+[733] Logs one of today's prayers as prayed on time.
+  = Бүгінгі намаздардың бірін уақытында оқылды деп белгілейді.
+[734] Logs the current prayer as prayed on time.
+  = Ағымдағы намазды уақытында оқылды деп белгілейді.
+[735] Logs the current prayer in Urooj.
+  = Ағымдағы намазды Urooj қолданбасында белгілейді.
+[736] Looking for shared times…
+  = Бөлісілген уақыттар ізделуде…
+[737] Madani pages
+  = Мәдина мұсхафының беттері
+[738] Madd before a hamza
+  = Хәмза алдындағы мәд
+[739] Madd before a stop
+  = Тоқтау алдындағы мәд
+[740] Madd with a small letter
+  = Кіші әріпті мәд
+[741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
+  = Канаданың Эдмонтон қаласындағы Maaz Ahmad Shaikh жасаған.
+[742] Made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada.
+  = Канаданың Эдмонтон қаласындағы тәуелсіз әзірлеуші Maaz Ahmad Shaikh жасаған.
+[743] Maghrib and Isha
+  = Ақшам мен Құптан
+[744] Makkah
+  = Мекке
+[745] Manage subscription
+  = Жазылымды басқару
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = Көптеген намаз қолданбалары өз шығынын жарнама немесе деректер жинау арқылы өтейді. Urooj қолданбасында олардың ешқайсысы жоқ: ол тегін, аккаунт қажет етпейді және намаз уақыттарыңыз бен трекер жазбаларыңызды құрылғыңызда сақтайды. Ол сүнни және шиа мұсылмандарына қызмет етеді, 32 тілде қолжетімді, ал нұсқаулықтары дереккөздеріне сілтеме жасайды. Оны демеушілер қолдап отыр.
+[747] Mark Current Prayer as Prayed
+  = Ағымдағы намазды оқылды деп белгілеу
+[748] Mark Prayed
+  = Оқылды деп белгілеу
+[749] Mark Prayer as Prayed
+  = Намазды оқылды деп белгілеу
+[750] Mark as prayed
+  = Оқылды деп белгілеу
+[751] Mark prayed
+  = Белгілеу
+[752] Mark your prayers in the tracker and your statistics will appear here.
+  = Трекерде намаздарыңызды белгілеңіз, статистикаңыз осында шығады.
+[753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
+  = Намаздарыңызды «Бүгін» бетінде немесе трекерде белгілеңіз, статистикаңыз осында шығады.
+[754] Marked %@ as prayed.
+  = %@ намазы оқылды деп белгіленді.
+[755] Marked %@ as prayed. May Allah accept it.
+  = %@ намазы оқылды деп белгіленді. Алла қабыл етсін.
+[756] Masjid
+  = Мешіт
+[757] Masjid calendar link
+  = Мешіт күнтізбесінің сілтемесі
+[758] Masjid data provided by Masjidbox
+  = Мешіт деректерін Masjidbox ұсынды
+[759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
+  = Мешіттердің орналасуы Apple Maps қызметінен алынады. Әр мешіттің уақыттарын оның кестесін сканерлеу немесе күнтізбе сілтемесіне жазылу арқылы қосыңыз.
+[760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
+  = Мешіттердің орналасуы Apple Maps қызметінен алынады. Уақыттар мешіттің кестесінен не күнтізбе сілтемесінен немесе оларды бөліскен басқа Urooj пайдаланушыларынан алынады.
+[761] Masjid name or city
+  = Мешіт атауы немесе қала
+[762] Masjids
+  = Мешіттер
+[763] May Allah reward you with good
+  = Алла сізге қайырлы сый берсін
+[764] Meaning given in summary; see the reference for a full translation.
+  = Мағынасы қысқаша берілген; толық аудармасын сілтемеден қараңыз.
+[765] Merged into the next letter with a nasal sound.
+  = Мұрын дыбысымен келесі әріпке қосылады.
+[766] Merged into the next letter with no nasal sound.
+  = Мұрын дыбысынсыз келесі әріпке қосылады.
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = Әдістер Таң мен Ақшамға қолданылатын бұрыштар бойынша ерекшеленеді. Өз мәржағыңызға немесе жергілікті орталығыңызға еріңіз.
+[768] Middle of the night in %@ minutes
+  = Түннің ортасына %@ минут қалды
+[769] Minimal
+  = Қарапайым
+[770] Minutes after adhan
+  = Азаннан кейінгі минут
+[771] Minutes after start
+  = Басталғаннан кейінгі минут
+[772] Moon
+  = Ай
+[773] Moon %lld%%
+  = Ай %lld%%
+[774] Moon Phase
+  = Ай фазасы
+[775] More %@
+  = %@: көбейту
+[776] More of the sun
+  = Күн туралы көбірек
+[777] Most Muslims in North America face north-east, along the shortest path over the globe. A minority face east or south-east, following a constant compass direction (rhumb line) as on a flat map. Urooj shows the shortest path by default.
+  = Солтүстік Америкадағы мұсылмандардың көбі жер шары бойынша ең қысқа жолмен солтүстік-шығысқа бет бұрады. Азшылық жалпақ картадағыдай тұрақты компас бағытымен (локсодромия) шығысқа немесе оңтүстік-шығысқа бет бұрады. Urooj әдепкі бойынша ең қысқа жолды көрсетеді.
+[778] Move more slowly
+  = Баяуырақ қозғалтыңыз
+[779] Move your iPhone slowly to start
+  = Бастау үшін iPhone-ды баяу қозғалтыңыз
+[780] Move your phone in a figure-eight to calibrate the compass.
+  = Компасты калибрлеу үшін телефонды сегіз санының пішінімен қозғаңыз.
+[781] Moved to 5 minutes before sunrise
+  = Күн шығуынан 5 минут бұрынға жылжытылды
+[782] Moved to 5 minutes before sunrise.
+  = Күн шығуынан 5 минут бұрынға жылжытылды.
+[783] Moved to the start of Fajr.
+  = Таң уақытының басына жылжытылды.
+[784] Moved to when Fajr begins
+  = Таң кіретін уақытқа жылжытылды
+[785] Mushaf style
+  = Мұсхаф түрі
+[786] My Fajr adhan recording
+  = Таңға арналған азан жазбам
+[787] My adhan recording
+  = Азан жазбам
+[788] My masjids
+  = Менің мешіттерім
+[789] NEXT
+  = КЕЛЕСІ
+[790] Nafilah after
+  = Соңындағы нәпіл
+[791] Nafilah before
+  = Алдындағы нәпіл
+[792] Najaf
+  = Нәжәф
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = Нәжәф, Лева немесе Тегеран әдістері, қызыл шапақ кеткеннен кейінгі Ақшам, түн ортасы және имсак
+[794] Name
+  = Атауы
+[795] Nearby
+  = Жақын маңда
+[796] Necessary madd
+  = Мәдду лазим
+[797] New day begins at Maghrib
+  = Жаңа күн Ақшамнан басталады
+[798] Next Prayer
+  = Келесі намаз
+[799] Next iqamah
+  = Келесі қамат
+[800] Next page
+  = Келесі бет
+[801] Next phrase
+  = Келесі зікір сөзі
+[802] Night Crescent
+  = Түнгі жарты ай
+[803] No Supporter purchases were found for this account.
+  = Бұл аккаунтта Демеуші сатып алулары табылмады.
+[804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
+  = Күн нөмірлері табылмады, сондықтан жолдар айдың 1-і, 2-сі, 3-і … деп алынды.
+[805] No make-up
+  = Қазасы жоқ
+[806] No masjids found nearby on Apple Maps.
+  = Apple Maps жақын маңнан мешіт таппады.
+[807] No masjids found.
+  = Мешіт табылмады.
+[808] No one has shared this masjid's times yet. Add its timetable and share it to help others.
+  = Бұл мешіттің уақыттарымен әлі ешкім бөліспеген. Басқаларға көмектесу үшін оның кестесін қосып, бөлісіңіз.
+[809] No places found. Try adding the province or country.
+  = Ештеңе табылмады. Облысты немесе елді қосып көріңіз.
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = Намаз уақыттары танылмады. Бүкіл кесте көрінетін анығырақ фото түсіріп көріңіз.
+[811] No prayers logged yet
+  = Әзірге белгіленген намаз жоқ
+[812] No purchases were found for this Google account.
+  = Бұл Google аккаунтында сатып алулар табылмады.
+[813] No text was found. Try a sharper, well-lit photo of the whole table.
+  = Мәтін табылмады. Бүкіл кестенің анығырақ әрі жақсы жарықтандырылған фотосын түсіріп көріңіз.
+[814] No times entered yet
+  = Уақыттар әлі енгізілмеген
+[815] None
+  = Жоқ
+[816] Noon
+  = Тал түс
+[817] Not now
+  = Қазір емес
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = Азанның да, қаматтың да бөлігі емес; Аллаға жақындау ниетімен екінші куәліктен кейін айту ұсынылады (Систани, Islamic Laws, 905-мәселе; Минһаж ас-Салихин).
+[819] Not pronounced
+  = Оқылмайды
+[820] Not set
+  = Орнатылмаған
+[821] Not used
+  = Қолданылмайды
+[822] Not yet time
+  = Әлі уақыты емес
+[823] Notifications
+  = Хабарландырулар
+[824] Notifications are off for Urooj. Open Settings
+  = Urooj үшін хабарландырулар өшірулі. Параметрлерді ашу
+[825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
+  = Urooj үшін хабарландырулар өшірулі. Оларды Жүйе параметрлері › Хабарландырулар › Urooj бөлімінде қосыңыз.
+[826] Now
+  = Қазір
+[827] Number
+  = Саны
+[828] Nun or tanwin read as a mim before ba, with a nasal sound.
+  = Нун немесе тәнуин ба әрпінің алдында мұрын дыбысымен мим болып оқылады.
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = Уа, Алла! Мұхаммедке және Мұхаммедтің әулетіне салауат жібер
+[830] OK
+  = OK
+[831] Off
+  = Өшірулі
+[832] On
+  = Қосулы
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = Жұма күндері бірінші Жұма уақыты Бесіннің қаматын алмастырады.
+[834] On the day
+  = Сол күні
+[835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Бұл iOS нұсқасында оятқыш тек хабарландыру болады және телефон дыбыссыз режимде болса шырылдамайды.
+[836] On time
+  = Уақытында
+[837] One set of iqamah times
+  = Бір жиынтық қамат уақыттары
+[838] Ongoing
+  = Жалғасуда
+[839] Open Urooj
+  = Urooj қолданбасын ашу
+[840] Open Urooj on your iPhone to sync your location and settings.
+  = Орналасуыңыз бен параметрлеріңізді синхрондау үшін iPhone-да Urooj қолданбасын ашыңыз.
+[841] Open Urooj to set your location
+  = Орналасуыңызды орнату үшін Urooj қолданбасын ашыңыз
+[842] Open Urooj to set your location first.
+  = Алдымен орналасуыңызды орнату үшін Urooj қолданбасын ашыңыз.
+[843] Open Urooj to set your location.
+  = Орналасуыңызды орнату үшін Urooj қолданбасын ашыңыз.
+[844] Open Urooj when I log in
+  = Жүйеге кіргенде Urooj қолданбасын ашу
+[845] Open in Calendar
+  = Күнтізбеде ашу
+[846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
+  = Уақыттарды Күнтізбеге қосу үшін файлды ашыңыз. Кеңес: кейін бәрін бірге жасыру не жою үшін оларды жаңа күнтізбеге импорттаңыз.
+[847] Opens Ask the guides, to find what Urooj's guides say about a question.
+  = Urooj нұсқаулықтары бір сұрақ туралы не дейтінін білу үшін «Нұсқаулықтардан сұрау» бетін ашады.
+[848] Opens the tasbeeh counter.
+  = Тәспі санағышын ашады.
+[849] Options
+  = Опциялар
+[850] Other Urooj users who add %@ get these times automatically. Your name isn't shared.
+  = %@ мешітін қосқан басқа Urooj пайдаланушылары бұл уақыттарды автоматты түрде алады. Атыңыз бөлісілмейді.
+[851] Out of date
+  = Ескірген
+[852] Page %lld
+  = %lld-бет
+[853] Page colour
+  = Бет түсі
+[854] Paste image or table
+  = Сурет не кестені қою
+[855] Pause prayer alerts while excused
+  = Себепті күндерде намаз хабарландыруларын тоқтата тұру
+[856] Period
+  = Кезең
+[857] Phrase
+  = Зікір сөзі
+[858] Phrase %lld of %lld
+  = Зікір сөзі %lld (барлығы %lld)
+[859] Pick a date
+  = Күнді таңдаңыз
+[860] Pick a date…
+  = Күнді таңдаңыз…
+[861] Play from %@
+  = %@ аятынан бастап ойнату
+[862] Play from here
+  = Осы жерден ойнату
+[863] Play surah from the start
+  = Сүрені басынан ойнату
+[864] Playback position
+  = Ойнату орны
+[865] Playback speed
+  = Ойнату жылдамдығы
+[866] Point at something with more detail, then at the sky
+  = Алдымен егжей-тегжейі көбірек нәрсеге, содан кейін аспанға бағыттаңыз
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = Полярлық түн: күн шықпайды, түсте тек іңір болады
+[868] Pray before Maghrib (%@).
+  = Ақшамға дейін оқыңыз (%@).
+[869] Prayed
+  = Оқылды
+[870] Prayed together
+  = Біріктіріп оқылды
+[871] Prayer
+  = Намаз
+[872] Prayer Countdown
+  = Намазға кері санақ
+[873] Prayer Time
+  = Намаз уақыты
+[874] Prayer Time Ring
+  = Намаз уақыты сақинасы
+[875] Prayer times by the four schools' methods
+  = Төрт мәзһабтың әдістері бойынша намаз уақыттары
+[876] Prayer times could not be calculated for this place and date.
+  = Бұл орын мен күн үшін намаз уақыттарын есептеу мүмкін болмады.
+[877] Prayer times provided by Masjidbox
+  = Намаз уақыттарын Masjidbox ұсынды
+[878] Prayer times through %@
+  = %@ жыл бойғы намаз уақыттары
+[879] Prayer times – %@
+  = Намаз уақыттары – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = Намаз уақыттары, күн жолы және құбыла — бәрі Mac құрылғыңызда есептеледі.
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = Трекеріңізде «Оқылмады, қазасы жоқ» деп белгіленген намаздар мұнда қосылмайды.
+[882] Prayers on these days are not counted as missed.
+  = Бұл күндердегі намаздар оқылмаған деп саналмайды.
+[883] Preset
+  = Дайын үлгі
+[884] Preview Urooj chime
+  = Urooj сигналын тыңдау
+[885] Previous page
+  = Алдыңғы бет
+[886] Previous phrase
+  = Алдыңғы зікір сөзі
+[887] Prices couldn't be loaded right now. Check your connection, then try again.
+  = Бағаларды қазір жүктеу мүмкін болмады. Байланысыңызды тексеріп, қайталап көріңіз.
+[888] Purchases couldn't be restored. Please try again.
+  = Сатып алуларды қалпына келтіру мүмкін болмады. Қайталап көріңіз.
+[889] Purchases need the Google Play Store.
+  = Сатып алу үшін Google Play Store қажет.
+[890] Qalqalah
+  = Қалқала
+[891] Qibla · Makkah
+  = Құбыла · Мекке
+[892] Quit
+  = Шығу
+[893] Ramadan · this month
+  = Рамазан · осы ай
+[894] Reading options
+  = Оқу баптаулары
+[895] Reading timetable…
+  = Кесте оқылуда…
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = Тиләуаттар mp3quran.net сайтынан немесе офлайн тыңдау үшін сақтаған сүрелеріңізден ойнатылады. mp3quran.net бұл сұрауды кез келген сайтқа кіру сияқты көреді; Urooj сіз туралы ештеңе қоспайды.
+[897] Reciters and saved surahs
+  = Қарилар және сақталған сүрелер
+[898] Reminder before
+  = Алдын ала еске салу
+[899] Reminders
+  = Еске салғыштар
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = Екі намаз үшін де еске салғыштар Бесін мен Ақшамда келеді.
+[901] Remove
+  = Жою
+[902] Remove masjid
+  = Мешітті жою
+[903] Remove timetable
+  = Кестені жою
+[904] Replace recording…
+  = Жазбаны ауыстыру…
+[905] Report a problem
+  = Мәселе туралы хабарлау
+[906] Report an error
+  = Қате туралы хабарлау
+[907] Reset
+  = Нөлдеу
+[908] Reset all
+  = Барлығын қалпына келтіру
+[909] Reset the count?
+  = Санақты нөлдеу керек пе?
+[910] Reset the counter?
+  = Санағышты нөлдеу керек пе?
+[911] Restore purchases
+  = Сатып алуларды қалпына келтіру
+[912] Results
+  = Нәтижелер
+[913] Rhumb line: %@
+  = Локсодромия: %@
+[914] Right %lld°
+  = Оңға %lld°
+[915] Rings even when your phone is on silent.
+  = Телефон дыбыссыз режимде болса да шырылдайды.
+[916] Rounds: %@
+  = Айналым: %@
+[917] Rounds: %lld
+  = Айналым: %lld
+[918] Salat al-Layl
+  = Салатул-ләйл
+[919] Save
+  = Сақтау
+[920] Save for offline listening
+  = Офлайн тыңдау үшін сақтау
+[921] Saved for offline listening
+  = Офлайн тыңдау үшін сақталды
+[922] Saved surahs: %lld
+  = Сақталған сүрелер: %lld
+[923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
+  = Мешіттің айлық кестесін сканерлеңіз не суретке түсіріңіз немесе оның PDF файлын не скриншотын таңдаңыз. Urooj оны құрылғыңызда оқып, тексеруіңіз үшін әр күннің азаны мен қаматын толтырады.
+[924] Scan with camera
+  = Камерамен сканерлеу
+[925] Scanned timetable
+  = Сканерленген кесте
+[926] Searching Apple Maps…
+  = Apple Maps ішінде ізделуде…
+[927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
+  = Сөз уақыттары бар тиләуаттарда әр сөз оқылып жатқанда белгіленіп тұрғанын көріңіз, ал сөзді түртіп, сол жерден ойнатыңыз. Барлық тиләуаттар мен аяттарды белгілеу бәріне тегін болып қала береді.
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = Күн жолын камераңыз арқылы көріңіз, жылдың кез келген күнін қараңыз және намаз уақыттарының жыл бойы қалай өзгеретінін көріңіз. Бүгінгі күн циферблаты барлығына тегін.
+[929] Selected
+  = Таңдалды
+[930] Separate alert for %@
+  = %@ үшін жеке хабарландыру
+[931] Set %@ as home
+  = %@ орнын үй ретінде орнату
+[932] Set regular times
+  = Тұрақты уақыттарды орнату
+[933] Settings…
+  = Параметрлер…
+[934] Shadow
+  = Көлеңке
+[935] Share with others at this masjid
+  = Осы мешіттегі басқалармен бөлісу
+[936] Shared by the community
+  = Қауым бөліскен
+[937] Shared times need their iCloud indexes set up (see README, Community-shared masjid times).
+  = Бөлісілген уақыттар үшін iCloud индекстерін баптау қажет (README, Community-shared masjid times бөлімін қараңыз).
+[938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
+  = Кез келген уақытты 30 минутқа дейін жылжытыңыз, мысалы мешітіңіздің кестесіне сәйкестендіру үшін.
+[939] Show beyond
+  = Қашықтық шегі
+[940] Show translation
+  = Аудармасын көрсету
+[941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
+  = Трекерде бес намаздың астында көрсетіледі. Осы құрылғыда және, бар болса, оның сақтық көшірмесінде сақталады.
+[942] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island each time you open Urooj. To start it automatically, add “Start Prayer Countdown” to a Shortcuts automation.
+  = Urooj ашылған сайын келесі намазға дейінгі кері санақты құлып экраны мен Dynamic Island ішінде көрсетеді. Оны автоматты түрде бастау үшін Жылдам пәрмендер автоматтандыруына «Намазға кері санақты бастау» әрекетін қосыңыз.
+[943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
+  = Келесі намазға дейінгі кері санақты құлып экраны мен Dynamic Island ішінде көрсетеді.
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = Үйден алыс болғанда «Бүгін» бетінде ескертпе көрсетеді. Urooj намазды қысқарту не біріктіру туралы үкім бермейді.
+[945] Sign in to iCloud in Settings to share times.
+  = Уақыттармен бөлісу үшін Параметрлерде iCloud жүйесіне кіріңіз.
+[946] Since %@
+  = %@ бастап
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = Систанидің АҚШ-тағы кеңсесі (I.M.A.M.) қалағандар сақтық үшін Таң намазын шамамен 15 минутқа кешіктіре алатынын айтады.
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = Систани, Islamic Laws, 904-мәселе (https://www.sistani.org/english/book/48/2228/) және Минһаж ас-Салихин, 1-том (https://www.sistani.org/arabic/book/23720/4637/)
+[949] Sky
+  = Аспан
+[950] Sky, Minimal and Calligraphic designs for the widgets.
+  = Виджеттерге арналған Аспан, Қарапайым және Каллиграфиялық дизайндар.
+[951] Smaller Arabic text
+  = Араб мәтінін кішірейту
+[952] Snooze 5 min
+  = 5 мин кейінге қалдыру
+[953] Some
+  = Кейбірі
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = Кейбір мешіттер намаз уақыттарын жазылуға болатын күнтізбе ретінде жариялайды; MasjidBox пайдаланатын мешіттер оны өз басқару тақтасынан жасай алады. Сілтемені мешітіңізден сұраңыз. Urooj жаңа уақыттардың бар-жоғын күніне екі рет тексереді.
+[955] Sound
+  = Дыбыс
+[956] Start
+  = Басы
+[957] Start Prayer Countdown
+  = Намазға кері санақты бастау
+[958] Start counting
+  = Санауды бастау
+[959] Start excused days
+  = Себепті күндерді бастау
+[960] Starts in
+  = Басталатын ай
+[961] Startup
+  = Іске қосу
+[962] Statistics
+  = Статистика
+[963] Stop
+  = Тоқтату
+[964] Stop following the calendar link
+  = Күнтізбе сілтемесін қадағалауды тоқтату
+[965] SubhanAllah
+  = Субханаллаһ
+[966] SubhanAllahi wa bihamdihi
+  = Субханаллаһи уә бихамдиһи
+[967] SubhanAllahil-ʿAzim
+  = Субханаллаһил-ғазим
+[968] Subscribe
+  = Жазылу
+[969] Subscribe to the masjid's calendar link
+  = Мешіттің күнтізбе сілтемесіне жазылу
+[970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
+  = Жазылымдар тоқтатылмайынша жыл сайын автоматты түрде жаңартылады. Оны кез келген уақытта App Store аккаунтыңыздың параметрлерінен тоқтата аласыз.
+[971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
+  = Жазылымдар тоқтатылмайынша жыл сайын автоматты түрде жаңартылады. Оны кез келген уақытта Google Play аккаунтыңыздың параметрлерінен тоқтата аласыз.
+[972] Suggest this topic
+  = Бұл тақырыпты ұсыну
+[973] Sun Height
+  = Күн биіктігі
+[974] Sun at noon
+  = Тал түстегі күн
+[975] Sun data unavailable
+  = Күн деректері қолжетімсіз
+[976] Sun down
+  = Күн батқан
+[977] Sun now
+  = Күн қазір
+[978] Sun path · %@
+  = Күн жолы · %@
+[979] Sun up
+  = Күн шыққан
+[980] Sun's angle below the horizon
+  = Күннің көкжиектен төмен бұрышы
+[981] Sun's path, hourly
+  = Күн жолы, сағат бойынша
+[982] Sunnah prayers
+  = Сүннет намаздар
+[983] Sunrise is at %@.
+  = Күн шығуы: %@.
+[984] Sunrise · %@
+  = Күн шығуы · %@
+[985] Sunset is at %@.
+  = Күн батуы: %@.
+[986] Support Urooj
+  = Urooj қолданбасын қолдау
+[987] Supporter
+  = Демеуші
+[988] Supporter Family · yearly
+  = Отбасылық Демеуші · жылдық
+[989] Supporter extras
+  = Демеуші мүмкіндіктері
+[990] Supporter · yearly
+  = Демеуші · жылдық
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = Демеушілер жылдың кез келген күнін қарап, намаз уақыттарының жыл бойы қалай өзгеретінін көре алады.
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = Демеушілер күн жолын камера арқылы көре алады, жылдың кез келген күнін қарай алады және намаз уақыттарының жыл бойы қалай өзгеретінін көре алады.
+[993] Switch
+  = Ауысу
+[994] Switch to %@ defaults?
+  = %@ әдепкі параметрлеріне ауысу керек пе?
+[995] Sync to Apple Watch now
+  = Apple Watch-пен қазір синхрондау
+[996] System default
+  = Жүйе әдепкісі
+[997] Tahajjud and Witr
+  = Тәһажжуд және Үтір
+[998] Tajweed colour key
+  = Тәжуид түстерінің түсіндірмесі
+[999] Tajweed colours
+  = Тәжуид түстері
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = Намазды белгілеу үшін шеңберді түртіңіз; жамағатпен, кешігіп не оқылмады деп белгілеу үшін басып тұрыңыз. Трекер Apple Watch сағатыңызбен синхрондалады.
+[1001] Tap an extra to try it for 30 seconds.
+  = Қосымша мүмкіндікті 30 секунд сынап көру үшін оны түртіңіз.
+[1002] Tap anywhere to count
+  = Санау үшін кез келген жерді түртіңіз
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = Тарауих жазбалары да дәл осылай QuranicAudio.com (Quran Foundation) сайтынан ойнатылады.
+[1004] Target
+  = Мақсат
+[1005] Tasbeeh
+  = Тәспі
+[1006] Tasbeeh · %lld
+  = Тәспі · %lld
+[1007] Tasbih al-Zahraʾ
+  = Зәһра тәспісі
+[1008] Tells you the next prayer and how long until it.
+  = Келесі намазды және оған дейін қанша уақыт қалғанын айтады.
+[1009] Tells you today's time for a prayer.
+  = Намаздың бүгінгі уақытын айтады.
+[1010] Terms of Use
+  = Пайдалану шарттары
+[1011] Text size
+  = Мәтін өлшемі
+[1012] Thank you for supporting Urooj.
+  = Urooj қолданбасын қолдағаныңыз үшін рақмет.
+[1013] Thank you. Your timetable is now shared with others at this masjid.
+  = Рақмет. Енді кестеңіз осы мешіттегі басқалармен бөлісілді.
+[1014] Thanks for confirming.
+  = Растағаныңызға рақмет.
+[1015] Thanks. Times with several reports are hidden from others.
+  = Рақмет. Бірнеше шағым түскен уақыттар басқалардан жасырылады.
+[1016] That audio file is empty.
+  = Бұл аудиофайл бос.
+[1017] That calendar isn't available over a secure (https) connection, which Apple requires.
+  = Бұл күнтізбе Apple талап ететін қауіпсіз (https) байланыс арқылы қолжетімсіз.
+[1018] That doesn't look like a calendar link. It should start with webcal:// or https://.
+  = Бұл күнтізбе сілтемесіне ұқсамайды. Ол webcal:// немесе https:// деп басталуы керек.
+[1019] That file could not be read as audio. Try an MP3, M4A, WAV or AIFF file.
+  = Бұл файлды аудио ретінде оқу мүмкін болмады. MP3, M4A, WAV немесе AIFF файлын қолданып көріңіз.
+[1020] That file couldn't be opened as an image or PDF.
+  = Бұл файлды сурет не PDF ретінде ашу мүмкін болмады.
+[1021] That link didn't return a calendar.
+  = Бұл сілтеме күнтізбе қайтармады.
+[1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
+  = Қазір App Store-ға қосылу мүмкін емес, сондықтан жоспарларды көрсету мүмкін болмай тұр. Қолдау қамтитын нәрселердің бәрі жоғарыда көрсетілген.
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = IndoPak мәтінін Ayman Siddiqui мен R. Siddiqua дайындаған, ол Quranic Universal Library (Tarteel) кітапханасынан алынған. Оның қарпі AlQuran IndoPak by QuranWBW — Ayman Siddiqui жасаған, Al Qalam қаріптеріне негізделген. Urooj екеуін де өзгертпей, барлығына тегін көрсетеді.
+[1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
+  = Мәдина мұсхафының беттері оларды кез келген адамға тегін пайдалануға рұқсат ететін King Fahd Glorious Qur'an Printing Complex кешенінен алынған.
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = Пайғамбарымыз ﷺ кімге жақсылық жасалып, ол жақсылық жасаған адамға «Алла сізге қайырлы сый берсін» десе, оны толық мақтаған болады деген.
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = Құран мәтіні мен аудармасы дәл жарияланған күйінде көрсетіледі. Urooj оларды өзгертпейді.
+[1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
+  = «Бүгін» экранындағы аспан сіз тұрған жердегі күннің нақты биіктігіне қарай минут сайын өзгеріп отырады.
+[1028] The ayah timings couldn't be loaded.
+  = Аят уақыттарын жүктеу мүмкін болмады.
+[1029] The calendar has no prayer times Urooj could recognise.
+  = Күнтізбеде Urooj тани алатын намаз уақыттары жоқ.
+[1030] The camera view stopped: %@
+  = Камера көрінісі тоқтады: %@
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = Түстер Шатибия жолымен Асымнан жеткен Хафс риуаятына сәйкес келеді. Кәдімгі созылыңқы дауыстылар боялмайды. Түстер оқуға көмектеседі, ұстаздан үйренудің орнын баспайды.
+[1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
+  = Жер беті бойынша Қағбаға дейінгі ең қысқа жолдың бағыты.
+[1033] The evening before
+  = Алдыңғы кеште
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = Жасыл сызық — жер шары бойынша ең қысқа жол, сондықтан ол жазық картада қисық болып көрінеді. Mac құрылғыңызда компас жоқ, сондықтан бұл азимутты компаспен немесе iPhone не сағаттағы Urooj құбыла экранымен бірге пайдаланыңыз.
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = Нұсқаулықтар алдымен сіздің мәзһабыңыздың көзқарасын, ал оның астында басқаларын көрсетеді. Ханафиді таңдау екінтінің кешірек уақытын да орнатады. Мұны кез келген уақытта Параметрлерде өзгерте аласыз.
+[1036] The last third of the night has begun.
+  = Түннің соңғы үштен бірі басталды.
+[1037] The middle of the night is at %@.
+  = Түннің ортасы: %@.
+[1038] The next iqamah at your masjid, from Masjidbox.
+  = Мешітіңіздегі келесі қамат, Masjidbox-тан.
+[1039] The next prayer with a live countdown.
+  = Тікелей кері санағы бар келесі намаз.
+[1040] The purchase couldn't be completed. Please try again.
+  = Сатып алуды аяқтау мүмкін болмады. Қайталап көріңіз.
+[1041] The purchase didn't go through. Please try again.
+  = Сатып алу жүзеге аспады. Қайталап көріңіз.
+[1042] The sun's path in the sky
+  = Аспандағы күн жолы
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = Тәжуид түстері quran-tajweed (CC BY 4.0) дереккөзінен алынған, Urooj оларды бірнеше түзетумен осы мәтінге бейімдеген.
+[1044] The text could not be loaded.
+  = Мәтін жүктелмеді.
+[1045] The timetable has run out. Add the new month's.
+  = Кестенің мерзімі бітті. Жаңа айдың кестесін қосыңыз.
+[1046] The translation couldn't be saved on this device.
+  = Аударманы осы құрылғыда сақтау мүмкін болмады.
+[1047] Then %@ at %@
+  = Содан кейін %1$@ — %2$@
+[1048] There is no god but Allah
+  = Алладан басқа құдай жоқ
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = Алладан басқа құдай жоқ, Ол жалғыз, Оның серігі жоқ. Билік те, мадақ та Оған тән және Ол барлық нәрсеге құдіретті.
+[1050] There is no god but Allah.
+  = Алладан басқа құдай жоқ.
+[1051] There is no power and no strength except through Allah
+  = Күш те, қуат та тек Алланың көмегімен
+[1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
+  = Алмасу буферінде сурет не кесте жоқ. Алдымен веб-беттен кестені немесе скриншотты көшіріңіз.
+[1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
+  = Бұл күндер өткен немесе екі айдан астам алда, сондықтан олар сақталмайды. Ай мен жылды тексеріңіз.
+[1054] These may not answer your question exactly; the guides may not cover it yet.
+  = Бұл нәтижелер сұрағыңызға дәл жауап бермеуі мүмкін; нұсқаулықтарда бұл тақырып әлі болмауы мүмкін.
+[1055] They're right
+  = Уақыттар дұрыс
+[1056] Third testimony
+  = Үшінші куәлік
+[1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
+  = Бұл есептеу әдісін және көрсетілетін уақыттарды өзгертеді. Минуттық түзетулеріңіз сақталады.
+[1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
+  = Бұл есептеу әдісін және көрсетілетін уақыттарды өзгертеді. Уақыт түзетулеріңіз сақталады.
+[1059] This device can't show the camera view.
+  = Бұл құрылғы камера көрінісін көрсете алмайды.
+[1060] This guide doesn't record a %@ position on this.
+  = Бұл нұсқаулықта бұл мәселе бойынша %@ мәзһабының көзқарасы көрсетілмеген.
+[1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
+  = Бұл — әзірлеушіге еңбегі үшін ерікті сыйлық. Бұл садақа да, зекет те емес.
+[1062] This is an optional gift to the developer for his work. It is not zakat.
+  = Бұл — әзірлеушіге еңбегі үшін ерікті сыйлық. Бұл зекет емес.
+[1063] This is my masjid
+  = Бұл менің мешітім
+[1064] This masjid is no longer on Masjidbox.
+  = Бұл мешіт енді Masjidbox-та жоқ.
+[1065] This month
+  = Осы ай
+[1066] This translation couldn't be verified, so it isn't shown.
+  = Бұл аударманы тексеру мүмкін болмады, сондықтан ол көрсетілмейді.
+[1067] This year
+  = Осы жыл
+[1068] Three more designs for the Home Screen widgets.
+  = Басты экран виджеттері үшін тағы үш дизайн.
+[1069] Time
+  = Уақыт
+[1070] Time for Fajr
+  = Таң намазының уақыты кірді
+[1071] Times are wrong
+  = Уақыттар қате
+[1072] Times from Masjidbox
+  = Masjidbox-тан алынған уақыттар
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = Басқа Urooj пайдаланушылары осы мешіт үшін бөліскен уақыттар. Өз кестелеріңіз әрқашан басым болады. Бөлісілген уақыттардың дұрыс болуына көмектесу үшін оларды растаңыз немесе қате деп хабарлаңыз.
+[1074] Times shared
+  = Уақыттар бөлісілді
+[1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
+  = Басқа Urooj пайдаланушылары бөліскен уақыттар бұл нұсқада қауыммен бөлісу қосылғанда осында пайда болады.
+[1076] Times unavailable
+  = Уақыттар қолжетімсіз
+[1077] Times until
+  = Уақыттардың соңғы күні
+[1078] Times: Masjidbox
+  = Уақыттар: Masjidbox
+[1079] Timetable until %@
+  = Кесте мерзімі: %@
+[1080] Tips unlock nothing; they are simply thanks.
+  = Шайпұл ештеңені ашпайды; бұл жай ғана алғыс.
+[1081] To make up
+  = Өтеу керек
+[1082] Today's Prayers
+  = Бүгінгі намаздар
+[1083] Today's date in the Islamic calendar.
+  = Ислам күнтізбесі бойынша бүгінгі күн.
+[1084] Today's sky follows the real sun where you are, minute by minute.
+  = «Бүгін» экранындағы аспан сіз тұрған жердегі нақты күнге қарай минут сайын өзгереді.
+[1085] Today's total is kept.
+  = Бүгінгі жалпы сан сақталады.
+[1086] Today, %@
+  = Бүгін, %@
+[1087] Today: %@
+  = Бүгін: %@
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = Бүгін: %@ (Таң %@, күн шығуы %@)
+[1089] Today: %lld
+  = Бүгін: %lld
+[1090] Tomorrow is an excused day, so the alarm won't ring.
+  = Ертең себепті күн, сондықтан оятқыш шырылдамайды.
+[1091] Tomorrow, %@
+  = Ертең, %@
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = Ертең: %@ (Таң %@, күн шығуы %@)
+[1093] Tonight's moon and how much of it is lit.
+  = Бүгін түнгі ай және оның қанша бөлігі жарық.
+[1094] Top: adhan · bottom: iqamah.
+  = Жоғарыда: азан · төменде: қамат.
+[1095] Total
+  = Барлығы
+[1096] Tracking is limited
+  = Бақылау шектеулі
+[1097] Traditional (rhumb line)
+  = Дәстүрлі (локсодромия)
+[1098] Translator's notes
+  = Аудармашының түсіндірмелері
+[1099] Travel
+  = Сапар
+[1100] Travel notice
+  = Сапар туралы ескертпе
+[1101] Turn left %lld°
+  = Солға %lld° бұрылыңыз
+[1102] Turn right %lld°
+  = Оңға %lld° бұрылыңыз
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = Сұрағыңызды өз сөзіңізбен жазыңыз, ал Urooj нұсқаулықтардан оған жауап беретін бөлімдерді тауып, сіздің мәзһабыңыздың көзқарасын бірінші көрсетеді. Нұсқаулықтардың өзі бәріне тегін болып қала береді.
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = Сұрағыңызды өз сөзіңізбен жазыңыз, мысалы «Ұйқы дәретті бұза ма?», ал Urooj нұсқаулықтардан оған жауап беретін бөлімдерді тауып, сіздің мәзһабыңыздың көзқарасын бірінші көрсетеді.
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Оятқыштарға рұқсат берілгенше, оятқыш тек хабарландыру болады және телефон дыбыссыз режимде болса шырылдамайды.
+[1106] Urooj chime
+  = Urooj сигналы
+[1107] Urooj guides: topic suggestion
+  = Urooj нұсқаулықтары: тақырып ұсынысы
+[1108] Urooj is free, with no ads, ever, and everything that helps you pray stays free. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj тегін, онда ешқашан жарнама болмайды, ал намаз оқуыңызға көмектесетін бәрі тегін қалады. Егер ол сізге пайдалы болса, оның дамуын қолдап, алғыс ретінде бірнеше қосымша мүмкіндік ала аласыз.
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj тегін, онда ешқашан жарнама болмайды. Намазға қажеттінің бәрі, соның ішінде толық нұсқаулықтар мен Құран, барлығы үшін тегін қалады. Егер ол сізге пайдалы болса, оның дамуын қолдап, алғыс ретінде бірнеше қосымша мүмкіндік ала аласыз.
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Urooj — зенит, күннің ең биік нүктесі. Бесін күн осы шыңнан өтетін зауал кезінде басталады, сондықтан urooj-o-zawāl намаз уақытын белгілейтін сәтті білдіреді. Бұл сөз «көтерілу» дегенді де білдіреді және Миғраж сөзімен түбірлес — Миғраж түнгі сапары кезінде бес уақыт намаз парыз етілген.
+[1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
+  = Urooj әр бағанды есептелген уақыттармен салыстыру арқылы намазға сәйкестендірді. Қате болып көрінгендерін өзгертіңіз.
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Urooj осы мешіттің кестесінде көрсетілген азан уақыттарын пайдаланады, қалғанын есептейді. Кестеде көрсетілген уақыт есептелген уақыттан едәуір өзгеше болса, ол пайдаланылмайды.
+[1113] Urooj · zawāl %@
+  = Urooj · зауал %@
+[1114] Use
+  = Пайдалану
+[1115] Use My Location
+  = Менің орналасуымды пайдалану
+[1116] Use my current location
+  = Ағымдағы орналасуымды пайдалану
+[1117] Use this masjid's adhan times  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Осы мешіттің азан уақыттарын пайдалану
+[1118] Use times
+  = Уақыттарды пайдалану
+[1119] Use watch location
+  = Сағаттың орналасуын пайдалану
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = Таң үшін «Азан жазбам» таңдалғанда Таңда қолданылады. Егер оны импорттамасаңыз, жалпы жазба қолданылады.
+[1121] Used on days the timetable doesn't cover.
+  = Кесте қамтымайтын күндері қолданылады.
+[1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.
+  = Орналасу қолжетімсіз болғандықтан магниттік солтүстік қолданылуда; бағыт бірнеше градусқа ауытқуы мүмкін.
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = Ең жақын жердің намаз уақыттарын қолдану әдісін Сауд Арабиясының Аға ғалымдар кеңесі, AMJA, сейіт Систани және басқалар қолдайды. Жоғары ендіктерге арналған нұсқаулықта әр әдісті кім ұстанатыны көрсетілген.
+[1124] Uthmani
+  = Османи
+[1125] Uthmani with tajweed
+  = Османи, тәжуид түстерімен
+[1126] Version
+  = Нұсқа
+[1127] Wake me
+  = Мені ояту
+[1128] Wake-up alarm
+  = Оятқыш
+[1129] What supporting includes
+  = Қолдау нені қамтиды
+[1130] When the sun doesn't rise or set
+  = Күн шықпағанда немесе батпағанда
+[1131] Where do you pray?
+  = Қай жерде намаз оқисыз?
+[1132] White
+  = Ақ
+[1133] Why another prayer app?
+  = Неге тағы бір намаз қолданбасы?
+[1134] Why “Urooj”?
+  = Неге «Urooj»?
+[1135] Widget designs
+  = Виджет дизайндары
+[1136] Widget style
+  = Виджет стилі
+[1137] Widgets & Apple Watch
+  = Виджеттер және Apple Watch
+[1138] Widgets & complications
+  = Виджеттер және кеңейтімдер
+[1139] Word-by-word highlighting
+  = Сөзбе-сөз белгілеу
+[1140] Word-by-word highlighting is a Supporter extra.
+  = Сөзбе-сөз белгілеу — демеушілерге арналған қосымша мүмкіндік.
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = Күннің орнынан әдісіңіздің %@° іңір бұрышы бойынша нақты уақытта есептелді. Бүгінгі уақыттар жоғары ендік ережеңізге (%@) негізделген.
+[1142] Written, but not pronounced when you read on.
+  = Жазылады, бірақ тоқтамай әрі қарай оқығанда айтылмайды.
+[1143] Wrong masjid
+  = Қате мешіт
+[1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
+  = Ясир ад-Досаридің 1425 жылғы тарауих жазбалары да дәл осылай yaldosry.com серверінен (media.altilawat.com) ойнатылады.
+[1145] Year
+  = Жыл
+[1146] Year overview
+  = Жылдық шолу
+[1147] You can choose your own adhan recording in Settings › Notifications.
+  = Өз азан жазбаңызды Параметрлер › Хабарландырулар бөлімінде таңдай аласыз.
+[1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
+  = Бұл намазды сағат %@ болғаннан кейін белгілей аласыз
+[1149] You can suggest it as a topic for a future update.
+  = Оны келесі жаңартуға тақырып ретінде ұсына аласыз.
+[1150] You're a Supporter
+  = Сіз — Демеушісіз
+[1151] You're travelling
+  = Сіз сапардасыз
+[1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
+  = Іске қосқышыңызға жаңа белгішені көрсету үшін біраз уақыт қажет болуы мүмкін. Егер Urooj басты экраныңыздан жоғалып кетсе, оны қолданбалар тізімінен қайта қосыңыз.
+[1153] Your location
+  = Сіздің орналасуыңыз
+[1154] Your location could not be found right now. Try again, or choose a city.
+  = Қазір орналасуыңызды анықтау мүмкін болмады. Қайталап көріңіз немесе қаланы таңдаңыз.
+[1155] Your purchase is pending. The extras unlock as soon as it's complete.
+  = Сатып алуыңыз күтуде. Аяқталған бойда қосымша мүмкіндіктер ашылады.
+[1156] Your purchase is waiting for approval. The extras unlock as soon as it's approved.
+  = Сатып алуыңыз мақұлдауды күтуде. Мақұлданған бойда қосымша мүмкіндіктер ашылады.
+[1157] Your purchases have been restored.
+  = Сатып алуларыңыз қалпына келтірілді.
+[1158] Zenith today %.0f°
+  = Бүгінгі зенит: %.0f°
+[1159] e.g. women's entrance, parking
+  = мысалы, әйелдер кіреберісі, тұрақ
+[1160] from %@
+  = Басталуы: %@
+[1161] full darkness %@
+  = толық қараңғылық %@
+[1162] of %@
+  = Мақсат: %@
+[1163] of %lld
+  = Мақсат: %lld
+[1164] twilight never ends
+  = іңір ешқашан бітпейді
+[1165] webcal:// or https:// link
+  = webcal:// немесе https:// сілтемесі
+[1166] ×%@
+  = ×%@
+[1167] ×%lld
+  = ×%lld
+[1168] “Leave for the masjid” reminders
+  = «Мешітке шығу» еске салғыштары
+[1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
+  = ★ мешітіңізді белгілейді: оның қамат уақыттары «Бүгін» бетінде көрсетіліп, «шығатын уақыт» еске салғыштарына негіз болады.
