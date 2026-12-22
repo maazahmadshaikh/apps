@@ -22,6 +22,7 @@ describe('QuranEnc translations', () => {
     expect(DOWNLOADABLE.every((d) => /^[0-9a-f]{64}$/.test(d.sha256) && d.byteCount > 500_000)).toBe(true)
     expect(downloadableFor('pt-BR')?.key).toBe('portuguese_nasr')
     expect(downloadableFor('zh-Hans')?.key).toBe('chinese_makin')
+    expect(downloadableFor('zh-Hant')?.key).toBe('chinese_makin') // the only Chinese one, in simplified characters
     expect(downloadableFor('pa-Arab')).toBeUndefined()
     expect(downloadableFor('en')).toBeUndefined()
     expect(isRightToLeftTranslation(downloadableFor('ur')!)).toBe(true)

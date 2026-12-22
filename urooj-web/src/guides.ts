@@ -30,8 +30,8 @@ export const SHIA_GUIDES = ['shia_wudu_guide', 'shia_prayer_guide', 'shia_travel
 export type GuideFile = (typeof SUNNI_GUIDES)[number] | (typeof SHIA_GUIDES)[number]
 export const isGuideFile = (s: string): s is GuideFile => (SUNNI_GUIDES as readonly string[]).includes(s) || (SHIA_GUIDES as readonly string[]).includes(s)
 
-/** The languages the guides are written in (the same 19 for every guide). */
-export const GUIDE_LANGUAGES = new Set(['ar', 'bn', 'de', 'en', 'es', 'fa', 'fr', 'hi', 'id', 'it', 'ja', 'ko', 'ms', 'nl', 'pt-BR', 'ru', 'tr', 'ur', 'zh-Hans'])
+/** The languages the guides are written in (the same 20 for every guide). */
+export const GUIDE_LANGUAGES = new Set(['ar', 'bn', 'de', 'en', 'es', 'fa', 'fr', 'hi', 'id', 'it', 'ja', 'ko', 'ms', 'nl', 'pt-BR', 'ru', 'tr', 'ur', 'zh-Hans', 'zh-Hant'])
 export const guideLanguage = () => (GUIDE_LANGUAGES.has(language()) ? language() : 'en')
 
 /** The guides offered: the person's own tradition first, the other's after it when they ask for both. */
