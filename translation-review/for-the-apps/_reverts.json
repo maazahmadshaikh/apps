@@ -1,0 +1,41 @@
+{
+ "ar": {
+  "From": "الفترة",
+  "%@ after": "‏%@ بعد"
+ },
+ "de": {
+  "From": "Zeitraum",
+  "%@ after": "%@ nach"
+ },
+ "es": {
+  "From": "Periodo",
+  "Support": "Apoyar",
+  "You can mark this after %@": "Podrás marcar esta oración a partir de: %@"
+ },
+ "it": {
+  "From": "Periodo",
+  "Support": "Sostieni",
+  "You can mark this after %@": "Potrai segnare questa preghiera a partire da: %@"
+ },
+ "nl": {
+  "%@ time": "Tijd van %@",
+  "Support": "Steun"
+ },
+ "pt-BR": {
+  "From": "Período",
+  "Prayer times through %@": "Horários de oração ao longo de %@",
+  "Support": "Apoiar"
+ },
+ "ru": {
+  "From": "Период",
+  "%@ after": "%@ через",
+  "Support": "Поддержать"
+ },
+ "tr": {
+  "From": "Tarih aralığı"
+ },
+ "zh-Hans": {
+  "%@ after": "%@延后",
+  "Support": "支持"
+ }
+}

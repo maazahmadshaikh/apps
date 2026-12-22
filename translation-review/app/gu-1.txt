@@ -12,7 +12,7 @@
   = મક્કા સુધી %@ કિમી
 [7] %@ lit · %@ days old
   = %1$@ પ્રકાશિત · ચાંદ %2$@ દિવસનો
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@નો સમય
 [9] %@ · Ramadan
   = %@ · રમઝાન
@@ -221,7 +221,7 @@
 [111] Fajr 20°, Isha 18°
   = ફજર 20°, ઇશા 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = ફજર અને ઇશા ક્યારેય અડધી રાતને પાર કરતી નથી
+  = ફજર અડધી રાત પહેલાં નહીં, ઇશા અડધી રાત પછી નહીં
 [113] Fajr angle
   = ફજરનો ખૂણો
 [114] Fajr ends at sunrise
@@ -393,7 +393,7 @@
 [197] Missed
   = છૂટી ગઈ
 [198] Missed, no make-up owed
-  = છૂટી ગઈ, કઝા નથી
+  = છૂટી ગઈ, કઝા જરૂરી નથી
 [199] Moonsighting Committee
   = મૂનસાઇટિંગ કમિટી
 [200] More
@@ -473,7 +473,7 @@
 [237] Prayed in congregation
   = જમાત સાથે પઢી
 [238] Prayed late (qadaʾ)
-  = મોડી પઢી (કઝા)
+  = કઝા પઢી
 [239] Prayed on time
   = સમયસર પઢી
 [240] Prayer Tracker
@@ -567,7 +567,7 @@
 [284] Settings
   = સેટિંગ્સ
 [285] Shadow = 2× object (later Asr)
-  = પડછાયો = વસ્તુના 2× (પછીની અસર)
+  = પડછાયો = વસ્તુના 2× (અસરનો મોડો સમય)
 [286] Shafiʿi
   = શાફઈ
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
@@ -622,7 +622,7 @@
   = સૂર્યોદય
 [312] Sunset
   = સૂર્યાસ્ત
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = સપોર્ટ કરો
 [314] Surahs
   = સૂરતો
@@ -673,7 +673,7 @@
 [337] Tracker
   = ટ્રેકર
 [338] Tradition
-  = મસલક
+  = પરંપરા
 [339] Translation
   = અનુવાદ
 [340] Translations
@@ -721,7 +721,7 @@
 [361] Which school (madhhab) do you follow?
   = તમે કયા ફિકહી મસલક (મઝહબ)ને અનુસરો છો?
 [362] Which tradition do you follow?
-  = તમે કયા મસલકને અનુસરો છો?
+  = તમે કઈ પરંપરાને અનુસરો છો?
 [363] Witr
   = વિત્ર
 [364] Witr is listed for those who make it up; schools differ on whether it is required.
@@ -772,7 +772,7 @@
   = %@ દર વર્ષે · પરિવારના 6 સભ્યો સુધી
 [387] %@ adhan
   = %@ની અઝાન
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ કેટલી મિનિટ પછી
 [389] %@ after sunrise
   = સૂર્યોદયના %@ પછી
@@ -797,7 +797,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = આજે %1$@ %2$@ વાગ્યે છે. %3$@માં જમાત %4$@ વાગ્યે છે.
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = %@. 48° અક્ષાંશથી ઉપર ઉનાળામાં ફજર અને ઇશાનો સંધ્યાપ્રકાશ ગાયબ થઈ શકે છે; ઊંચા અક્ષાંશનો નિયમ આ સમયોને વાજબી રાખે છે.
+  = %@. 48° અક્ષાંશથી ઉપર ઉનાળામાં ફજર અને ઇશાના સમયની નિશાનીઓ આકાશમાં ન પણ દેખાય; ઊંચા અક્ષાંશનો નિયમ આ સમયોને વાજબી રાખે છે.
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = %@. તમારા Mac પર ગણતરી કરેલ; તમારી મસ્જિદના ટાઇમટેબલમાં થોડી મિનિટનો ફરક હોઈ શકે છે.
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -841,7 +841,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = આમાંથી %lld દિવસ ભૂતકાળના છે અથવા બે મહિનાથી વધુ આગળના છે, તેથી રાખવામાં નહીં આવે.
 [422] %lld on time, %lld late, %lld missed
-  = %lld સમયસર, %lld મોડી, %lld છૂટી ગઈ
+  = %lld સમયસર, %lld કઝા પઢી, %lld છૂટી ગઈ
 [423] %lld other events (talks, classes and the like) were left out.
   = બીજા %lld કાર્યક્રમો (બયાન, ક્લાસ વગેરે) છોડી દેવાયા.
 [424] %lld parts
@@ -899,7 +899,7 @@
 [450] About this text
   = આ લખાણ વિશે
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = 48° અક્ષાંશથી ઉપર ઉનાળામાં ફજર અને ઇશાનો સંધ્યાપ્રકાશ ગાયબ થઈ શકે છે; ઊંચા અક્ષાંશનો નિયમ આ સમયોને વાજબી રાખે છે.
+  = 48° અક્ષાંશથી ઉપર ઉનાળામાં ફજર અને ઇશાના સમયની નિશાનીઓ આકાશમાં ન પણ દેખાય; ઊંચા અક્ષાંશનો નિયમ આ સમયોને વાજબી રાખે છે.
 [452] Accent colours for the app, the widgets and Apple Watch.
   = ઍપ, વિજેટ અને Apple Watch માટે ખાસ રંગો.
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1091,7 +1091,7 @@
 [546] Clear
   = સાફ કરો
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = કોઈ નમાઝને પઢેલી તરીકે નોંધવા તેના વર્તુળ પર ક્લિક કરો, અથવા જમાત સાથે, મોડી કે છૂટી ગયેલી માટે તેનું મેનૂ ખોલો. Mac પોતાનો અલગ લૉગ રાખે છે; તમારા iPhone સાથે સિંક કરવા iCloud જરૂરી છે, જે પેઇડ ડેવલપર મેમ્બરશિપ સાથે આવે છે.
+  = કોઈ નમાઝને પઢેલી તરીકે નોંધવા તેના વર્તુળ પર ક્લિક કરો, અથવા જમાત સાથે, કઝા પઢેલી કે છૂટી ગયેલી માટે તેનું મેનૂ ખોલો. Mac પોતાનો અલગ લૉગ રાખે છે; તમારા iPhone સાથે સિંક કરવા iCloud જરૂરી છે, જે પેઇડ ડેવલપર મેમ્બરશિપ સાથે આવે છે.
 [548] Closest matches
   = સૌથી નજીકનાં પરિણામો
 [549] Collapsed
@@ -1243,7 +1243,7 @@
 [622] Fajr ends
   = ફજર પૂરી
 [623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
-  = ફજર સૂર્યોદય સાથે પૂરી થાય છે. અસર શરૂ થાય ત્યારે ઝોહર પૂરી થાય છે, અસર મગરિબ સાથે અને ઇશા અડધી રાતે (સુન્ની), અથવા તમારા મસલક મુજબ.
+  = ફજર સૂર્યોદય સાથે પૂરી થાય છે. અસર શરૂ થાય ત્યારે ઝોહર પૂરી થાય છે, અસર મગરિબ સાથે અને ઇશા અડધી રાતે (સુન્ની), અથવા તમારી પરંપરા મુજબ.
 [624] Fajr sound
   = ફજરનો અવાજ
 [625] Fajr time has ended.
@@ -1288,7 +1288,7 @@
   = %lld દિવસ મફત, પછી દર વર્ષે %@.
 [645] Friday: Sūrat al-Kahf
   = જુમ્મા: સૂરહ અલ-કહફ
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = સમયગાળો
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Urooj માટે ફુલ-સ્ક્રીન અલાર્મ બંધ છે, તેથી અલાર્મ ફક્ત નોટિફિકેશન તરીકે દેખાય છે. મંજૂરી આપો

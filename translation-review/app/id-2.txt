@@ -71,7 +71,7 @@
 [720] Last day
   = Hari terakhir
 [721] Late
-  = Terlambat
+  = Diqada
 [722] Leave a tip
   = Beri tip
 [723] Leave for %@
@@ -85,7 +85,7 @@
 [727] Living Sky
   = Langit Hidup
 [728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
-  = Waktu jam setempat, jadi garisnya melompat saat pergantian waktu musim panas. Pada lintang %@°, aturan lintang tinggi menjaga Subuh dan Isya di musim panas tetap terjangkau.
+  = Waktu jam setempat, jadi garisnya melompat saat pergantian waktu musim panas. Pada lintang %@°, aturan lintang tinggi menjaga Subuh dan Isya di musim panas tetap wajar.
 [729] Locating…
   = Mencari lokasi…
 [730] Location access is off. You can turn it on in Settings, or choose a city instead.
@@ -215,7 +215,7 @@
 [792] Najaf
   = Najaf
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Metode Najaf, Leva, atau Teheran, Magrib setelah mega merah hilang, tengah malam, dan Imsak
+  = Metode Najaf, Leva, atau Teheran, Magrib setelah kemerahan di ufuk timur hilang, tengah malam syar'i, dan Imsak
 [794] Name
   = Nama
 [795] Nearby
@@ -239,7 +239,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = Nomor hari tidak ditemukan, jadi baris dianggap sebagai tanggal 1, 2, 3 … bulan itu.
 [805] No make-up
-  = Tanpa qada
+  = Tidak perlu diqada
 [806] No masjids found nearby on Apple Maps.
   = Tidak ditemukan masjid terdekat di Apple Maps.
 [807] No masjids found.
@@ -384,8 +384,8 @@
   = Waktu salat tidak dapat dihitung untuk tempat dan tanggal ini.
 [877] Prayer times provided by Masjidbox
   = Waktu salat disediakan oleh Masjidbox
-[878] Prayer times through %@
-  = Waktu salat hingga %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = Waktu salat sepanjang %@
 [879] Prayer times – %@
   = Waktu salat – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
@@ -429,7 +429,7 @@
 [899] Reminders
   = Pengingat
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Pengingat muncul pada waktu Zuhur dan Magrib untuk kedua salat.
+  = Pengingat muncul pada waktu Zuhur untuk Zuhur dan Asar, dan pada waktu Magrib untuk Magrib dan Isya.
 [901] Remove
   = Hapus
 [902] Remove masjid
@@ -548,8 +548,8 @@
   = Mulai menghitung
 [959] Start excused days
   = Mulai hari berhalangan
-[960] Starts in
-  = Dimulai dalam
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Bulan mulai
 [961] Startup
   = Saat Mulai
 [962] Statistics
@@ -587,7 +587,7 @@
 [978] Sun path · %@
   = Lintasan matahari · %@
 [979] Sun up
-  = Matahari terbit
+  = Matahari sudah terbit
 [980] Sun's angle below the horizon
   = Sudut matahari di bawah ufuk
 [981] Sun's path, hourly
@@ -629,7 +629,7 @@
 [999] Tajweed colours
   = Warna tajwid
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Ketuk lingkaran untuk menandai salat; tekan dan tahan untuk berjamaah, terlambat, atau terlewat. Pelacak disinkronkan dengan Apple Watch Anda.
+  = Ketuk lingkaran untuk menandai salat; tekan dan tahan untuk berjamaah, diqada, atau terlewat. Pelacak disinkronkan dengan Apple Watch Anda.
 [1001] Tap an extra to try it for 30 seconds.
   = Ketuk fitur tambahan untuk mencobanya selama 30 detik.
 [1002] Tap anywhere to count
@@ -849,7 +849,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = Urooj gratis dan tanpa iklan, selamanya. Semua yang Anda perlukan untuk salat, termasuk panduan lengkap dan Al-Qur'an, tetap gratis untuk semua orang. Jika aplikasi ini bermanfaat bagi Anda, Anda dapat mendukung pengembangannya dan mendapatkan beberapa fitur tambahan sebagai tanda terima kasih.
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = Urooj adalah zenit, titik tertinggi matahari. Zuhur dimulai saat zawal, ketika matahari melewati puncak itu, sehingga urooj-o-zawāl menamai saat yang menentukan sebuah waktu salat. Kata ini juga berarti naik, seakar dengan Mikraj, perjalanan malam ketika salat lima waktu diwajibkan.
+  = Urooj adalah titik tertinggi matahari pada hari itu. Zuhur dimulai saat zawal, ketika matahari melewati puncak itu, sehingga urooj-o-zawāl menamai saat yang menentukan sebuah waktu salat. Kata urooj juga berarti naik, seakar dengan Mikraj, perjalanan malam ketika salat lima waktu diwajibkan.
 [1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
   = Urooj mencocokkan setiap kolom dengan salat dengan membandingkannya dengan waktu hasil hitungan. Ubah yang tampak salah.
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
@@ -945,7 +945,7 @@
 [1157] Your purchases have been restored.
   = Pembelian Anda telah dipulihkan.
 [1158] Zenith today %.0f°
-  = Zenit hari ini %.0f°
+  = Titik tertinggi hari ini %.0f°
 [1159] e.g. women's entrance, parking
   = mis. pintu masuk wanita, parkir
 [1160] from %@

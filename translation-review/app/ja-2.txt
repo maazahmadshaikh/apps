@@ -13,7 +13,7 @@
 [683] Importing your own adhan recording is available on the iPhone.
   = 自分のアザーン録音の読み込みはiPhoneで行えます。
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = ウルドゥー語でuroojとは天頂、つまり太陽の最も高い位置のことです。ズフルは太陽がその頂点を過ぎるzawālに始まるため、urooj-o-zawālは礼拝時刻を定める瞬間を表します。この言葉には「上昇」という意味もあり、ミウラージュ（Miʿrāj）と語根を同じくします。ミウラージュとは、1日5回の礼拝が定められた夜の旅のことです。
+  = ウルドゥー語でuroojとは、太陽がその日最も高くなる点（最高点）のことです。ズフルは太陽がその最高点を過ぎるzawālに始まるため、urooj-o-zawālは礼拝時刻を定める瞬間を表します。uroojには「上昇」という意味もあり、ミウラージュ（Miʿrāj）と語根を同じくします。ミウラージュとは、1日5回の礼拝が定められた夜の旅のことです。
 [685] In the Arabic text
   = アラビア語本文内
 [686] In the translation
@@ -87,7 +87,7 @@
 [720] Last day
   = 最終日
 [721] Late
-  = 遅れ
+  = 補い済み
 [722] Leave a tip
   = チップを贈る
 [723] Leave for %@
@@ -231,7 +231,7 @@
 [792] Najaf
   = ナジャフ
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = ナジャフ、レヴァ、テヘランの方式、赤みが消えた後のマグリブ、真夜中とイムサーク
+  = ナジャフ、レヴァ、テヘランの方式、東の空の赤みが消えた後のマグリブ、イスラームの真夜中とイムサーク
 [794] Name
   = 名前
 [795] Nearby
@@ -255,7 +255,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = 日付の数字が見つからなかったため、各行を月の1日、2日、3日…として扱います。
 [805] No make-up
-  = 補いなし
+  = 補う義務なし
 [806] No masjids found nearby on Apple Maps.
   = Apple Mapsで近くのモスクが見つかりませんでした。
 [807] No masjids found.
@@ -385,7 +385,7 @@
 [869] Prayed
   = 礼拝済み
 [870] Prayed together
-  = 合わせて礼拝済み
+  = まとめて礼拝済み
 [871] Prayer
   = 礼拝
 [872] Prayer Countdown
@@ -400,8 +400,8 @@
   = この場所と日付の礼拝時刻を計算できませんでした。
 [877] Prayer times provided by Masjidbox
   = 礼拝時刻の提供：Masjidbox
-[878] Prayer times through %@
-  = %@までの礼拝時刻
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = %@年の礼拝時刻
 [879] Prayer times – %@
   = 礼拝時刻 – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
@@ -445,7 +445,7 @@
 [899] Reminders
   = リマインダー
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = リマインダーは、両方の礼拝についてズフルとマグリブの時刻に届きます。
+  = リマインダーは、ズフルの時刻にズフルとアスルの分、マグリブの時刻にマグリブとイシャーの分が届きます。
 [901] Remove
   = 削除
 [902] Remove masjid
@@ -533,13 +533,13 @@
 [943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
   = ロック画面とDynamic Islandに次の礼拝までのカウントダウンを表示します。
 [944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
-  = 自宅から離れているときに「今日」に注意書きを表示します。Uroojは礼拝の短縮やまとめ行いについての法的判断は示しません。
+  = 自宅から離れているときに「今日」に注意書きを表示します。Uroojは礼拝を短縮したりまとめて行ったりすることについての法的判断は示しません。
 [945] Sign in to iCloud in Settings to share times.
   = 時刻を共有するには、「設定」でiCloudにサインインしてください。
 [946] Since %@
   = %@から
 [947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
-  = シースターニーの米国事務所（I.M.A.M.）は、希望する人は予防措置としてファジュルを約15分遅らせてもよいとしています。
+  = シースターニーの米国事務所（I.M.A.M.）は、希望する人は念のためファジュルの礼拝を約15分遅らせてもよいとしています。
 [948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
   = シースターニー『Islamic Laws』規定904 (https://www.sistani.org/english/book/48/2228/)、『ミンハージュ・アッ＝サーリヒーン』第1巻 (https://www.sistani.org/arabic/book/23720/4637/)
 [949] Sky
@@ -564,8 +564,8 @@
   = 数え始める
 [959] Start excused days
   = 免除日を開始
-[960] Starts in
-  = 開始まで
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = 開始月
 [961] Startup
   = 起動
 [962] Statistics
@@ -645,7 +645,7 @@
 [999] Tajweed colours
   = タジュウィードの色分け
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = 円をタップすると礼拝を記録できます。長押しすると、集団礼拝、遅れ、未礼拝を選べます。記録はApple Watchと同期されます。
+  = 円をタップすると礼拝を記録できます。長押しすると、集団礼拝、補い済み、未礼拝を選べます。記録はApple Watchと同期されます。
 [1001] Tap an extra to try it for 30 seconds.
   = 特典をタップすると、30秒間お試しできます。
 [1002] Tap anywhere to count
@@ -807,7 +807,7 @@
 [1080] Tips unlock nothing; they are simply thanks.
   = チップで解除されるものはありません。純粋な感謝のしるしです。
 [1081] To make up
-  = 要補填
+  = 補う必要あり
 [1082] Today's Prayers
   = 今日の礼拝
 [1083] Today's date in the Islamic calendar.
@@ -865,7 +865,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = Uroojは無料で、広告はこれからも一切ありません。礼拝に必要なものは、ガイドの全文やクルアーンを含め、すべての方に無料のままです。お役に立てているようでしたら、開発を応援していただけます。お礼として、いくつかの特典をお届けします。
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = Uroojとは天頂、つまり太陽の最も高い位置のことです。ズフルは太陽がその頂点を過ぎるzawālに始まるため、urooj-o-zawālは礼拝時刻を定める瞬間を表します。この言葉には「上昇」という意味もあり、ミウラージュ（Miʿrāj）と語根を同じくします。ミウラージュとは、1日5回の礼拝が定められた夜の旅のことです。
+  = Uroojとは、太陽がその日最も高くなる点（最高点）のことです。ズフルは太陽がその最高点を過ぎるzawālに始まるため、urooj-o-zawālは礼拝時刻を定める瞬間を表します。uroojには「上昇」という意味もあり、ミウラージュ（Miʿrāj）と語根を同じくします。ミウラージュとは、1日5回の礼拝が定められた夜の旅のことです。
 [1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
   = Uroojは計算された時刻と比較して、各列を礼拝に対応付けました。間違っているものがあれば変更してください。
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)

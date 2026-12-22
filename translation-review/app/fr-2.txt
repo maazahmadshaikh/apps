@@ -35,11 +35,11 @@
 [699] Islamic midnight is at %@.
   = Le minuit islamique est à %@.
 [700] It is time for %@ · %@
-  = C’est l’heure de %1$@ · %2$@
+  = C’est l’heure de prier : %1$@ · %2$@
 [701] It is time for %@ · %@ · Iqamah at %@ %@
-  = C’est l’heure de %1$@ · %2$@ · Iqama à %3$@ %4$@
+  = C’est l’heure de prier : %1$@ · %2$@ · Iqama à %3$@ %4$@
 [702] It isn't time for %@ yet.
-  = Ce n’est pas encore l’heure de %@.
+  = %@ : ce n’est pas encore l’heure de prier.
 [703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
   = Jamiʿ at-Tirmidhi 2035, classé hasan (Darussalam)
 [704] Jamāʿah
@@ -77,7 +77,7 @@
 [720] Last day
   = Dernier jour
 [721] Late
-  = En retard
+  = Rattrapée
 [722] Leave a tip
   = Laisser un pourboire
 [723] Leave for %@
@@ -171,7 +171,7 @@
 [767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
   = Les méthodes diffèrent par les angles utilisés pour Fajr et Maghrib. Suivez votre marjaʿ ou votre centre local.
 [768] Middle of the night in %@ minutes
-  = Milieu de la nuit dans %@ minutes
+  = Milieu de la nuit dans %@ min
 [769] Minimal
   = Minimal
 [770] Minutes after adhan
@@ -390,14 +390,14 @@
   = Les heures de prière n’ont pas pu être calculées pour ce lieu et cette date.
 [877] Prayer times provided by Masjidbox
   = Heures de prière fournies par Masjidbox
-[878] Prayer times through %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
   = Heures de prière au fil de l’année %@
 [879] Prayer times – %@
   = Heures de prière – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Les heures de prière, la course du soleil et la qibla, calculées sur votre Mac.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = Les prières marquées « Manquée, sans rattrapage » dans votre suivi ne sont pas ajoutées ici.
+  = Les prières marquées « Manquée, rattrapage non requis » dans votre suivi ne sont pas ajoutées ici.
 [882] Prayers on these days are not counted as missed.
   = Les prières de ces jours ne sont pas comptées comme manquées.
 [883] Preset
@@ -481,7 +481,7 @@
 [922] Saved surahs: %lld
   = Sourates enregistrées : %lld
 [923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
-  = Scannez ou photographiez l’horaire mensuel de la mosquée, ou choisissez son PDF ou une capture d’écran. Urooj le lit sur votre appareil et remplit l’adhan et l’iqama de chaque jour pour que vous les vérifiiez.
+  = Scannez ou photographiez l’horaire mensuel de la mosquée, ou choisissez son PDF ou une capture d’écran. Urooj lit le document sur votre appareil et préremplit les heures d’adhan et d’iqama de chaque jour pour que vous puissiez les vérifier.
 [924] Scan with camera
   = Scanner avec l’appareil photo
 [925] Scanned timetable
@@ -489,7 +489,7 @@
 [926] Searching Apple Maps…
   = Recherche dans Apple Maps…
 [927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
-  = Voyez chaque mot s’éclairer pendant sa récitation et touchez un mot pour écouter à partir de lui, dans les récitations qui ont un minutage des mots. Toutes les récitations et la mise en évidence des versets restent gratuites pour tous.
+  = Lorsque le minutage est disponible mot à mot, chaque mot s’éclaire au moment où il est récité. Touchez un mot pour lancer la récitation à partir de ce mot. Toutes les récitations et la mise en évidence des versets restent gratuites pour tous.
 [928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
   = Voyez la course du soleil à travers votre appareil photo, consultez n’importe quel jour de l’année et voyez comment les heures de prière évoluent au fil de l’année. Le cadran solaire du jour est gratuit pour tous.
 [929] Selected
@@ -554,7 +554,7 @@
   = Commencer
 [959] Start excused days
   = Commencer les jours de dispense
-[960] Starts in
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
   = Mois de début
 [961] Startup
   = Démarrage
@@ -635,7 +635,7 @@
 [999] Tajweed colours
   = Couleurs du tajwid
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Touchez un cercle pour marquer une prière ; maintenez le doigt dessus pour « en congrégation », « en retard » ou « manquée ». Le suivi se synchronise avec votre Apple Watch.
+  = Touchez un cercle pour marquer une prière. Maintenez le doigt dessus pour choisir « Accomplie en assemblée », « Rattrapée (qadaʾ) » ou « Manquée ». Le suivi se synchronise avec votre Apple Watch.
 [1001] Tap an extra to try it for 30 seconds.
   = Touchez un bonus pour l’essayer pendant 30 secondes.
 [1002] Tap anywhere to count
@@ -681,7 +681,7 @@
 [1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
   = Impossible d’accéder à l’App Store pour le moment ; les formules ne peuvent donc pas être affichées. Tout ce qui précède correspond à ce que comprend le soutien.
 [1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
-  = Le texte IndoPak est de Ayman Siddiqui et R. Siddiqua, issu de la Quranic Universal Library (Tarteel). Sa police, AlQuran IndoPak by QuranWBW, est de Ayman Siddiqui et s’appuie sur les polices Al Qalam. Urooj affiche les deux sans modification, gratuitement pour tous.
+  = Le texte IndoPak, tiré de la Quranic Universal Library (Tarteel), est l’œuvre d’Ayman Siddiqui et de R. Siddiqua. Ayman Siddiqui a créé la police AlQuran IndoPak by QuranWBW à partir des polices Al Qalam. Urooj affiche le texte et la police sans modification, gratuitement pour tous.
 [1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
   = Les pages du mushaf de Médine proviennent du King Fahd Glorious Qur'an Printing Complex, qui permet à chacun de les utiliser gratuitement.
 [1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
@@ -705,7 +705,7 @@
 [1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
   = La ligne verte est le chemin le plus court sur le globe, c’est pourquoi elle est courbe sur une carte plane. Votre Mac n’a pas de boussole : utilisez ce cap avec une boussole ou l’écran Qibla d’Urooj sur votre iPhone ou votre montre.
 [1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
-  = Les guides affichent d’abord l’avis de votre école, puis les autres en dessous. Le choix hanafite règle aussi l’heure la plus tardive de l’Asr. Vous pouvez le modifier à tout moment dans les Réglages.
+  = Les guides affichent d’abord l’avis de votre école, puis ceux des autres écoles. Le choix de l’école hanafite décale aussi le début d’Asr à une heure plus tardive. Vous pouvez modifier ce choix à tout moment dans Réglages.
 [1036] The last third of the night has begun.
   = Le dernier tiers de la nuit a commencé.
 [1037] The middle of the night is at %@.

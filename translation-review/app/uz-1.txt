@@ -12,7 +12,7 @@
   = Makkagacha %@ km
 [7] %@ lit · %@ days old
   = %1$@ yoritilgan · %2$@ kunlik
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@ vaqti
 [9] %@ · Ramadan
   = %@ · Ramazon
@@ -221,7 +221,7 @@
 [111] Fajr 20°, Isha 18°
   = Bomdod 20°, Xufton 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Bomdod va Xufton hech qachon tun yarmidan oʻtmaydi
+  = Bomdod tun yarmidan oldin emas, Xufton undan keyin emas
 [113] Fajr angle
   = Bomdod burchagi
 [114] Fajr ends at sunrise
@@ -393,7 +393,7 @@
 [197] Missed
   = Qoldirilgan
 [198] Missed, no make-up owed
-  = Qoldirilgan, qazosi yoʻq
+  = Qoldirilgan, qazo qilish shart emas
 [199] Moonsighting Committee
   = Moonsighting Committee
 [200] More
@@ -473,7 +473,7 @@
 [237] Prayed in congregation
   = Jamoat bilan oʻqildi
 [238] Prayed late (qadaʾ)
-  = Kechikib oʻqildi (qazo)
+  = Qazosi oʻqildi
 [239] Prayed on time
   = Oʻz vaqtida oʻqildi
 [240] Prayer Tracker
@@ -622,7 +622,7 @@
   = Quyosh
 [312] Sunset
   = Quyosh botishi
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Qoʻllab-quvvatlash
 [314] Surahs
   = Suralar
@@ -772,7 +772,7 @@
   = Yiliga %@ · 6 nafargacha oila aʼzosi
 [387] %@ adhan
   = %@ azoni
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ necha daqiqa keyin
 [389] %@ after sunrise
   = Quyosh chiqqandan %@ keyin
@@ -797,7 +797,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = Bugun %1$@ vaqti: %2$@. Iqomat (%3$@): %4$@.
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = %@. 48° kenglikdan yuqorida yozda Bomdod va Xuftonni belgilovchi shafaq yoʻqolishi mumkin; yuqori kenglik qoidasi bu vaqtlarni maqbul darajada saqlaydi.
+  = %@. 48° kenglikdan yuqorida yozda Bomdod va Xufton vaqtini belgilovchi shafaq alomatlari yuzaga kelmasligi mumkin; yuqori kenglik qoidasi bu vaqtlarni maqbul darajada saqlaydi.
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = %@. Mac qurilmangizda hisoblanadi; masjidingiz vaqtlar jadvali bir necha daqiqa farq qilishi mumkin.
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -841,7 +841,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = Bu kunlardan %lld tasi oʻtmishda yoki ikki oydan koʻproq oldinda boʻlgani uchun saqlanmaydi.
 [422] %lld on time, %lld late, %lld missed
-  = Oʻz vaqtida: %lld, kechikkan: %lld, qoldirilgan: %lld
+  = Oʻz vaqtida: %lld, qazosi oʻqilgan: %lld, qoldirilgan: %lld
 [423] %lld other events (talks, classes and the like) were left out.
   = Yana %lld ta tadbir (suhbatlar, darslar va hokazo) kiritilmadi.
 [424] %lld parts
@@ -899,7 +899,7 @@
 [450] About this text
   = Bu matn haqida
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = 48° kenglikdan yuqorida yozda Bomdod va Xufton shafagʻi yoʻqolishi mumkin; yuqori kenglik qoidasi bu vaqtlarni oʻrinli saqlaydi.
+  = 48° kenglikdan yuqorida yozda Bomdod va Xufton vaqtini belgilovchi shafaq alomatlari yuzaga kelmasligi mumkin; yuqori kenglik qoidasi bu vaqtlarni maqbul darajada saqlaydi.
 [452] Accent colours for the app, the widgets and Apple Watch.
   = Ilova, vidjetlar va Apple Watch uchun urgʻu ranglari.
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1091,7 +1091,7 @@
 [546] Clear
   = Tozalash
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = Namozni oʻqilgan deb belgilash uchun doirachani bosing yoki jamoat bilan, kechikib yoki qoldirilgan variantlari uchun uning menyusini oching. Mac oʻz qaydlarini alohida yuritadi; iPhone bilan sinxronlash uchun pullik dasturchi aʼzoligi bilan beriladigan iCloud kerak.
+  = Namozni oʻqilgan deb belgilash uchun doirachani bosing yoki jamoat bilan, qazosi oʻqilgan yoki qoldirilgan variantlari uchun uning menyusini oching. Mac oʻz qaydlarini alohida yuritadi; iPhone bilan sinxronlash uchun pullik dasturchi aʼzoligi bilan beriladigan iCloud kerak.
 [548] Closest matches
   = Eng yaqin natijalar
 [549] Collapsed
@@ -1288,7 +1288,7 @@
   = %lld kun bepul, soʻng yiliga %@.
 [645] Friday: Sūrat al-Kahf
   = Juma: Kahf surasi
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Davr
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Urooj uchun toʻliq ekranli budilniklar oʻchirilgan, shuning uchun budilnik faqat bildirishnoma sifatida chiqadi. Ruxsat bering
@@ -1347,7 +1347,7 @@
 [674] I testify that there is no god but Allah.
   = Guvohlik beramanki, Allohdan oʻzga iloh yoʻq.
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
-  = Guvohlik beramanki, Ali moʻminlar amiri va Allohning valiysidir.
+  = Guvohlik beramanki, Ali moʻminlar amiri va Allohning noibidir.
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
   = Ibn Taymiya, Ibn Boz va Ibn Usaymin vaqti chiqquncha qasddan tark etilgan namoz qazo qilinmaydi, deb hisoblaganlar: inson tavba qiladi va ko‘proq nafl namoz o‘qiydi. Uyqu yoki unutish sababli qoldirilgan namoz qazo qilinadi. Faqat o‘zingiz amal qiladigan qarashga ko‘ra qazo qilishingiz shart bo‘lgan namozlarni hisoblang.
 [677] Idgham with ghunnah

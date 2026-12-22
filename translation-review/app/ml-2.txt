@@ -75,7 +75,7 @@
 [720] Last day
   = അവസാന ദിവസം
 [721] Late
-  = വൈകി
+  = ഖളാ വീട്ടി
 [722] Leave a tip
   = ഒരു ടിപ്പ് നൽകുക
 [723] Leave for %@
@@ -219,7 +219,7 @@
 [792] Najaf
   = നജഫ്
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = നജഫ്, ലേവ അല്ലെങ്കിൽ തെഹ്റാൻ രീതികൾ, ചുവപ്പ് മാഞ്ഞതിനു ശേഷം മഗ്‌രിബ്, അർധരാത്രി, ഇംസാക്
+  = നജഫ്, ലേവ അല്ലെങ്കിൽ തെഹ്റാൻ രീതികൾ, കിഴക്കൻ ആകാശത്തെ ചുവപ്പ് മാഞ്ഞതിനു ശേഷം മഗ്‌രിബ്, അർധരാത്രി, ഇംസാക്
 [794] Name
   = പേര്
 [795] Nearby
@@ -243,7 +243,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = ദിവസ നമ്പറുകൾ കണ്ടെത്തിയില്ല, അതിനാൽ വരികൾ മാസത്തിലെ 1, 2, 3 … തീയതികളായി എടുക്കുന്നു.
 [805] No make-up
-  = ഖളാ ഇല്ല
+  = ഖളാ വീട്ടേണ്ട
 [806] No masjids found nearby on Apple Maps.
   = Apple Maps-ൽ സമീപത്ത് പള്ളികളൊന്നും കണ്ടെത്തിയില്ല.
 [807] No masjids found.
@@ -373,7 +373,7 @@
 [869] Prayed
   = നിസ്കരിച്ചു
 [870] Prayed together
-  = ഒരുമിച്ച് നിസ്കരിച്ചു
+  = ഒരുമിച്ചാക്കി നിസ്കരിച്ചു
 [871] Prayer
   = നിസ്കാരം
 [872] Prayer Countdown
@@ -388,14 +388,14 @@
   = ഈ സ്ഥലത്തിനും തീയതിക്കും നിസ്കാര സമയങ്ങൾ കണക്കാക്കാനായില്ല.
 [877] Prayer times provided by Masjidbox
   = നിസ്കാര സമയങ്ങൾ നൽകുന്നത് Masjidbox
-[878] Prayer times through %@
-  = %@ വരെയുള്ള നിസ്കാര സമയങ്ങൾ
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = %@-ലെ നിസ്കാര സമയങ്ങൾ
 [879] Prayer times – %@
   = നിസ്കാര സമയങ്ങൾ – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = നിസ്കാര സമയങ്ങൾ, സൂര്യന്റെ പാത, ഖിബ്‌ല — നിങ്ങളുടെ Mac-ൽ കണക്കാക്കുന്നു.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = ട്രാക്കറിൽ “നഷ്ടമായി, ഖളാ ഇല്ല” എന്ന് അടയാളപ്പെടുത്തിയ നിസ്കാരങ്ങൾ ഇവിടെ ചേർക്കില്ല.
+  = ട്രാക്കറിൽ “നഷ്ടമായി, ഖളാ വീട്ടേണ്ട” എന്ന് അടയാളപ്പെടുത്തിയ നിസ്കാരങ്ങൾ ഇവിടെ ചേർക്കില്ല.
 [882] Prayers on these days are not counted as missed.
   = ഈ ദിവസങ്ങളിലെ നിസ്കാരങ്ങൾ നഷ്ടമായതായി കണക്കാക്കില്ല.
 [883] Preset
@@ -433,7 +433,7 @@
 [899] Reminders
   = ഓർമപ്പെടുത്തലുകൾ
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = രണ്ട് നിസ്കാരങ്ങൾക്കുമുള്ള ഓർമപ്പെടുത്തലുകൾ ളുഹ്റിനും മഗ്‌രിബിനും വരും.
+  = ളുഹ്റിന്റെ ഓർമപ്പെടുത്തൽ ളുഹ്റിനും അസ്റിനും, മഗ്‌രിബിന്റേത് മഗ്‌രിബിനും ഇശാഇനും.
 [901] Remove
   = നീക്കം ചെയ്യുക
 [902] Remove masjid
@@ -552,7 +552,7 @@
   = എണ്ണാൻ തുടങ്ങുക
 [959] Start excused days
   = ഒഴിവുള്ള ദിവസങ്ങൾ ആരംഭിക്കുക
-[960] Starts in
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
   = ആരംഭിക്കുന്ന മാസം
 [961] Startup
   = ആരംഭം
@@ -633,7 +633,7 @@
 [999] Tajweed colours
   = തജ്‌വീദ് നിറങ്ങൾ
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = ഒരു നിസ്കാരം അടയാളപ്പെടുത്താൻ വൃത്തത്തിൽ ടാപ്പ് ചെയ്യുക; ജമാഅത്ത്, വൈകി, നഷ്ടമായി എന്നിവയ്ക്ക് അമർത്തിപ്പിടിക്കുക. ട്രാക്കർ നിങ്ങളുടെ Apple Watch-മായി സമന്വയിക്കുന്നു.
+  = ഒരു നിസ്കാരം അടയാളപ്പെടുത്താൻ വൃത്തത്തിൽ ടാപ്പ് ചെയ്യുക; ജമാഅത്ത്, ഖളാ വീട്ടി, നഷ്ടമായി എന്നിവയ്ക്ക് അമർത്തിപ്പിടിക്കുക. ട്രാക്കർ നിങ്ങളുടെ Apple Watch-മായി സമന്വയിക്കുന്നു.
 [1001] Tap an extra to try it for 30 seconds.
   = ഒരു അധിക സൗകര്യം 30 സെക്കൻഡ് പരീക്ഷിക്കാൻ അതിൽ ടാപ്പ് ചെയ്യുക.
 [1002] Tap anywhere to count

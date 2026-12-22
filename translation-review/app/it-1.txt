@@ -12,7 +12,7 @@
   = %@ km dalla Mecca
 [7] %@ lit · %@ days old
   = %1$@ illuminata · %2$@ giorni
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = Orario di %@
 [9] %@ · Ramadan
   = %@ · Ramadan
@@ -28,7 +28,7 @@
 [14] %lld min
   = %lld min
 [15] %lld of 5 prayers logged today
-  = %lld preghiere su 5 registrate oggi
+  = Preghiere registrate oggi: %lld su 5
 [16] %lld prayers · %lld fasts
   = Preghiere: %lld · Digiuni: %lld
 [17] 1 Muharram
@@ -191,7 +191,7 @@
 [95] Excused
   = Esente
 [96] Excused (to make up)
-  = Esentato (da recuperare)
+  = Esente (da recuperare)
 [97] Fajr
   = Fajr
 [98] Fajr 15°, Isha 15°
@@ -223,11 +223,11 @@
 [111] Fajr 20°, Isha 18°
   = Fajr 20°, Isha 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Fajr e Isha non superano mai la metà della notte
+  = Fajr non prima della metà della notte, Isha non dopo
 [113] Fajr angle
   = Angolo del Fajr
 [114] Fajr ends at sunrise
-  = Il Fajr termina all'alba
+  = Il Fajr termina al sorgere del sole
 [115] Fajr no earlier than the last seventh; Isha no later than the first seventh
   = Fajr non prima dell'ultimo settimo; Isha non dopo il primo settimo
 [116] Fajr precaution
@@ -317,7 +317,7 @@
 [158] Karachi (Islamic Sciences)
   = Karachi (Scienze islamiche)
 [159] Keep count of prayers and fasts owed from the past.
-  = Tieni il conto delle preghiere e dei digiuni dovuti dal passato.
+  = Tieni il conto delle preghiere e dei digiuni che devi ancora recuperare.
 [160] Kuwait
   = Kuwait
 [161] Language
@@ -445,7 +445,7 @@
 [222] Not in this recitation
   = Non presente in questa recitazione
 [223] Not logged
-  = Non registrata
+  = Nessuna registrazione
 [224] Notes
   = Note
 [225] On this device
@@ -475,7 +475,7 @@
 [237] Prayed in congregation
   = Compiuta in congregazione
 [238] Prayed late (qadaʾ)
-  = Compiuta in ritardo (qadaʾ)
+  = Recuperata (qadaʾ)
 [239] Prayed on time
   = Compiuta in orario
 [240] Prayer Tracker
@@ -622,10 +622,10 @@
 [310] Sunni guides
   = Guide sunnite
 [311] Sunrise
-  = Alba
+  = Shuruq
 [312] Sunset
   = Tramonto
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Sostieni
 [314] Surahs
   = Sure
@@ -654,7 +654,7 @@
 [326] The guides don't cover this yet
   = Le guide non trattano ancora questo argomento
 [327] The method's conventional Isha angle
-  = L'angolo dell'Isha abituale del metodo
+  = L'angolo convenzionale previsto dal metodo per l'Isha
 [328] The recitation couldn't be loaded. Check your connection and try again.
   = Impossibile caricare la recitazione. Controlla la connessione e riprova.
 [329] Third Night of Qadr
@@ -728,7 +728,7 @@
 [363] Witr
   = Witr
 [364] Witr is listed for those who make it up; schools differ on whether it is required.
-  = Il witr è elencato per chi lo recupera; le scuole divergono sul fatto che sia obbligatorio.
+  = Il witr è incluso per chi lo recupera. Le scuole divergono sull'obbligo di recuperarlo.
 [365] Wudu and Tayammum
   = Il wudu e il tayammum
 [366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
@@ -776,10 +776,10 @@
   = %@ all'anno · fino a 6 familiari
 [387] %@ adhan
   = Adhan di %@
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ dopo
 [389] %@ after sunrise
-  = %@ dopo l'alba
+  = %@ dopo il sorgere del sole
 [390] %@ before Fajr
   = %@ prima del Fajr
 [391] %@ has no recording of this surah. Choose another reciter in Reading options.
@@ -805,7 +805,7 @@
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = %@. Calcolati sul tuo Mac; gli orari della tua moschea possono differire di qualche minuto.
 [402] %@: %@ (Fajr %@, sunrise %@)
-  = %@: %@ (Fajr %@, alba %@)
+  = %@: %@ (Fajr %@, Shuruq %@)
 [403] %@: %@. Click to toggle; open the menu for more.
   = %1$@: %2$@. Fai clic per cambiare; apri il menu per altre opzioni.
 [404] %@° N
@@ -832,22 +832,22 @@
 [414] %lld min after Maghrib
   = %lld min dopo il Maghrib
 [415] %lld min after sunrise
-  = %lld min dopo l'alba
+  = %lld min dopo il sorgere del sole
 [416] %lld min after sunset
   = %lld min dopo il tramonto
 [417] %lld min before Fajr
   = %lld min prima del Fajr
 [418] %lld min before sunrise
-  = %lld min prima dell’alba
+  = %lld min prima del sorgere del sole
 [419] %lld of %lld
   = %lld su %lld
 [420] %lld of 5
   = %lld su 5
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
-  one: %lld di questi giorni è nel passato o oltre due mesi nel futuro e non verrà conservato.
-  other: %lld di questi giorni sono nel passato o oltre due mesi nel futuro e non verranno conservati.
+  one: %lld di questi giorni è già passato o cade tra più di due mesi e non verrà salvato.
+  other: %lld di questi giorni sono già passati o cadono tra più di due mesi e non verranno salvati.
 [422] %lld on time, %lld late, %lld missed
-  = %lld in orario, %lld in ritardo, %lld mancate
+  = In orario: %lld · Recuperate: %lld · Mancate: %lld
 [423] %lld other events (talks, classes and the like) were left out.
   one: %lld altro evento (conferenze, lezioni e simili) è stato escluso.
   other: Altri %lld eventi (conferenze, lezioni e simili) sono stati esclusi.
@@ -857,8 +857,8 @@
   one: %lld orario
   other: %lld orari
 [426] %lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.
-  one: %lld orario non era indicato per ogni giorno (celle unite), quindi è stato completato con i giorni vicini. È mostrato in grigio qui sotto.
-  other: %lld orari non erano indicati per ogni giorno (celle unite), quindi sono stati completati con i giorni vicini. Sono mostrati in grigio qui sotto.
+  one: %lld orario non era indicato per tutti i giorni a causa delle celle unite. È stato quindi ricavato dagli orari dei giorni vicini ed è mostrato in grigio qui sotto.
+  other: %lld orari non erano indicati per tutti i giorni a causa delle celle unite. Sono stati quindi ricavati dagli orari dei giorni vicini e sono mostrati in grigio qui sotto.
 [427] %lldh %@m
   = %1$lld h %2$@ min
 [428] %lldm
@@ -924,7 +924,7 @@
 [457] Add a Jumuʿah time
   = Aggiungi un orario della Jumu'a
 [458] Add a masjid from the list below, then scan its monthly timetable, subscribe to its calendar link, or enter its times.
-  = Aggiungi una moschea dall'elenco qui sotto, poi scansiona la sua tabella mensile degli orari, iscriviti al suo link calendario o inserisci i suoi orari.
+  = Aggiungi una moschea dall'elenco qui sotto, poi scansiona la sua tabella mensile degli orari, iscriviti al suo calendario tramite il link oppure inserisci gli orari.
 [459] Add a timetable
   = Aggiungi una tabella orari
 [460] Add masjid
@@ -1036,7 +1036,7 @@
 [513] Become a Supporter
   = Diventa sostenitore
 [514] Before sunrise
-  = Prima dell’alba
+  = Prima del sorgere del sole
 [515] Before the time ends
   = Prima che finisca il tempo
 [516] Beige
@@ -1052,7 +1052,7 @@
 [521] Between %lld and %lld.
   = Tra %lld e %lld.
 [522] Between clear and merged, with a held nasal sound.
-  = Tra chiaro e fuso, con un suono nasale tenuto.
+  = Una pronuncia intermedia tra quella distinta e la fusione, con un suono nasale prolungato.
 [523] By prayer
   = Per preghiera
 [524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
@@ -1102,7 +1102,7 @@
 [546] Clear
   = Cancella
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = Fai clic su un cerchio per segnare una preghiera come compiuta, oppure apri il suo menu per “in congregazione”, “in ritardo” o “mancata”. Il Mac tiene un proprio registro; la sincronizzazione con iPhone richiede iCloud, incluso nell'abbonamento sviluppatore a pagamento.
+  = Fai clic su un cerchio per segnare una preghiera come compiuta, oppure apri il suo menu per “in congregazione”, “recuperata” o “mancata”. Il Mac tiene un proprio registro; la sincronizzazione con iPhone richiede iCloud, incluso nell'abbonamento sviluppatore a pagamento.
 [548] Closest matches
   = Risultati più vicini
 [549] Collapsed
@@ -1114,7 +1114,7 @@
 [552] Columns
   = Colonne
 [553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
-  = Unire le preghiere è permesso nel fiqh jaʿfarita; compiere ogni preghiera nel suo tempo di merito è descritto come migliore.
+  = Nel fiqh jaʿfarita è permesso unire le preghiere, ma è considerato preferibile compiere ciascuna nel suo tempo di merito.
 [554] Community sharing isn't switched on in this build.
   = La condivisione con la comunità non è attiva in questa build.
 [555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
@@ -1146,9 +1146,9 @@
 [568] Date
   = Data
 [569] Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.
-  = Le date seguono il calcolo Umm al-Qura con una regolazione di %+ld giorni. L'avvistamento lunare locale può differire; regola in Impostazioni.
+  = Le date seguono il calcolo Umm al-Qura. Correzione in giorni: %+ld. Le date locali possono variare in base all'avvistamento lunare. Puoi modificarle in Impostazioni.
 [570] Dates follow the Umm al-Qura calculation. Local moon sighting may differ; adjust in Settings.
-  = Le date seguono il calcolo Umm al-Qura. L'avvistamento lunare locale può differire; regola in Impostazioni.
+  = Le date seguono il calcolo Umm al-Qura. Le date locali possono variare in base all'avvistamento lunare. Puoi modificarle in Impostazioni.
 [571] Day
   = Giorno
 [572] Day %1$@ · night %2$@
@@ -1249,13 +1249,13 @@
 [619] Fajr adhan
   = Adhan del Fajr
 [620] Fajr began at %1$@. Sunrise is at %2$@.
-  = Il Fajr è iniziato alle %1$@. L’alba è alle %2$@.
+  = Il Fajr è iniziato alle %1$@. Il sole sorge alle %2$@.
 [621] Fajr begins at %@.
   = Il Fajr inizia alle %@.
 [622] Fajr ends
   = Fine del Fajr
 [623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
-  = Il Fajr termina all'alba. Il Dhuhr termina quando inizia l'Asr, l'Asr al Maghrib e l'Isha a metà della notte (sunnita), oppure come stabilito dalla tua tradizione.
+  = Il Fajr termina al sorgere del sole. Il Dhuhr termina quando inizia l'Asr, l'Asr al Maghrib e l'Isha a metà della notte (sunniti), oppure secondo quanto stabilito dalla tua tradizione.
 [624] Fajr sound
   = Suono del Fajr
 [625] Fajr time has ended.
@@ -1291,7 +1291,7 @@
 [640] Font
   = Carattere
 [641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
-  = Per i giorni di mestruazioni o di perdite post-parto, quando non si prega. Non vengono contati tra le preghiere mancate e la tua serie continua. Salvato su questo dispositivo e nel suo backup, se presente.
+  = Per i giorni di mestruazioni o di sanguinamento dopo il parto, durante i quali non si prega. Le preghiere di questi giorni non vengono contate come mancate e la tua serie continua. I dati sono salvati su questo dispositivo e nel suo backup, se presente.
 [642] For now, that is Yasser al-Dosari's Taraweeh 1425.
   = Per ora si tratta del tarawih del 1425 di Yasser al-Dosari.
 [643] Found
@@ -1300,7 +1300,7 @@
   = Gratis per %lld giorni, poi %@ all'anno.
 [645] Friday: Sūrat al-Kahf
   = Venerdì: sura al-Kahf
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Periodo
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Le sveglie a schermo intero sono disattivate per Urooj, quindi la sveglia appare solo come notifica. Consentile
@@ -1361,7 +1361,7 @@
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
   = Testimonio che Ali è il Principe dei credenti e il wali di Allah.
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
-  = Ibn Taymiyya, Ibn Baz e Ibn ʿUthaymin ritenevano che una preghiera lasciata di proposito finché il suo tempo è finito non si recuperi: ci si pente e si compiono più preghiere volontarie. Una preghiera mancata per sonno o dimenticanza si recupera. Conta solo ciò che devi secondo l’opinione che segui.
+  = Ibn Taymiyya, Ibn Baz e Ibn ʿUthaymin ritenevano che una preghiera omessa di proposito fino alla fine del suo tempo non si recuperi. Ci si pente e si compiono più preghiere volontarie. Una preghiera mancata per sonno o dimenticanza si recupera. Conta solo ciò che devi secondo il parere che segui.
 [677] Idgham with ghunnah
   = Idgham con ghunnah
 [678] Idgham without ghunnah

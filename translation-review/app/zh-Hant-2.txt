@@ -195,7 +195,7 @@
 [779] Move your iPhone slowly to start
   = 緩慢移動 iPhone 以開始
 [780] Move your phone in a figure-eight to calibrate the compass.
-  = 將手機按「8」字形移動以校準指南針。
+  = 以「8」字形移動手機，以校準指南針。
 [781] Moved to 5 minutes before sunrise
   = 已移至日出前 5 分鐘
 [782] Moved to 5 minutes before sunrise.
@@ -305,7 +305,7 @@
 [834] On the day
   = 當天
 [835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
-  = 在此 iOS 版本上，喚醒鬧鐘是一條通知，手機靜音時不會響鈴。
+  = 在此 iOS 版本上，喚醒鬧鐘是一則通知，手機靜音時不會響鈴。
 [836] On time
   = 按時
 [837] One set of iqamah times
@@ -385,13 +385,13 @@
 [874] Prayer Time Ring
   = 禮拜時間圓環
 [875] Prayer times by the four schools' methods
-  = 按四大教法學派方法計算的禮拜時間
+  = 依四大教法學派方法計算的禮拜時間
 [876] Prayer times could not be calculated for this place and date.
   = 無法計算此地點和日期的禮拜時間。
 [877] Prayer times provided by Masjidbox
   = 禮拜時間由 Masjidbox 提供
-[878] Prayer times through %@
-  = 截至 %@ 的禮拜時間
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = %@ 年全年禮拜時間
 [879] Prayer times – %@
   = 禮拜時間 – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
@@ -401,7 +401,7 @@
 [882] Prayers on these days are not counted as missed.
   = 這些日子的禮拜不計為錯過。
 [883] Preset
-  = 預設
+  = 預設集
 [884] Preview Urooj chime
   = 試聽 Urooj 提示音
 [885] Previous page
@@ -419,7 +419,7 @@
 [891] Qibla · Makkah
   = 朝向 · 麥加
 [892] Quit
-  = 退出
+  = 結束
 [893] Ramadan · this month
   = 齋戒月 · 本月
 [894] Reading options
@@ -523,7 +523,7 @@
 [943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
   = 在鎖定畫面和動態島上顯示距下一次禮拜的倒數計時。
 [944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
-  = 當你遠離家時，在「今天」中顯示提示。Urooj 不對短禮或並禮作出教法裁定。
+  = 當你遠離家時，在「今天」中顯示提示。Urooj 不對縮短或合併禮拜作出教法裁定。
 [945] Sign in to iCloud in Settings to share times.
   = 在「設定」中登入 iCloud 以分享時間。
 [946] Since %@
@@ -535,7 +535,7 @@
 [949] Sky
   = 天空
 [950] Sky, Minimal and Calligraphic designs for the widgets.
-  = 適用於小工具的「天空」「簡約」和「書法」設計。
+  = 適用於小工具的「天空」、「簡約」和「書法」設計。
 [951] Smaller Arabic text
   = 縮小阿拉伯文
 [952] Snooze 5 min
@@ -554,8 +554,8 @@
   = 開始計數
 [959] Start excused days
   = 開始免禮日
-[960] Starts in
-  = 距開始還有
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = 起始月份
 [961] Startup
   = 啟動
 [962] Statistics
@@ -611,11 +611,11 @@
 [987] Supporter
   = 支持者
 [988] Supporter Family · yearly
-  = 支持者家庭版 · 按年
+  = 支持者家庭版 · 年繳
 [989] Supporter extras
   = 支持者額外內容
 [990] Supporter · yearly
-  = 支持者 · 按年
+  = 支持者 · 年繳
 [991] Supporters can look at any day of the year and see how prayer times change through the year.
   = 支持者可以檢視一年中的任意一天，並瞭解禮拜時間全年如何變化。
 [992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
@@ -743,7 +743,7 @@
 [1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
   = 這些日期已經過去或在兩個月之後，因此不會保留。請核對月份和年份。
 [1054] These may not answer your question exactly; the guides may not cover it yet.
-  = 這些結果可能並不完全回答你的問題；指南可能暫未涉及。
+  = 這些結果可能並不完全回答你的問題；指南可能尚未涵蓋。
 [1055] They're right
   = 時間正確
 [1056] Third testimony
@@ -845,7 +845,7 @@
 [1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
   = 用你自己的話輸入問題，例如「睡覺會壞小淨嗎？」，Urooj 會找出指南中回答該問題的條目，並把你所屬學派的觀點排在最前。
 [1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
-  = 在允許鬧鐘之前，喚醒鬧鐘是一條通知，手機靜音時不會響鈴。
+  = 在允許鬧鐘之前，喚醒鬧鐘是一則通知，手機靜音時不會響鈴。
 [1106] Urooj chime
   = Urooj 提示音
 [1107] Urooj guides: topic suggestion

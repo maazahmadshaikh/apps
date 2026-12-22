@@ -12,7 +12,7 @@
   = Məkkəyədək %@ km
 [7] %@ lit · %@ days old
   = %1$@ işıqlı · %2$@ günlük
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@ vaxtı
 [9] %@ · Ramadan
   = %@ · Ramazan
@@ -221,7 +221,7 @@
 [111] Fajr 20°, Isha 18°
   = Sübh 20°, İşa 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Sübh və İşa heç vaxt gecənin ortasını keçmir
+  = Sübh gecənin ortasından əvvəl deyil, İşa ondan sonra deyil
 [113] Fajr angle
   = Sübh bucağı
 [114] Fajr ends at sunrise
@@ -393,7 +393,7 @@
 [197] Missed
   = Buraxılıb
 [198] Missed, no make-up owed
-  = Buraxılıb, qəzası yoxdur
+  = Buraxılıb, qəzası vacib deyil
 [199] Moonsighting Committee
   = Moonsighting Committee
 [200] More
@@ -473,7 +473,7 @@
 [237] Prayed in congregation
   = Camaatla qılınıb
 [238] Prayed late (qadaʾ)
-  = Gec qılınıb (qəza)
+  = Qəzası qılınıb
 [239] Prayed on time
   = Vaxtında qılınıb
 [240] Prayer Tracker
@@ -622,7 +622,7 @@
   = Günəş
 [312] Sunset
   = Gün batımı
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Dəstək ol
 [314] Surahs
   = Surələr
@@ -772,7 +772,7 @@
   = İldə %@ · 6 ailə üzvünədək
 [387] %@ adhan
   = %@ azanı
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ neçə dəqiqə sonra
 [389] %@ after sunrise
   = Günəş çıxandan %@ sonra
@@ -797,7 +797,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = Bu gün %1$@ vaxtı: %2$@. İqamə (%3$@): %4$@.
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = %@. 48° enlikdən yuxarıda yayda Sübh və İşa alaqaranlığı itə bilər; yüksək enlik qaydası bu vaxtları məqbul həddə saxlayır.
+  = %@. 48° enlikdən yuxarıda yayda Sübh və İşa vaxtlarını müəyyən edən alaqaranlıq əlamətləri yaranmaya bilər; yüksək enlik qaydası bu vaxtları məqbul həddə saxlayır.
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = %@. Mac-da hesablanır; məscidinizin vaxt cədvəli bir neçə dəqiqə fərqlənə bilər.
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -841,7 +841,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = Bu günlərdən %lld gün keçmişdə və ya iki aydan çox irəlidə olduğu üçün saxlanılmayacaq.
 [422] %lld on time, %lld late, %lld missed
-  = Vaxtında: %lld, gecikmiş: %lld, buraxılıb: %lld
+  = Vaxtında: %lld, qəzası qılınıb: %lld, buraxılıb: %lld
 [423] %lld other events (talks, classes and the like) were left out.
   = Digər %lld tədbir (söhbətlər, dərslər və s.) daxil edilmədi.
 [424] %lld parts
@@ -899,7 +899,7 @@
 [450] About this text
   = Bu mətn haqqında
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = 48° enlikdən yuxarıda yayda Sübh və İşa alaqaranlığı itə bilər; yüksək enlik qaydası bu vaxtları məqbul saxlayır.
+  = 48° enlikdən yuxarıda yayda Sübh və İşa vaxtlarını müəyyən edən alaqaranlıq əlamətləri yaranmaya bilər; yüksək enlik qaydası bu vaxtları məqbul həddə saxlayır.
 [452] Accent colours for the app, the widgets and Apple Watch.
   = Tətbiq, vidcetlər və Apple Watch üçün vurğu rəngləri.
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1091,7 +1091,7 @@
 [546] Clear
   = Təmizlə
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = Namazı qılınmış kimi qeyd etmək üçün dairəyə klikləyin və ya camaatla, gecikmiş, yaxud buraxılmış seçimləri üçün onun menyusunu açın. Mac öz qeydini aparır; iPhone ilə sinxronlaşdırma üçün ödənişli tərtibatçı üzvlüyü ilə gələn iCloud lazımdır.
+  = Namazı qılınmış kimi qeyd etmək üçün dairəyə klikləyin və ya camaatla, qəzası qılınıb, yaxud buraxılıb seçimləri üçün onun menyusunu açın. Mac öz qeydini aparır; iPhone ilə sinxronlaşdırma üçün ödənişli tərtibatçı üzvlüyü ilə gələn iCloud lazımdır.
 [548] Closest matches
   = Ən yaxın nəticələr
 [549] Collapsed
@@ -1288,7 +1288,7 @@
   = %lld gün pulsuz, sonra ildə %@.
 [645] Friday: Sūrat al-Kahf
   = Cümə: Kəhf surəsi
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Dövr
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Urooj üçün tam ekran zənglər bağlıdır, ona görə zəng yalnız bildiriş kimi görünür. İcazə verin

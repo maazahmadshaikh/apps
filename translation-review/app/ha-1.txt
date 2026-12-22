@@ -12,7 +12,7 @@
   = %@ km zuwa Makka
 [7] %@ lit · %@ days old
   = Haske %1$@ · ya yi kwana %2$@
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = Lokacin %@
 [9] %@ · Ramadan
   = %@ · Ramadan
@@ -147,7 +147,7 @@
 [74] Day of ʿArafah
   = Ranar Arafa
 [75] Daylight
-  = Hasken rana
+  = Tsawon yini
 [76] Days of Tashriq
   = Kwanakin Tashriƙ
 [77] Delete
@@ -221,13 +221,13 @@
 [111] Fajr 20°, Isha 18°
   = Asuba 20°, Lisha 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Asuba da Lisha ba sa wuce tsakiyar dare
+  = Asuba ba kafin tsakiyar dare ba, Lisha ba bayanta ba
 [113] Fajr angle
   = Kusurwar Asuba
 [114] Fajr ends at sunrise
   = Lokacin Asuba yana ƙarewa a fitowar rana
 [115] Fajr no earlier than the last seventh; Isha no later than the first seventh
-  = Asuba ba ta riga kashi na bakwai na ƙarshe ba; Lisha ba ta wuce kashi na bakwai na farko ba
+  = Asuba ba ta shiga kafin kashi ɗaya cikin bakwai na ƙarshen dare; Lisha ba ta wuce kashi ɗaya cikin bakwai na farkon dare
 [116] Fajr precaution
   = Taka-tsantsan na Asuba
 [117] Fajr time
@@ -393,7 +393,7 @@
 [197] Missed
   = An rasa
 [198] Missed, no make-up owed
-  = An rasa, babu ramuwa
+  = An rasa, ba dole ba ne a rama
 [199] Moonsighting Committee
   = Moonsighting Committee
 [200] More
@@ -453,9 +453,9 @@
 [227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
   = Sura ɗaya ta wannan jerin, al-Mu'minun (23), ta fito ne daga Assabile kuma ana kunna ta daga kwafin Urooj a GitHub.
 [228] One-seventh above 48°, middle of the night below
-  = Kashi na bakwai sama da 48°, tsakar dare a ƙasa da haka
+  = Kashi ɗaya cikin bakwai na dare sama da 48°, tsakar dare a ƙasa da haka
 [229] One-seventh of the night
-  = Kashi na bakwai na dare
+  = Kashi ɗaya cikin bakwai na dare
 [230] Passing of the Prophet ﷺ
   = Rasuwar Annabi ﷺ
 [231] Pause
@@ -473,7 +473,7 @@
 [237] Prayed in congregation
   = An yi a jam'i
 [238] Prayed late (qadaʾ)
-  = An yi a makare (ramuwa)
+  = An rama bayan lokacinta ya wuce
 [239] Prayed on time
   = An yi a kan lokaci
 [240] Prayer Tracker
@@ -567,7 +567,7 @@
 [284] Settings
   = Saituna
 [285] Shadow = 2× object (later Asr)
-  = Inuwa = 2× abu (La'asar daga baya)
+  = Inuwa = 2× abu (La'asar mafi jinkiri)
 [286] Shafiʿi
   = Shafi'i
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
@@ -622,7 +622,7 @@
   = Fitowar rana
 [312] Sunset
   = Faɗuwar rana
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Tallafa
 [314] Surahs
   = Surori
@@ -729,7 +729,7 @@
 [365] Wudu and Tayammum
   = Alwala da Taimama
 [366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
-  = Rikodin tarawihi na 1425 na Yasser al-Dosari sun zo ne da izinin %@. Urooj yana kunna su ba tare da canji ba.
+  = Rikodin tarawihi na 1425 na Yasser al-Dosari sun zo ne da izinin %@. Urooj tana kunna su ba tare da canji ba.
 [367] You are facing the Qibla
   = Kuna fuskantar Alƙibla
 [368] You can change this any time in Settings.
@@ -772,7 +772,7 @@
   = %@ a shekara · har zuwa 'yan iyali 6
 [387] %@ adhan
   = Kiran sallar %@
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ (bayan)
 [389] %@ after sunrise
   = %@ bayan fitowar rana
@@ -841,7 +841,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = Kwana %lld daga cikin waɗannan sun wuce ko sun fi wata biyu nan gaba, don haka ba za a ajiye su ba.
 [422] %lld on time, %lld late, %lld missed
-  = %lld a kan lokaci, %lld a makare, %lld an rasa
+  = %lld a kan lokaci, %lld an rama, %lld an rasa
 [423] %lld other events (talks, classes and the like) were left out.
   = An bar wasu abubuwa %lld (laccoci, darussa da makamantansu).
 [424] %lld parts
@@ -1091,7 +1091,7 @@
 [546] Clear
   = Share
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = Danna da'ira don rubuta cewa an yi salla, ko buɗe menu ɗinta don zaɓar jam'i, a makare ko an rasa. Mac yana ajiye nasa bayanan; daidaitawa da iPhone ɗinku na buƙatar iCloud, wanda ke zuwa tare da rijistar masu haɓaka manhaja ta kuɗi.
+  = Danna da'ira don rubuta cewa an yi salla, ko buɗe menu ɗinta don zaɓar jam'i, an rama ko an rasa. Mac yana ajiye nasa bayanan; daidaitawa da iPhone ɗinku na buƙatar iCloud, wanda ke zuwa tare da rijistar masu haɓaka manhaja ta kuɗi.
 [548] Closest matches
   = Mafi kusa
 [549] Collapsed
@@ -1288,7 +1288,7 @@
   = Kyauta na kwanaki %lld, sannan %@ a shekara.
 [645] Friday: Sūrat al-Kahf
   = Juma'a: Suratul Kahfi
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Tsawon lokaci
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = An kashe ƙararrawa mai cikakken allo ga Urooj, don haka ƙararrawa tana bayyana a matsayin sanarwa kawai. Ba da izini
@@ -1347,7 +1347,7 @@
 [674] I testify that there is no god but Allah.
   = Na shaida cewa babu abin bauta sai Allah.
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
-  = Na shaida cewa Ali shi ne Amirul Muminin kuma waliyyin Allah.
+  = Na shaida cewa Ali shi ne Amirul Muminin kuma waliyyin Allah (halifansa).
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
   = Ibn Taimiyya, Ibn Baz da Ibn Uthaimin suna da ra'ayin cewa sallar da aka bari da gangan har lokacinta ya fita ba a ramawa: mutum ya tuba ya ƙara yawan sallolin nafila. Sallar da aka rasa saboda barci ko mantuwa ana ramawa. Ka ƙirga sallolin da ya wajaba ka rama kawai, bisa ga ra'ayin da kake bi.
 [677] Idgham with ghunnah

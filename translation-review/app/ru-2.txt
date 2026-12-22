@@ -55,7 +55,7 @@
 [705] Journey time
   = Время в пути
 [706] Journey time sets the “leave by” reminder before each iqamah.
-  = Время в пути определяет напоминание «пора выходить» перед каждым икаматом.
+  = От времени в пути зависит, когда перед каждым икаматом придёт напоминание «Пора в мечеть».
 [707] Jumuʿah %@
   = Джума %@
 [708] Jumuʿah %lld
@@ -85,7 +85,7 @@
 [720] Last day
   = Последний день
 [721] Late
-  = С опозданием
+  = Восполнен
 [722] Leave a tip
   = Оставить чаевые
 [723] Leave for %@
@@ -161,9 +161,9 @@
 [758] Masjid data provided by Masjidbox
   = Данные о мечети предоставлены Masjidbox
 [759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
-  = Расположение мечетей берётся из Apple Maps. Добавьте время каждой мечети, отсканировав её расписание или подписавшись на её ссылку календаря.
+  = Данные о расположении мечетей получены из Apple Maps. Добавьте расписание каждой мечети, отсканировав его или подписавшись на её календарь по ссылке.
 [760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
-  = Расположение мечетей берётся из Apple Maps. Время берётся из расписания мечети или её ссылки календаря либо от других пользователей Urooj, которые им поделились.
+  = Данные о расположении мечетей получены из Apple Maps. Время намазов берётся из расписания или календаря мечети либо предоставляется другими пользователями Urooj.
 [761] Masjid name or city
   = Название мечети или город
 [762] Masjids
@@ -205,7 +205,7 @@
 [780] Move your phone in a figure-eight to calibrate the compass.
   = Чтобы откалибровать компас, подвигайте телефон, описывая восьмёрку.
 [781] Moved to 5 minutes before sunrise
-  = Перенесён на 5 мин до восхода
+  = Теперь за 5 мин до восхода
 [782] Moved to 5 minutes before sunrise.
   = Перенесён на время за 5 минут до восхода.
 [783] Moved to the start of Fajr.
@@ -249,7 +249,7 @@
 [802] Night Crescent
   = Ночной полумесяц
 [803] No Supporter purchases were found for this account.
-  = Для этой учётной записи покупки спонсора не найдены.
+  = Для этой учётной записи не найдено покупок статуса спонсора.
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = Номера дней не найдены, поэтому строки считаются 1-м, 2-м, 3-м … числом месяца.
 [805] No make-up
@@ -309,7 +309,7 @@
 [832] On
   = Вкл.
 [833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
-  = По пятницам первое время Джумы заменяет икамат Зухра.
+  = По пятницам вместо времени икамата Зухра используется время первого джума-намаза.
 [834] On the day
   = В тот же день
 [835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
@@ -317,7 +317,7 @@
 [836] On time
   = Вовремя
 [837] One set of iqamah times
-  = Один набор времени икамата
+  = Единое расписание икаматов
 [838] Ongoing
   = Продолжается
 [839] Open Urooj
@@ -337,7 +337,7 @@
 [846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
   = Откройте файл, чтобы добавить время в Календарь. Совет: импортируйте его в новый календарь, чтобы потом можно было скрыть или удалить всё сразу.
 [847] Opens Ask the guides, to find what Urooj's guides say about a question.
-  = Открывает «Спросить руководства», чтобы узнать, что говорят руководства Urooj по вопросу.
+  = Открывает «Поиск по руководствам», чтобы найти ответ на вопрос в руководствах Urooj.
 [848] Opens the tasbeeh counter.
   = Открывает счётчик тасбиха.
 [849] Options
@@ -383,7 +383,7 @@
 [869] Prayed
   = Совершён
 [870] Prayed together
-  = Совершены объединённо
+  = Объединены
 [871] Prayer
   = Намаз
 [872] Prayer Countdown
@@ -398,7 +398,7 @@
   = Не удалось рассчитать время намаза для этого места и даты.
 [877] Prayer times provided by Masjidbox
   = Время намаза предоставлено Masjidbox
-[878] Prayer times through %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
   = Время намаза в течение %@ года
 [879] Prayer times – %@
   = Время намаза – %@
@@ -443,7 +443,7 @@
 [899] Reminders
   = Напоминания
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Напоминания для обоих намазов приходят во время Зухра и Магриба.
+  = При наступлении Зухра и Магриба приходят напоминания сразу об обоих объединяемых намазах.
 [901] Remove
   = Удалить
 [902] Remove masjid
@@ -489,7 +489,7 @@
 [922] Saved surahs: %lld
   = Сохранённые суры: %lld
 [923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
-  = Отсканируйте или сфотографируйте ежемесячное расписание мечети либо выберите его PDF или снимок экрана. Urooj распознаёт его на устройстве и заполняет азан и икамат на каждый день, чтобы вы могли проверить.
+  = Отсканируйте или сфотографируйте расписание мечети на месяц либо выберите PDF-файл с расписанием или снимок экрана. Urooj распознает расписание на устройстве и подставит время азана и икамата на каждый день для проверки.
 [924] Scan with camera
   = Сканировать камерой
 [925] Scanned timetable
@@ -521,7 +521,7 @@
 [938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
   = Сдвиньте любое время на величину до 30 минут, например чтобы оно совпадало с расписанием вашей мечети.
 [939] Show beyond
-  = Показывать от
+  = Показывать на расстоянии свыше
 [940] Show translation
   = Показывать перевод
 [941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
@@ -562,7 +562,7 @@
   = Начать счёт
 [959] Start excused days
   = Начать дни освобождения
-[960] Starts in
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
   = Месяц начала
 [961] Startup
   = Запуск
@@ -571,7 +571,7 @@
 [963] Stop
   = Стоп
 [964] Stop following the calendar link
-  = Отписаться от ссылки календаря
+  = Отписаться от календаря
 [965] SubhanAllah
   = Субханаллах
 [966] SubhanAllahi wa bihamdihi
@@ -659,7 +659,7 @@
 [1007] Tasbih al-Zahraʾ
   = Тасбих аз-Захры
 [1008] Tells you the next prayer and how long until it.
-  = Сообщает следующий намаз и сколько до него осталось.
+  = Сообщает, какой намаз будет следующим и сколько времени до него осталось.
 [1009] Tells you today's time for a prayer.
   = Сообщает сегодняшнее время намаза.
 [1010] Terms of Use
@@ -697,7 +697,7 @@
 [1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
   = Текст Корана и перевод показаны точно так, как они опубликованы. Urooj их не изменяет.
 [1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
-  = Небо на экране «Сегодня» минута за минутой следует реальной высоте солнца там, где вы находитесь.
+  = Небо на экране «Сегодня» меняется каждую минуту в зависимости от фактической высоты солнца над горизонтом в вашей местности.
 [1028] The ayah timings couldn't be loaded.
   = Не удалось загрузить разметку аятов по времени.
 [1029] The calendar has no prayer times Urooj could recognise.
@@ -749,7 +749,7 @@
 [1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
   = В буфере обмена нет изображения или таблицы. Сначала скопируйте расписание с веб-страницы или снимок экрана.
 [1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
-  = Эти даты в прошлом или более чем на два месяца вперёд, поэтому они не будут сохранены. Проверьте месяц и год.
+  = Эти даты уже прошли или наступят более чем через два месяца, поэтому они не будут сохранены. Проверьте месяц и год.
 [1054] These may not answer your question exactly; the guides may not cover it yet.
   = Возможно, эти результаты не совсем отвечают на ваш вопрос; этой темы может пока не быть в руководствах.
 [1055] They're right
@@ -805,13 +805,13 @@
 [1080] Tips unlock nothing; they are simply thanks.
   = Чаевые ничего не открывают — это просто благодарность.
 [1081] To make up
-  = К возмещению
+  = К восполнению
 [1082] Today's Prayers
   = Намазы сегодня
 [1083] Today's date in the Islamic calendar.
   = Сегодняшняя дата по исламскому календарю.
 [1084] Today's sky follows the real sun where you are, minute by minute.
-  = Небо на экране «Сегодня» минута за минутой следует за настоящим солнцем там, где вы находитесь.
+  = Небо на экране «Сегодня» меняется каждую минуту в зависимости от положения солнца в вашей местности.
 [1085] Today's total is kept.
   = Итог за сегодня сохранится.
 [1086] Today, %@
@@ -823,13 +823,13 @@
 [1089] Today: %lld
   = Сегодня: %lld
 [1090] Tomorrow is an excused day, so the alarm won't ring.
-  = Завтра день освобождения, поэтому будильник не зазвонит.
+  = Завтра вы освобождены от намаза, поэтому будильник не зазвонит.
 [1091] Tomorrow, %@
   = Завтра, %@
 [1092] Tomorrow: %@ (Fajr %@, sunrise %@)
   = Завтра: %@ (Фаджр %@, восход %@)
 [1093] Tonight's moon and how much of it is lit.
-  = Луна этой ночью и какая её часть освещена.
+  = Фаза луны этой ночью и доля освещённой поверхности.
 [1094] Top: adhan · bottom: iqamah.
   = Сверху: азан · снизу: икамат.
 [1095] Total
@@ -921,9 +921,9 @@
 [1138] Widgets & complications
   = Виджеты и расширения
 [1139] Word-by-word highlighting
-  = Подсветка слово за словом
+  = Подсветка каждого слова
 [1140] Word-by-word highlighting is a Supporter extra.
-  = Подсветка слово за словом — дополнительная возможность для спонсоров.
+  = Подсветка каждого слова — дополнительная возможность для спонсоров.
 [1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
   = Рассчитано в реальном времени по положению солнца с углом сумерек вашего метода — %@°. Время на сегодня рассчитано по вашему правилу высоких широт (%@).
 [1142] Written, but not pronounced when you read on.
@@ -981,4 +981,4 @@
 [1168] “Leave for the masjid” reminders
   = Напоминания «Пора в мечеть»
 [1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
-  = ★ отмечает вашу мечеть: её время икамата показывается на экране «Сегодня» и используется для напоминаний «пора выходить».
+  = Звёздочкой ★ отмечена ваша мечеть. Время икамата в ней отображается на экране «Сегодня» и используется для напоминаний «Пора в мечеть».

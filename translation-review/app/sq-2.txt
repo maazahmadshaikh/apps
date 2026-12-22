@@ -77,7 +77,7 @@
 [720] Last day
   = Dita e fundit
 [721] Late
-  = Me vonesë
+  = I falur kaza
 [722] Leave a tip
   = Lini një bakshish
 [723] Leave for %@
@@ -91,7 +91,7 @@
 [727] Living Sky
   = Qiell i gjallë
 [728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
-  = Kohë sipas orës lokale, prandaj vijat kërcejnë kur ndërrohet ora verore. Në gjerësinë gjeografike %@°, rregulli për gjerësi të larta i mban sabahun dhe jacinë e verës brenda mundësive.
+  = Kohë sipas orës lokale, prandaj vijat kërcejnë kur ndërrohet ora verore. Në gjerësinë gjeografike %@°, rregulli për gjerësi të larta i mban sabahun dhe jacinë e verës brenda kufijve të arsyeshëm.
 [729] Locating…
   = Po gjendet vendndodhja…
 [730] Location access is off. You can turn it on in Settings, or choose a city instead.
@@ -221,7 +221,7 @@
 [792] Najaf
   = Nexhef
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Metodat e Nexhefit, Levës ose Teheranit, akshami pas zhdukjes së kuqërrimit, mesnata dhe imsaku
+  = Metodat e Nexhefit, Levës ose Teheranit, akshami pas zhdukjes së kuqërrimit në anën lindore të qiellit, mesnata dhe imsaku
 [794] Name
   = Emri
 [795] Nearby
@@ -245,7 +245,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = Nuk u gjetën numrat e ditëve, ndaj rreshtat merren si dita e 1, e 2, e 3 … e muajit.
 [805] No make-up
-  = Pa kaza
+  = Nuk kërkohet kaza
 [806] No masjids found nearby on Apple Maps.
   = Në Apple Maps nuk u gjet asnjë xhami afër.
 [807] No masjids found.
@@ -390,14 +390,14 @@
   = Vaktet e namazit nuk mund të llogariteshin për këtë vend dhe datë.
 [877] Prayer times provided by Masjidbox
   = Vaktet e namazit ofrohen nga Masjidbox
-[878] Prayer times through %@
-  = Vaktet e namazit deri më %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = Vaktet e namazit gjatë vitit %@
 [879] Prayer times – %@
   = Vaktet e namazit – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Vaktet e namazit, rruga e diellit dhe kibla, të llogaritura në Mac-un tuaj.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = Namazet e shënuara „I lënë, pa kaza” në regjistrin tuaj nuk shtohen këtu.
+  = Namazet e shënuara „I lënë, nuk kërkohet kaza” në regjistrin tuaj nuk shtohen këtu.
 [882] Prayers on these days are not counted as missed.
   = Namazet e këtyre ditëve nuk llogariten si të lëna.
 [883] Preset
@@ -435,7 +435,7 @@
 [899] Reminders
   = Kujtesat
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Kujtesat për të dy namazet vijnë në drekë dhe në aksham.
+  = Kujtesa për drekën dhe ikindinë vjen kur hyn dreka, kurse ajo për akshamin dhe jacinë kur hyn akshami.
 [901] Remove
   = Hiq
 [902] Remove masjid
@@ -554,8 +554,8 @@
   = Fillo numërimin
 [959] Start excused days
   = Fillo ditët me arsye
-[960] Starts in
-  = Fillon pas
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Muaji i fillimit
 [961] Startup
   = Nisja
 [962] Statistics
@@ -635,7 +635,7 @@
 [999] Tajweed colours
   = Ngjyrat e texhvidit
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Prekni një rreth për të shënuar një namaz; mbajeni të shtypur për me xhemat, me vonesë ose të lënë. Regjistri sinkronizohet me Apple Watch.
+  = Prekni një rreth për të shënuar një namaz; mbajeni të shtypur për opsionet: me xhemat, i falur kaza ose i lënë. Regjistri sinkronizohet me Apple Watch.
 [1001] Tap an extra to try it for 30 seconds.
   = Prekni një shtesë për ta provuar për 30 sekonda.
 [1002] Tap anywhere to count

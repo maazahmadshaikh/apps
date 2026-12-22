@@ -13,7 +13,7 @@
 [683] Importing your own adhan recording is available on the iPhone.
   = 可在 iPhone 上导入你自己的宣礼录音。
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = 在乌尔都语中，urooj 指天顶，即太阳的最高点。晌礼始于 zawāl，即太阳越过最高点之时，因此 urooj-o-zawāl 指的正是确定一个礼拜时间的那一刻。这个词也有“上升”之意，与 Miʿrāj（登霄）同根；每日五次礼拜正是在那次夜行中被规定的。
+  = 在乌尔都语中，urooj 指太阳在一天中达到的最高点。晌礼始于 zawāl，即太阳越过最高点之时，因此 urooj-o-zawāl 指的正是确定晌礼开始时间的那一刻。urooj 也有“上升”之意，与 Miʿrāj（登霄）同根。每日五番礼拜正是在那次夜行登霄中被定为主命的。
 [685] In the Arabic text
   = 在阿拉伯原文中
 [686] In the translation
@@ -87,7 +87,7 @@
 [720] Last day
   = 最后一天
 [721] Late
-  = 迟礼
+  = 补礼
 [722] Leave a tip
   = 打赏
 [723] Leave for %@
@@ -281,7 +281,7 @@
 [817] Not now
   = 以后再说
 [818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
-  = 不属于宣礼或成拜的一部分；提倡怀着接近真主的举意，在第二句作证之后念诵（西斯塔尼，《Islamic Laws》第 905 条；《Minhaj al-Salihin》）。
+  = 这句作证词不属于宣礼词或成拜词。提倡在念完第二句作证词后，举意亲近真主，念诵此句（西斯塔尼，《Islamic Laws》第 905 条，《Minhaj al-Salihin》）。
 [819] Not pronounced
   = 不发音
 [820] Not set
@@ -400,8 +400,8 @@
   = 无法计算此地点和日期的礼拜时间。
 [877] Prayer times provided by Masjidbox
   = 礼拜时间由 Masjidbox 提供
-[878] Prayer times through %@
-  = 截至 %@ 的礼拜时间
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = %@ 年全年礼拜时间
 [879] Prayer times – %@
   = 礼拜时间 – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
@@ -437,7 +437,7 @@
 [895] Reading timetable…
   = 正在读取时间表…
 [896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
-  = 诵读从 mp3quran.net 播放，或从你保存以便离线收听的章播放。mp3quran.net 看到的请求与访问任何网站相同；Urooj 不会附加任何关于你的信息。
+  = 诵读录音来自 mp3quran.net，也可以播放你已保存到本地的各章录音。mp3quran.net 收到的请求与普通网站访问请求一样，Urooj 不会附加任何关于你的信息。
 [897] Reciters and saved surahs
   = 诵读者和已保存的章
 [898] Reminder before
@@ -445,7 +445,7 @@
 [899] Reminders
   = 提醒
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = 两番礼拜的提醒都在晌礼和昏礼时发出。
+  = 晌礼时一并提醒晌礼和晡礼，昏礼时一并提醒昏礼和宵礼。
 [901] Remove
   = 移除
 [902] Remove masjid
@@ -564,8 +564,8 @@
   = 开始计数
 [959] Start excused days
   = 开始免礼日
-[960] Starts in
-  = 距开始还有
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = 起始月份
 [961] Startup
   = 启动
 [962] Statistics
@@ -573,7 +573,7 @@
 [963] Stop
   = 停止
 [964] Stop following the calendar link
-  = 停止跟随日历链接
+  = 取消订阅此日历
 [965] SubhanAllah
   = 苏布哈奈拉
 [966] SubhanAllahi wa bihamdihi
@@ -645,7 +645,7 @@
 [999] Tajweed colours
   = 诵读规则 (Tajweed) 颜色
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = 轻点圆圈以标记礼拜；按住可选择集体礼拜、迟礼或错过。礼拜记录会与 Apple Watch 同步。
+  = 轻点圆圈以标记礼拜，按住可选择集体礼拜、补礼或错过。礼拜记录会与 Apple Watch 同步。
 [1001] Tap an extra to try it for 30 seconds.
   = 轻点一项额外内容，即可试用 30 秒。
 [1002] Tap anywhere to count
@@ -661,7 +661,7 @@
 [1007] Tasbih al-Zahraʾ
   = 扎赫拉赞词
 [1008] Tells you the next prayer and how long until it.
-  = 告诉你下一次礼拜及其剩余时间。
+  = 告诉你下一番礼拜是哪一番，还有多久开始。
 [1009] Tells you today's time for a prayer.
   = 告诉你今天某次礼拜的时间。
 [1010] Terms of Use
@@ -757,7 +757,7 @@
 [1055] They're right
   = 时间正确
 [1056] Third testimony
-  = 第三句作证
+  = 第三句作证词
 [1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
   = 这会更改计算方法和显示的时间。你的分钟调整将保留。
 [1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
@@ -767,9 +767,9 @@
 [1060] This guide doesn't record a %@ position on this.
   = 本指南未记载%@学派对此的观点。
 [1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
-  = 这是给开发者辛勤工作的一份自愿馈赠，不是施舍，也不是天课。
+  = 你可以自愿赠送一份礼物，感谢开发者的付出。这不是施舍，也不是天课。
 [1062] This is an optional gift to the developer for his work. It is not zakat.
-  = 这是给开发者辛勤工作的一份自愿馈赠，不是天课。
+  = 你可以自愿赠送一份礼物，感谢开发者的付出。这不是天课。
 [1063] This is my masjid
   = 这是我的清真寺
 [1064] This masjid is no longer on Masjidbox.
@@ -865,7 +865,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = Urooj 免费且永无广告。礼拜所需的一切，包括完整的指南和古兰经，对所有人始终免费。如果它对你有帮助，你可以支持它的开发，并获得一些额外内容作为谢意。
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = Urooj 指天顶，即太阳的最高点。晌礼始于 zawāl，即太阳越过最高点之时，因此 urooj-o-zawāl 指的正是确定一个礼拜时间的那一刻。这个词也有“上升”之意，与 Miʿrāj（登霄）同根；每日五次礼拜正是在那次夜行中被规定的。
+  = Urooj 指太阳在一天中达到的最高点。晌礼始于 zawāl，即太阳越过最高点之时，因此 urooj-o-zawāl 指的正是确定晌礼开始时间的那一刻。Urooj 也有“上升”之意，与 Miʿrāj（登霄）同根。每日五番礼拜正是在那次夜行登霄中被定为主命的。
 [1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
   = Urooj 通过与计算时间比对，将每一列对应到一次礼拜。如有看起来不对的，请更改。
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
@@ -933,7 +933,7 @@
 [1143] Wrong masjid
   = 清真寺有误
 [1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
-  = 亚西尔·多萨里 1425 年的间歇拜录音也以同样方式从 yaldosry.com 的服务器（media.altilawat.com）播放。
+  = 亚西尔·多萨里在伊历 1425 年的间歇拜录音也以同样方式从 yaldosry.com 的服务器（media.altilawat.com）播放。
 [1145] Year
   = 年份
 [1146] Year overview

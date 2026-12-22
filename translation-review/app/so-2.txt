@@ -9,7 +9,7 @@
 [683] Importing your own adhan recording is available on the iPhone.
   = Soo gelinta duubistaada addinka waxaa laga heli karaa iPhone-ka.
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = Af-Urduuga, ereyga urooj wuxuu la macno yahay sarta, barta ugu sarreysa ee qorraxda. Duhur wuxuu bilaabmaa zawaalka, marka qorraxdu dhaafto bartaas, sidaa darteed urooj-o-zawaal waxay magac u tahay daqiiqadda qeexda waqti salaadeed. Ereygu wuxuu kale oo uu la macno yahay kor u bixid, wuxuuna xidid la wadaagaa Micraajka, socdaalkii habeenkii ee lagu faral yeelay shanta salaadood ee maalinlaha ah.
+  = Af-Urduuga, ereyga urooj wuxuu la macno yahay barta ugu sarreysa ee qorraxdu gaarto. Duhur wuxuu bilaabmaa zawaalka, marka qorraxdu dhaafto bartaas, sidaa darteed urooj-o-zawaal waxay magac u tahay daqiiqadda qeexda waqti salaadeed. Ereygu wuxuu kale oo uu la macno yahay kor u bixid, wuxuuna xidid la wadaagaa Micraajka, socdaalkii habeenkii ee lagu faral yeelay shanta salaadood ee maalinlaha ah.
 [685] In the Arabic text
   = Ku jira qoraalka Carabiga
 [686] In the translation
@@ -83,7 +83,7 @@
 [720] Last day
   = Maalinta ugu dambeysa
 [721] Late
-  = Daahay
+  = La qalleeyay
 [722] Leave a tip
   = Bixi bakhshiish
 [723] Leave for %@
@@ -227,7 +227,7 @@
 [792] Najaf
   = Najaf
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Hababka Najaf, Leva ama Tehran, Maqrib kadib marka casaantu dhammaato, bartamaha habeenka iyo Imsaak
+  = Hababka Najaf, Leva ama Tehran, Maqrib kadib marka casaanka bari libdho, bartamaha habeenka iyo Imsaak
 [794] Name
   = Magaca
 [795] Nearby
@@ -251,7 +251,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = Lambarrada maalmaha lama helin, sidaa darteed safafka waxaa loo qaatay maalinta 1aad, 2aad, 3aad … ee bisha.
 [805] No make-up
-  = Qadaa ma leh
+  = Qallayntu waajib ma aha
 [806] No masjids found nearby on Apple Maps.
   = Apple Maps laguma helin masaajid agagaarka ah.
 [807] No masjids found.
@@ -381,7 +381,7 @@
 [869] Prayed
   = La tukaday
 [870] Prayed together
-  = Wada jir loo tukaday
+  = La isku daray
 [871] Prayer
   = Salaad
 [872] Prayer Countdown
@@ -396,14 +396,14 @@
   = Waqtiyada salaadda looma xisaabin karin meeshan iyo taariikhdan.
 [877] Prayer times provided by Masjidbox
   = Waqtiyada salaadda waxaa bixiyay Masjidbox
-[878] Prayer times through %@
-  = Waqtiyada salaadda ilaa %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = Waqtiyada salaadda sanadka %@
 [879] Prayer times – %@
   = Waqtiyada salaadda – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Waqtiyada salaadda, jidka qorraxda iyo Qiblada, oo lagu xisaabiyo Mac-gaaga.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = Salaadaha diiwaankaaga lagu calaamadeeyay “La seegay, qadaa ma leh” halkan laguma daro.
+  = Salaadaha diiwaankaaga lagu calaamadeeyay “La seegay, qallayntu waajib ma aha” halkan laguma daro.
 [882] Prayers on these days are not counted as missed.
   = Salaadaha maalmahan looma tiriyo kuwo la seegay.
 [883] Preset
@@ -441,7 +441,7 @@
 [899] Reminders
   = Xusuusinno
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Xusuusinuhu waxay yimaadaan Duhur iyo Maqrib labada salaadba.
+  = Xusuusinta Duhur waxay u tahay Duhur iyo Casar, tan Maqribna Maqrib iyo Cishe.
 [901] Remove
   = Ka saar
 [902] Remove masjid
@@ -560,7 +560,7 @@
   = Bilow tirinta
 [959] Start excused days
   = Bilow maalmaha cudurdaarka
-[960] Starts in
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
   = Bisha bilowga
 [961] Startup
   = Bilowga
@@ -641,7 +641,7 @@
 [999] Tajweed colours
   = Midabada tajwiidka
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Taabo goobo si aad salaad u calaamadiso; taabo oo hay si aad u doorato jamaaco, daahay ama la seegay. Diiwaanku wuxuu la jaanqaadaa Apple Watch-kaaga.
+  = Taabo goobo si aad salaad u calaamadiso; taabo oo hay si aad u doorato jamaaco, la qalleeyay ama la seegay. Diiwaanku wuxuu la jaanqaadaa Apple Watch-kaaga.
 [1001] Tap an extra to try it for 30 seconds.
   = Taabo dheeraad si aad u tijaabiso 30 ilbiriqsi.
 [1002] Tap anywhere to count
@@ -803,7 +803,7 @@
 [1080] Tips unlock nothing; they are simply thanks.
   = Bakhshiishku waxba ma furo; waa mahadnaq keliya.
 [1081] To make up
-  = Qadaa
+  = In la qalleeyo
 [1082] Today's Prayers
   = Salaadaha Maanta
 [1083] Today's date in the Islamic calendar.
@@ -861,7 +861,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = Urooj waa bilaash, xayaysiisna ma laha weligiis. Wax kasta oo aad salaadda u baahan tahay, oo ay ku jiraan hagayaasha oo dhammaystiran iyo Qur'aanka, qof walba bilaash ayay u ahaanayaan. Haddii uu ku anfaco, waad taageeri kartaa horumarintiisa, waxaadna heli doontaa dheeraadyo yar sidii mahadnaq.
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = Urooj waa sarta, barta ugu sarreysa ee qorraxda. Duhur wuxuu bilaabmaa zawaalka, marka qorraxdu dhaafto bartaas, sidaa darteed urooj-o-zawaal waxay magac u tahay daqiiqadda qeexda waqti salaadeed. Ereygu wuxuu kale oo uu la macno yahay kor u bixid, wuxuuna xidid la wadaagaa Micraajka, socdaalkii habeenkii ee lagu faral yeelay shanta salaadood ee maalinlaha ah.
+  = Urooj waa barta ugu sarreysa ee qorraxdu gaarto. Duhur wuxuu bilaabmaa zawaalka, marka qorraxdu dhaafto bartaas, sidaa darteed urooj-o-zawaal waxay magac u tahay daqiiqadda qeexda waqti salaadeed. Ereygu wuxuu kale oo uu la macno yahay kor u bixid, wuxuuna xidid la wadaagaa Micraajka, socdaalkii habeenkii ee lagu faral yeelay shanta salaadood ee maalinlaha ah.
 [1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
   = Urooj wuxuu tiir kasta ku aaddiyay salaad isagoo barbardhigaya waqtiyada la xisaabiyay. Beddel kuwa u muuqda inay khaldan yihiin.
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
@@ -957,7 +957,7 @@
 [1157] Your purchases have been restored.
   = Iibsashooyinkaagii waa la soo celiyay.
 [1158] Zenith today %.0f°
-  = Sarta maanta %.0f°
+  = Meesha ugu sarreysa maanta %.0f°
 [1159] e.g. women's entrance, parking
   = tusaale: albaabka haweenka, baarkinka
 [1160] from %@

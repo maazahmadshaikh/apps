@@ -1,0 +1,18 @@
+{
+ "Fajr and Isha never cross the midpoint of the night": "Sübh gecənin ortasından əvvəl deyil, İşa ondan sonra deyil",
+ "Missed, no make-up owed": "Buraxılıb, qəzası vacib deyil",
+ "Prayed late (qadaʾ)": "Qəzası qılınıb",
+ "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "%@. 48° enlikdən yuxarıda yayda Sübh və İşa vaxtlarını müəyyən edən alaqaranlıq əlamətləri yaranmaya bilər; yüksək enlik qaydası bu vaxtları məqbul həddə saxlayır.",
+ "%lld on time, %lld late, %lld missed": "Vaxtında: %lld, qəzası qılınıb: %lld, buraxılıb: %lld",
+ "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "48° enlikdən yuxarıda yayda Sübh və İşa vaxtlarını müəyyən edən alaqaranlıq əlamətləri yaranmaya bilər; yüksək enlik qaydası bu vaxtları məqbul həddə saxlayır.",
+ "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.": "Namazı qılınmış kimi qeyd etmək üçün dairəyə klikləyin və ya camaatla, qəzası qılınıb, yaxud buraxılıb seçimləri üçün onun menyusunu açın. Mac öz qeydini aparır; iPhone ilə sinxronlaşdırma üçün ödənişli tərtibatçı üzvlüyü ilə gələn iCloud lazımdır.",
+ "Late": "Qəzası qılınıb",
+ "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak": "Nəcəf, Leva və ya Tehran metodları, şərq tərəfdəki qızartı itdikdən sonra Məğrib, gecəyarısı və İmsak",
+ "No make-up": "Qəzası vacib deyil",
+ "Prayer times through %@": "%@ ili boyunca namaz vaxtları",
+ "Prayers marked “Missed, no make-up owed” in your tracker are not added here.": "İzləyicinizdə “Buraxılıb, qəzası vacib deyil” kimi qeyd olunan namazlar bura əlavə edilmir.",
+ "Reminders come at Dhuhr and Maghrib for both prayers.": "Zöhr və Əsr üçün xatırlatma Zöhr vaxtında, Məğrib və İşa üçün isə Məğrib vaxtında gəlir.",
+ "Starts in": "Başlanğıc ayı",
+ "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.": "Namazı qeyd etmək üçün dairəyə toxunun; camaatla, qəzası qılınıb və ya buraxılıb seçimləri üçün basıb saxlayın. İzləyici Apple Watch ilə sinxronlaşır.",
+ "Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.": "Digər Urooj istifadəçilərinin bu məscid üçün paylaşdığı vaxtlar. Öz vaxt cədvəlləriniz həmişə üstündür. Paylaşılmış vaxtların düzgün qalmasına kömək etmək üçün onları təsdiqləyin və ya səhvi barədə məlumat verin."
+}

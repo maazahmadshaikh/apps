@@ -5,7 +5,7 @@
 [683] Importing your own adhan recording is available on the iPhone.
   = 자신의 아잔 녹음은 iPhone에서 가져올 수 있습니다.
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = 우르두어에서 urooj는 천정, 즉 태양의 가장 높은 지점을 뜻합니다. 주흐르는 태양이 그 정점을 지나는 zawāl에 시작되므로, urooj-o-zawāl은 예배 시간을 정하는 순간을 가리킵니다. 이 단어는 ‘상승’이라는 뜻도 있으며, 미으라즈(Miʿrāj)와 어근이 같습니다. 미으라즈는 하루 다섯 번의 예배가 정해진 밤의 여정입니다.
+  = 우르두어에서 urooj는 태양의 정점, 즉 태양이 그날 가장 높이 오르는 지점을 뜻합니다. 주흐르는 태양이 그 정점을 지나는 zawāl에 시작되므로, urooj-o-zawāl은 예배 시간을 정하는 순간을 가리킵니다. urooj에는 ‘상승’이라는 뜻도 있으며, 미으라즈(Miʿrāj)와 어근이 같습니다. 미으라즈는 하루 다섯 번의 예배가 정해진 밤의 여정입니다.
 [685] In the Arabic text
   = 아랍어 본문에서
 [686] In the translation
@@ -79,7 +79,7 @@
 [720] Last day
   = 마지막 날
 [721] Late
-  = 늦음
+  = 보충함
 [722] Leave a tip
   = 팁 남기기
 [723] Leave for %@
@@ -223,7 +223,7 @@
 [792] Najaf
   = 나자프
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = 나자프, 레바, 테헤란 방식, 붉은 기가 사라진 뒤의 마그립, 자정과 임삭
+  = 나자프, 레바, 테헤란 방식, 동쪽 하늘의 붉은 기가 사라진 뒤의 마그립, 이슬람식 자정과 임삭
 [794] Name
   = 이름
 [795] Nearby
@@ -247,7 +247,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = 날짜 숫자를 찾을 수 없어 각 행을 그 달의 1일, 2일, 3일 …로 간주합니다.
 [805] No make-up
-  = 보충 없음
+  = 보충 의무 없음
 [806] No masjids found nearby on Apple Maps.
   = Apple Maps에서 주변 모스크를 찾을 수 없습니다.
 [807] No masjids found.
@@ -392,8 +392,8 @@
   = 이 장소와 날짜의 예배 시간을 계산할 수 없습니다.
 [877] Prayer times provided by Masjidbox
   = 예배 시간 제공: Masjidbox
-[878] Prayer times through %@
-  = %@까지의 예배 시간
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = %@년 예배 시간
 [879] Prayer times – %@
   = 예배 시간 – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
@@ -437,7 +437,7 @@
 [899] Reminders
   = 리마인더
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = 두 예배 모두에 대한 리마인더가 주흐르와 마그립 시간에 옵니다.
+  = 주흐르 시간에는 주흐르와 아스르, 마그립 시간에는 마그립과 이샤 예배의 리마인더가 옵니다.
 [901] Remove
   = 제거
 [902] Remove masjid
@@ -531,7 +531,7 @@
 [946] Since %@
   = %@부터
 [947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
-  = 시스타니의 미국 사무소(I.M.A.M.)는 원하는 사람은 예방 조치로 파즈르를 약 15분 늦출 수 있다고 말합니다.
+  = 시스타니의 미국 사무소(I.M.A.M.)는 원하는 사람은 만약을 위해 파즈르 예배를 약 15분 늦출 수 있다고 말합니다.
 [948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
   = 시스타니, 『Islamic Laws』 규정 904 (https://www.sistani.org/english/book/48/2228/) 및 『민하즈 알살리힌』 제1권 (https://www.sistani.org/arabic/book/23720/4637/)
 [949] Sky
@@ -556,8 +556,8 @@
   = 세기 시작
 [959] Start excused days
   = 면제일 시작
-[960] Starts in
-  = 시작까지
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = 시작하는 달
 [961] Startup
   = 시동
 [962] Statistics
@@ -637,7 +637,7 @@
 [999] Tajweed colours
   = 타즈위드 색상
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = 원을 탭하여 예배를 표시하고, 길게 눌러 합동 예배, 늦음 또는 놓침을 선택하십시오. 기록은 Apple Watch와 동기화됩니다.
+  = 원을 탭하여 예배를 표시하고, 길게 눌러 합동 예배, 보충함 또는 놓침을 선택하십시오. 기록은 Apple Watch와 동기화됩니다.
 [1001] Tap an extra to try it for 30 seconds.
   = 추가 기능을 탭하면 30초 동안 체험할 수 있습니다.
 [1002] Tap anywhere to count
@@ -857,7 +857,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = Urooj는 무료이며 앞으로도 광고가 없습니다. 가이드 전체와 꾸란을 포함해 예배에 필요한 모든 것은 누구에게나 계속 무료입니다. 도움이 되셨다면 개발을 후원하고 감사의 뜻으로 몇 가지 추가 기능을 받으실 수 있습니다.
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = Urooj는 천정, 즉 태양의 가장 높은 지점을 뜻합니다. 주흐르는 태양이 그 정점을 지나는 zawāl에 시작되므로, urooj-o-zawāl은 예배 시간을 정하는 순간을 가리킵니다. 이 단어는 ‘상승’이라는 뜻도 있으며, 미으라즈(Miʿrāj)와 어근이 같습니다. 미으라즈는 하루 다섯 번의 예배가 정해진 밤의 여정입니다.
+  = Urooj는 태양의 정점, 즉 태양이 그날 가장 높이 오르는 지점을 뜻합니다. 주흐르는 태양이 그 정점을 지나는 zawāl에 시작되므로, urooj-o-zawāl은 예배 시간을 정하는 순간을 가리킵니다. urooj에는 ‘상승’이라는 뜻도 있으며, 미으라즈(Miʿrāj)와 어근이 같습니다. 미으라즈는 하루 다섯 번의 예배가 정해진 밤의 여정입니다.
 [1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
   = Urooj가 계산된 시간과 비교하여 각 열을 예배에 연결했습니다. 잘못된 것이 있으면 변경하십시오.
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)

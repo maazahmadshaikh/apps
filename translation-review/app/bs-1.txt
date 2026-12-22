@@ -12,7 +12,7 @@
   = %@ km do Mekke
 [7] %@ lit · %@ days old
   = Osvijetljeno %1$@ · starost %2$@ dana
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = Vrijeme: %@
 [9] %@ · Ramadan
   = %@ · Ramazan
@@ -225,7 +225,7 @@
 [111] Fajr 20°, Isha 18°
   = Sabah 20°, Jacija 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Sabah i jacija nikad ne prelaze polovinu noći
+  = Sabah ne prije polovine noći, jacija ne poslije nje
 [113] Fajr angle
   = Ugao za sabah
 [114] Fajr ends at sunrise
@@ -397,7 +397,7 @@
 [197] Missed
   = Propušteno
 [198] Missed, no make-up owed
-  = Propušteno, bez nadoknade
+  = Propušteno, ne mora se nadoknaditi
 [199] Moonsighting Committee
   = Moonsighting Committee
 [200] More
@@ -453,7 +453,7 @@
 [225] On this device
   = Na ovom uređaju
 [226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
-  = Jedan od bijelih dana (al-Ejjamul-bid), u kojima je preporučeno postiti
+  = Jedan od bijelih dana (ejjamul-bid), u kojima je preporučeno postiti
 [227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
   = Jedna sura iz ovog kompleta, el-Mu'minun (23), potječe sa stranice Assabile i pušta se s kopije koju Urooj drži na GitHubu.
 [228] One-seventh above 48°, middle of the night below
@@ -477,7 +477,7 @@
 [237] Prayed in congregation
   = Klanjano u džematu
 [238] Prayed late (qadaʾ)
-  = Klanjano zakašnjelo (kada)
+  = Naklanjano
 [239] Prayed on time
   = Klanjano na vrijeme
 [240] Prayer Tracker
@@ -605,7 +605,7 @@
 [300] Suhoor ends
   = Kraj sehura
 [301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
-  = Sehur završava u vrijeme sabaha, a iftar je u vrijeme akšama, prema vašim postavkama proračuna. Početak i kraj ramazana slijede hidžretski kalendar; podesite ga u Postavkama prema viđenju mlađaka u vašoj zajednici.
+  = Sehur završava nastupom zore, kada počinje sabah, a iftar je u vrijeme akšama, prema vašim postavkama proračuna. Početak i kraj ramazana slijede hidžretski kalendar; podesite ga u Postavkama prema viđenju mlađaka u vašoj zajednici.
 [302] Sun
   = Sunce
 [303] Sun %.0f degrees above the horizon. %@.
@@ -628,7 +628,7 @@
   = Izlazak sunca
 [312] Sunset
   = Zalazak sunca
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Podržite
 [314] Surahs
   = Sure
@@ -780,7 +780,7 @@
   = %@ godišnje · do 6 članova porodice
 [387] %@ adhan
   = %@ – ezan
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ nakon
 [389] %@ after sunrise
   = %@ nakon izlaska sunca
@@ -851,7 +851,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = Dana u prošlosti ili više od dva mjeseca unaprijed: %lld. Oni neće biti sačuvani.
 [422] %lld on time, %lld late, %lld missed
-  = Na vrijeme: %lld, zakašnjelo: %lld, propušteno: %lld
+  = Na vrijeme: %lld, naklanjano: %lld, propušteno: %lld
 [423] %lld other events (talks, classes and the like) were left out.
   = Izostavljeno drugih događaja (predavanja, časovi i slično): %lld.
 [424] %lld parts
@@ -913,7 +913,7 @@
 [450] About this text
   = O ovom tekstu
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = Iznad 48° geografske širine ljeti može nestati sumrak za sabah i jaciju; pravilo za visoke geografske širine drži ta vremena razumnim.
+  = Iznad 48° geografske širine sumrak za sabah i jaciju ljeti može izostati; pravilo za visoke geografske širine drži ta vremena u razumnim granicama.
 [452] Accent colours for the app, the widgets and Apple Watch.
   = Akcentne boje za aplikaciju, widgete i Apple Watch.
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1105,7 +1105,7 @@
 [546] Clear
   = Obriši
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = Kliknite krug da označite namaz kao klanjan ili otvorite njegov meni za opcije: u džematu, zakašnjelo ili propušteno. Mac vodi vlastitu evidenciju; za sinhronizaciju s iPhoneom potreban je iCloud, koji dolazi uz plaćeno članstvo za developere.
+  = Kliknite krug da označite namaz kao klanjan ili otvorite njegov meni za opcije: u džematu, naklanjano ili propušteno. Mac vodi vlastitu evidenciju; za sinhronizaciju s iPhoneom potreban je iCloud, koji dolazi uz plaćeno članstvo za developere.
 [548] Closest matches
   = Najbliža podudaranja
 [549] Collapsed
@@ -1304,7 +1304,7 @@
   = Besplatno %lld dana, zatim %@ godišnje.
 [645] Friday: Sūrat al-Kahf
   = Petak: sura El-Kehf
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Period
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Budilice preko cijelog ekrana su isključene za Urooj, pa se budilica prikazuje samo kao obavještenje. Dozvoli ih
@@ -1363,7 +1363,7 @@
 [674] I testify that there is no god but Allah.
   = Svjedočim da nema boga osim Allaha.
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
-  = Svjedočim da je Alija vođa pravovjernih i Allahov veli.
+  = Svjedočim da je Alija vođa pravovjernih i Allahov namjesnik.
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
   = Ibn Tejmijje, Ibn Baz i Ibn Usejmin smatrali su da se namaz koji je namjerno ostavljen dok mu ne prođe vrijeme ne naklanja: čovjek se pokaje i klanja više dobrovoljnih namaza. Namaz propušten zbog sna ili zaborava naklanja se. Računajte samo namaze koje ste dužni naklanjati prema mišljenju koje slijedite.
 [677] Idgham with ghunnah

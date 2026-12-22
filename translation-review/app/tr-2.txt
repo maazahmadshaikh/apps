@@ -51,11 +51,11 @@
 [709] Jumuʿah and Asr
   = Cuma ve İkindi
 [710] June solstice
-  = Haziran gündönümü
+  = Haziran gün dönümü
 [711] Keep while excused
   = Mazeretliyken de açık kalsın
 [712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
-  = Menü çubuğunuzdaki geri sayımı ve namaz uyarılarınızı zamanında tutar.
+  = Menü çubuğunda geri sayımın görünmesini ve namaz uyarılarınızın zamanında gelmesini sağlar.
 [713] La hawla wa la quwwata illa billah
   = Lâ havle ve lâ kuvvete illâ billah
 [714] La ilaha illallah
@@ -73,7 +73,7 @@
 [720] Last day
   = Son gün
 [721] Late
-  = Geç
+  = Kaza
 [722] Leave a tip
   = Bahşiş bırakın
 [723] Leave for %@
@@ -99,9 +99,9 @@
 [733] Logs one of today's prayers as prayed on time.
   = Bugünkü namazlardan birini vaktinde kılındı olarak kaydeder.
 [734] Logs the current prayer as prayed on time.
-  = Geçerli namazı vaktinde kılındı olarak kaydeder.
+  = Bu vaktin namazını “Vaktinde kılındı” olarak kaydeder.
 [735] Logs the current prayer in Urooj.
-  = Geçerli namazı Urooj’a kaydeder.
+  = Bu vaktin namazını Urooj’a kaydeder.
 [736] Looking for shared times…
   = Paylaşılan vakitler aranıyor…
 [737] Madani pages
@@ -125,7 +125,7 @@
 [746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
   = Birçok namaz uygulaması masraflarını reklamlarla veya veri toplayarak karşılar. Urooj’da ikisi de yoktur: ücretsizdir, hesap gerektirmez ve namaz vakitlerinizi ve takip kayıtlarınızı cihazınızda tutar. Sünni ve Şii Müslümanlara hizmet eder, 32 dilde kullanılabilir ve rehberleri kaynaklarını gösterir. Onu destekçiler ayakta tutar.
 [747] Mark Current Prayer as Prayed
-  = Geçerli Namazı Kılındı Olarak İşaretle
+  = Bu Vaktin Namazını Kılındı Olarak İşaretle
 [748] Mark Prayed
   = Kılındı Olarak İşaretle
 [749] Mark Prayer as Prayed
@@ -133,7 +133,7 @@
 [750] Mark as prayed
   = Kılındı olarak işaretle
 [751] Mark prayed
-  = Kılındı işaretle
+  = Kılındı olarak işaretle
 [752] Mark your prayers in the tracker and your statistics will appear here.
   = Namazlarınızı takipte işaretleyin, istatistikleriniz burada görünecek.
 [753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
@@ -197,9 +197,9 @@
 [782] Moved to 5 minutes before sunrise.
   = Güneş doğmadan 5 dakika önceye alındı.
 [783] Moved to the start of Fajr.
-  = İmsak vaktine alındı.
+  = Sabah vaktinin başlangıcına alındı.
 [784] Moved to when Fajr begins
-  = İmsak vaktine alındı
+  = Sabah vaktinin başlangıcına alındı
 [785] Mushaf style
   = Mushaf stili
 [786] My Fajr adhan recording
@@ -287,7 +287,7 @@
 [827] Number
   = Sayı
 [828] Nun or tanwin read as a mim before ba, with a nasal sound.
-  = Nun veya tenvin, be harfinden önce geniz sesiyle mim olarak okunur.
+  = Sakin nun veya tenvin, be harfinden önce geniz sesiyle mim olarak okunur.
 [829] O Allah, send blessings upon Muhammad and the family of Muhammad
   = Allah’ım, Muhammed’e ve Muhammed’in ailesine salât eyle
 [830] OK
@@ -371,7 +371,7 @@
 [869] Prayed
   = Kılındı
 [870] Prayed together
-  = Cem edilerek kılındı
+  = Cemedilerek kılındı
 [871] Prayer
   = Namaz
 [872] Prayer Countdown
@@ -386,14 +386,14 @@
   = Bu yer ve tarih için namaz vakitleri hesaplanamadı.
 [877] Prayer times provided by Masjidbox
   = Namaz vakitleri Masjidbox tarafından sağlanmaktadır
-[878] Prayer times through %@
-  = %@ tarihine kadar namaz vakitleri
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = %@ yılı namaz vakitleri
 [879] Prayer times – %@
   = Namaz vakitleri – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Namaz vakitleri, güneşin yolu ve kıble; Mac’inizde hesaplanır.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = Takip’te “Kaçırıldı, kazası yok” olarak işaretlenen namazlar buraya eklenmez.
+  = Takip’te “Kaçırıldı, kaza gerekmez” olarak işaretlenen namazlar buraya eklenmez.
 [882] Prayers on these days are not counted as missed.
   = Bu günlerdeki namazlar kaçırılmış sayılmaz.
 [883] Preset
@@ -423,7 +423,7 @@
 [895] Reading timetable…
   = Vakit çizelgesi okunuyor…
 [896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
-  = Tilavetler mp3quran.net'ten ya da çevrimdışı dinlemek için kaydettiğiniz surelerden çalınır. mp3quran.net bu isteği herhangi bir web sitesi ziyareti gibi görür; Urooj sizinle ilgili hiçbir şey eklemez.
+  = Tilavetler mp3quran.net'ten ya da çevrim dışı dinlemek için kaydettiğiniz surelerden çalınır. mp3quran.net bu isteği herhangi bir web sitesi ziyareti gibi görür. Urooj sizinle ilgili hiçbir şey eklemez.
 [897] Reciters and saved surahs
   = Kâriler ve kaydedilen sureler
 [898] Reminder before
@@ -431,7 +431,7 @@
 [899] Reminders
   = Hatırlatıcılar
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Hatırlatmalar, her iki namaz için Öğle ve Akşam vaktinde gelir.
+  = Öğle ve ikindi için öğle vaktinde, akşam ve yatsı için akşam vaktinde hatırlatma gelir.
 [901] Remove
   = Kaldır
 [902] Remove masjid
@@ -471,9 +471,9 @@
 [919] Save
   = Kaydet
 [920] Save for offline listening
-  = Çevrimdışı dinlemek için kaydet
+  = Çevrim dışı dinlemek için kaydet
 [921] Saved for offline listening
-  = Çevrimdışı dinlemek için kaydedildi
+  = Çevrim dışı dinlemek için kaydedildi
 [922] Saved surahs: %lld
   = Kaydedilen sureler: %lld
 [923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
@@ -550,8 +550,8 @@
   = Saymaya başla
 [959] Start excused days
   = Mazeretli günleri başlat
-[960] Starts in
-  = Başlamasına
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Başlangıç ayı
 [961] Startup
   = Başlangıç
 [962] Statistics
@@ -631,7 +631,7 @@
 [999] Tajweed colours
   = Tecvid renkleri
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Bir namazı işaretlemek için daireye dokunun; cemaatle, geç veya kaçırıldı için basılı tutun. Takip, Apple Watch’unuzla eşzamanlanır.
+  = Bir namazı işaretlemek için daireye dokunun. “Cemaatle”, “Kaza” veya “Kaçırıldı” seçenekleri için basılı tutun. Namaz takibi Apple Watch’unuzla eşzamanlanır.
 [1001] Tap an extra to try it for 30 seconds.
   = Bir ekstrayı 30 saniye denemek için ona dokunun.
 [1002] Tap anywhere to count
@@ -807,7 +807,7 @@
 [1087] Today: %@
   = Bugün: %@
 [1088] Today: %@ (Fajr %@, sunrise %@)
-  = Bugün: %@ (İmsak %@, Güneş %@)
+  = Bugün: %@ (Sabah %@, Güneş %@)
 [1089] Today: %lld
   = Bugün: %lld
 [1090] Tomorrow is an excused day, so the alarm won't ring.
@@ -815,7 +815,7 @@
 [1091] Tomorrow, %@
   = Yarın, %@
 [1092] Tomorrow: %@ (Fajr %@, sunrise %@)
-  = Yarın: %@ (İmsak %@, Güneş %@)
+  = Yarın: %@ (Sabah %@, Güneş %@)
 [1093] Tonight's moon and how much of it is lit.
   = Bu geceki ay ve ne kadarının aydınlık olduğu.
 [1094] Top: adhan · bottom: iqamah.

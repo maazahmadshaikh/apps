@@ -71,7 +71,7 @@
 [720] Last day
   = છેલ્લો દિવસ
 [721] Late
-  = મોડી
+  = કઝા પઢી
 [722] Leave a tip
   = ટિપ આપો
 [723] Leave for %@
@@ -191,9 +191,9 @@
 [780] Move your phone in a figure-eight to calibrate the compass.
   = કંપાસ કૅલિબ્રેટ કરવા માટે તમારો ફોન 8 ના આકારમાં ફેરવો.
 [781] Moved to 5 minutes before sunrise
-  = સૂર્યોદયના 5 મિનિટ પહેલાં ખસેડ્યો
+  = સૂર્યોદયની 5 મિનિટ પહેલાંના સમય પર ખસેડ્યો
 [782] Moved to 5 minutes before sunrise.
-  = સૂર્યોદયના 5 મિનિટ પહેલાં ખસેડ્યો.
+  = સૂર્યોદયની 5 મિનિટ પહેલાંના સમય પર ખસેડ્યો.
 [783] Moved to the start of Fajr.
   = ફજરની શરૂઆત પર ખસેડ્યો.
 [784] Moved to when Fajr begins
@@ -215,7 +215,7 @@
 [792] Najaf
   = નજફ
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = નજફ, લેવા અથવા તેહરાનની પદ્ધતિઓ, લાલાશ પછી મગરિબ, અડધી રાત અને ઇમ્સાક
+  = નજફ, લેવા અથવા તેહરાનની પદ્ધતિઓ, પૂર્વ આકાશની લાલાશ ગાયબ થયા પછી મગરિબ, અડધી રાત અને ઇમ્સાક
 [794] Name
   = નામ
 [795] Nearby
@@ -239,7 +239,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = દિવસના આંકડા મળ્યા નથી, તેથી હરોળોને મહિનાની 1, 2, 3 … તારીખ માનવામાં આવી છે.
 [805] No make-up
-  = કઝા નથી
+  = કઝા જરૂરી નથી
 [806] No masjids found nearby on Apple Maps.
   = Apple Maps પર નજીકમાં કોઈ મસ્જિદ મળી નથી.
 [807] No masjids found.
@@ -384,14 +384,14 @@
   = આ સ્થળ અને તારીખ માટે નમાઝના સમયની ગણતરી થઈ શકી નથી.
 [877] Prayer times provided by Masjidbox
   = નમાઝના સમય Masjidbox દ્વારા
-[878] Prayer times through %@
-  = %@ સુધીના નમાઝના સમય
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = %@ દરમિયાન નમાઝના સમય
 [879] Prayer times – %@
   = નમાઝના સમય – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = નમાઝના સમય, સૂર્યનો માર્ગ અને કિબ્લા, તમારા Mac પર ગણતરી કરેલ.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = ટ્રેકરમાં “છૂટી ગઈ, કઝા નથી” તરીકે ચિહ્નિત નમાઝો અહીં ઉમેરાતી નથી.
+  = ટ્રેકરમાં “છૂટી ગઈ, કઝા જરૂરી નથી” તરીકે ચિહ્નિત નમાઝો અહીં ઉમેરાતી નથી.
 [882] Prayers on these days are not counted as missed.
   = આ દિવસોની નમાઝો છૂટી ગયેલી ગણાતી નથી.
 [883] Preset
@@ -429,7 +429,7 @@
 [899] Reminders
   = રિમાઇન્ડર
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = બંને નમાઝોના રિમાઇન્ડર ઝોહર અને મગરિબના સમયે આવે છે.
+  = ઝોહરનું રિમાઇન્ડર ઝોહર અને અસર માટે છે, મગરિબનું મગરિબ અને ઇશા માટે.
 [901] Remove
   = હટાવો
 [902] Remove masjid
@@ -548,8 +548,8 @@
   = ગણતરી શરૂ કરો
 [959] Start excused days
   = ઉઝ્રના દિવસો શરૂ કરો
-[960] Starts in
-  = શરૂ થવામાં
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = શરૂઆતનો મહિનો
 [961] Startup
   = સ્ટાર્ટઅપ
 [962] Statistics
@@ -629,7 +629,7 @@
 [999] Tajweed colours
   = તજવીદના રંગો
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = નમાઝ નોંધવા વર્તુળ પર ટૅપ કરો; જમાત સાથે, મોડી કે છૂટી ગયેલી માટે દબાવી રાખો. ટ્રેકર તમારી Apple Watch સાથે સિંક થાય છે.
+  = નમાઝ નોંધવા વર્તુળ પર ટૅપ કરો; જમાત સાથે, કઝા પઢેલી કે છૂટી ગયેલી માટે દબાવી રાખો. ટ્રેકર તમારી Apple Watch સાથે સિંક થાય છે.
 [1001] Tap an extra to try it for 30 seconds.
   = કોઈ એક્સ્ટ્રાને 30 સેકન્ડ અજમાવવા તેના પર ટૅપ કરો.
 [1002] Tap anywhere to count
@@ -699,7 +699,7 @@
 [1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
   = લીલી રેખા પૃથ્વીના ગોળા પરનો સૌથી ટૂંકો માર્ગ છે, તેથી જ સપાટ નકશા પર તે વળેલી દેખાય છે. તમારા Mac માં કંપાસ નથી, તેથી આ દિશા-ખૂણાનો ઉપયોગ કોઈ કંપાસ સાથે, અથવા તમારા iPhone કે વૉચ પર Urooj ની કિબ્લા સ્ક્રીન સાથે કરો.
 [1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
-  = ગાઇડમાં પહેલાં તમારા મસલકનો મત બતાવાય છે, અને બાકીના તેની નીચે. હનફી પસંદ કરવાથી અસરનો પછીનો સમય પણ ગોઠવાય છે. તમે તેને ગમે ત્યારે સેટિંગ્સમાં બદલી શકો છો.
+  = ગાઇડમાં પહેલાં તમારા મસલકનો મત બતાવાય છે, અને બાકીના તેની નીચે. હનફી પસંદ કરવાથી અસરનો મોડો સમય પણ ગોઠવાય છે. તમે તેને ગમે ત્યારે સેટિંગ્સમાં બદલી શકો છો.
 [1036] The last third of the night has begun.
   = રાતનો છેલ્લો ત્રીજો ભાગ શરૂ થઈ ગયો છે.
 [1037] The middle of the night is at %@.

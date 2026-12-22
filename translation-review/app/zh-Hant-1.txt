@@ -12,7 +12,7 @@
   = 距麥加 %@ 公里
 [7] %@ lit · %@ days old
   = 月面受光比例 %1$@ · 月齡 %2$@ 天
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@時間
 [9] %@ · Ramadan
   = %@ · 齋戒月
@@ -117,7 +117,7 @@
 [59] Bookmarks
   = 書籤
 [60] By the method's angle
-  = 按方法的角度
+  = 依方法的角度
 [61] Calculations: Adhan library (MIT)
   = 計算：Adhan 程式庫（MIT）
 [62] Calendar
@@ -149,7 +149,7 @@
 [75] Daylight
   = 白晝長度
 [76] Days of Tashriq
-  = 泰什裡格日
+  = 泰什里格日
 [77] Delete
   = 刪除
 [78] Dhu al-Hijjah
@@ -313,7 +313,7 @@
 [157] Juz %lld
   = 第%lld卷
 [158] Karachi (Islamic Sciences)
-  = 卡拉奇（伊斯蘭科學大學）
+  = 喀拉蚩（伊斯蘭科學大學）
 [159] Keep count of prayers and fasts owed from the past.
   = 記錄過去欠下的禮拜和齋戒數量。
 [160] Kuwait
@@ -323,7 +323,7 @@
 [162] Last 30 days
   = 最近 30 天
 [163] Last 30 days by prayer
-  = 最近 30 天（按禮拜）
+  = 最近 30 天（依禮拜）
 [164] Last 7 days
   = 最近 7 天
 [165] Last quarter
@@ -599,7 +599,7 @@
 [300] Suhoor ends
   = 封齋飯截止時間
 [301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
-  = 封齋飯的截止時間是晨禮開始時，開齋時間是昏禮開始時。兩者均按你的計算設定確定。齋戒月的起止日期依據伊斯蘭曆，可在「設定」中調整，以符合當地的見月結果。
+  = 封齋飯的截止時間是晨禮開始時，開齋時間是昏禮開始時。兩者均依你的計算設定確定。齋戒月的起止日期依據伊斯蘭曆，可在「設定」中調整，以符合當地的見月結果。
 [302] Sun
   = 太陽
 [303] Sun %.0f degrees above the horizon. %@.
@@ -622,8 +622,8 @@
   = 日出
 [312] Sunset
   = 日落
-[313] Support
-  = 支援服務
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
+  = 支持
 [314] Surahs
   = 章
 [315] Tahajjud (night prayer)
@@ -649,7 +649,7 @@
 [325] The guide's content couldn't be loaded.
   = 無法載入指南內容。
 [326] The guides don't cover this yet
-  = 指南暫未涉及這個問題
+  = 指南尚未涵蓋這個問題
 [327] The method's conventional Isha angle
   = 該方法慣用的宵禮角度
 [328] The recitation couldn't be loaded. Check your connection and try again.
@@ -772,8 +772,8 @@
   = 每年 %@ · 最多 6 位家人
 [387] %@ adhan
   = %@宣禮
-[388] %@ after
-  = %@後
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
+  = %@延後
 [389] %@ after sunrise
   = 日出後 %@
 [390] %@ before Fajr
@@ -893,9 +893,9 @@
 [447] A thank-you and a Supporter mark
   = 致謝與支持者標記
 [448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = 距離%2$@約 %1$@ 公里。旅行時是否以及如何短禮或並禮，各教法學派的觀點不同；請遵循你自己的教法學派，或請教你的教長。
+  = 距離%2$@約 %1$@ 公里。旅行時是否以及如何縮短或合併禮拜，各教法學派的觀點不同；請遵循你自己的教法學派，或請教你的教長。
 [449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = 離家約 %@ 公里。旅行時是否以及如何短禮或並禮，各教法學派的觀點不同；請遵循你自己的教法學派，或請教你的教長。
+  = 離家約 %@ 公里。旅行時是否以及如何縮短或合併禮拜，各教法學派的觀點不同；請遵循你自己的教法學派，或請教你的教長。
 [450] About this text
   = 關於此文字
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
@@ -993,7 +993,7 @@
 [497] Appearance
   = 外觀
 [498] Applies to the Next Prayer, Today's Prayers and Hijri Date widgets.
-  = 適用於「下一次禮拜」「今日禮拜」和「伊斯蘭曆日期」小工具。
+  = 適用於「下一次禮拜」、「今日禮拜」和「伊斯蘭曆日期」小工具。
 [499] Ask a question, e.g. Does sleeping break wudu?
   = 輸入問題，例如：睡覺會壞小淨嗎？
 [500] Ask the Guides
@@ -1041,9 +1041,9 @@
 [521] Between %lld and %lld.
   = 介於 %lld 和 %lld 之間。
 [522] Between clear and merged, with a held nasal sound.
-  = 介於明讀與並讀之間，帶持續的鼻音。
+  = 介於明讀與併讀之間，帶持續的鼻音。
 [523] By prayer
-  = 按禮拜
+  = 依禮拜
 [524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
   = 在你的裝置上計算。當地清真寺的時間表可能相差幾分鐘。
 [525] Calculated time
@@ -1103,7 +1103,7 @@
 [552] Columns
   = 欄
 [553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
-  = 按賈法里派教法，可以並禮，但在每番拜的優選時間內分別禮拜更好。
+  = 依賈法里派教法，可以合併禮拜，但在每番拜的優選時間內分別禮拜更好。
 [554] Community sharing isn't switched on in this build.
   = 此版本未開啟社群分享。
 [555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
@@ -1243,7 +1243,7 @@
 [622] Fajr ends
   = 晨禮結束
 [623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
-  = 晨禮於日出時結束。晌禮於晡禮開始時結束，晡禮於昏禮時結束，宵禮於夜半結束（遜尼派），或按你所遵循教派的設定。
+  = 晨禮於日出時結束。晌禮於晡禮開始時結束，晡禮於昏禮時結束，宵禮於夜半結束（遜尼派），或依你所遵循教派的設定。
 [624] Fajr sound
   = 晨禮聲音
 [625] Fajr time has ended.
@@ -1288,7 +1288,7 @@
   = 免費 %lld 天，之後每年 %@。
 [645] Friday: Sūrat al-Kahf
   = 星期五：山洞章
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = 範圍
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Urooj 的全螢幕鬧鐘已關閉，因此鬧鐘僅以通知形式顯示。允許全螢幕鬧鐘
@@ -1349,11 +1349,11 @@
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
   = 我作證，阿里是眾信士的長官，是真主的代理人（臥里）。
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
-  = 伊本·泰米葉、伊本·巴茲和伊本·歐賽敏認為，若故意拖到禮拜時間結束仍未禮拜，就不補禮，而應懺悔並多做副功拜。因睡著或遺忘而錯過的禮拜要補。只計算按你所遵循的觀點應補的禮拜。
+  = 伊本·泰米葉、伊本·巴茲和伊本·歐賽敏認為，若故意拖到禮拜時間結束仍未禮拜，就不補禮，而應懺悔並多做副功拜。因睡著或遺忘而錯過的禮拜要補。只計算依你所遵循的觀點應補的禮拜。
 [677] Idgham with ghunnah
-  = 帶鼻音的並讀 (Idgham)
+  = 帶鼻音的併讀 (Idgham)
 [678] Idgham without ghunnah
-  = 不帶鼻音的並讀 (Idgham)
+  = 不帶鼻音的併讀 (Idgham)
 [679] Ikhfa
   = 隱讀 (Ikhfa)
 [680] Import recording…

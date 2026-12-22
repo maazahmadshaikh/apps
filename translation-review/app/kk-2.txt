@@ -71,7 +71,7 @@
 [720] Last day
   = Соңғы күн
 [721] Late
-  = Кешігіп
+  = Қазасы өтелді
 [722] Leave a tip
   = Шайпұл қалдыру
 [723] Leave for %@
@@ -197,7 +197,7 @@
 [783] Moved to the start of Fajr.
   = Таң уақытының басына жылжытылды.
 [784] Moved to when Fajr begins
-  = Таң кіретін уақытқа жылжытылды
+  = Таң уақыты кіретін сәтке жылжытылды
 [785] Mushaf style
   = Мұсхаф түрі
 [786] My Fajr adhan recording
@@ -215,7 +215,7 @@
 [792] Najaf
   = Нәжәф
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Нәжәф, Лева немесе Тегеран әдістері, қызыл шапақ кеткеннен кейінгі Ақшам, түн ортасы және имсак
+  = Нәжәф, Лева немесе Тегеран әдістері, шығыстағы қызыл шапақ кеткеннен кейінгі Ақшам, түн ортасы және имсак
 [794] Name
   = Атауы
 [795] Nearby
@@ -239,7 +239,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = Күн нөмірлері табылмады, сондықтан жолдар айдың 1-і, 2-сі, 3-і … деп алынды.
 [805] No make-up
-  = Қазасы жоқ
+  = Өтеу міндет емес
 [806] No masjids found nearby on Apple Maps.
   = Apple Maps жақын маңнан мешіт таппады.
 [807] No masjids found.
@@ -384,14 +384,14 @@
   = Бұл орын мен күн үшін намаз уақыттарын есептеу мүмкін болмады.
 [877] Prayer times provided by Masjidbox
   = Намаз уақыттарын Masjidbox ұсынды
-[878] Prayer times through %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
   = %@ жыл бойғы намаз уақыттары
 [879] Prayer times – %@
   = Намаз уақыттары – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Намаз уақыттары, күн жолы және құбыла — бәрі Mac құрылғыңызда есептеледі.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = Трекеріңізде «Оқылмады, қазасы жоқ» деп белгіленген намаздар мұнда қосылмайды.
+  = Трекеріңізде «Оқылмады, қазасын өтеу міндет емес» деп белгіленген намаздар мұнда қосылмайды.
 [882] Prayers on these days are not counted as missed.
   = Бұл күндердегі намаздар оқылмаған деп саналмайды.
 [883] Preset
@@ -429,7 +429,7 @@
 [899] Reminders
   = Еске салғыштар
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Екі намаз үшін де еске салғыштар Бесін мен Ақшамда келеді.
+  = Бесін мен Екінті үшін еске салғыш Бесін уақытында, Ақшам мен Құптан үшін Ақшам уақытында келеді.
 [901] Remove
   = Жою
 [902] Remove masjid
@@ -548,7 +548,7 @@
   = Санауды бастау
 [959] Start excused days
   = Себепті күндерді бастау
-[960] Starts in
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
   = Басталатын ай
 [961] Startup
   = Іске қосу
@@ -629,7 +629,7 @@
 [999] Tajweed colours
   = Тәжуид түстері
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Намазды белгілеу үшін шеңберді түртіңіз; жамағатпен, кешігіп не оқылмады деп белгілеу үшін басып тұрыңыз. Трекер Apple Watch сағатыңызбен синхрондалады.
+  = Намазды белгілеу үшін шеңберді түртіңіз; жамағатпен оқылды, қазасы өтелді не оқылмады деп белгілеу үшін басып тұрыңыз. Трекер Apple Watch сағатыңызбен синхрондалады.
 [1001] Tap an extra to try it for 30 seconds.
   = Қосымша мүмкіндікті 30 секунд сынап көру үшін оны түртіңіз.
 [1002] Tap anywhere to count
@@ -869,7 +869,7 @@
 [1119] Use watch location
   = Сағаттың орналасуын пайдалану
 [1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
-  = Таң үшін «Азан жазбам» таңдалғанда Таңда қолданылады. Егер оны импорттамасаңыз, жалпы жазба қолданылады.
+  = Таң үшін «Азан жазбам» таңдалғанда Таң уақытында қолданылады. Егер оны импорттамасаңыз, жалпы жазба қолданылады.
 [1121] Used on days the timetable doesn't cover.
   = Кесте қамтымайтын күндері қолданылады.
 [1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.

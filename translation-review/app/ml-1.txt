@@ -12,7 +12,7 @@
   = മക്കയിലേക്ക് %@ കി.മീ.
 [7] %@ lit · %@ days old
   = %1$@ പ്രകാശം · %2$@ ദിവസം പ്രായം
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@ സമയം
 [9] %@ · Ramadan
   = %@ · റമദാൻ
@@ -221,7 +221,7 @@
 [111] Fajr 20°, Isha 18°
   = സുബ്ഹ് 20°, ഇശാ 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = സുബ്ഹും ഇശാഉം ഒരിക്കലും രാത്രിയുടെ മധ്യബിന്ദു കടക്കില്ല
+  = സുബ്ഹ് രാത്രിയുടെ മധ്യബിന്ദുവിന് മുമ്പല്ല, ഇശാ അതിനു ശേഷമല്ല
 [113] Fajr angle
   = സുബ്ഹ് കോൺ
 [114] Fajr ends at sunrise
@@ -393,7 +393,7 @@
 [197] Missed
   = നഷ്ടമായി
 [198] Missed, no make-up owed
-  = നഷ്ടമായി, ഖളാ ഇല്ല
+  = നഷ്ടമായി, ഖളാ വീട്ടേണ്ട
 [199] Moonsighting Committee
   = Moonsighting Committee
 [200] More
@@ -473,7 +473,7 @@
 [237] Prayed in congregation
   = ജമാഅത്തായി നിസ്കരിച്ചു
 [238] Prayed late (qadaʾ)
-  = വൈകി നിസ്കരിച്ചു (ഖളാ)
+  = ഖളാ വീട്ടി
 [239] Prayed on time
   = കൃത്യസമയത്ത് നിസ്കരിച്ചു
 [240] Prayer Tracker
@@ -567,7 +567,7 @@
 [284] Settings
   = ക്രമീകരണങ്ങൾ
 [285] Shadow = 2× object (later Asr)
-  = നിഴൽ = വസ്തുവിന്റെ 2× (പിന്നീടുള്ള അസ്ർ)
+  = നിഴൽ = വസ്തുവിന്റെ 2× (വൈകിയുള്ള അസ്ർ)
 [286] Shafiʿi
   = ശാഫിഈ
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
@@ -622,7 +622,7 @@
   = സൂര്യോദയം
 [312] Sunset
   = സൂര്യാസ്തമയം
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = പിന്തുണ
 [314] Surahs
   = സൂറത്തുകൾ
@@ -772,7 +772,7 @@
   = വർഷത്തിൽ %@ · 6 കുടുംബാംഗങ്ങൾ വരെ
 [387] %@ adhan
   = %@ ബാങ്ക്
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ എത്ര മിനിറ്റ് കഴിഞ്ഞ്
 [389] %@ after sunrise
   = സൂര്യോദയത്തിന് %@ ശേഷം
@@ -797,7 +797,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = ഇന്നത്തെ %1$@ സമയം: %2$@. %3$@-ൽ ഇഖാമത്ത്: %4$@.
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = %@. 48° അക്ഷാംശത്തിനു മുകളിൽ, വേനൽക്കാലത്ത് സുബ്ഹിന്റെയും ഇശാഇന്റെയും സന്ധ്യാവെളിച്ചം അപ്രത്യക്ഷമാകാം; ഉയർന്ന അക്ഷാംശ നിയമം ആ സമയങ്ങളെ ന്യായമായ പരിധിയിൽ നിർത്തുന്നു.
+  = %@. 48° അക്ഷാംശത്തിനു മുകളിൽ, വേനൽക്കാലത്ത് സുബ്ഹിന്റെയും ഇശാഇന്റെയും സമയത്തിന്റെ അടയാളങ്ങൾ ആകാശത്ത് കാണാതെ വരാം; ഉയർന്ന അക്ഷാംശ നിയമം ആ സമയങ്ങളെ ന്യായമായ പരിധിയിൽ നിർത്തുന്നു.
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = %@. നിങ്ങളുടെ Mac-ൽ കണക്കാക്കിയത്; നിങ്ങളുടെ പള്ളിയുടെ സമയപ്പട്ടിക ഏതാനും മിനിറ്റ് വ്യത്യാസപ്പെട്ടേക്കാം.
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -841,7 +841,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = ഇവയിൽ %lld ദിവസം കഴിഞ്ഞുപോയതോ രണ്ടു മാസത്തിലധികം മുന്നിലുള്ളതോ ആയതിനാൽ സൂക്ഷിക്കില്ല.
 [422] %lld on time, %lld late, %lld missed
-  = കൃത്യസമയത്ത് %lld, വൈകി %lld, നഷ്ടമായത് %lld
+  = കൃത്യസമയത്ത് %lld, ഖളാ വീട്ടിയത് %lld, നഷ്ടമായത് %lld
 [423] %lld other events (talks, classes and the like) were left out.
   = മറ്റ് %lld പരിപാടികൾ (പ്രഭാഷണങ്ങൾ, ക്ലാസുകൾ തുടങ്ങിയവ) ഒഴിവാക്കി.
 [424] %lld parts
@@ -883,7 +883,7 @@
 [442] A note of thanks after you support, and a small Supporter mark in Settings.
   = പിന്തുണച്ചതിനുശേഷം ഒരു നന്ദിക്കുറിപ്പ്, ക്രമീകരണങ്ങളിൽ ഒരു ചെറിയ സപ്പോർട്ടർ മുദ്ര.
 [443] A precaution before dawn for fasting, not a ruling.
-  = നോമ്പിനായി പ്രഭാതത്തിനു മുമ്പുള്ള ഒരു മുൻകരുതൽ, ഒരു വിധിയല്ല.
+  = നോമ്പിനായി പ്രഭാതത്തിനു മുമ്പുള്ള ഒരു മുൻകരുതൽ, മതവിധിയല്ല.
 [444] A real alarm each morning that moves with the time of Fajr.
   = എല്ലാ പ്രഭാതത്തിലും സുബ്ഹിന്റെ സമയത്തിനൊപ്പം മാറുന്ന യഥാർത്ഥ അലാറം.
 [445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
@@ -899,7 +899,7 @@
 [450] About this text
   = ഈ പാഠത്തെക്കുറിച്ച്
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = 48° അക്ഷാംശത്തിനു മുകളിൽ, വേനൽക്കാലത്ത് സുബ്ഹിന്റെയും ഇശാഇന്റെയും സന്ധ്യാവെളിച്ചം അപ്രത്യക്ഷമാകാം; ഉയർന്ന അക്ഷാംശ നിയമം ആ സമയങ്ങളെ ന്യായമായ പരിധിയിൽ നിർത്തുന്നു.
+  = 48° അക്ഷാംശത്തിനു മുകളിൽ, വേനൽക്കാലത്ത് സുബ്ഹിന്റെയും ഇശാഇന്റെയും സമയത്തിന്റെ അടയാളങ്ങൾ ആകാശത്ത് കാണാതെ വരാം; ഉയർന്ന അക്ഷാംശ നിയമം ആ സമയങ്ങളെ ന്യായമായ പരിധിയിൽ നിർത്തുന്നു.
 [452] Accent colours for the app, the widgets and Apple Watch.
   = ആപ്പിനും വിജറ്റുകൾക്കും Apple Watch-നും ആക്സന്റ് നിറങ്ങൾ.
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1091,7 +1091,7 @@
 [546] Clear
   = മായ്ക്കുക
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = ഒരു നിസ്കാരം നിർവഹിച്ചതായി അടയാളപ്പെടുത്താൻ വൃത്തത്തിൽ ക്ലിക്ക് ചെയ്യുക; ജമാഅത്ത്, വൈകി, നഷ്ടമായി എന്നിവയ്ക്ക് അതിന്റെ മെനു തുറക്കുക. Mac സ്വന്തം രേഖ സൂക്ഷിക്കുന്നു; നിങ്ങളുടെ iPhone-മായി സമന്വയിപ്പിക്കാൻ iCloud വേണം, അത് പണമടച്ചുള്ള ഡെവലപ്പർ അംഗത്വത്തോടൊപ്പമാണ് ലഭിക്കുക.
+  = ഒരു നിസ്കാരം നിർവഹിച്ചതായി അടയാളപ്പെടുത്താൻ വൃത്തത്തിൽ ക്ലിക്ക് ചെയ്യുക; ജമാഅത്ത്, ഖളാ വീട്ടി, നഷ്ടമായി എന്നിവയ്ക്ക് അതിന്റെ മെനു തുറക്കുക. Mac സ്വന്തം രേഖ സൂക്ഷിക്കുന്നു; നിങ്ങളുടെ iPhone-മായി സമന്വയിപ്പിക്കാൻ iCloud വേണം, അത് പണമടച്ചുള്ള ഡെവലപ്പർ അംഗത്വത്തോടൊപ്പമാണ് ലഭിക്കുക.
 [548] Closest matches
   = ഏറ്റവും സാമ്യമുള്ള ഫലങ്ങൾ
 [549] Collapsed
@@ -1288,7 +1288,7 @@
   = %lld ദിവസം സൗജന്യം, തുടർന്ന് വർഷത്തിൽ %@.
 [645] Friday: Sūrat al-Kahf
   = വെള്ളിയാഴ്ച: സൂറത്തുൽ കഹ്ഫ്
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = കാലയളവ്
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Urooj-നുള്ള ഫുൾ-സ്ക്രീൻ അലാറങ്ങൾ ഓഫാണ്, അതിനാൽ അലാറം ഒരു അറിയിപ്പായി മാത്രം കാണിക്കും. അനുവദിക്കുക
@@ -1347,7 +1347,7 @@
 [674] I testify that there is no god but Allah.
   = അല്ലാഹു അല്ലാതെ ആരാധനയ്ക്കർഹനായി ആരുമില്ലെന്ന് ഞാൻ സാക്ഷ്യം വഹിക്കുന്നു.
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
-  = അലി അമീറുൽ മുഅ്മിനീനും അല്ലാഹുവിന്റെ വലിയ്യുമാണെന്ന് ഞാൻ സാക്ഷ്യം വഹിക്കുന്നു.
+  = അലി അമീറുൽ മുഅ്മിനീനും അല്ലാഹുവിന്റെ വലിയ്യും (പ്രതിനിധിയും) ആണെന്ന് ഞാൻ സാക്ഷ്യം വഹിക്കുന്നു.
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
   = സമയം കഴിയുംവരെ മനഃപൂർവം ഉപേക്ഷിച്ച നിസ്കാരം ഖളാ ചെയ്യേണ്ടതില്ലെന്നും, പകരം പശ്ചാത്തപിച്ച് കൂടുതൽ നഫ്ൽ നിസ്കാരങ്ങൾ നിർവഹിക്കണമെന്നും ഇബ്നു തൈമിയ്യ, ഇബ്നു ബാസ്, ഇബ്നു ഉസൈമീൻ എന്നിവർ അഭിപ്രായപ്പെട്ടിരുന്നു. ഉറക്കം കൊണ്ടോ മറവി കൊണ്ടോ നഷ്ടമായ നിസ്കാരം ഖളാ ചെയ്യണം. നിങ്ങൾ പിന്തുടരുന്ന അഭിപ്രായപ്രകാരം ഖളാ ചെയ്യാൻ ബാധ്യതയുള്ള നിസ്കാരങ്ങൾ മാത്രം എണ്ണുക.
 [677] Idgham with ghunnah

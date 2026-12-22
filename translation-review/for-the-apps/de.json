@@ -11,7 +11,6 @@
  "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak": "Methoden von Nadschaf, Leva oder Teheran, Maghrib nach dem Verschwinden der Röte, Mitternacht und Imsak",
  "Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.": "Laut Sistanis US-Büro (I.M.A.M.) kann, wer möchte, Fadschr aus Vorsicht etwa 15 Minuten später verrichten.",
  "Fajr precaution": "Fadschr aus Vorsicht später",
- "From": "Von",
  "%1$@ %2$@ %3$@ AH": "%1$@. %2$@ %3$@ n. H.",
  "Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.": "Die Daten folgen der Umm-al-Qura-Berechnung (Anpassung in Tagen: %+ld). Die örtliche Mondsichtung kann abweichen. Passe das Datum bei Bedarf in den Einstellungen an.",
  "%1$@ ends in %2$@ minutes": "%1$@ endet in %2$@ Min.",
@@ -34,7 +33,6 @@
  "Add a Jumuʿah time": "Zeit für das Freitagsgebet hinzufügen",
  "Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.": "Ibn Taimiyya, Ibn Baz und Ibn Uthaimin vertraten die Auffassung, dass ein Gebet, das absichtlich bis zum Ende seiner Zeit ausgelassen wurde, nicht nachgeholt wird. Stattdessen bereut man und verrichtet mehr freiwillige Gebete. Ein wegen Schlafs oder Vergessens versäumtes Gebet wird nachgeholt. Zähle nur die Gebete, die du nach der von dir vertretenen Auffassung nachholen musst.",
  "%.1f° from true north (%@)": "%1$.1f° vom geografischen Norden aus (%2$@)",
- "%@ after": "%@ danach",
  "Alerts are scheduled through %@, %@. iOS allows 64 pending alerts per app, so Urooj tops them up whenever you open it and in the background.": "Hinweise sind bis %1$@, %2$@ geplant. iOS erlaubt 64 ausstehende Hinweise pro App. Deshalb plant Urooj bei jedem Öffnen und im Hintergrund weitere Hinweise ein.",
  "An echoing bounce on the letter.": "Der Buchstabe wird mit einem kurzen Nachhall ausgesprochen.",
  "Between clear and merged, with a held nasal sound.": "Zwischen klarer Aussprache und Verschmelzung, mit einem gehaltenen Nasallaut.",
@@ -42,5 +40,7 @@
  "Tracking is limited": "Kameratracking eingeschränkt",
  "Keeps the countdown in your menu bar and your prayer alerts on schedule.": "Sorgt dafür, dass der Countdown in deiner Menüleiste bleibt und deine Gebetshinweise rechtzeitig erscheinen.",
  "Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.": "Die Grafik zeigt Ortszeiten. Deshalb springen die Linien bei der Zeitumstellung. Bei %@° Breite sorgt die Regel für hohe Breiten dafür, dass Fadschr im Sommer nicht zu früh und Ischa nicht zu spät angesetzt werden.",
- "Stop following the calendar link": "Kalenderabo beenden"
+ "Stop following the calendar link": "Kalenderabo beenden",
+ "Starts in": "Startmonat",
+ "Prayer times through %@": "Gebetszeiten im Jahr %@"
 }

@@ -12,7 +12,7 @@
   = %@ km hasta La Meca
 [7] %@ lit · %@ days old
   = %1$@ iluminada · %2$@ días de edad
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = Hora de %@
 [9] %@ · Ramadan
   = %@ · Ramadán
@@ -395,7 +395,7 @@
 [197] Missed
   = Perdida
 [198] Missed, no make-up owed
-  = Perdida, no se recupera
+  = Perdida, sin obligación de recuperarla
 [199] Moonsighting Committee
   = Moonsighting Committee
 [200] More
@@ -475,7 +475,7 @@
 [237] Prayed in congregation
   = Rezada en congregación
 [238] Prayed late (qadaʾ)
-  = Rezada tarde (qadaʾ)
+  = Recuperada (qadaʾ)
 [239] Prayed on time
   = Rezada a tiempo
 [240] Prayer Tracker
@@ -606,9 +606,9 @@
 [302] Sun
   = Sol
 [303] Sun %.0f degrees above the horizon. %@.
-  = Sol a %1$.0f grados sobre el horizonte. %2$@.
+  = Sol a %1$.0f° sobre el horizonte. %2$@.
 [304] Sun %.0f degrees below the horizon. %@.
-  = Sol a %1$.0f grados bajo el horizonte. %2$@.
+  = Sol a %1$.0f° bajo el horizonte. %2$@.
 [305] Sun at its zenith (zawāl)
   = Sol en el cenit (zawāl)
 [306] Sunnah after
@@ -625,7 +625,7 @@
   = Salida del sol
 [312] Sunset
   = Puesta del sol
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Apoyar
 [314] Surahs
   = Suras
@@ -776,7 +776,7 @@
   = %@ al año · hasta 6 miembros de la familia
 [387] %@ adhan
   = Adhan de %@
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ después
 [389] %@ after sunrise
   = %@ después de la salida del sol
@@ -787,7 +787,7 @@
 [392] %@ iqamah
   = Iqama de %@
 [393] %@ iqamah %@
-  = %1$@ iqama %2$@
+  = Iqama de %1$@: %2$@
 [394] %@ is at %@, in %@.
   = %1$@ es a las %2$@, dentro de %3$@.
 [395] %@ km
@@ -848,7 +848,7 @@
   one: %lld de estos días ya pasó o está a más de dos meses vista y no se guardará.
   other: %lld de estos días ya pasaron o están a más de dos meses vista y no se guardarán.
 [422] %lld on time, %lld late, %lld missed
-  = %lld a tiempo, %lld tarde, %lld perdidas
+  = A tiempo: %lld · Recuperadas: %lld · Perdidas: %lld
 [423] %lld other events (talks, classes and the like) were left out.
   one: Se omitió %lld evento más (charlas, clases y similares).
   other: Se omitieron %lld eventos más (charlas, clases y similares).
@@ -905,9 +905,9 @@
 [447] A thank-you and a Supporter mark
   = Un agradecimiento y una insignia de mecenas
 [448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = A unos %1$@ km de %2$@. Si se deben acortar o combinar las oraciones durante el viaje, y cómo, varía según las escuelas; sigue tu propio madhhab o consulta a tu imam.
+  = A unos %1$@ km de %2$@. Las escuelas difieren sobre si se deben acortar o combinar las oraciones al viajar y sobre cómo hacerlo. Sigue tu propio madhhab o consulta a tu imam.
 [449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = A unos %@ km de casa. Si se deben acortar o combinar las oraciones durante el viaje, y cómo, varía según las escuelas; sigue tu propio madhhab o consulta a tu imam.
+  = A unos %@ km de casa. Las escuelas difieren sobre si se deben acortar o combinar las oraciones al viajar y sobre cómo hacerlo. Sigue tu propio madhhab o consulta a tu imam.
 [450] About this text
   = Acerca de este texto
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
@@ -1103,7 +1103,7 @@
 [546] Clear
   = Borrar
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = Haz clic en un círculo para marcar una oración como rezada, o abre su menú para «en congregación», «tarde» o «perdida». El Mac lleva su propio registro; sincronizarlo con tu iPhone requiere iCloud, que se incluye con la membresía de desarrollador de pago.
+  = Haz clic en un círculo para marcar una oración como rezada o abre su menú para elegir «en congregación», «recuperada» o «perdida». El Mac lleva su propio registro. Para sincronizarlo con tu iPhone necesitas iCloud, que se incluye con la membresía de desarrollador de pago.
 [548] Closest matches
   = Resultados más cercanos
 [549] Collapsed
@@ -1115,7 +1115,7 @@
 [552] Columns
   = Columnas
 [553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
-  = Combinar las oraciones está permitido en el fiqh yaʿfarí; rezar cada oración en su tiempo preferente se describe como mejor.
+  = El fiqh yaʿfarí permite combinar las oraciones, aunque se considera mejor rezar cada una en su tiempo preferente.
 [554] Community sharing isn't switched on in this build.
   = El uso compartido con la comunidad no está activado en esta versión.
 [555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
@@ -1147,10 +1147,10 @@
 [568] Date
   = Fecha
 [569] Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.
-  one: Las fechas siguen el cálculo Umm al-Qura con un ajuste de %+ld día. El avistamiento lunar local puede diferir; ajústalo en Ajustes.
-  other: Las fechas siguen el cálculo Umm al-Qura con un ajuste de %+ld días. El avistamiento lunar local puede diferir; ajústalo en Ajustes.
+  one: Las fechas siguen el cálculo de Umm al-Qura con un ajuste de %+ld día. Si no coinciden con el avistamiento lunar local, puedes modificarlas en Ajustes.
+  other: Las fechas siguen el cálculo de Umm al-Qura con un ajuste de %+ld días. Si no coinciden con el avistamiento lunar local, puedes modificarlas en Ajustes.
 [570] Dates follow the Umm al-Qura calculation. Local moon sighting may differ; adjust in Settings.
-  = Las fechas siguen el cálculo Umm al-Qura. El avistamiento lunar local puede diferir; ajústalo en Ajustes.
+  = Las fechas siguen el cálculo de Umm al-Qura. Si no coinciden con el avistamiento lunar local, puedes modificarlas en Ajustes.
 [571] Day
   = Día
 [572] Day %1$@ · night %2$@
@@ -1302,7 +1302,7 @@
   = Gratis durante %lld días, después %@ al año.
 [645] Friday: Sūrat al-Kahf
   = Viernes: sura al-Kahf
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Periodo
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Las alarmas a pantalla completa de Urooj están desactivadas, así que la alarma solo aparece como notificación. Permitirlas

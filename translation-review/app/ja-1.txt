@@ -12,7 +12,7 @@
   = マッカまで%@ km
 [7] %@ lit · %@ days old
   = 輝面%1$@ · 月齢%2$@日
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@の時刻
 [9] %@ · Ramadan
   = %@ · ラマダーン
@@ -51,7 +51,7 @@
 [26] Add one
   = 1つ増やす
 [27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
-  = 記録で未礼拝とした礼拝を昨日まで追加します。各礼拝は一度だけ追加されます。
+  = 記録で未礼拝とした昨日までの礼拝を追加します。各礼拝は一度だけ追加されます。
 [28] Adjust times (minutes)
   = 時刻を調整（分）
 [29] After Maghrib
@@ -147,7 +147,7 @@
 [74] Day of ʿArafah
   = アラファの日
 [75] Daylight
-  = 日照時間
+  = 昼の長さ
 [76] Days of Tashriq
   = タシュリークの日々
 [77] Delete
@@ -169,7 +169,7 @@
 [85] Download
   = ダウンロード
 [86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
-  = ダイヤル上をドラッグすると、1日の時間を移動できます。点は太陽の軌道上での各礼拝の位置を示します。頂点は天頂（urooj）で、ズフルはその直後に始まります。
+  = ダイヤル上をドラッグすると、1日の時間を移動できます。点は太陽の軌道上での各礼拝の位置を示します。頂点は太陽の最高点（urooj）で、ズフルはその直後に始まります。
 [87] Dubai (UAE)
   = ドバイ（アラブ首長国連邦）
 [88] Duha
@@ -221,7 +221,7 @@
 [111] Fajr 20°, Isha 18°
   = ファジュル 20°、イシャー 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = ファジュルとイシャーが夜の中間点を越えない
+  = ファジュルは夜の中間点より早くならず、イシャーはそれより遅くならない
 [113] Fajr angle
   = ファジュルの角度
 [114] Fajr ends at sunrise
@@ -229,7 +229,7 @@
 [115] Fajr no earlier than the last seventh; Isha no later than the first seventh
   = ファジュルは夜の最後の7分の1より早くならず、イシャーは最初の7分の1より遅くならない
 [116] Fajr precaution
-  = ファジュルの予防措置
+  = ファジュルを念のため遅らせる
 [117] Fajr time
   = ファジュルの時刻
 [118] Farḍ
@@ -403,7 +403,7 @@
 [202] Most virtuous days of the year
   = 1年で最も徳の高い日々
 [203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
-  = ダイヤル上でポインタを動かすと、任意の時刻の太陽の位置がわかります。頂点は天頂（urooj）で、ズフルはその直後に始まります。
+  = ダイヤル上でポインタを動かすと、任意の時刻の太陽の位置がわかります。頂点は太陽の最高点（urooj）で、ズフルはその直後に始まります。
 [204] Mubāhala
   = ムバーハラ
 [205] Muharram
@@ -453,7 +453,7 @@
 [227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
   = このセットのうち信者たち章（23）だけは Assabile の録音で、GitHub にある Urooj のコピーから再生されます。
 [228] One-seventh above 48°, middle of the night below
-  = 48°以上は7分の1、未満は夜の中間点
+  = 48°を超えると夜の7分の1、48°以下は夜の中間点
 [229] One-seventh of the night
   = 夜の7分の1
 [230] Passing of the Prophet ﷺ
@@ -473,7 +473,7 @@
 [237] Prayed in congregation
   = 集団で礼拝
 [238] Prayed late (qadaʾ)
-  = 遅れて礼拝（カダー）
+  = 補い済み（カダー）
 [239] Prayed on time
   = 時間どおりに礼拝
 [240] Prayer Tracker
@@ -567,11 +567,11 @@
 [284] Settings
   = 設定
 [285] Shadow = 2× object (later Asr)
-  = 影 = 物体の2×（遅いアスル）
+  = 影 = 物体の長さの2倍（遅い方のアスル）
 [286] Shafiʿi
   = シャーフィイー派
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
-  = シャーフィイー派、マーリク派、ハンバル派：影 = 物体の1×
+  = シャーフィイー派、マーリク派、ハンバル派：影 = 物体の長さの1倍
 [288] Shawwal
   = シャウワール
 [289] Shaʿban
@@ -622,7 +622,7 @@
   = 日の出
 [312] Sunset
   = 日没
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = 応援する
 [314] Surahs
   = スーラ
@@ -739,7 +739,7 @@
 [370] Your school
   = あなたの学派
 [371] Zenith
-  = 天頂
+  = 最高点
 [372] at %@
   = %@に
 [373] in %lld days
@@ -772,7 +772,7 @@
   = 年額%@ · 家族6人まで
 [387] %@ adhan
   = %@のアザーン
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@（何分後）
 [389] %@ after sunrise
   = 日の出の%@後
@@ -841,7 +841,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = このうち%lld日は過去または2か月以上先の日付のため、保存されません。
 [422] %lld on time, %lld late, %lld missed
-  = 時間どおり%lld回、遅れ%lld回、未礼拝%lld回
+  = 時間どおり%lld回、補い済み%lld回、未礼拝%lld回
 [423] %lld other events (talks, classes and the like) were left out.
   = その他%lld件のイベント（講話、講座など）は除外されました。
 [424] %lld parts
@@ -883,7 +883,7 @@
 [442] A note of thanks after you support, and a small Supporter mark in Settings.
   = 応援後にお礼のメッセージが表示され、「設定」に小さなサポーターマークが付きます。
 [443] A precaution before dawn for fasting, not a ruling.
-  = 断食のための夜明け前の予防措置であり、法的規定ではありません。
+  = 断食に備え、念のため夜明け前に設ける余裕の時間であり、イスラーム法上の規定ではありません。
 [444] A real alarm each morning that moves with the time of Fajr.
   = 毎朝ファジュルの時刻に合わせて動く本物のアラーム。
 [445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
@@ -1091,7 +1091,7 @@
 [546] Clear
   = 消去
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = 円をクリックすると礼拝済みとして記録できます。メニューを開くと、集団礼拝、遅れ、未礼拝も選べます。Macは独自の記録を保持します。iPhoneとの同期にはiCloudが必要で、これには有料のデベロッパメンバーシップが必要です。
+  = 円をクリックすると礼拝済みとして記録できます。メニューを開くと、集団礼拝、補い済み、未礼拝も選べます。Macは独自の記録を保持します。iPhoneとの同期にはiCloudが必要で、これには有料のデベロッパメンバーシップが必要です。
 [548] Closest matches
   = 近い結果
 [549] Collapsed
@@ -1125,7 +1125,7 @@
 [563] Count
   = 数える
 [564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
-  = 記録で未礼拝とした礼拝を昨日まで数えます。各礼拝は一度だけ追加されます。
+  = 記録で未礼拝とした昨日までの礼拝を数えます。各礼拝は一度だけ追加されます。
 [565] Current
   = 現在
 [566] Current streak
@@ -1288,7 +1288,7 @@
   = %lld日間無料、その後は年額%@。
 [645] Friday: Sūrat al-Kahf
   = 金曜日：洞窟章（アル・カフフ）
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = 期間
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Uroojのフルスクリーンアラームがオフのため、アラームは通知としてのみ表示されます。許可する

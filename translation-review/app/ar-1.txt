@@ -12,7 +12,7 @@
   = ‏%@ كم إلى مكة
 [7] %@ lit · %@ days old
   = الإضاءة %1$@ · العمر %2$@ يوم
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = وقت %@
 [9] %@ · Ramadan
   = ‏%@ · رمضان
@@ -23,8 +23,8 @@
 [12] %lld Ramadan
   = ‏%lld رمضان
 [13] %lld day streak
-  zero: ‏%lld يوم متتالٍ
-  one: يوم واحد متتالٍ
+  zero: الأيام المتتالية: %lld
+  one: يوم واحد
   two: يومان متتاليان
   few: ‏%lld أيام متتالية
   many: ‏%lld يومًا متتاليًا
@@ -184,7 +184,7 @@
 [85] Download
   = تنزيل
 [86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
-  = اسحب على القرص للتنقل خلال اليوم. تشير النقاط إلى موضع كل صلاة على مسار الشمس؛ والقمة هي سمت الرأس (العروج)، ويبدأ الظهر بعدها مباشرة.
+  = اسحب على القرص للتنقل خلال اليوم. تشير النقاط إلى موضع كل صلاة على مسار الشمس. وتمثّل القمة أقصى ارتفاع للشمس (العروج)، ويبدأ الظهر بعدها مباشرة.
 [87] Dubai (UAE)
   = دبي (الإمارات)
 [88] Duha
@@ -204,7 +204,7 @@
 [95] Excused
   = عذر شرعي
 [96] Excused (to make up)
-  = معذور (يُقضى لاحقًا)
+  = بعذر شرعي (يُقضى لاحقًا)
 [97] Fajr
   = الفجر
 [98] Fajr 15°, Isha 15°
@@ -236,7 +236,7 @@
 [111] Fajr 20°, Isha 18°
   = الفجر 20°، العشاء 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = لا يتجاوز الفجر والعشاء منتصف الليل
+  = لا يسبق الفجر منتصف الليل ولا يتأخر العشاء عنه
 [113] Fajr angle
   = زاوية الفجر
 [114] Fajr ends at sunrise
@@ -368,7 +368,7 @@
 [177] Maliki
   = مالكي
 [178] Mark %@ as prayed
-  = تعليم صلاة %@ على أنها مؤدّاة
+  = تسجيل أداء صلاة %@
 [179] Martyrdom of Fāṭima al-Zahrāʾ
   = شهادة فاطمة الزهراء
 [180] Martyrdom of Imam Jaʿfar al-Ṣādiq
@@ -408,7 +408,7 @@
 [197] Missed
   = فائتة
 [198] Missed, no make-up owed
-  = فائتة، لا قضاء عليها
+  = فائتة، لا يجب قضاؤها
 [199] Moonsighting Committee
   = ‏Moonsighting Committee
 [200] More
@@ -418,7 +418,7 @@
 [202] Most virtuous days of the year
   = أفضل أيام السنة
 [203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
-  = حرّك المؤشر على القرص لترى موضع الشمس في أي لحظة. القمة هي سمت الرأس (العروج)؛ ويبدأ الظهر بعدها مباشرة.
+  = حرّك المؤشر على القرص لترى موضع الشمس في أي لحظة. تمثّل القمة أقصى ارتفاع للشمس (العروج)، ويبدأ الظهر بعدها مباشرة.
 [204] Mubāhala
   = المباهلة
 [205] Muharram
@@ -488,7 +488,7 @@
 [237] Prayed in congregation
   = صُلّيت في جماعة
 [238] Prayed late (qadaʾ)
-  = صُلّيت متأخرة (قضاء)
+  = صُلّيت قضاءً
 [239] Prayed on time
   = صُلّيت في وقتها
 [240] Prayer Tracker
@@ -623,9 +623,9 @@
 [302] Sun
   = الشمس
 [303] Sun %.0f degrees above the horizon. %@.
-  = الشمس %1$.0f درجة فوق الأفق. %2$@.
+  = ارتفاع الشمس فوق الأفق: %1$.0f°. %2$@.
 [304] Sun %.0f degrees below the horizon. %@.
-  = الشمس %1$.0f درجة تحت الأفق. %2$@.
+  = انخفاض الشمس تحت الأفق: %1$.0f°. %2$@.
 [305] Sun at its zenith (zawāl)
   = الشمس في كبد السماء (الزوال)
 [306] Sunnah after
@@ -642,7 +642,7 @@
   = الشروق
 [312] Sunset
   = الغروب
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = الدعم
 [314] Surahs
   = السور
@@ -759,7 +759,7 @@
 [370] Your school
   = مذهبك
 [371] Zenith
-  = سمت الرأس
+  = أقصى ارتفاع للشمس
 [372] at %@
   = الساعة %@
 [373] in %lld days
@@ -797,7 +797,7 @@
   = ‏%@ سنويًا · حتى 6 من أفراد العائلة
 [387] %@ adhan
   = أذان %@
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = ‏%@ بعد
 [389] %@ after sunrise
   = بعد الشروق بـ%@
@@ -860,22 +860,22 @@
 [413] %lld min after Fajr begins
   zero: بعد دخول الفجر بـ%lld دقيقة
   one: بعد دخول الفجر بـ%lld دقيقة
-  two: بعد دخول الفجر بـ%lld دقيقة
+  two: بعد دخول الفجر بـ%lld د
   few: بعد دخول الفجر بـ%lld دقائق
   many: بعد دخول الفجر بـ%lld دقيقة
   other: بعد دخول الفجر بـ%lld دقيقة
 [414] %lld min after Maghrib
   = بعد المغرب بـ%lld دقيقة
 [415] %lld min after sunrise
-  = بعد الشروق بـ%lld دقيقة
+  = بعد الشروق بـ%lld د
 [416] %lld min after sunset
-  = بعد الغروب بـ%lld دقيقة
+  = بعد الغروب بـ%lld د
 [417] %lld min before Fajr
-  = قبل الفجر بـ%lld دقيقة
+  = قبل الفجر بـ%lld د
 [418] %lld min before sunrise
   zero: قبل الشروق بـ%lld دقيقة
   one: قبل الشروق بـ%lld دقيقة
-  two: قبل الشروق بـ%lld دقيقة
+  two: قبل الشروق بـ%lld د
   few: قبل الشروق بـ%lld دقائق
   many: قبل الشروق بـ%lld دقيقة
   other: قبل الشروق بـ%lld دقيقة
@@ -886,7 +886,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = عدد الأيام التي تقع في الماضي أو بعد أكثر من شهرين: %lld، ولن يُحتفظ بها.
 [422] %lld on time, %lld late, %lld missed
-  = ‏%lld في وقتها، %lld متأخرة، %lld فائتة
+  = ‏%lld في وقتها، %lld قضاءً، %lld فائتة
 [423] %lld other events (talks, classes and the like) were left out.
   = استُبعدت فعاليات أخرى (محاضرات ودروس ونحوها)، عددها %lld.
 [424] %lld parts
@@ -909,16 +909,16 @@
 [430] +%lld days
   zero: ‏+%lld يوم
   one: ‏+%lld يوم
-  two: ‏+%lld يوم
+  two: الأيام: ‎+%lld
   few: ‏+%lld أيام
   many: ‏+%lld يومًا
   other: ‏+%lld يوم
 [431] +%lld minutes
-  = ‏+%lld دقيقة
+  = ‏+%lld د
 [432] -%lld days
   zero: ‏-%lld يوم
   one: ‏-%lld يوم
-  two: ‏-%lld يوم
+  two: الأيام: ‎-%lld
   few: ‏-%lld أيام
   many: ‏-%lld يومًا
   other: ‏-%lld يوم
@@ -935,7 +935,7 @@
 [438] 7 days
   = 7 أيام
 [439] A constant compass bearing, as drawn on a flat map. A minority practice, shown for information.
-  = اتجاه ثابت في البوصلة، كما يُرسم على خريطة مسطّحة. ممارسة أقلية، تُعرض للعلم.
+  = اتجاه ثابت على البوصلة، كما يُرسم على خريطة مسطّحة. يتّبعه بعض المسلمين، ويُعرض هنا للعلم.
 [440] A free trial becomes a paid subscription unless you cancel at least 24 hours before it ends.
   = تتحوّل الفترة التجريبية المجانية إلى اشتراك مدفوع ما لم تُلغِها قبل انتهائها بـ 24 ساعة على الأقل.
 [441] A nasal sound held for 2 counts.
@@ -953,9 +953,9 @@
 [447] A thank-you and a Supporter mark
   = رسالة شكر وشارة «داعم»
 [448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = على بُعد نحو %1$@ كم من %2$@. تختلف المذاهب في قصر الصلوات وجمعها في السفر وفي كيفيته؛ فاتبع مذهبك أو اسأل إمامك.
+  = على بُعد نحو %1$@ كم من %2$@. تختلف المذاهب في حكم قصر الصلوات وجمعها في السفر وفي كيفية كلّ منهما. فاتبع مذهبك أو اسأل إمامك.
 [449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = على بُعد نحو %@ كم من المنزل. تختلف المذاهب في قصر الصلوات وجمعها في السفر وفي كيفيته؛ فاتبع مذهبك أو اسأل إمامك.
+  = على بُعد نحو %@ كم من المنزل. تختلف المذاهب في حكم قصر الصلوات وجمعها في السفر وفي كيفية كلّ منهما. فاتبع مذهبك أو اسأل إمامك.
 [450] About this text
   = عن هذا النص
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
@@ -1151,7 +1151,7 @@
 [546] Clear
   = مسح
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = انقر على دائرة لتعليم الصلاة على أنها مؤدّاة، أو افتح قائمتها لاختيار «في جماعة» أو «متأخرة» أو «فائتة». يحتفظ Mac بسجلّه الخاص؛ وتتطلب المزامنة مع iPhone خدمة iCloud، التي تأتي مع عضوية المطوّرين المدفوعة.
+  = انقر على دائرة لتسجيل أداء الصلاة، أو افتح قائمتها لاختيار «في جماعة» أو «قضاء» أو «فائتة». يحتفظ Mac بسجلّه الخاص. وتتطلب المزامنة مع iPhone خدمة iCloud المتاحة ضمن عضوية المطوّرين المدفوعة.
 [548] Closest matches
   = أقرب النتائج
 [549] Collapsed
@@ -1263,7 +1263,7 @@
 [602] Event notifications
   = إشعارات المناسبات
 [603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
-  = رُوجع كل مرجع حديث على صفحته في Sunnah.com؛ اضغط على المرجع لقراءة النص الكامل ودرجة الحديث هناك.
+  = طُوبقت كل إحالة إلى حديث مع صفحته على Sunnah.com. اضغط على المرجع لقراءة نص الحديث كاملًا ومعرفة درجته.
 [604] Every phrase uses this target. Swipe left or right on the phrase to change it.
   = تستخدم كل العبارات هذا الهدف. اسحب العبارة يمينًا أو يسارًا لتغييرها.
 [605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
@@ -1344,7 +1344,7 @@
 [640] Font
   = الخط
 [641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
-  = لأيام الحيض أو النفاس، حين لا تُؤدّى الصلاة. لا تُحتسب ضمن صلواتك الفائتة، ويستمر تتابع أيامك. تُحفظ على هذا الجهاز، وفي نسخته الاحتياطية إن وُجدت.
+  = لأيام الحيض أو النفاس التي لا تُؤدّى فيها الصلاة. لا تُحتسب صلوات هذه الأيام ضمن الصلوات الفائتة، ولا تنقطع سلسلة الأيام المتتالية. تُحفظ هذه البيانات على هذا الجهاز وفي نسخته الاحتياطية إن وُجدت.
 [642] For now, that is Yasser al-Dosari's Taraweeh 1425.
   = حاليًا، هي تراويح 1425 لياسر الدوسري.
 [643] Found
@@ -1353,7 +1353,7 @@
   = مجانًا لمدة %lld أيام، ثم %@ سنويًا.
 [645] Friday: Sūrat al-Kahf
   = الجمعة: سورة الكهف
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = الفترة
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = منبّهات ملء الشاشة متوقفة لـ Urooj، لذا يظهر المنبّه كإشعار فقط. اسمح بها

@@ -6,7 +6,6 @@
  "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "%@. Boven 48° noorder- of zuiderbreedte kan de schemering in de zomer de hele nacht duren. De regel voor hoge breedtegraden zorgt dan voor haalbare tijden voor Fajr en Isha.",
  "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "Boven 48° noorder- of zuiderbreedte kan de schemering in de zomer de hele nacht duren. De regel voor hoge breedtegraden zorgt dan voor haalbare tijden voor Fajr en Isha.",
  "Reminders come at Dhuhr and Maghrib for both prayers.": "Bij Dhoehr krijg je een herinnering voor Dhoehr en Asr en bij Maghrib voor Maghrib en Isha.",
- "Support": "Hulp",
  "An echoing bounce on the letter.": "De klank van de letter kaatst kort terug als een echo.",
  "Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.": "Ibn Taymiyya, Ibn Baz en Ibn 'Oethaymien waren van mening dat wie een gebed opzettelijk nalaat tot de gebedstijd voorbij is, het niet inhaalt. In plaats daarvan toont men berouw en verricht men meer vrijwillige gebeden. Een gebed dat men door slaap of vergeetachtigheid heeft gemist, wordt wel ingehaald. Tel alleen de gebeden die je volgens de opvatting die je volgt nog moet inhalen.",
  "The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.": "De kleuren volgen de recitatie van Asim zoals overgeleverd door Hafs via asj-Sjatibiyya. Gewone lange klinkers zijn niet gekleurd. De kleuren helpen je bij het lezen en vervangen de begeleiding van een leraar niet.",
@@ -16,7 +15,6 @@
  "Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.": "De datums volgen de Umm al-Qura-berekening. De ingestelde correctie in dagen is %+ld. De plaatselijke maanwaarneming kan afwijken. Pas de correctie zo nodig aan in Instellingen.",
  "%1$@ ends in %2$@ minutes": "%1$@ eindigt over %2$@ min",
  "+%lld minutes": "+%lld min",
- "%@ time": "Gebedstijd · %@",
  "Same as device": "Systeemtaal",
  "For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.": "Voor dagen van menstruatie of kraambloeding, waarop je niet bidt. Deze dagen tellen niet mee voor je gemiste gebeden en je reeks loopt door. Ze worden bewaard op dit apparaat en in de back-up ervan, als die er is.",
  "%lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.": {
@@ -27,5 +25,7 @@
  "The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.": "De gidsen tonen eerst het standpunt van jouw rechtsschool en daaronder de andere standpunten. Kies je ‘Hanafitisch’, dan wordt ook de latere Asr-tijd ingesteld. Je kunt dit altijd wijzigen in Instellingen.",
  "The next prayer with a live countdown.": "Het volgende gebed met een aftelklok.",
  "Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).": "Urooj berekent dit direct op basis van de zonnestand en de schemeringshoek van je methode (%@°). Voor de tijden van vandaag past Urooj je regel voor hoge breedtegraden toe (%@).",
- "Keeps the countdown in your menu bar and your prayer alerts on schedule.": "Houdt de aftelklok zichtbaar in je menubalk en zorgt dat je gebedsmeldingen op tijd komen."
+ "Keeps the countdown in your menu bar and your prayer alerts on schedule.": "Houdt de aftelklok zichtbaar in je menubalk en zorgt dat je gebedsmeldingen op tijd komen.",
+ "Starts in": "Beginmaand",
+ "Prayer times through %@": "Gebedstijden in %@"
 }

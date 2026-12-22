@@ -1,5 +1,5 @@
 [1] %.1f° from true north (%@)
-  = 偏离真北 %1$.1f°（%2$@）
+  = 从真北顺时针量起 %1$.1f°（%2$@）
 [2] %.1f° high
   = 高度 %.1f°
 [3] %.2f× height (Asr at %.2f×)
@@ -11,8 +11,8 @@
 [6] %@ km to Makkah
   = 距麦加 %@ 公里
 [7] %@ lit · %@ days old
-  = 亮度 %1$@ · 月龄 %2$@ 天
-[8] %@ time
+  = 月面受光比例 %1$@ · 月龄 %2$@ 天
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@时间
 [9] %@ · Ramadan
   = %@ · 斋月
@@ -169,7 +169,7 @@
 [85] Download
   = 下载
 [86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
-  = 在表盘上拖动以查看一天中的不同时刻。圆点标示每次礼拜在太阳轨迹上的位置；最高点为天顶（urooj），晌礼紧随其后开始。
+  = 在表盘上拖动可查看一天中的不同时刻。圆点标示各番礼拜时太阳在轨迹上的位置。轨迹最高点表示太阳中天（urooj），太阳过中天后，晌礼随即开始。
 [87] Dubai (UAE)
   = 迪拜（阿联酋）
 [88] Duha
@@ -177,7 +177,7 @@
 [89] E
   = 东
 [90] Egyptian General Authority
-  = Egyptian General Authority
+  = 埃及测绘总局
 [91] Eid al-Adha
   = 古尔邦节
 [92] Eid al-Fitr
@@ -221,7 +221,7 @@
 [111] Fajr 20°, Isha 18°
   = 晨礼 20°，宵礼 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = 晨礼和宵礼不越过夜半
+  = 晨礼不早于夜半，宵礼不晚于夜半
 [113] Fajr angle
   = 晨礼角度
 [114] Fajr ends at sunrise
@@ -229,7 +229,7 @@
 [115] Fajr no earlier than the last seventh; Isha no later than the first seventh
   = 晨礼不早于夜间最后七分之一；宵礼不晚于夜间最初七分之一
 [116] Fajr precaution
-  = 晨礼谨慎措施
+  = 为慎重起见推迟晨礼（分钟）
 [117] Fajr time
   = 晨礼时间
 [118] Farḍ
@@ -313,7 +313,7 @@
 [157] Juz %lld
   = 第%lld卷
 [158] Karachi (Islamic Sciences)
-  = Karachi（伊斯兰科学大学）
+  = 卡拉奇（伊斯兰科学大学）
 [159] Keep count of prayers and fasts owed from the past.
   = 记录过去欠下的礼拜和斋戒数量。
 [160] Kuwait
@@ -395,7 +395,7 @@
 [198] Missed, no make-up owed
   = 错过（无需补礼）
 [199] Moonsighting Committee
-  = Moonsighting Committee
+  = 观月委员会
 [200] More
   = 更多
 [201] Morning (ḍuḥā)
@@ -403,13 +403,13 @@
 [202] Most virtuous days of the year
   = 一年中最尊贵的日子
 [203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
-  = 在表盘上移动指针，查看任意时刻的太阳位置。最高点为天顶（urooj）；晌礼紧随其后开始。
+  = 在表盘上移动指针，查看任意时刻的太阳位置。轨迹最高点表示太阳中天（urooj），太阳过中天后，晌礼随即开始。
 [204] Mubāhala
   = 穆巴哈拉
 [205] Muharram
   = 穆哈兰姆月
 [206] Muslim World League
-  = Muslim World League
+  = 穆斯林世界联盟
 [207] N
   = 北
 [208] NE
@@ -425,7 +425,7 @@
 [213] New moon
   = 新月
 [214] Next
-  = 下一次
+  = 下一个
 [215] Next prayer
   = 下一次礼拜
 [216] Next surah
@@ -449,11 +449,11 @@
 [225] On this device
   = 本设备上
 [226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
-  = 白日（al-Ayyām al-Bīḍ）之一，提倡封斋
+  = 今天是伊历月中三天（al-Ayyām al-Bīḍ）之一，提倡封斋
 [227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
   = 这套录音中有一章，即信士章（23），来自 Assabile，从 Urooj 存放在 GitHub 上的副本播放。
 [228] One-seventh above 48°, middle of the night below
-  = 48° 以上用七分之一，以下用夜半
+  = 纬度超过 48° 用夜间七分之一，否则用夜半
 [229] One-seventh of the night
   = 夜间七分之一
 [230] Passing of the Prophet ﷺ
@@ -473,7 +473,7 @@
 [237] Prayed in congregation
   = 已集体礼拜
 [238] Prayed late (qadaʾ)
-  = 已过时补礼（qadaʾ）
+  = 已补礼（qadaʾ）
 [239] Prayed on time
   = 已按时礼拜
 [240] Prayer Tracker
@@ -513,7 +513,7 @@
 [257] Ramadan
   = 斋月
 [258] Ramadan %@
-  = %@年斋月
+  = 伊历%@年斋月
 [259] Ramadan begins
   = 斋月开始
 [260] Recitations
@@ -527,7 +527,7 @@
 [264] Recommended fast before ʿAshura
   = 阿舒拉日前提倡封斋
 [265] Recommended fast for non-pilgrims
-  = 未朝觐者提倡封斋
+  = 提倡未参加此次朝觐的人封斋
 [266] References
   = 出处
 [267] Remove bookmark
@@ -567,11 +567,11 @@
 [284] Settings
   = 设置
 [285] Shadow = 2× object (later Asr)
-  = 影长 = 2× 物高（较晚的晡礼）
+  = 比正午多出的影长 = 2 倍物高（晡礼较晚）
 [286] Shafiʿi
   = 沙斐仪
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
-  = 沙斐仪、马立克、罕百里：影长 = 1× 物高
+  = 沙斐仪、马立克、罕百里：比正午多出的影长 = 物高
 [288] Shawwal
   = 闪瓦鲁月
 [289] Shaʿban
@@ -597,9 +597,9 @@
 [299] Standard
   = 标准
 [300] Suhoor ends
-  = 封斋
+  = 封斋饭截止时间
 [301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
-  = 封斋（封斋饭截止）在晨礼时间，开斋在昏礼时间，均依据你的计算设置。斋月的开始和结束依据伊斯兰历；可在“设置”中调整，以符合你所在社区的见月结果。
+  = 封斋饭的截止时间是晨礼开始时，开斋时间是昏礼开始时。两者均按你的计算设置确定。斋月的起止日期依据伊斯兰历，可在“设置”中调整，以符合当地的见月结果。
 [302] Sun
   = 太阳
 [303] Sun %.0f degrees above the horizon. %@.
@@ -622,7 +622,7 @@
   = 日出
 [312] Sunset
   = 日落
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = 支持
 [314] Surahs
   = 章
@@ -725,11 +725,11 @@
 [363] Witr
   = 威特尔拜
 [364] Witr is listed for those who make it up; schools differ on whether it is required.
-  = 威特尔拜列出供补礼者使用；各教法学派对其是否为必须意见不一。
+  = 列出威特尔拜是为了方便补礼者记录。对于是否必须补礼这番拜，各教法学派看法不一。
 [365] Wudu and Tayammum
   = 小净与土净
 [366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
-  = 亚西尔·多萨里 1425 年的间歇拜录音由 %@ 授权提供。Urooj 原样播放，不作任何改动。
+  = 亚西尔·多萨里在伊历 1425 年的间歇拜录音由 %@ 提供。Urooj 原样播放，不作任何改动。
 [367] You are facing the Qibla
   = 你已对准朝向
 [368] You can change this any time in Settings.
@@ -739,7 +739,7 @@
 [370] Your school
   = 你的学派
 [371] Zenith
-  = 天顶
+  = 太阳中天
 [372] at %@
   = 于 %@
 [373] in %lld days
@@ -772,7 +772,7 @@
   = 每年 %@ · 最多 6 位家庭成员
 [387] %@ adhan
   = %@宣礼
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@延后
 [389] %@ after sunrise
   = 日出后 %@
@@ -841,7 +841,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = 其中 %lld 天已经过去或在两个月之后，将不会保留。
 [422] %lld on time, %lld late, %lld missed
-  = 按时 %lld 次，迟礼 %lld 次，错过 %lld 次
+  = 按时 %lld 次，补礼 %lld 次，错过 %lld 次
 [423] %lld other events (talks, classes and the like) were left out.
   = 另有 %lld 个其他活动（讲座、课程等）未被收录。
 [424] %lld parts
@@ -939,7 +939,7 @@
 [470] After prayer
   = 礼拜后
 [471] Alarm
-  = 闹钟铃声
+  = 闹钟
 [472] Alarms are off for Urooj. Open Settings
   = Urooj 的闹钟已关闭。打开“设置”
 [473] Alerts
@@ -979,7 +979,7 @@
 [490] Altitude
   = 高度
 [491] An echoing bounce on the letter.
-  = 字母带有回弹般的回音。
+  = 发这个音时，要有短促的回弹声。
 [492] Angle
   = 角度
 [493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
@@ -1037,7 +1037,7 @@
 [519] Best matches
   = 最佳匹配
 [520] Best streak
-  = 最长连续
+  = 最长连续天数
 [521] Between %lld and %lld.
   = 介于 %lld 和 %lld 之间。
 [522] Between clear and merged, with a held nasal sound.
@@ -1091,7 +1091,7 @@
 [546] Clear
   = 清除
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = 点按圆圈可将礼拜标记为已礼，或打开其菜单选择集体礼拜、迟礼或错过。Mac 会单独保存记录；与 iPhone 同步需要 iCloud，而这需要付费开发者会员资格。
+  = 点按圆圈可将礼拜标记为已礼，或打开菜单选择集体礼拜、补礼或错过。Mac 会单独保存记录。与 iPhone 同步需要 iCloud，而这需要付费开发者会员资格。
 [548] Closest matches
   = 最接近的匹配
 [549] Collapsed
@@ -1103,7 +1103,7 @@
 [552] Columns
   = 列
 [553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
-  = 贾法里派教法允许合并礼拜；各番礼拜在其优选时间分别礼行被描述为更好。
+  = 按贾法里派教法，可以并礼，但在每番拜的优选时间内分别礼拜更好。
 [554] Community sharing isn't switched on in this build.
   = 此版本未开启社区共享。
 [555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
@@ -1129,7 +1129,7 @@
 [565] Current
   = 当前
 [566] Current streak
-  = 当前连续
+  = 当前连续天数
 [567] Custom
   = 自定义
 [568] Date
@@ -1145,7 +1145,7 @@
 [573] Days found
   = 找到的天数
 [574] Days with times
-  = 有时间的天数
+  = 有礼拜时间的天数
 [575] December solstice
   = 十二月至点
 [576] Default
@@ -1281,14 +1281,14 @@
 [641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
   = 用于月经或产后出血期间不礼拜的日子。这些日子不计入你错过的礼拜，连续记录也不会中断。储存在此设备上，如有备份，也会包含在备份中。
 [642] For now, that is Yasser al-Dosari's Taraweeh 1425.
-  = 目前是亚西尔·多萨里 1425 年的间歇拜录音。
+  = 目前是亚西尔·多萨里在伊历 1425 年的间歇拜录音。
 [643] Found
   = 已找到
 [644] Free for %lld days, then %@ a year.
   = 免费 %lld 天，之后每年 %@。
 [645] Friday: Sūrat al-Kahf
   = 星期五：山洞章
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = 范围
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Urooj 的全屏闹钟已关闭，因此闹钟仅以通知形式显示。允许全屏闹钟
@@ -1347,6 +1347,6 @@
 [674] I testify that there is no god but Allah.
   = 我作证，万物非主，唯有真主。
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
-  = 我作证，阿里是众信士的长官，是真主的卧里。
+  = 我作证，阿里是众信士的长官，是真主的代理人（卧里）。
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
-  = 伊本·泰米叶、伊本·巴兹和伊本·欧赛敏认为，故意错过直至礼拜时间结束的礼拜不补：应当忏悔并多做副功拜。因睡着或遗忘而错过的礼拜要补。只计算按照你所遵循的观点有义务补做的礼拜。
+  = 伊本·泰米叶、伊本·巴兹和伊本·欧赛敏认为，若故意拖到礼拜时间结束仍未礼拜，就不补礼，而应忏悔并多做副功拜。因睡着或遗忘而错过的礼拜要补。只计算按你所遵循的观点应补的礼拜。

@@ -16,10 +16,8 @@
    "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed."
   ],
   "meaning": [
-   "From",
-   "%@ after",
-   "Starts in",
-   "Imported %.0f seconds."
+   "Imported %.0f seconds.",
+   "Starts in"
   ],
   "style": [
    "Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.",
@@ -72,9 +70,9 @@
    "Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach."
   ],
   "meaning": [
-   "From",
    "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.",
-   "%@ after"
+   "Prayer times through %@",
+   "Starts in"
   ],
   "style": [
    "Nearest day with a sunrise and sunset",
@@ -123,12 +121,10 @@
    "Reminders come at Dhuhr and Maghrib for both prayers."
   ],
   "meaning": [
-   "From",
-   "Support",
-   "The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.",
    "Sun up",
-   "Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.",
-   "Tells you today's time for a prayer."
+   "Tells you today's time for a prayer.",
+   "The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.",
+   "Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right."
   ],
   "style": [
    "Set regular times",
@@ -141,7 +137,6 @@
    "Sun %.0f degrees above the horizon. %@.",
    "Sun %.0f degrees below the horizon. %@.",
    "Imported %.0f seconds.",
-   "You can mark this after %@",
    "Importing your own adhan recording is available on the iPhone.",
    "Tonight's moon and how much of it is lit.",
    "Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list."
@@ -225,9 +220,9 @@
    "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch."
   ],
   "meaning": [
-   "From",
-   "Support",
    "Not logged",
+   "Prayer times through %@",
+   "Starts in",
    "Used for Fajr when Fajr is set to \"My adhan recording\". If you don't import one, the general recording is used."
   ],
   "style": [
@@ -250,8 +245,7 @@
    "Stop following the calendar link",
    "Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.",
    "The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.",
-   "The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.",
-   "You can mark this after %@"
+   "The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes."
   ]
  },
  "nl": {
@@ -264,9 +258,10 @@
    "Prayed together"
   ],
   "meaning": [
-   "Support",
-   "The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.",
-   "Imam ʿAlī was struck"
+   "Imam ʿAlī was struck",
+   "Prayer times through %@",
+   "Starts in",
+   "The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher."
   ],
   "style": [
    "A precaution before dawn for fasting, not a ruling.",
@@ -277,7 +272,6 @@
    "Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.",
    "%1$@ ends in %2$@ minutes",
    "+%lld minutes",
-   "%@ time",
    "Same as device",
    "For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.",
    "%lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.",
@@ -297,10 +291,7 @@
    "Reminders come at Dhuhr and Maghrib for both prayers."
   ],
   "meaning": [
-   "From",
-   "Support",
    "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.",
-   "Prayer times through %@",
    "The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher."
   ],
   "style": [
@@ -345,15 +336,12 @@
    "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable."
   ],
   "meaning": [
-   "From",
-   "%@ after",
-   "Support",
    "Estimated times",
+   "Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.",
    "Estimated times: the sun doesn't rise or set here on this day. These are the times at latitude %@, the nearest with a day and a night.",
    "Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.",
    "Moved to 5 minutes before sunrise",
-   "On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.",
-   "Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device."
+   "On Fridays the first Jumuʿah time replaces Dhuhr's iqamah."
   ],
   "style": [
    "A precaution before dawn for fasting, not a ruling.",
@@ -428,12 +416,13 @@
    "Prayers marked “Missed, no make-up owed” in your tracker are not added here."
   ],
   "meaning": [
-   "From",
-   "This device has no compass. Face %lld° from north.",
-   "Nun or tanwin read as a mim before ba, with a nasal sound.",
-   "Daylight",
    "Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.",
-   "Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once."
+   "Daylight",
+   "This device has no compass. Face %lld° from north.",
+   "Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.",
+   "Nun or tanwin read as a mim before ba, with a nasal sound.",
+   "Prayer times through %@",
+   "Starts in"
   ],
   "style": [
    "Allah is greater [than what He is described as].",
@@ -494,13 +483,13 @@
    "Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin)."
   ],
   "meaning": [
-   "Support",
-   "%@ after",
-   "Alarm",
    "%.1f° from true north (%@)",
    "%@ lit · %@ days old",
    "One of the white days (al-Ayyām al-Bīḍ), recommended for fasting",
-   "Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged."
+   "Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.",
+   "Alarm",
+   "Prayer times through %@",
+   "Starts in"
   ],
   "style": [
    "Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.",
@@ -526,5 +515,637 @@
    "This is an optional gift to the developer for his work. It is not charity and not zakat.",
    "This is an optional gift to the developer for his work. It is not zakat."
   ]
+ },
+ "ur": {
+  "prayer_rule": [
+   "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.",
+   "Fajr and Isha never cross the midpoint of the night",
+   "Fajr precaution",
+   "Missed, no make-up owed",
+   "Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.",
+   "One-seventh above 48°, middle of the night below",
+   "Prayed late (qadaʾ)",
+   "Shadow = 2× object (later Asr)",
+   "Shafiʿi, Maliki, Hanbali: shadow = 1× object",
+   "Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.",
+   "Zenith",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed."
+  ],
+  "meaning": [
+   "Daylight",
+   "Sun up"
+  ],
+  "style": []
+ },
+ "hi": {
+  "prayer_rule": [
+   "Excused (to make up)",
+   "Fajr and Isha never cross the midpoint of the night",
+   "Fajr precaution",
+   "Missed, no make-up owed",
+   "One-seventh above 48°, middle of the night below",
+   "Prayed late (qadaʾ)",
+   "Shadow = 2× object (later Asr)",
+   "Shafiʿi, Maliki, Hanbali: shadow = 1× object",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "A precaution before dawn for fasting, not a ruling.",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch."
+  ],
+  "meaning": [
+   "Daylight",
+   "Prayer times through %@",
+   "Starts in"
+  ],
+  "style": [
+   "About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.",
+   "About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam."
+  ]
+ },
+ "id": {
+  "prayer_rule": [
+   "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.",
+   "Fajr and Isha never cross the midpoint of the night",
+   "Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.",
+   "One-seventh above 48°, middle of the night below",
+   "Prayed late (qadaʾ)",
+   "Zenith",
+   "%lld on time, %lld late, %lld missed",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.",
+   "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Late",
+   "Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Zenith today %.0f°"
+  ],
+  "meaning": [
+   "Prayer times through %@",
+   "Starts in",
+   "Sun up"
+  ],
+  "style": []
+ },
+ "ms": {
+  "prayer_rule": [
+   "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.",
+   "Excused (to make up)",
+   "Fajr and Isha never cross the midpoint of the night",
+   "Fajr no earlier than the last seventh; Isha no later than the first seventh",
+   "Fasts to make up",
+   "Missed, no make-up owed",
+   "Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.",
+   "One-seventh above 48°, middle of the night below",
+   "Prayed late (qadaʾ)",
+   "Witr is listed for those who make it up; schools differ on whether it is required.",
+   "Zenith",
+   "%lld on time, %lld late, %lld missed",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.",
+   "Fasts to make up: %lld",
+   "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "To make up",
+   "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Zenith today %.0f°"
+  ],
+  "meaning": [
+   "Prayer times through %@",
+   "Starts in",
+   "Sun up"
+  ],
+  "style": [
+   "About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.",
+   "About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam."
+  ]
+ },
+ "bn": {
+  "prayer_rule": [
+   "Fajr and Isha never cross the midpoint of the night",
+   "Fajr precaution",
+   "Missed, no make-up owed",
+   "Prayed late (qadaʾ)",
+   "Shadow = 2× object (later Asr)",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "A precaution before dawn for fasting, not a ruling.",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Late",
+   "Moved to 5 minutes before sunrise",
+   "Moved to 5 minutes before sunrise.",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayed together",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch."
+  ],
+  "meaning": [
+   "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.",
+   "Prayer times through %@",
+   "Starts in"
+  ],
+  "style": []
+ },
+ "fa": {
+  "prayer_rule": [
+   "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.",
+   "Fajr and Isha never cross the midpoint of the night",
+   "Fajr precaution",
+   "Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.",
+   "Prayed late (qadaʾ)",
+   "Zenith",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "A real alarm each morning that moves with the time of Fajr.",
+   "A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Fajr began at %1$@. Sunrise is at %2$@.",
+   "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayed together",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "To make up",
+   "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed."
+  ],
+  "meaning": [
+   "Daylight"
+  ],
+  "style": []
+ },
+ "ps": {
+  "prayer_rule": [
+   "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.",
+   "Excused (to make up)",
+   "Fajr and Isha never cross the midpoint of the night",
+   "Fajr precaution",
+   "Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.",
+   "One-seventh above 48°, middle of the night below",
+   "Prayed late (qadaʾ)",
+   "Zenith",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "Prayed together",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.",
+   "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Zenith today %.0f°"
+  ],
+  "meaning": [
+   "Daylight",
+   "Prayer times through %@",
+   "Starts in"
+  ],
+  "style": []
+ },
+ "pa-Arab": {
+  "prayer_rule": [
+   "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.",
+   "Excused (to make up)",
+   "Fajr and Isha never cross the midpoint of the night",
+   "Fajr precaution",
+   "Missed, no make-up owed",
+   "Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.",
+   "One-seventh above 48°, middle of the night below",
+   "Prayed late (qadaʾ)",
+   "Shadow = 2× object (later Asr)",
+   "Shafiʿi, Maliki, Hanbali: shadow = 1× object",
+   "Zenith",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayed together",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Zenith today %.0f°"
+  ],
+  "meaning": [
+   "Daylight",
+   "The Quran text could not be loaded.",
+   "Which tradition do you follow?",
+   "Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.",
+   "Not pronounced",
+   "Prayer times through %@",
+   "Starts in",
+   "The Quran text and translation are shown exactly as published. Urooj does not change them.",
+   "The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.",
+   "Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.",
+   "Written, but not pronounced when you read on."
+  ],
+  "style": []
+ },
+ "gu": {
+  "prayer_rule": [
+   "Fajr and Isha never cross the midpoint of the night",
+   "Missed, no make-up owed",
+   "Prayed late (qadaʾ)",
+   "Shadow = 2× object (later Asr)",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.",
+   "Late",
+   "Moved to 5 minutes before sunrise",
+   "Moved to 5 minutes before sunrise.",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings."
+  ],
+  "meaning": [
+   "Tradition",
+   "Which tradition do you follow?",
+   "Prayer times through %@",
+   "Starts in"
+  ],
+  "style": []
+ },
+ "ta": {
+  "prayer_rule": [
+   "Fajr and Isha never cross the midpoint of the night",
+   "Missed, no make-up owed",
+   "Prayed late (qadaʾ)",
+   "%lld on time, %lld late, %lld missed",
+   "A precaution before dawn for fasting, not a ruling.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch."
+  ],
+  "meaning": [
+   "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.",
+   "Prayer times through %@"
+  ],
+  "style": []
+ },
+ "ml": {
+  "prayer_rule": [
+   "Fajr and Isha never cross the midpoint of the night",
+   "Missed, no make-up owed",
+   "Prayed late (qadaʾ)",
+   "Shadow = 2× object (later Asr)",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "A precaution before dawn for fasting, not a ruling.",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayed together",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch."
+  ],
+  "meaning": [
+   "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.",
+   "Prayer times through %@"
+  ],
+  "style": []
+ },
+ "az": {
+  "prayer_rule": [
+   "Fajr and Isha never cross the midpoint of the night",
+   "Missed, no make-up owed",
+   "Prayed late (qadaʾ)",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch."
+  ],
+  "meaning": [
+   "Prayer times through %@",
+   "Starts in",
+   "Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right."
+  ],
+  "style": []
+ },
+ "uz": {
+  "prayer_rule": [
+   "Fajr and Isha never cross the midpoint of the night",
+   "Missed, no make-up owed",
+   "Prayed late (qadaʾ)",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch."
+  ],
+  "meaning": [
+   "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.",
+   "Prayer times through %@",
+   "Starts in",
+   "Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right."
+  ],
+  "style": []
+ },
+ "kk": {
+  "prayer_rule": [
+   "Fajr and Isha never cross the midpoint of the night",
+   "Missed, no make-up owed",
+   "Prayed late (qadaʾ)",
+   "Shadow = 2× object (later Asr)",
+   "Shafiʿi, Maliki, Hanbali: shadow = 1× object",
+   "Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.",
+   "Witr is listed for those who make it up; schools differ on whether it is required.",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld min after Fajr begins",
+   "%lld on time, %lld late, %lld missed",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "After Fajr begins",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.",
+   "Late",
+   "Moved to when Fajr begins",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch."
+  ],
+  "meaning": [
+   "Asr begins at %@.",
+   "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.",
+   "Used for Fajr when Fajr is set to \"My adhan recording\". If you don't import one, the general recording is used."
+  ],
+  "style": []
+ },
+ "bs": {
+  "prayer_rule": [
+   "Fajr and Isha never cross the midpoint of the night",
+   "Missed, no make-up owed",
+   "One of the white days (al-Ayyām al-Bīḍ), recommended for fasting",
+   "Prayed late (qadaʾ)",
+   "Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.",
+   "%lld on time, %lld late, %lld missed",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch."
+  ],
+  "meaning": [
+   "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah."
+  ],
+  "style": []
+ },
+ "sq": {
+  "prayer_rule": [
+   "Fajr and Isha never cross the midpoint of the night",
+   "Missed, no make-up owed",
+   "Prayed late (qadaʾ)",
+   "Shadow = 2× object (later Asr)",
+   "Witr is listed for those who make it up; schools differ on whether it is required.",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Late",
+   "Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch."
+  ],
+  "meaning": [
+   "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.",
+   "Prayer times through %@",
+   "Starts in"
+  ],
+  "style": []
+ },
+ "sw": {
+  "prayer_rule": [
+   "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.",
+   "Fajr and Isha never cross the midpoint of the night",
+   "Missed, no make-up owed",
+   "Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.",
+   "Prayed late (qadaʾ)",
+   "Zenith",
+   "%lld on time, %lld late, %lld missed",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayed together",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Zenith today %.0f°"
+  ],
+  "meaning": [
+   "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.",
+   "Prayer times through %@",
+   "Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.",
+   "Starts in"
+  ],
+  "style": [
+   "About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.",
+   "About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam."
+  ]
+ },
+ "so": {
+  "prayer_rule": [
+   "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.",
+   "Excused (to make up)",
+   "Fajr and Isha never cross the midpoint of the night",
+   "Fasts to make up",
+   "Make-up prayers",
+   "Missed, no make-up owed",
+   "Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.",
+   "One-seventh above 48°, middle of the night below",
+   "Prayed late (qadaʾ)",
+   "Sun at its zenith (zawāl)",
+   "Witr is listed for those who make it up; schools differ on whether it is required.",
+   "Zenith",
+   "%lld on time, %lld late, %lld missed",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Fasts to make up: %lld",
+   "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayed together",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "To make up",
+   "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Zenith today %.0f°"
+  ],
+  "meaning": [
+   "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.",
+   "Prayer times through %@"
+  ],
+  "style": []
+ },
+ "ha": {
+  "prayer_rule": [
+   "Fajr and Isha never cross the midpoint of the night",
+   "Fajr no earlier than the last seventh; Isha no later than the first seventh",
+   "Missed, no make-up owed",
+   "One-seventh above 48°, middle of the night below",
+   "One-seventh of the night",
+   "Prayed late (qadaʾ)",
+   "Shadow = 2× object (later Asr)",
+   "%lld on time, %lld late, %lld missed",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "Late",
+   "Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayed together",
+   "Prayers marked “Missed, no make-up owed” in your tracker are not added here.",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings."
+  ],
+  "meaning": [
+   "Daylight",
+   "Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.",
+   "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.",
+   "Prayer times through %@",
+   "Starts in"
+  ],
+  "style": []
+ },
+ "ja": {
+  "prayer_rule": [
+   "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.",
+   "Fajr and Isha never cross the midpoint of the night",
+   "Fajr precaution",
+   "Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.",
+   "One-seventh above 48°, middle of the night below",
+   "Prayed late (qadaʾ)",
+   "Shadow = 2× object (later Asr)",
+   "Shafiʿi, Maliki, Hanbali: shadow = 1× object",
+   "Zenith",
+   "%lld on time, %lld late, %lld missed",
+   "A precaution before dawn for fasting, not a ruling.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Prayed together",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "To make up",
+   "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed."
+  ],
+  "meaning": [
+   "Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.",
+   "Daylight",
+   "Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.",
+   "Prayer times through %@",
+   "Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.",
+   "Starts in"
+  ],
+  "style": []
+ },
+ "ko": {
+  "prayer_rule": [
+   "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.",
+   "Fajr and Isha never cross the midpoint of the night",
+   "Fajr precaution",
+   "Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.",
+   "One-seventh above 48°, middle of the night below",
+   "Prayed late (qadaʾ)",
+   "Shadow = 2× object (later Asr)",
+   "Shafiʿi, Maliki, Hanbali: shadow = 1× object",
+   "Zenith",
+   "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.",
+   "%lld on time, %lld late, %lld missed",
+   "A precaution before dawn for fasting, not a ruling.",
+   "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.",
+   "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.",
+   "Late",
+   "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak",
+   "No make-up",
+   "Reminders come at Dhuhr and Maghrib for both prayers.",
+   "Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.",
+   "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.",
+   "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed."
+  ],
+  "meaning": [
+   "Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.",
+   "Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.",
+   "Prayer times through %@",
+   "Starts in"
+  ],
+  "style": []
  }
 }

@@ -75,7 +75,7 @@
 [720] Last day
   = Ultimo giorno
 [721] Late
-  = In ritardo
+  = Recuperata
 [722] Leave a tip
   = Lascia una mancia
 [723] Leave for %@
@@ -151,7 +151,7 @@
 [758] Masjid data provided by Masjidbox
   = Dati della moschea forniti da Masjidbox
 [759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
-  = Le posizioni delle moschee provengono da Mappe di Apple. Aggiungi gli orari di ogni moschea scansionando la sua tabella orari o iscrivendoti al suo link calendario.
+  = Le posizioni delle moschee provengono da Mappe di Apple. Aggiungi gli orari di ogni moschea scansionando la sua tabella degli orari o iscrivendoti al suo calendario tramite il link.
 [760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
   = Le posizioni delle moschee provengono da Mappe di Apple. Gli orari provengono dalla tabella orari o dal link calendario della moschea, oppure da altri utenti di Urooj che li hanno condivisi.
 [761] Masjid name or city
@@ -195,9 +195,9 @@
 [780] Move your phone in a figure-eight to calibrate the compass.
   = Muovi il telefono tracciando un otto per calibrare la bussola.
 [781] Moved to 5 minutes before sunrise
-  = Spostata a 5 minuti prima dell’alba
+  = Spostata a 5 minuti prima del sorgere del sole
 [782] Moved to 5 minutes before sunrise.
-  = Spostata a 5 minuti prima dell’alba.
+  = Spostata a 5 minuti prima del sorgere del sole.
 [783] Moved to the start of Fajr.
   = Spostata all’inizio del Fajr.
 [784] Moved to when Fajr begins
@@ -219,7 +219,7 @@
 [792] Najaf
   = Najaf
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Metodi di Najaf, Leva o Teheran, Maghrib dopo il rossore, mezzanotte e Imsak
+  = Metodi di Najaf, Leva o Teheran, Maghrib dopo la scomparsa del rossore a oriente, mezzanotte e Imsak
 [794] Name
   = Nome
 [795] Nearby
@@ -388,8 +388,8 @@
   = Impossibile calcolare gli orari di preghiera per questo luogo e questa data.
 [877] Prayer times provided by Masjidbox
   = Orari di preghiera forniti da Masjidbox
-[878] Prayer times through %@
-  = Orari di preghiera fino a %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = Orari di preghiera nel %@
 [879] Prayer times – %@
   = Orari di preghiera – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
@@ -479,7 +479,7 @@
 [922] Saved surahs: %lld
   = Sure salvate: %lld
 [923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
-  = Scansiona o fotografa la tabella mensile degli orari della moschea, oppure scegli il suo PDF o uno screenshot. Urooj la legge sul tuo dispositivo e compila adhan e iqama di ogni giorno, così puoi controllarli.
+  = Scansiona o fotografa la tabella mensile degli orari della moschea, oppure scegli il relativo PDF o uno screenshot. Urooj la legge sul tuo dispositivo e inserisce gli orari dell'adhan e dell'iqama di ogni giorno, così puoi controllarli.
 [924] Scan with camera
   = Scansiona con la fotocamera
 [925] Scanned timetable
@@ -552,8 +552,8 @@
   = Inizia a contare
 [959] Start excused days
   = Inizia i giorni di esenzione
-[960] Starts in
-  = Inizia tra
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Mese di inizio
 [961] Startup
   = Avvio
 [962] Statistics
@@ -561,7 +561,7 @@
 [963] Stop
   = Ferma
 [964] Stop following the calendar link
-  = Smetti di seguire il link calendario
+  = Annulla l'iscrizione al calendario
 [965] SubhanAllah
   = Subhanallah
 [966] SubhanAllahi wa bihamdihi
@@ -571,7 +571,7 @@
 [968] Subscribe
   = Iscriviti
 [969] Subscribe to the masjid's calendar link
-  = Iscriviti al link calendario della moschea
+  = Iscriviti al calendario della moschea tramite il link
 [970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
   = Gli abbonamenti si rinnovano automaticamente ogni anno fino alla disdetta. Puoi disdire in qualsiasi momento dalle impostazioni del tuo account App Store.
 [971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
@@ -599,9 +599,9 @@
 [982] Sunnah prayers
   = Preghiere della Sunna
 [983] Sunrise is at %@.
-  = L'alba è alle %@.
+  = Il sole sorge alle %@.
 [984] Sunrise · %@
-  = Alba · %@
+  = Shuruq · %@
 [985] Sunset is at %@.
   = Il sole tramonta alle %@.
 [986] Support Urooj
@@ -633,7 +633,7 @@
 [999] Tajweed colours
   = Colori del tajwid
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Tocca un cerchio per segnare una preghiera; tieni premuto per “in congregazione”, “in ritardo” o “mancata”. Il registro si sincronizza con Apple Watch.
+  = Tocca un cerchio per segnare una preghiera; tieni premuto per “in congregazione”, “recuperata” o “mancata”. Il registro si sincronizza con Apple Watch.
 [1001] Tap an extra to try it for 30 seconds.
   = Tocca un extra per provarlo per 30 secondi.
 [1002] Tap anywhere to count
@@ -677,7 +677,7 @@
 [1021] That link didn't return a calendar.
   = Questo link non ha restituito un calendario.
 [1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
-  = Al momento non è possibile raggiungere l'App Store, quindi i piani non possono essere mostrati. Tutto quanto sopra è ciò che include il sostegno.
+  = Al momento non è possibile contattare l'App Store, quindi i piani non sono disponibili. I vantaggi inclusi sono elencati qui sopra.
 [1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
   = Il testo IndoPak è di Ayman Siddiqui e R. Siddiqua, dalla Quranic Universal Library (Tarteel). Il suo carattere, AlQuran IndoPak by QuranWBW, è di Ayman Siddiqui e si basa sui caratteri Al Qalam. Urooj li mostra entrambi senza modifiche e gratis per tutti.
 [1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
@@ -703,7 +703,7 @@
 [1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
   = La linea verde è il percorso più breve sul globo, per questo appare curva su una mappa piatta. Il tuo Mac non ha una bussola, quindi usa questa direzione con una bussola o con la schermata Qibla di Urooj su iPhone o sull'orologio.
 [1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
-  = Le guide mostrano prima il parere della tua scuola e sotto gli altri. Scegliere la hanafita imposta anche l'orario più tardo dell'Asr. Puoi cambiarlo in qualsiasi momento nelle Impostazioni.
+  = Le guide mostrano prima il parere della tua scuola e poi quelli delle altre. Se scegli la scuola hanafita, viene impostato anche l'orario più tardo dell'Asr. Puoi cambiare questa scelta in qualsiasi momento in Impostazioni.
 [1036] The last third of the night has begun.
   = È iniziato l’ultimo terzo della notte.
 [1037] The middle of the night is at %@.
@@ -739,7 +739,7 @@
 [1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
   = Negli appunti non c'è nessuna immagine o tabella. Copia prima una tabella orari da una pagina web o uno screenshot.
 [1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
-  = Queste date sono nel passato o oltre due mesi nel futuro, quindi non verranno conservate. Controlla mese e anno.
+  = Queste date sono già passate o cadono tra più di due mesi, quindi non verranno salvate. Controlla mese e anno.
 [1054] These may not answer your question exactly; the guides may not cover it yet.
   = Questi risultati potrebbero non rispondere esattamente alla tua domanda; forse le guide non la trattano ancora.
 [1055] They're right
@@ -809,7 +809,7 @@
 [1087] Today: %@
   = Oggi: %@
 [1088] Today: %@ (Fajr %@, sunrise %@)
-  = Oggi: %@ (Fajr %@, alba %@)
+  = Oggi: %@ (Fajr %@, Shuruq %@)
 [1089] Today: %lld
   = Oggi: %lld
 [1090] Tomorrow is an excused day, so the alarm won't ring.
@@ -817,7 +817,7 @@
 [1091] Tomorrow, %@
   = Domani, %@
 [1092] Tomorrow: %@ (Fajr %@, sunrise %@)
-  = Domani: %@ (Fajr %@, alba %@)
+  = Domani: %@ (Fajr %@, Shuruq %@)
 [1093] Tonight's moon and how much of it is lit.
   = La luna di stanotte e quanta parte è illuminata.
 [1094] Top: adhan · bottom: iqamah.
@@ -873,7 +873,7 @@
 [1119] Use watch location
   = Usa la posizione dell'orologio
 [1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
-  = Usata per il Fajr quando per il Fajr è impostato “La mia registrazione dell'adhan”. Se non ne importi una, viene usata la registrazione generale.
+  = Questa registrazione viene usata per il Fajr se selezioni “La mia registrazione dell'adhan” come suono del Fajr. Se non ne importi una, viene usata la registrazione generale.
 [1121] Used on days the timetable doesn't cover.
   = Usati nei giorni non coperti dalla tabella orari.
 [1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.

@@ -12,7 +12,7 @@
   = مکہ تک %@ کلومیٹر
 [7] %@ lit · %@ days old
   = ‏%1$@ روشن · عمر %2$@ دن
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = ‏%@ کا وقت
 [9] %@ · Ramadan
   = ‏%@ · رمضان
@@ -148,7 +148,7 @@
 [74] Day of ʿArafah
   = یومِ عرفہ
 [75] Daylight
-  = دن کی روشنی
+  = دن کا دورانیہ
 [76] Days of Tashriq
   = ایامِ تشریق
 [77] Delete
@@ -170,7 +170,7 @@
 [85] Download
   = ڈاؤن لوڈ کریں
 [86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
-  = دن بھر میں آگے پیچھے جانے کے لیے ڈائل پر انگلی پھیریں۔ نقطے سورج کے راستے پر ہر نماز کا مقام دکھاتے ہیں؛ چوٹی سمت الراس (عروج) ہے، اور ظہر اس کے فوراً بعد شروع ہوتی ہے۔
+  = دن بھر میں آگے پیچھے جانے کے لیے ڈائل پر انگلی پھیریں۔ نقطے سورج کے راستے پر ہر نماز کا مقام دکھاتے ہیں؛ چوٹی نصف النہار (عروج) ہے، اور ظہر اس کے فوراً بعد شروع ہوتی ہے۔
 [87] Dubai (UAE)
   = دبئی (متحدہ عرب امارات)
 [88] Duha
@@ -222,7 +222,7 @@
 [111] Fajr 20°, Isha 18°
   = فجر 20°، عشاء 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = فجر اور عشاء کبھی نصف شب سے آگے نہیں جاتیں
+  = فجر نصف شب سے پہلے نہیں، عشاء نصف شب کے بعد نہیں
 [113] Fajr angle
   = فجر کا زاویہ
 [114] Fajr ends at sunrise
@@ -230,7 +230,7 @@
 [115] Fajr no earlier than the last seventh; Isha no later than the first seventh
   = فجر رات کے آخری ساتویں حصے سے پہلے نہیں؛ عشاء پہلے ساتویں حصے کے بعد نہیں
 [116] Fajr precaution
-  = فجر میں احتیاط
+  = فجر میں احتیاطی تاخیر
 [117] Fajr time
   = فجر کا وقت
 [118] Farḍ
@@ -394,7 +394,7 @@
 [197] Missed
   = چھوٹ گئی
 [198] Missed, no make-up owed
-  = چھوٹ گئی، قضا نہیں
+  = چھوٹ گئی، قضا لازم نہیں
 [199] Moonsighting Committee
   = ‏Moonsighting Committee
 [200] More
@@ -404,7 +404,7 @@
 [202] Most virtuous days of the year
   = سال کے سب سے افضل دن
 [203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
-  = کسی بھی لمحے سورج کا مقام دیکھنے کے لیے پوائنٹر کو ڈائل پر پھیریں۔ چوٹی سمت الراس (عروج) ہے؛ ظہر اس کے فوراً بعد شروع ہوتی ہے۔
+  = کسی بھی لمحے سورج کا مقام دیکھنے کے لیے پوائنٹر کو ڈائل پر پھیریں۔ چوٹی نصف النہار (عروج) ہے؛ ظہر اس کے فوراً بعد شروع ہوتی ہے۔
 [204] Mubāhala
   = مباہلہ
 [205] Muharram
@@ -454,7 +454,7 @@
 [227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
   = اس سیٹ کی ایک سورت، المؤمنون (23)، Assabile سے لی گئی ہے اور GitHub پر موجود Urooj کی کاپی سے چلتی ہے۔
 [228] One-seventh above 48°, middle of the night below
-  = 48° سے اوپر ساتواں حصہ، اس سے نیچے نصف شب
+  = 48° سے اوپر رات کا ساتواں حصہ، اس سے نیچے نصف شب
 [229] One-seventh of the night
   = رات کا ساتواں حصہ
 [230] Passing of the Prophet ﷺ
@@ -474,7 +474,7 @@
 [237] Prayed in congregation
   = باجماعت ادا کی
 [238] Prayed late (qadaʾ)
-  = تاخیر سے ادا کی (قضا)
+  = قضا ادا کی
 [239] Prayed on time
   = وقت پر ادا کی
 [240] Prayer Tracker
@@ -568,11 +568,11 @@
 [284] Settings
   = ترتیبات
 [285] Shadow = 2× object (later Asr)
-  = سایہ = چیز کا 2× (بعد والی عصر)
+  = سایہ = 2 مثل (بعد والی عصر)
 [286] Shafiʿi
   = شافعی
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
-  = شافعی، مالکی، حنبلی: سایہ = چیز کا 1×
+  = شافعی، مالکی، حنبلی: سایہ = 1 مثل
 [288] Shawwal
   = شوال
 [289] Shaʿban
@@ -600,7 +600,7 @@
 [300] Suhoor ends
   = سحری کا اختتام
 [301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
-  = آپ کی حساب کی ترتیبات کے مطابق سحری فجر پر ختم ہوتی ہے اور افطار مغرب پر ہوتا ہے۔ رمضان کا آغاز اور اختتام ہجری کیلنڈر کے مطابق ہے؛ اپنی برادری کی رؤیتِ ہلال سے ملانے کے لیے ترتیبات میں اس میں ترمیم کریں۔
+  = آپ کی حساب کی ترتیبات کے مطابق سحری فجر پر ختم ہوتی ہے اور افطار مغرب پر ہوتا ہے۔ رمضان کا آغاز اور اختتام ہجری کیلنڈر کے مطابق ہے؛ اپنے علاقے کی رؤیتِ ہلال سے ملانے کے لیے ترتیبات میں اس میں ترمیم کریں۔
 [302] Sun
   = سورج
 [303] Sun %.0f degrees above the horizon. %@.
@@ -623,7 +623,7 @@
   = طلوعِ آفتاب
 [312] Sunset
   = غروبِ آفتاب
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = تعاون
 [314] Surahs
   = سورتیں
@@ -740,7 +740,7 @@
 [370] Your school
   = آپ کا مسلک
 [371] Zenith
-  = سمت الراس
+  = نصف النہار
 [372] at %@
   = ‏%@ پر
 [373] in %lld days
@@ -773,7 +773,7 @@
   = ‏%@ سالانہ · خاندان کے 6 افراد تک
 [387] %@ adhan
   = ‏%@ کی اذان
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = ‏%@ کتنی دیر بعد
 [389] %@ after sunrise
   = طلوعِ آفتاب کے %@ بعد
@@ -798,7 +798,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = آج %1$@ کا وقت %2$@ ہے۔ %3$@ میں جماعت %4$@ پر ہے۔
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = ‏%@۔ 48° عرض بلد سے اوپر گرمیوں میں فجر اور عشاء کی شفق غائب ہو سکتی ہے؛ بلند عرض بلد کا قاعدہ ان اوقات کو معقول رکھتا ہے۔
+  = ‏%@۔ 48° عرض بلد سے اوپر گرمیوں میں شفق رات بھر باقی رہ سکتی ہے؛ بلند عرض بلد کا قاعدہ فجر اور عشاء کے اوقات کو معقول رکھتا ہے۔
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = ‏%@۔ آپ کے Mac پر حساب شدہ؛ آپ کی مسجد کے نظام الاوقات میں چند منٹ کا فرق ہو سکتا ہے۔
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -844,7 +844,7 @@
   one: ان میں سے %lld دن ماضی میں ہے یا دو ماہ سے زیادہ آگے ہے، اس لیے محفوظ نہیں رکھا جائے گا۔
   other: ان میں سے %lld دن ماضی میں ہیں یا دو ماہ سے زیادہ آگے ہیں، اس لیے محفوظ نہیں رکھے جائیں گے۔
 [422] %lld on time, %lld late, %lld missed
-  = ‏%lld وقت پر، %lld تاخیر سے، %lld چھوٹ گئیں
+  = ‏%lld وقت پر، %lld قضا ادا کیں، %lld چھوٹ گئیں
 [423] %lld other events (talks, classes and the like) were left out.
   one: ‏%lld دیگر پروگرام (بیان، کلاس وغیرہ) شامل نہیں کیا گیا۔
   other: ‏%lld دیگر پروگرام (بیانات، کلاسیں وغیرہ) شامل نہیں کیے گئے۔
@@ -905,7 +905,7 @@
 [450] About this text
   = اس متن کے بارے میں
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = 48° عرض بلد سے اوپر گرمیوں میں فجر اور عشاء کی شفق غائب ہو سکتی ہے؛ بلند عرض بلد کا قاعدہ ان اوقات کو معقول رکھتا ہے۔
+  = 48° عرض بلد سے اوپر گرمیوں میں شفق رات بھر باقی رہ سکتی ہے؛ بلند عرض بلد کا قاعدہ فجر اور عشاء کے اوقات کو معقول رکھتا ہے۔
 [452] Accent colours for the app, the widgets and Apple Watch.
   = ایپ، ویجٹس اور Apple Watch کے لیے نمایاں رنگ۔
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1097,7 +1097,7 @@
 [546] Clear
   = صاف کریں
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = نماز کو ادا شدہ نشان زد کرنے کے لیے دائرے پر کلک کریں، یا باجماعت، تاخیر سے یا چھوٹ گئی کے لیے اس کا مینو کھولیں۔ Mac اپنا الگ ریکارڈ رکھتا ہے؛ iPhone سے ہم آہنگی کے لیے iCloud درکار ہے، جو پیڈ ڈویلپر ممبرشپ کے ساتھ ملتا ہے۔
+  = نماز کو ادا شدہ نشان زد کرنے کے لیے دائرے پر کلک کریں، یا “باجماعت”، “قضا ادا کی” یا “چھوٹ گئی” کے لیے اس کا مینو کھولیں۔ Mac اپنا الگ ریکارڈ رکھتا ہے؛ iPhone سے ہم آہنگی کے لیے iCloud درکار ہے، جو پیڈ ڈویلپر ممبرشپ کے ساتھ ملتا ہے۔
 [548] Closest matches
   = قریب ترین نتائج
 [549] Collapsed
@@ -1294,7 +1294,7 @@
   = ‏%lld دن مفت، پھر %@ سالانہ۔
 [645] Friday: Sūrat al-Kahf
   = جمعہ: سورۃ الکہف
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = دورانیہ
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = ‏Urooj کے لیے فل اسکرین الارمز بند ہیں، اس لیے الارم صرف اطلاع کے طور پر دکھتا ہے۔ اجازت دیں

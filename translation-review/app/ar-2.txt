@@ -11,13 +11,13 @@
 [680] Import recording…
   = استيراد تسجيل…
 [681] Imported %.0f seconds.
-  = تم استيراد %.0f ثانية.
+  = مدة التسجيل المستورَد بالثواني: %.0f
 [682] Imported timetable
   = جدول مستورد
 [683] Importing your own adhan recording is available on the iPhone.
   = استيراد تسجيلك الخاص للأذان متاح على iPhone.
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = في الأردية، تعني كلمة urooj (عروج) سمتَ الرأس، أعلى نقطة تبلغها الشمس. ويبدأ الظهر عند الزوال، حين تتجاوز الشمس تلك القمة، ولذلك فإن «عروج و زوال» (urooj-o-zawāl) يسمّي اللحظة التي تحدّد وقت صلاة. وتعني الكلمة أيضًا الصعود، وتشترك في جذرها مع المعراج، الرحلة الليلية التي فُرضت فيها الصلوات الخمس.
+  = في الأردية، تعني كلمة urooj (عروج) الذروة، أي أعلى نقطة تبلغها الشمس في مسارها اليومي. ويبدأ وقت الظهر عند الزوال، حين تتجاوز الشمس تلك القمة، ومن هنا تعبّر عبارة «عروج و زوال» (urooj-o-zawāl) عن اللحظة التي يتحدّد بها وقت الصلاة. وتعني الكلمة أيضًا الصعود، وتشترك في جذرها مع المعراج، الرحلة الليلية التي فُرضت فيها الصلوات الخمس.
 [685] In the Arabic text
   = في النص العربي
 [686] In the translation
@@ -91,7 +91,7 @@
 [720] Last day
   = آخر يوم
 [721] Late
-  = متأخرة
+  = قضاء
 [722] Leave a tip
   = قدّم إكرامية
 [723] Leave for %@
@@ -143,23 +143,23 @@
 [746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
   = تموّل كثير من تطبيقات الصلاة نفسها بالإعلانات أو بجمع البيانات. أما Urooj فليس فيه هذا ولا ذاك: فهو مجاني، ولا يحتاج إلى حساب، ويحفظ أوقات صلاتك ومتتبّعك على جهازك. وهو يخدم المسلمين السنّة والشيعة، ومتاح بـ 32 لغة، وتذكر أدلته الإرشادية مصادرها. والداعمون هم من يُبقونه مستمرًا.
 [747] Mark Current Prayer as Prayed
-  = تعليم الصلاة الحالية على أنها مؤدّاة
+  = تسجيل أداء الصلاة الحالية
 [748] Mark Prayed
-  = تعليم كمؤدّاة
+  = تسجيل أداء الصلاة
 [749] Mark Prayer as Prayed
-  = تعليم صلاة على أنها مؤدّاة
+  = تسجيل أداء صلاة
 [750] Mark as prayed
-  = تعليم كمؤدّاة
+  = تسجيل أداء الصلاة
 [751] Mark prayed
-  = تعليم كمؤدّاة
+  = تسجيل أداء الصلاة
 [752] Mark your prayers in the tracker and your statistics will appear here.
-  = حدّد صلواتك في المتتبّع وستظهر إحصاءاتك هنا.
+  = سجّل صلواتك في المتتبّع لتظهر إحصاءاتك هنا.
 [753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
-  = حدّد صلواتك في «اليوم» أو في المتتبّع، وستظهر إحصاءاتك هنا.
+  = سجّل صلواتك في «اليوم» أو في المتتبّع لتظهر إحصاءاتك هنا.
 [754] Marked %@ as prayed.
-  = عُلِّمت صلاة %@ على أنها مؤدّاة.
+  = سُجِّل أداء صلاة %@.
 [755] Marked %@ as prayed. May Allah accept it.
-  = عُلِّمت صلاة %@ على أنها مؤدّاة. تقبّلها الله.
+  = سُجِّل أداء صلاة %@. تقبّلها الله.
 [756] Masjid
   = المسجد
 [757] Masjid calendar link
@@ -177,7 +177,7 @@
 [763] May Allah reward you with good
   = جزاك الله خيرًا
 [764] Meaning given in summary; see the reference for a full translation.
-  = المعنى مذكور باختصار؛ راجع المرجع للاطلاع على النص الكامل.
+  = المعنى مذكور باختصار. راجع المرجع للاطلاع على الترجمة الكاملة.
 [765] Merged into the next letter with a nasal sound.
   = يُدغم في الحرف التالي مع غنّة.
 [766] Merged into the next letter with no nasal sound.
@@ -257,7 +257,7 @@
 [803] No Supporter purchases were found for this account.
   = لم يُعثر على مشتريات دعم لهذا الحساب.
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
-  = لم يُعثر على أرقام الأيام، لذا تُعدّ الصفوف الأول والثاني والثالث … من الشهر.
+  = لم يُعثر على أرقام الأيام، لذا يُفترض أن الصفوف تمثّل أيام الشهر بالترتيب، بدءًا من اليوم الأول.
 [805] No make-up
   = لا قضاء
 [806] No masjids found nearby on Apple Maps.
@@ -404,14 +404,14 @@
   = تعذّر حساب مواقيت الصلاة لهذا المكان والتاريخ.
 [877] Prayer times provided by Masjidbox
   = مواقيت الصلاة مقدَّمة من Masjidbox
-[878] Prayer times through %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
   = مواقيت الصلاة على مدار %@
 [879] Prayer times – %@
   = مواقيت الصلاة – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = مواقيت الصلاة ومسار الشمس والقبلة، محسوبة على جهاز Mac.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = الصلوات المعلَّمة بـ«فائتة، لا قضاء عليها» في المتتبّع لا تُضاف هنا.
+  = لا تُضاف هنا الصلوات المسجّلة في المتتبّع بوصفها «فائتة، لا يجب قضاؤها».
 [882] Prayers on these days are not counted as missed.
   = لا تُحتسب الصلوات في هذه الأيام فائتة.
 [883] Preset
@@ -495,7 +495,7 @@
 [922] Saved surahs: %lld
   = السور المحفوظة: %lld
 [923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
-  = امسح جدول المسجد الشهري ضوئيًا أو صوّره، أو اختر ملف PDF الخاص به أو لقطة شاشة. يقرؤه Urooj على جهازك ويملأ أذان كل يوم وإقامته لتتحقق منها.
+  = امسح جدول المسجد الشهري ضوئيًا أو صوّره، أو اختر ملف PDF الخاص به أو لقطة شاشة. يقرؤه Urooj على جهازك ويملأ أوقات الأذان والإقامة لكل يوم لتراجعها.
 [924] Scan with camera
   = المسح بالكاميرا
 [925] Scanned timetable
@@ -543,7 +543,7 @@
 [946] Since %@
   = منذ %@
 [947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
-  = يقول مكتب السيستاني في الولايات المتحدة (I.M.A.M.) إنّ من شاء يمكنه تأخير الفجر نحو 15 دقيقة احتياطًا.
+  = يقول مكتب السيستاني في الولايات المتحدة (I.M.A.M.) إنّ من شاء يمكنه تأخير صلاة الفجر نحو 15 دقيقة احتياطًا.
 [948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
   = السيستاني، Islamic Laws، المسألة 904 (https://www.sistani.org/english/book/48/2228/) ومنهاج الصالحين، الجزء 1 (https://www.sistani.org/arabic/book/23720/4637/)
 [949] Sky
@@ -568,8 +568,8 @@
   = ابدأ العدّ
 [959] Start excused days
   = بدء أيام العذر
-[960] Starts in
-  = يبدأ في
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = شهر البداية
 [961] Startup
   = بدء التشغيل
 [962] Statistics
@@ -649,7 +649,7 @@
 [999] Tajweed colours
   = ألوان التجويد
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = اضغط على دائرة لتعليم صلاة؛ واضغط مطوّلًا لاختيار «في جماعة» أو «متأخرة» أو «فائتة». يتزامن المتتبّع مع Apple Watch.
+  = اضغط على دائرة لتسجيل أداء الصلاة، واضغط مطوّلًا لاختيار «في جماعة» أو «قضاء» أو «فائتة». يتزامن المتتبّع مع Apple Watch.
 [1001] Tap an extra to try it for 30 seconds.
   = اضغط على إحدى الإضافات لتجربتها مدة 30 ثانية.
 [1002] Tap anywhere to count
@@ -679,7 +679,7 @@
 [1014] Thanks for confirming.
   = شكرًا على التأكيد.
 [1015] Thanks. Times with several reports are hidden from others.
-  = شكرًا. تُخفى عن الآخرين الأوقات التي تلقّت عدة بلاغات.
+  = شكرًا. تُخفى عن الآخرين الأوقات التي وردت بشأنها عدة بلاغات.
 [1016] That audio file is empty.
   = هذا الملف الصوتي فارغ.
 [1017] That calendar isn't available over a secure (https) connection, which Apple requires.
@@ -711,7 +711,7 @@
 [1030] The camera view stopped: %@
   = توقف عرض الكاميرا: %@
 [1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
-  = الألوان وفق رواية حفص عن عاصم من طريق الشاطبية. حروف المدّ العادية غير ملوّنة. وهي عون على القراءة، وليست بديلًا عن التعلّم على يد معلّم.
+  = تتبع الألوان رواية حفص عن عاصم من طريق الشاطبية. ولا يُلوَّن المدّ الطبيعي. وتساعد الألوان على القراءة، لكنها لا تغني عن التعلّم على يد معلّم.
 [1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
   = اتجاه أقصر مسار على سطح الأرض إلى الكعبة.
 [1033] The evening before
@@ -835,7 +835,7 @@
 [1092] Tomorrow: %@ (Fajr %@, sunrise %@)
   = غدًا: %@ (الفجر %@، الشروق %@)
 [1093] Tonight's moon and how much of it is lit.
-  = قمر الليلة ومقدار المضاء منه.
+  = قمر الليلة ونسبة الجزء المضاء منه.
 [1094] Top: adhan · bottom: iqamah.
   = الأعلى: الأذان · الأسفل: الإقامة.
 [1095] Total
@@ -869,7 +869,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = ‏Urooj مجاني، بلا إعلانات أبدًا. كل ما تحتاجه للصلاة، ومنه الأدلة الإرشادية كاملة والقرآن الكريم، يبقى مجانيًا للجميع. وإن كان نافعًا لك، يمكنك دعم تطويره والحصول على بعض الإضافات شكرًا لك.
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = ‏Urooj (العروج) هو بلوغ الشمس سمت الرأس، أعلى نقطة لها. ويبدأ الظهر عند الزوال، حين تتجاوز الشمس تلك القمة، ولذلك فإن «عروج و زوال» (urooj-o-zawāl) يسمّي اللحظة التي تحدّد وقت صلاة. وتعني الكلمة أيضًا الصعود، وتشترك في جذرها مع المعراج، الرحلة الليلية التي فُرضت فيها الصلوات الخمس.
+  = ‏Urooj (عروج) هو الذروة، أي أعلى نقطة تبلغها الشمس في مسارها اليومي. ويبدأ وقت الظهر عند الزوال، حين تتجاوز الشمس تلك القمة، ومن هنا تعبّر عبارة «عروج و زوال» (urooj-o-zawāl) عن اللحظة التي يتحدّد بها وقت الصلاة. وتعني الكلمة أيضًا الصعود، وتشترك في جذرها مع المعراج، الرحلة الليلية التي فُرضت فيها الصلوات الخمس.
 [1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
   = طابق Urooj كل عمود بصلاة بمقارنته بالأوقات المحسوبة. غيّر أي عمود يبدو خاطئًا.
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)

@@ -1,9 +1,9 @@
 [681] Imported %.0f seconds.
-  = Se han importado %.0f segundos.
+  = Duración del audio importado: %.0f s.
 [682] Imported timetable
   = Horario importado
 [683] Importing your own adhan recording is available on the iPhone.
-  = Importar tu propia grabación del adhan está disponible en el iPhone.
+  = Puedes importar tu propia grabación del adhan en el iPhone.
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
   = En urdu, urooj significa el cenit, el punto más alto del sol. Dhuhr comienza en el zawāl, cuando el sol pasa esa cima, así que urooj-o-zawāl nombra el momento que define la hora de una oración. La palabra también significa «ascenso» y comparte raíz con el Miʿrāj, el viaje nocturno durante el cual se prescribieron las cinco oraciones diarias.
 [685] In the Arabic text
@@ -79,7 +79,7 @@
 [720] Last day
   = Último día
 [721] Late
-  = Tarde
+  = Recuperada
 [722] Leave a tip
   = Deja una propina
 [723] Leave for %@
@@ -223,7 +223,7 @@
 [792] Najaf
   = Nayaf
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Métodos de Nayaf, Leva o Teherán, Maghrib tras el enrojecimiento, medianoche e Imsak
+  = Métodos de Nayaf, Leva o Teherán, Maghrib tras desaparecer el resplandor rojizo del este, medianoche e Imsak
 [794] Name
   = Nombre
 [795] Nearby
@@ -392,14 +392,14 @@
   = No se han podido calcular los horarios de oración para este lugar y esta fecha.
 [877] Prayer times provided by Masjidbox
   = Horarios de oración proporcionados por Masjidbox
-[878] Prayer times through %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
   = Horarios de oración a lo largo de %@
 [879] Prayer times – %@
   = Horarios de oración – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Horarios de oración, la trayectoria del sol y la alquibla, calculados en tu Mac.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = Las oraciones marcadas como «Perdida, no se recupera» en tu registro no se añaden aquí.
+  = Las oraciones marcadas como «Perdida, sin obligación de recuperarla» en tu registro no se añaden aquí.
 [882] Prayers on these days are not counted as missed.
   = Las oraciones de estos días no se cuentan como perdidas.
 [883] Preset
@@ -437,7 +437,7 @@
 [899] Reminders
   = Recordatorios
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Los recordatorios llegan en Dhuhr y Maghrib para ambas oraciones.
+  = En Dhuhr se avisa de Dhuhr y Asr, y en Maghrib, de Maghrib e Isha.
 [901] Remove
   = Eliminar
 [902] Remove masjid
@@ -501,7 +501,7 @@
 [931] Set %@ as home
   = Definir %@ como casa
 [932] Set regular times
-  = Definir horas fijas
+  = Definir horarios habituales
 [933] Settings…
   = Ajustes…
 [934] Shadow
@@ -556,7 +556,7 @@
   = Empezar a contar
 [959] Start excused days
   = Iniciar días de exención
-[960] Starts in
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
   = Mes de inicio
 [961] Startup
   = Inicio
@@ -595,7 +595,7 @@
 [978] Sun path · %@
   = Trayectoria del sol · %@
 [979] Sun up
-  = Sol salido
+  = Ya salió el sol
 [980] Sun's angle below the horizon
   = Ángulo del sol bajo el horizonte
 [981] Sun's path, hourly
@@ -637,7 +637,7 @@
 [999] Tajweed colours
   = Colores de tajwid
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Toca un círculo para marcar una oración; mantenlo pulsado para «en congregación», «tarde» o «perdida». El registro se sincroniza con tu Apple Watch.
+  = Toca un círculo para marcar una oración. Mantenlo pulsado para elegir «en congregación», «recuperada» o «perdida». El registro se sincroniza con tu Apple Watch.
 [1001] Tap an extra to try it for 30 seconds.
   = Toca un extra para probarlo durante 30 segundos.
 [1002] Tap anywhere to count
@@ -655,7 +655,7 @@
 [1008] Tells you the next prayer and how long until it.
   = Te dice la próxima oración y cuánto falta para ella.
 [1009] Tells you today's time for a prayer.
-  = Te dice la hora de hoy de una oración.
+  = Te dice a qué hora se reza hoy una oración concreta.
 [1010] Terms of Use
   = Términos de uso
 [1011] Text size
@@ -699,7 +699,7 @@
 [1030] The camera view stopped: %@
   = La vista de la cámara se ha detenido: %@
 [1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
-  = Los colores siguen la lectura de Hafs transmitida de Asim, por la vía de ash-Shatibiyyah. Las vocales largas normales no están coloreadas. Los colores son una ayuda para la lectura, no un sustituto de aprender con un maestro.
+  = Los colores corresponden a la lectura de Asim según la transmisión de Hafs por la vía de ash-Shatibiyyah. Las vocales largas normales no se marcan con colores. Los colores ayudan a leer, pero no sustituyen el aprendizaje con un maestro.
 [1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
   = La dirección del camino más corto sobre la superficie de la Tierra hasta la Kaaba.
 [1033] The evening before
@@ -783,7 +783,7 @@
 [1072] Times from Masjidbox
   = Horarios de Masjidbox
 [1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
-  = Horas que otros usuarios de Urooj han compartido para esta mezquita. Tus propios horarios siempre tienen prioridad. Confirma o notifica las horas compartidas para ayudar a mantenerlas correctas.
+  = Horas que otros usuarios de Urooj han compartido para esta mezquita. Tus propios horarios siempre tienen prioridad. Confirma las horas compartidas o avisa si alguna es incorrecta para que se pueda corregir.
 [1074] Times shared
   = Horas compartidas
 [1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
@@ -823,7 +823,7 @@
 [1092] Tomorrow: %@ (Fajr %@, sunrise %@)
   = Mañana: %@ (Fajr %@, salida del sol %@)
 [1093] Tonight's moon and how much of it is lit.
-  = La luna de esta noche y cuánto de ella está iluminado.
+  = La luna de esta noche y qué parte de ella está iluminada.
 [1094] Top: adhan · bottom: iqamah.
   = Arriba: adhan · abajo: iqama.
 [1095] Total
@@ -941,7 +941,7 @@
 [1151] You're travelling
   = Estás de viaje
 [1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
-  = Es posible que tu launcher tarde un momento en mostrar el nuevo icono. Si Urooj desaparece de tu pantalla de inicio, vuelve a añadirlo desde la lista de apps.
+  = Es posible que el lanzador de aplicaciones tarde un momento en mostrar el nuevo icono. Si Urooj desaparece de tu pantalla de inicio, vuelve a añadirlo desde la lista de apps.
 [1153] Your location
   = Tu ubicación
 [1154] Your location could not be found right now. Try again, or choose a city.

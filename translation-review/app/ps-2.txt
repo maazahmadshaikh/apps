@@ -3,7 +3,7 @@
 [683] Importing your own adhan recording is available on the iPhone.
   = د اذان د خپل ثبت شوي غږ راوړل په iPhone کې شته.
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = په اردو کې د عروج مانا سمت الرأس ده، د لمر تر ټولو لوړه نقطه. ماسپښین په زوال پیلېږي، کله چې لمر له هغې لوړې نقطې تېر شي، نو «عروج و زوال» هغې شېبې ته ویل کېږي چې د لمانځه یو وخت ټاکي. دا کلمه د پورته تګ مانا هم لري، او له معراج سره یوه رېښه لري، هغه د شپې سفر چې پکې پنځه ورځني لمونځونه فرض شول.
+  = په اردو کې عروج د لمر تر ټولو لوړې نقطې ته وايي. ماسپښین په زوال پیلېږي، کله چې لمر له هغې لوړې نقطې تېر شي، نو «عروج و زوال» هغې شېبې ته ویل کېږي چې د لمانځه یو وخت ټاکي. دا کلمه د پورته تګ مانا هم لري، او له معراج سره یوه رېښه لري، هغه د شپې سفر چې پکې پنځه ورځني لمونځونه فرض شول.
 [685] In the Arabic text
   = په عربي متن کې
 [686] In the translation
@@ -77,7 +77,7 @@
 [720] Last day
   = وروستۍ ورځ
 [721] Late
-  = ځنډ
+  = قضایي
 [722] Leave a tip
   = انعام ورکړئ
 [723] Leave for %@
@@ -221,7 +221,7 @@
 [792] Najaf
   = نجف
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = د نجف، لیوا یا تهران طریقې، د سرخۍ له ورکېدو وروسته ماښام، د شپې نیمایي او امساک
+  = د نجف، لیوا یا تهران طریقې، د ختیځ د سرخۍ له ورکېدو وروسته ماښام، د شپې نیمایي او امساک
 [794] Name
   = نوم
 [795] Nearby
@@ -375,7 +375,7 @@
 [869] Prayed
   = ادا شو
 [870] Prayed together
-  = یوځای ادا شول
+  = جمع کړل شول
 [871] Prayer
   = لمونځ
 [872] Prayer Countdown
@@ -390,8 +390,8 @@
   = د دې ځای او نېټې لپاره د لمانځه وختونه محاسبه نه شول.
 [877] Prayer times provided by Masjidbox
   = د لمانځه وختونه د Masjidbox لخوا
-[878] Prayer times through %@
-  = تر %@ پورې د لمانځه وختونه
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = د %@ کال د لمانځه وختونه
 [879] Prayer times – %@
   = د لمانځه وختونه – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
@@ -435,7 +435,7 @@
 [899] Reminders
   = یادونې
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = د دواړو لمونځونو یادونې د ماسپښین او ماښام پر وخت راځي.
+  = د ماسپښین پر وخت د ماسپښین او مازدیګر، او د ماښام پر وخت د ماښام او ماسخوتن یادونه راځي.
 [901] Remove
   = لرې کړئ
 [902] Remove masjid
@@ -529,7 +529,7 @@
 [946] Since %@
   = له %@ راهیسې
 [947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
-  = د سیستاني امریکايي دفتر (I.M.A.M.) وايي چې څوک وغواړي، کولی شي د احتیاط په توګه سهار شاوخوا ۱۵ دقیقې وځنډوي.
+  = د سیستاني امریکايي دفتر (I.M.A.M.) وايي چې څوک وغواړي، کولی شي د احتیاط په توګه د سهار لمونځ شاوخوا ۱۵ دقیقې وځنډوي.
 [948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
   = سیستاني، Islamic Laws، مسئله ۹۰۴ (https://www.sistani.org/english/book/48/2228/) او منهاج الصالحین، لومړی ټوک (https://www.sistani.org/arabic/book/23720/4637/)
 [949] Sky
@@ -554,8 +554,8 @@
   = شمېرل پیل کړئ
 [959] Start excused days
   = د عذر ورځې پیل کړئ
-[960] Starts in
-  = پیلېږي په
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = د پیل میاشت
 [961] Startup
   = پیل
 [962] Statistics
@@ -635,7 +635,7 @@
 [999] Tajweed colours
   = د تجوید رنګونه
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = د لمانځه د په نښه کولو لپاره پر یوې کړۍ ټک وکړئ؛ د جماعت، ځنډ یا پاتې شوي لپاره یې کېکاږئ او ونیسئ. ثبتوونکی ستاسو له Apple Watch سره همغږي کېږي.
+  = د لمانځه د په نښه کولو لپاره پر یوې کړۍ ټک وکړئ؛ د «په جماعت سره»، «قضایي» یا «پاتې شوی» لپاره یې کېکاږئ او ونیسئ. ثبتوونکی ستاسو له Apple Watch سره همغږي کېږي.
 [1001] Tap an extra to try it for 30 seconds.
   = پر یوه اضافي شي ټک وکړئ چې ۳۰ ثانیې یې وازمویئ.
 [1002] Tap anywhere to count
@@ -705,7 +705,7 @@
 [1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
   = شنه کرښه د ځمکې پر کره تر ټولو لنډه لاره ده، له همدې امله پر هواره نقشه کږه ښکاري. ستاسو Mac قطب نما نه لري، نو دا سمت له قطب نما سره یا په خپل iPhone یا ساعت کې د Urooj د قبلې له پردې سره وکاروئ.
 [1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
-  = لارښودونه لومړی ستاسې د مذهب نظر ښيي او نور نظرونه یې لاندې راځي. د حنفي مذهب په ټاکلو سره د مازدیګر ناوخته وخت هم ټاکل کېږي. تاسې کولی شئ دا هر وخت په تنظیماتو کې بدل کړئ.
+  = لارښودونه لومړی ستاسې د مذهب نظر ښيي او نور نظرونه یې لاندې راځي. د حنفي مذهب په ټاکلو سره د مازدیګر وروسته وخت هم ټاکل کېږي. تاسې کولی شئ دا هر وخت په تنظیماتو کې بدل کړئ.
 [1036] The last third of the night has begun.
   = د شپې وروستۍ دریمه برخه پیل شوه.
 [1037] The middle of the night is at %@.
@@ -855,7 +855,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = ‏Urooj وړیا دی او هېڅکله اعلانونه نه لري. د لمانځه لپاره هر هغه څه چې تاسې ته اړین دي، د بشپړو لارښودونو او قرآن په ګډون، د ټولو لپاره وړیا پاتې کېږي. که درته ګټور وي، کولای شئ د هغه له پراختیا ملاتړ وکړئ او د مننې په توګه یو څو اضافي شیان ترلاسه کړئ.
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = عروج سمت الرأس دی، د لمر تر ټولو لوړه نقطه. ماسپښین په زوال پیلېږي، کله چې لمر له هغې لوړې نقطې تېر شي، نو «عروج و زوال» هغې شېبې ته ویل کېږي چې د لمانځه یو وخت ټاکي. دا کلمه د پورته تګ مانا هم لري، او له معراج سره یوه رېښه لري، هغه د شپې سفر چې پکې پنځه ورځني لمونځونه فرض شول.
+  = عروج د لمر تر ټولو لوړه نقطه ده. ماسپښین په زوال پیلېږي، کله چې لمر له هغې لوړې نقطې تېر شي، نو «عروج و زوال» هغې شېبې ته ویل کېږي چې د لمانځه یو وخت ټاکي. دا کلمه د پورته تګ مانا هم لري، او له معراج سره یوه رېښه لري، هغه د شپې سفر چې پکې پنځه ورځني لمونځونه فرض شول.
 [1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
   = ‏Urooj هر ستون له محاسبه شویو وختونو سره د پرتلې له لارې له یوه لمانځه سره برابر کړ. هر یو چې ناسم ښکاري، بدل یې کړئ.
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
@@ -951,7 +951,7 @@
 [1157] Your purchases have been restored.
   = ستاسو پېرودونه بېرته راوړل شول.
 [1158] Zenith today %.0f°
-  = نن سمت الرأس %.0f°
+  = نن د لمر تر ټولو لوړه نقطه %.0f°
 [1159] e.g. women's entrance, parking
   = لکه د ښځو دروازه، پارکینګ
 [1160] from %@

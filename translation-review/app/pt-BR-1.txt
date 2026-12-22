@@ -12,7 +12,7 @@
   = %@ km até Meca
 [7] %@ lit · %@ days old
   = %1$@ iluminada · %2$@ dias de idade
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = Horário de %@
 [9] %@ · Ramadan
   = %@ · Ramadã
@@ -223,7 +223,7 @@
 [111] Fajr 20°, Isha 18°
   = Fajr 20°, Isha 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Fajr e Isha nunca ultrapassam o meio da noite
+  = O Fajr não começa antes do meio da noite, e o Isha não começa depois.
 [113] Fajr angle
   = Ângulo do Fajr
 [114] Fajr ends at sunrise
@@ -237,7 +237,7 @@
 [118] Farḍ
   = Farḍ
 [119] Fasted
-  = Jejum feito
+  = Jejuou
 [120] Fasts
   = Jejuns
 [121] Fasts to make up
@@ -303,7 +303,7 @@
 [151] It is time for %1$@ (%2$@).
   = Chegou a hora de %1$@ (%2$@).
 [152] Jaʿfari
-  = Jaʿfarita
+  = Jaʿfari
 [153] Jumada al-Akhirah
   = Jumada al-Akhirah
 [154] Jumada al-Ula
@@ -317,7 +317,7 @@
 [158] Karachi (Islamic Sciences)
   = Karachi (Ciências Islâmicas)
 [159] Keep count of prayers and fasts owed from the past.
-  = Acompanhe a contagem de orações e jejuns devidos do passado.
+  = Acompanhe quantas orações e quantos jejuns você ainda precisa repor.
 [160] Kuwait
   = Kuwait
 [161] Language
@@ -395,7 +395,7 @@
 [197] Missed
   = Perdida
 [198] Missed, no make-up owed
-  = Perdida, sem reposição
+  = Perdida, sem obrigação de repor
 [199] Moonsighting Committee
   = Moonsighting Committee
 [200] More
@@ -427,7 +427,7 @@
 [213] New moon
   = Lua nova
 [214] Next
-  = Próxima
+  = Próximo
 [215] Next prayer
   = Próxima oração
 [216] Next surah
@@ -445,7 +445,7 @@
 [222] Not in this recitation
   = Não está nesta recitação
 [223] Not logged
-  = Não registrada
+  = Sem registro
 [224] Notes
   = Observações
 [225] On this device
@@ -602,7 +602,7 @@
 [300] Suhoor ends
   = Fim do suhur
 [301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
-  = O suhur termina no Fajr e o iftar é no Maghrib, de acordo com seus ajustes de cálculo. O início e o fim do Ramadã seguem o calendário hijri; ajuste-o em Ajustes para coincidir com o avistamento da lua da sua comunidade.
+  = O suhur termina no Fajr e o iftar é no Maghrib, de acordo com seus ajustes de cálculo. O início e o fim do Ramadã seguem o calendário hijri. Em Ajustes, acerte as datas conforme a observação da lua pela sua comunidade.
 [302] Sun
   = Sol
 [303] Sun %.0f degrees above the horizon. %@.
@@ -625,7 +625,7 @@
   = Nascer do sol
 [312] Sunset
   = Pôr do sol
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Apoiar
 [314] Surahs
   = Suratas
@@ -765,7 +765,7 @@
 [381] %1$@ begins at %2$@.
   = %1$@ começa às %2$@.
 [382] %1$@ ends in %2$@ minutes
-  = %1$@ termina em %2$@ minutos
+  = %1$@ termina em %2$@ min
 [383] %1$@ in %2$@ min
   = %1$@ em %2$@ min
 [384] %1$@ · %2$@ parts
@@ -776,7 +776,7 @@
   = %@ por ano · até 6 membros da família
 [387] %@ adhan
   = Adhan de %@
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ depois
 [389] %@ after sunrise
   = %@ após o nascer do sol
@@ -787,7 +787,7 @@
 [392] %@ iqamah
   = Iqama de %@
 [393] %@ iqamah %@
-  = %1$@ iqama %2$@
+  = Iqama de %1$@ · %2$@
 [394] %@ is at %@, in %@.
   = %1$@ é às %2$@, daqui a %3$@.
 [395] %@ km
@@ -848,7 +848,7 @@
   one: %lld destes dias já passou ou está a mais de dois meses à frente e não será mantido.
   other: %lld destes dias já passaram ou estão a mais de dois meses à frente e não serão mantidos.
 [422] %lld on time, %lld late, %lld missed
-  = %lld no horário, %lld atrasadas, %lld perdidas
+  = No horário: %lld · Com atraso: %lld · Perdidas: %lld
 [423] %lld other events (talks, classes and the like) were left out.
   one: %lld outro evento (palestras, aulas e afins) foi deixado de fora.
   other: %lld outros eventos (palestras, aulas e afins) foram deixados de fora.
@@ -870,7 +870,7 @@
   one: +%lld dia
   other: +%lld dias
 [431] +%lld minutes
-  = +%lld minutos
+  = +%lld min
 [432] -%lld days
   one: -%lld dia
   other: -%lld dias
@@ -905,9 +905,9 @@
 [447] A thank-you and a Supporter mark
   = Um agradecimento e um selo de Apoiador
 [448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = Cerca de %1$@ km de %2$@. Se e como encurtar ou combinar as orações em viagem varia entre as escolas de pensamento; siga o seu próprio madhhab ou pergunte ao seu imam.
+  = Cerca de %1$@ km de %2$@. As escolas divergem sobre a possibilidade e a forma de encurtar ou combinar as orações em viagem. Siga seu madhhab ou consulte seu imam.
 [449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = Cerca de %@ km de casa. Se e como encurtar ou combinar as orações em viagem varia entre as escolas de pensamento; siga o seu próprio madhhab ou pergunte ao seu imam.
+  = Cerca de %@ km de casa. As escolas divergem sobre a possibilidade e a forma de encurtar ou combinar as orações em viagem. Siga seu madhhab ou consulte seu imam.
 [450] About this text
   = Sobre este texto
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
@@ -969,7 +969,7 @@
 [479] All praise is for Allah
   = Todo louvor pertence a Allah
 [480] Allah is greater [than what He is described as].
-  = Allah é maior [do que aquilo com que Ele é descrito].
+  = Allah é maior [do que qualquer descrição que se faça Dele].
 [481] Allah is sufficient for us, and He is the best Guardian
   = Allah nos basta, e Ele é o melhor Protetor
 [482] Allah is the Greatest
@@ -991,7 +991,7 @@
 [490] Altitude
   = Altitude
 [491] An echoing bounce on the letter.
-  = Um ressalto com eco na letra.
+  = Um breve eco ao soltar o som da letra.
 [492] Angle
   = Ângulo
 [493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
@@ -1031,7 +1031,7 @@
 [510] Banner only
   = Somente banner
 [511] Based on the Umm al-Qura calendar. Shift it by a day or two to match your community's moon sighting.
-  = Baseado no calendário Umm al-Qura. Desloque-o um ou dois dias para coincidir com o avistamento da lua da sua comunidade.
+  = Com base no calendário Umm al-Qura. Adiante ou atrase a data em um ou dois dias conforme a observação da lua pela sua comunidade.
 [512] Bearing
   = Rumo
 [513] Become a Supporter
@@ -1053,7 +1053,7 @@
 [521] Between %lld and %lld.
   = Entre %lld e %lld.
 [522] Between clear and merged, with a held nasal sound.
-  = Entre claro e fundido, com um som nasal sustentado.
+  = Entre a pronúncia clara e a fusão com a letra seguinte, com som nasal prolongado.
 [523] By prayer
   = Por oração
 [524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
@@ -1115,7 +1115,7 @@
 [552] Columns
   = Colunas
 [553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
-  = Combinar é permitido no fiqh jaʿfari; fazer cada oração no seu horário preferencial é descrito como melhor.
+  = O fiqh jaʿfari permite combinar orações, mas considera melhor fazer cada uma no seu horário preferencial.
 [554] Community sharing isn't switched on in this build.
   = O compartilhamento com a comunidade não está ativado nesta versão.
 [555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
@@ -1293,7 +1293,7 @@
 [640] Font
   = Fonte
 [641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
-  = Para os dias de menstruação ou sangramento pós-parto, quando as orações não são feitas. Eles ficam fora das suas orações perdidas e sua sequência continua. Armazenado neste dispositivo e no backup dele, se houver.
+  = Para os dias de menstruação ou sangramento pós-parto, quando não se fazem as orações. Nesses dias, as orações não contam como perdidas e sua sequência continua. O registro fica neste dispositivo e no backup dele, se houver.
 [642] For now, that is Yasser al-Dosari's Taraweeh 1425.
   = Por enquanto, é o tarawih de 1425 de Yasser al-Dosari.
 [643] Found
@@ -1302,7 +1302,7 @@
   = Grátis por %lld dias, depois %@ por ano.
 [645] Friday: Sūrat al-Kahf
   = Sexta-feira: surata al-Kahf
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Período
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Os alarmes em tela cheia estão desativados para o Urooj, então o alarme só aparece como notificação. Permitir
@@ -1361,7 +1361,7 @@
 [674] I testify that there is no god but Allah.
   = Testemunho que não há divindade além de Allah.
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
-  = Testemunho que Ali é o Príncipe dos Crentes e o wali de Allah.
+  = Testemunho que Ali é o Comandante dos Fiéis e o representante de Allah.
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
   = Ibn Taymiyyah, Ibn Baz e Ibn Uthaymin sustentavam que uma oração deixada de propósito até o fim do seu tempo não é reposta: a pessoa se arrepende e faz mais orações voluntárias. Uma oração perdida por ter dormido ou por esquecimento é reposta. Conte apenas o que você deve segundo a opinião que segue.
 [677] Idgham with ghunnah

@@ -12,7 +12,7 @@
   = ‏%@ کیلومتر تا مکه
 [7] %@ lit · %@ days old
   = ‏%1$@ روشن · سن %2$@ روز
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = وقت %@
 [9] %@ · Ramadan
   = ‏%@ · رمضان
@@ -147,7 +147,7 @@
 [74] Day of ʿArafah
   = روز عرفه
 [75] Daylight
-  = روشنایی روز
+  = طول روز
 [76] Days of Tashriq
   = ایام تشریق
 [77] Delete
@@ -169,7 +169,7 @@
 [85] Download
   = دانلود
 [86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
-  = برای حرکت در طول روز، روی صفحهٔ مدرج بکشید. نقطه‌ها جای هر نماز را روی مسیر خورشید نشان می‌دهند؛ قله، سمت‌الرأس (عروج) است و ظهر درست پس از آن آغاز می‌شود.
+  = برای حرکت در طول روز، روی صفحهٔ مدرج بکشید. نقطه‌ها جای هر نماز را روی مسیر خورشید نشان می‌دهند؛ قله، اوج خورشید (عروج) است و ظهر درست پس از آن آغاز می‌شود.
 [87] Dubai (UAE)
   = دبی (امارات)
 [88] Duha
@@ -221,7 +221,7 @@
 [111] Fajr 20°, Isha 18°
   = صبح 20°، عشا 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = صبح و عشا هرگز از نیمه‌شب عبور نمی‌کنند
+  = صبح نه پیش از نیمه‌شب، عشا نه پس از آن
 [113] Fajr angle
   = زاویهٔ صبح
 [114] Fajr ends at sunrise
@@ -229,7 +229,7 @@
 [115] Fajr no earlier than the last seventh; Isha no later than the first seventh
   = صبح نه زودتر از یک‌هفتم پایانی شب؛ عشا نه دیرتر از یک‌هفتم آغازین
 [116] Fajr precaution
-  = احتیاط صبح
+  = تأخیر احتیاطی نماز صبح
 [117] Fajr time
   = وقت نماز صبح
 [118] Farḍ
@@ -403,7 +403,7 @@
 [202] Most virtuous days of the year
   = برترین روزهای سال
 [203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
-  = نشانگر را روی صفحهٔ مدرج حرکت دهید تا جای خورشید را در هر لحظه ببینید. قله، سمت‌الرأس (عروج) است؛ ظهر درست پس از آن آغاز می‌شود.
+  = نشانگر را روی صفحهٔ مدرج حرکت دهید تا جای خورشید را در هر لحظه ببینید. قله، اوج خورشید (عروج) است؛ ظهر درست پس از آن آغاز می‌شود.
 [204] Mubāhala
   = مباهله
 [205] Muharram
@@ -473,7 +473,7 @@
 [237] Prayed in congregation
   = به جماعت خوانده شد
 [238] Prayed late (qadaʾ)
-  = با تأخیر خوانده شد (قضا)
+  = قضا خوانده شد
 [239] Prayed on time
   = به‌موقع خوانده شد
 [240] Prayer Tracker
@@ -622,7 +622,7 @@
   = طلوع آفتاب
 [312] Sunset
   = غروب آفتاب
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = حمایت
 [314] Surahs
   = سوره‌ها
@@ -739,7 +739,7 @@
 [370] Your school
   = مذهب شما
 [371] Zenith
-  = سمت‌الرأس
+  = اوج خورشید
 [372] at %@
   = ساعت %@
 [373] in %lld days
@@ -772,7 +772,7 @@
   = ‏%@ در سال · تا 6 عضو خانواده
 [387] %@ adhan
   = اذان %@
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = فاصلهٔ %@
 [389] %@ after sunrise
   = ‏%@ پس از طلوع آفتاب
@@ -797,7 +797,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = ‏%1$@ امروز ساعت %2$@ است. اقامه در %3$@ ساعت %4$@ است.
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = ‏%@. در عرض جغرافیایی بالاتر از 48°، شفق صبح و عشا ممکن است در تابستان از بین برود؛ قاعدهٔ عرض‌های بالا این اوقات را معقول نگه می‌دارد.
+  = ‏%@. در عرض جغرافیایی بالاتر از 48°، شفق ممکن است در تابستان تمام شب باقی بماند؛ قاعدهٔ عرض‌های بالا وقت صبح و عشا را معقول نگه می‌دارد.
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = ‏%@. محاسبه‌شده روی Mac شما؛ جدول اوقات مسجدتان ممکن است چند دقیقه متفاوت باشد.
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -841,7 +841,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = ‏%lld روز از این روزها در گذشته یا بیش از دو ماه بعد است و نگه داشته نمی‌شود.
 [422] %lld on time, %lld late, %lld missed
-  = ‏%lld به‌موقع، %lld با تأخیر، %lld ازدست‌رفته
+  = ‏%lld به‌موقع، %lld قضا خوانده‌شده، %lld ازدست‌رفته
 [423] %lld other events (talks, classes and the like) were left out.
   = ‏%lld رویداد دیگر (سخنرانی، کلاس و مانند آن) کنار گذاشته شد.
 [424] %lld parts
@@ -885,9 +885,9 @@
 [443] A precaution before dawn for fasting, not a ruling.
   = احتیاطی پیش از سپیده‌دم برای روزه، نه یک حکم.
 [444] A real alarm each morning that moves with the time of Fajr.
-  = زنگ واقعی هر بامداد که همراه با وقت نماز صبح جابه‌جا می‌شود.
+  = زنگی واقعی در هر بامداد که همراه با وقت نماز صبح جابه‌جا می‌شود.
 [445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
-  = زنگ واقعی که هر روز همراه با وقت صبح جابه‌جا می‌شود. با صدای زنگ هشدار پخش می‌شود، حتی وقتی گوشی بی‌صداست.
+  = زنگی واقعی که هر روز همراه با وقت صبح جابه‌جا می‌شود. با بلندی صدای زنگ هشدار پخش می‌شود، حتی وقتی گوشی بی‌صداست.
 [446] A reminder to read Sūrat al-Kahf today.
   = یادآوری خواندن سورهٔ کهف در امروز.
 [447] A thank-you and a Supporter mark
@@ -899,7 +899,7 @@
 [450] About this text
   = دربارهٔ این متن
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = در عرض‌های جغرافیایی بالاتر از 48°، شفق صبح و عشا ممکن است در تابستان ناپدید شود؛ قاعدهٔ عرض‌های بالا این اوقات را معقول نگه می‌دارد.
+  = در عرض‌های جغرافیایی بالاتر از 48°، شفق ممکن است در تابستان تمام شب باقی بماند؛ قاعدهٔ عرض‌های بالا وقت صبح و عشا را معقول نگه می‌دارد.
 [452] Accent colours for the app, the widgets and Apple Watch.
   = رنگ‌های تأکیدی برای برنامه، ابزارک‌ها و Apple Watch.
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1091,7 +1091,7 @@
 [546] Clear
   = پاک کردن
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = برای علامت‌گذاری نماز به‌عنوان خوانده‌شده روی دایره کلیک کنید، یا منوی آن را برای «به جماعت»، «با تأخیر» یا «ازدست‌رفته» باز کنید. Mac سابقهٔ خودش را نگه می‌دارد؛ همگام‌سازی با iPhone به iCloud نیاز دارد که همراه عضویت پولی توسعه‌دهنده ارائه می‌شود.
+  = برای علامت‌گذاری نماز به‌عنوان خوانده‌شده روی دایره کلیک کنید، یا منوی آن را برای «به جماعت»، «قضا خوانده شد» یا «ازدست‌رفته» باز کنید. Mac سابقهٔ خودش را نگه می‌دارد؛ همگام‌سازی با iPhone به iCloud نیاز دارد که همراه عضویت پولی توسعه‌دهنده ارائه می‌شود.
 [548] Closest matches
   = نزدیک‌ترین نتایج
 [549] Collapsed
@@ -1237,7 +1237,7 @@
 [619] Fajr adhan
   = اذان صبح
 [620] Fajr began at %1$@. Sunrise is at %2$@.
-  = وقت صبح %1$@ آغاز شد. طلوع آفتاب %2$@ است.
+  = وقت صبح ساعت %1$@ آغاز شد. طلوع آفتاب ساعت %2$@ است.
 [621] Fajr begins at %@.
   = وقت صبح ساعت %@ آغاز می‌شود.
 [622] Fajr ends
@@ -1288,7 +1288,7 @@
   = ‏%lld روز رایگان، سپس %@ در سال.
 [645] Friday: Sūrat al-Kahf
   = جمعه: سورهٔ کهف
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = بازه
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = زنگ‌های تمام‌صفحه برای Urooj خاموش است، پس زنگ فقط به‌صورت اعلان نمایش داده می‌شود. اجازه دهید
@@ -1365,4 +1365,4 @@
 [683] Importing your own adhan recording is available on the iPhone.
   = وارد کردن ضبط اذان خودتان روی iPhone امکان‌پذیر است.
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = در اردو، urooj (عروج) یعنی سمت‌الرأس، بالاترین نقطهٔ خورشید. ظهر با زوال آغاز می‌شود، یعنی هنگامی که خورشید از آن اوج می‌گذرد؛ از این رو «عروج و زوال» نام لحظه‌ای است که وقت یک نماز را تعیین می‌کند. این واژه به معنای صعود نیز هست و با معراج هم‌ریشه است؛ همان سفر شبانه‌ای که نمازهای پنج‌گانه در آن واجب شد.
+  = در اردو، urooj (عروج) یعنی اوج خورشید، بالاترین نقطهٔ آن در طول روز. ظهر با زوال آغاز می‌شود، یعنی هنگامی که خورشید از آن اوج می‌گذرد؛ از این رو «عروج و زوال» نام لحظه‌ای است که وقت یک نماز را تعیین می‌کند. این واژه به معنای صعود نیز هست و با معراج هم‌ریشه است؛ همان سفر شبانه‌ای که نمازهای پنج‌گانه در آن واجب شد.

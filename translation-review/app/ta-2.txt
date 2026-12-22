@@ -75,7 +75,7 @@
 [720] Last day
   = கடைசி நாள்
 [721] Late
-  = தாமதம்
+  = களாவாகத் தொழுதது
 [722] Leave a tip
   = அன்பளிப்பு வழங்கவும்
 [723] Leave for %@
@@ -219,7 +219,7 @@
 [792] Najaf
   = நஜஃப்
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = நஜஃப், லேவா அல்லது தெஹ்ரான் முறைகள், செம்மைக்குப் பின் மஃரிப், நள்ளிரவு மற்றும் இம்ஸாக்
+  = நஜஃப், லேவா அல்லது தெஹ்ரான் முறைகள், கிழக்கு வானின் செம்மை மறைந்த பின் மஃரிப், நள்ளிரவு மற்றும் இம்ஸாக்
 [794] Name
   = பெயர்
 [795] Nearby
@@ -243,7 +243,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = நாள் எண்கள் கிடைக்கவில்லை; எனவே வரிசைகள் மாதத்தின் 1, 2, 3 … ஆம் நாட்களாக எடுத்துக்கொள்ளப்படுகின்றன.
 [805] No make-up
-  = களா இல்லை
+  = களா தேவையில்லை
 [806] No masjids found nearby on Apple Maps.
   = Apple Maps-இல் அருகில் பள்ளிவாசல்கள் எதுவும் கிடைக்கவில்லை.
 [807] No masjids found.
@@ -388,14 +388,14 @@
   = இந்த இடத்திற்கும் தேதிக்கும் தொழுகை நேரங்களைக் கணக்கிட முடியவில்லை.
 [877] Prayer times provided by Masjidbox
   = தொழுகை நேரங்கள் Masjidbox வழங்கியவை
-[878] Prayer times through %@
-  = %@ வரை தொழுகை நேரங்கள்
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = %@ ஆண்டின் தொழுகை நேரங்கள்
 [879] Prayer times – %@
   = தொழுகை நேரங்கள் – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = தொழுகை நேரங்கள், சூரியனின் பாதை மற்றும் கிப்லா — உங்கள் Mac-இல் கணக்கிடப்படுகின்றன.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = பதிவேட்டில் “தவறியது, களா இல்லை” எனக் குறித்த தொழுகைகள் இங்கே சேர்க்கப்படாது.
+  = பதிவேட்டில் “தவறியது, களா தேவையில்லை” எனக் குறித்த தொழுகைகள் இங்கே சேர்க்கப்படாது.
 [882] Prayers on these days are not counted as missed.
   = இந்த நாட்களின் தொழுகைகள் தவறியவையாகக் கணக்கிடப்படாது.
 [883] Preset
@@ -433,7 +433,7 @@
 [899] Reminders
   = நினைவூட்டல்கள்
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = இரண்டு தொழுகைகளுக்குமான நினைவூட்டல்கள் ளுஹர் மற்றும் மஃரிப் நேரத்தில் வரும்.
+  = ளுஹர் நினைவூட்டல் ளுஹர், அஸர் தொழுகைகளுக்கும், மஃரிப் நினைவூட்டல் மஃரிப், இஷா தொழுகைகளுக்கும் உரியது.
 [901] Remove
   = அகற்று
 [902] Remove masjid
@@ -552,7 +552,7 @@
   = எண்ணத் தொடங்கு
 [959] Start excused days
   = விலக்கு நாட்களைத் தொடங்கு
-[960] Starts in
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
   = தொடங்கும் மாதம்
 [961] Startup
   = தொடக்கம்
@@ -633,7 +633,7 @@
 [999] Tajweed colours
   = தஜ்வீத் வண்ணங்கள்
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = ஒரு தொழுகையைக் குறிக்க வட்டத்தைத் தட்டவும்; ஜமாஅத், தாமதம் அல்லது தவறியது என்பதற்கு அழுத்திப் பிடிக்கவும். பதிவேடு உங்கள் Apple Watch-உடன் ஒத்திசைகிறது.
+  = ஒரு தொழுகையைக் குறிக்க வட்டத்தைத் தட்டவும்; ஜமாஅத், களாவாகத் தொழுதது அல்லது தவறியது என்பதற்கு அழுத்திப் பிடிக்கவும். பதிவேடு உங்கள் Apple Watch-உடன் ஒத்திசைகிறது.
 [1001] Tap an extra to try it for 30 seconds.
   = ஒரு கூடுதல் அம்சத்தை 30 விநாடிகள் முயன்று பார்க்க அதைத் தட்டவும்.
 [1002] Tap anywhere to count

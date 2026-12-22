@@ -12,7 +12,7 @@
   = %@ km naar Mekka
 [7] %@ lit · %@ days old
   = %1$@ verlicht · %2$@ dagen oud
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = Tijd van %@
 [9] %@ · Ramadan
   = %@ · Ramadan
@@ -281,7 +281,7 @@
 [140] Iftar
   = Iftar
 [141] Imam ʿAlī was struck
-  = Imam Ali wordt verwond
+  = Aanslag op imam Ali
 [142] Imsak
   = Imsak
 [143] In congregation
@@ -551,7 +551,7 @@
 [275] Salafi (Ahl al-Hadith)
   = Salafitisch (Ahl al-Hadith)
 [276] Same as device
-  = Zoals apparaat
+  = Systeemtaal
 [277] School (madhhab)
   = Rechtsschool (madhhab)
 [278] Search
@@ -624,7 +624,7 @@
   = Zonsopgang
 [312] Sunset
   = Zonsondergang
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Steun
 [314] Surahs
   = Soera's
@@ -727,7 +727,7 @@
 [363] Witr
   = Witr
 [364] Witr is listed for those who make it up; schools differ on whether it is required.
-  = Witr staat erbij voor wie het inhaalt; de rechtsscholen verschillen over de vraag of het verplicht is.
+  = Witr staat erbij voor wie het inhaalt. De rechtsscholen verschillen van mening over de vraag of dat verplicht is.
 [365] Wudu and Tayammum
   = Woedoe en tayammum
 [366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
@@ -764,7 +764,7 @@
 [381] %1$@ begins at %2$@.
   = %1$@ begint om %2$@.
 [382] %1$@ ends in %2$@ minutes
-  = %1$@ eindigt over %2$@ minuten
+  = %1$@ eindigt over %2$@ min
 [383] %1$@ in %2$@ min
   = %1$@ over %2$@ min
 [384] %1$@ · %2$@ parts
@@ -775,7 +775,7 @@
   = %@ per jaar · tot 6 gezinsleden
 [387] %@ adhan
   = Adhan %@
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ na
 [389] %@ after sunrise
   = %@ na zonsopgang
@@ -800,7 +800,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = %1$@ is vandaag om %2$@. De iqama in %3$@ is om %4$@.
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = %@. Boven 48° breedtegraad kan de schemering van Fajr en Isha in de zomer verdwijnen; de regel voor hoge breedtegraden houdt die tijden redelijk.
+  = %@. Boven 48° noorder- of zuiderbreedte kan de schemering in de zomer de hele nacht duren. De regel voor hoge breedtegraden zorgt dan voor haalbare tijden voor Fajr en Isha.
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = %@. Berekend op je Mac; het gebedsrooster van je moskee kan enkele minuten afwijken.
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -856,8 +856,8 @@
   one: %lld tijd
   other: %lld tijden
 [426] %lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.
-  one: %lld tijd stond niet bij elke dag vermeld (samengevoegde cellen) en is daarom aangevuld vanuit naburige dagen. Deze wordt hieronder grijs weergegeven.
-  other: %lld tijden stonden niet bij elke dag vermeld (samengevoegde cellen) en zijn daarom aangevuld vanuit naburige dagen. Ze worden hieronder grijs weergegeven.
+  one: Door samengevoegde cellen stond %lld tijdstip niet bij elke dag vermeld. Urooj heeft het overgenomen van omliggende dagen. Het staat hieronder in het grijs.
+  other: Door samengevoegde cellen stonden %lld tijdstippen niet bij elke dag vermeld. Urooj heeft ze overgenomen van omliggende dagen. Ze staan hieronder in het grijs.
 [427] %lldh %@m
   = %1$lld u %2$@ min
 [428] %lldm
@@ -868,7 +868,7 @@
   one: +%lld dag
   other: +%lld dagen
 [431] +%lld minutes
-  = +%lld minuten
+  = +%lld min
 [432] -%lld days
   one: -%lld dag
   other: -%lld dagen
@@ -893,7 +893,7 @@
 [442] A note of thanks after you support, and a small Supporter mark in Settings.
   = Een bedankje nadat je steunt, en een kleine supportersbadge in Instellingen.
 [443] A precaution before dawn for fasting, not a ruling.
-  = Een voorzorg vóór de dageraad voor het vasten, geen uitspraak.
+  = Een voorzorgsmaatregel vóór de dageraad voor wie vast, geen religieus voorschrift.
 [444] A real alarm each morning that moves with the time of Fajr.
   = Een echte wekker elke ochtend die meeschuift met de tijd van Fajr.
 [445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
@@ -909,7 +909,7 @@
 [450] About this text
   = Over deze tekst
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = Boven 48° breedtegraad kan de schemering van Fajr en Isha in de zomer verdwijnen; de regel voor hoge breedtegraden houdt die tijden redelijk.
+  = Boven 48° noorder- of zuiderbreedte kan de schemering in de zomer de hele nacht duren. De regel voor hoge breedtegraden zorgt dan voor haalbare tijden voor Fajr en Isha.
 [452] Accent colours for the app, the widgets and Apple Watch.
   = Accentkleuren voor de app, de widgets en Apple Watch.
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -967,7 +967,7 @@
 [479] All praise is for Allah
   = Alle lof is voor Allah
 [480] Allah is greater [than what He is described as].
-  = Allah is groter [dan waarmee Hij beschreven wordt].
+  = Allah is groter [dan in woorden te beschrijven is].
 [481] Allah is sufficient for us, and He is the best Guardian
   = Allah is ons genoeg, en Hij is de beste Beschermer
 [482] Allah is the Greatest
@@ -989,7 +989,7 @@
 [490] Altitude
   = Hoogte
 [491] An echoing bounce on the letter.
-  = Een echoënde stuitering op de letter.
+  = De klank van de letter kaatst kort terug als een echo.
 [492] Angle
   = Hoek
 [493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
@@ -1145,7 +1145,7 @@
 [568] Date
   = Datum
 [569] Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.
-  = De datums volgen de Umm al-Qura-berekening met een aanpassing van %+ld dagen. Plaatselijke maanwaarneming kan afwijken; pas dit aan in Instellingen.
+  = De datums volgen de Umm al-Qura-berekening. De ingestelde correctie in dagen is %+ld. De plaatselijke maanwaarneming kan afwijken. Pas de correctie zo nodig aan in Instellingen.
 [570] Dates follow the Umm al-Qura calculation. Local moon sighting may differ; adjust in Settings.
   = De datums volgen de Umm al-Qura-berekening. Plaatselijke maanwaarneming kan afwijken; pas dit aan in Instellingen.
 [571] Day
@@ -1290,7 +1290,7 @@
 [640] Font
   = Lettertype
 [641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
-  = Voor dagen van menstruatie of kraambloeding, wanneer er niet wordt gebeden. Ze tellen niet mee bij je gemiste gebeden en je reeks loopt door. Wordt bewaard op dit apparaat en in de back-up ervan, als die er is.
+  = Voor dagen van menstruatie of kraambloeding, waarop je niet bidt. Deze dagen tellen niet mee voor je gemiste gebeden en je reeks loopt door. Ze worden bewaard op dit apparaat en in de back-up ervan, als die er is.
 [642] For now, that is Yasser al-Dosari's Taraweeh 1425.
   = Voorlopig is dat Yasser al-Dosari's tarawih van 1425.
 [643] Found
@@ -1299,7 +1299,7 @@
   = %lld dagen gratis, daarna %@ per jaar.
 [645] Friday: Sūrat al-Kahf
   = Vrijdag: Soera al-Kahf
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Periode
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Schermvullende wekkers staan uit voor Urooj, dus de wekker verschijnt alleen als melding. Sta ze toe
@@ -1360,6 +1360,6 @@
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
   = Ik getuig dat Ali de Bevelhebber der Gelovigen en de wali van Allah is.
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
-  = Ibn Taymiyya, Ibn Baz en Ibn 'Oethaymien waren van mening dat een gebed dat opzettelijk is nagelaten tot de tijd ervan voorbij was, niet wordt ingehaald: men toont berouw en bidt meer vrijwillige gebeden. Een gebed dat men heeft verslapen of vergeten, wordt ingehaald. Tel alleen wat je volgens de mening die je volgt verschuldigd bent.
+  = Ibn Taymiyya, Ibn Baz en Ibn 'Oethaymien waren van mening dat wie een gebed opzettelijk nalaat tot de gebedstijd voorbij is, het niet inhaalt. In plaats daarvan toont men berouw en verricht men meer vrijwillige gebeden. Een gebed dat men door slaap of vergeetachtigheid heeft gemist, wordt wel ingehaald. Tel alleen de gebeden die je volgens de opvatting die je volgt nog moet inhalen.
 [677] Idgham with ghunnah
   = Idghaam met ghoenna

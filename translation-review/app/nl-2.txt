@@ -67,7 +67,7 @@
 [711] Keep while excused
   = Behouden tijdens vrijstelling
 [712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
-  = Houdt het aftellen in je menubalk en je gebedsmeldingen op schema.
+  = Houdt de aftelklok zichtbaar in je menubalk en zorgt dat je gebedsmeldingen op tijd komen.
 [713] La hawla wa la quwwata illa billah
   = La hawla wa la qoewwata illa billah
 [714] La ilaha illallah
@@ -229,7 +229,7 @@
 [792] Najaf
   = Najaf
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Methoden van Najaf, Leva of Teheran, Maghrib na de roodheid, middernacht en Imsak
+  = Methoden van Najaf, Leva of Teheran, Maghrib zodra de rode gloed in het oosten is weggetrokken, middernacht en Imsak
 [794] Name
   = Naam
 [795] Nearby
@@ -383,7 +383,7 @@
 [869] Prayed
   = Verricht
 [870] Prayed together
-  = Samen verricht
+  = Samengevoegd
 [871] Prayer
   = Gebed
 [872] Prayer Countdown
@@ -398,8 +398,8 @@
   = De gebedstijden konden niet worden berekend voor deze plaats en datum.
 [877] Prayer times provided by Masjidbox
   = Gebedstijden aangeleverd door Masjidbox
-[878] Prayer times through %@
-  = Gebedstijden tot en met %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = Gebedstijden in %@
 [879] Prayer times – %@
   = Gebedstijden – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
@@ -443,7 +443,7 @@
 [899] Reminders
   = Herinneringen
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Herinneringen komen bij Dhoehr en Maghrib voor beide gebeden.
+  = Bij Dhoehr krijg je een herinnering voor Dhoehr en Asr en bij Maghrib voor Maghrib en Isha.
 [901] Remove
   = Verwijder
 [902] Remove masjid
@@ -531,7 +531,7 @@
 [943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
   = Toont het aftellen tot het volgende gebed op het toegangsscherm en in het Dynamic Island.
 [944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
-  = Toont een melding bij 'Vandaag' als je ver van huis bent. Urooj geeft geen uitspraken over het inkorten of samenvoegen van gebeden.
+  = Toont een melding bij ‘Vandaag’ als je ver van huis bent. Urooj doet geen religieuze uitspraken over het inkorten of samenvoegen van gebeden.
 [945] Sign in to iCloud in Settings to share times.
   = Log in bij iCloud in Instellingen om tijden te delen.
 [946] Since %@
@@ -562,8 +562,8 @@
   = Begin met tellen
 [959] Start excused days
   = Start vrijgestelde dagen
-[960] Starts in
-  = Begint over
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Beginmaand
 [961] Startup
   = Opstarten
 [962] Statistics
@@ -659,7 +659,7 @@
 [1007] Tasbih al-Zahraʾ
   = Tasbih az-Zahra
 [1008] Tells you the next prayer and how long until it.
-  = Vertelt je het volgende gebed en hoelang het nog duurt.
+  = Vertelt je welk gebed er volgt en hoelang het nog duurt voordat het begint.
 [1009] Tells you today's time for a prayer.
   = Vertelt je de tijd van een gebed vandaag.
 [1010] Terms of Use
@@ -705,7 +705,7 @@
 [1030] The camera view stopped: %@
   = Het camerabeeld is gestopt: %@
 [1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
-  = De kleuren volgen de lezing van Hafs van Asim, via asj-Sjatibiyya. Gewone lange klinkers zijn niet gekleurd. De kleuren zijn een hulpmiddel bij het lezen, geen vervanging voor leren met een leraar.
+  = De kleuren volgen de recitatie van Asim zoals overgeleverd door Hafs via asj-Sjatibiyya. Gewone lange klinkers zijn niet gekleurd. De kleuren helpen je bij het lezen en vervangen de begeleiding van een leraar niet.
 [1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
   = De richting van de kortste weg over het aardoppervlak naar de Kaaba.
 [1033] The evening before
@@ -713,7 +713,7 @@
 [1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
   = De groene lijn is de kortste weg over de aardbol; daarom is hij gebogen op een platte kaart. Je Mac heeft geen kompas, dus gebruik deze koers met een kompas of met het qiblascherm van Urooj op je iPhone of horloge.
 [1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
-  = De gidsen tonen eerst de mening van jouw rechtsschool, met de andere eronder. Hanafitisch kiezen stelt ook de latere Asr-tijd in. Je kunt dit altijd wijzigen in Instellingen.
+  = De gidsen tonen eerst het standpunt van jouw rechtsschool en daaronder de andere standpunten. Kies je ‘Hanafitisch’, dan wordt ook de latere Asr-tijd ingesteld. Je kunt dit altijd wijzigen in Instellingen.
 [1036] The last third of the night has begun.
   = Het laatste derde van de nacht is begonnen.
 [1037] The middle of the night is at %@.
@@ -721,7 +721,7 @@
 [1038] The next iqamah at your masjid, from Masjidbox.
   = De volgende iqama in je moskee, van Masjidbox.
 [1039] The next prayer with a live countdown.
-  = Het volgende gebed met live aftellen.
+  = Het volgende gebed met een aftelklok.
 [1040] The purchase couldn't be completed. Please try again.
   = De aankoop kon niet worden voltooid. Probeer het opnieuw.
 [1041] The purchase didn't go through. Please try again.
@@ -925,7 +925,7 @@
 [1140] Word-by-word highlighting is a Supporter extra.
   = Woord-voor-woordmarkering is een extra voor supporters.
 [1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
-  = Live berekend uit de stand van de zon met de schemeringshoek van %@° van je methode. De tijden van vandaag gebruiken je regel voor hoge breedtegraden (%@).
+  = Urooj berekent dit direct op basis van de zonnestand en de schemeringshoek van je methode (%@°). Voor de tijden van vandaag past Urooj je regel voor hoge breedtegraden toe (%@).
 [1142] Written, but not pronounced when you read on.
   = Geschreven, maar niet uitgesproken als je doorleest.
 [1143] Wrong masjid

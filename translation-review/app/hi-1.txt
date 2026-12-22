@@ -12,7 +12,7 @@
   = मक्का तक %@ किमी
 [7] %@ lit · %@ days old
   = %1$@ रौशन · चाँद %2$@ दिन का
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@ का वक़्त
 [9] %@ · Ramadan
   = %@ · रमज़ान
@@ -147,7 +147,7 @@
 [74] Day of ʿArafah
   = यौम-ए-अरफ़ा
 [75] Daylight
-  = दिन की रोशनी
+  = दिन की लंबाई
 [76] Days of Tashriq
   = अय्याम-ए-तशरीक़
 [77] Delete
@@ -189,7 +189,7 @@
 [95] Excused
   = उज़्र
 [96] Excused (to make up)
-  = माज़ूर (क़ज़ा बाक़ी)
+  = उज़्र (क़ज़ा बाक़ी)
 [97] Fajr
   = फ़ज्र
 [98] Fajr 15°, Isha 15°
@@ -221,7 +221,7 @@
 [111] Fajr 20°, Isha 18°
   = फ़ज्र 20°, इशा 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = फ़ज्र और इशा कभी आधी रात को पार नहीं करतीं
+  = फ़ज्र आधी रात से पहले नहीं, इशा आधी रात के बाद नहीं
 [113] Fajr angle
   = फ़ज्र का कोण
 [114] Fajr ends at sunrise
@@ -229,7 +229,7 @@
 [115] Fajr no earlier than the last seventh; Isha no later than the first seventh
   = फ़ज्र रात के आख़िरी सातवें हिस्से से पहले नहीं; इशा पहले सातवें हिस्से के बाद नहीं
 [116] Fajr precaution
-  = फ़ज्र की एहतियात
+  = फ़ज्र में एहतियाती देरी
 [117] Fajr time
   = फ़ज्र का वक़्त
 [118] Farḍ
@@ -393,7 +393,7 @@
 [197] Missed
   = छूट गई
 [198] Missed, no make-up owed
-  = छूट गई, क़ज़ा नहीं
+  = छूट गई, क़ज़ा लाज़िम नहीं
 [199] Moonsighting Committee
   = मूनसाइटिंग कमेटी
 [200] More
@@ -453,7 +453,7 @@
 [227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
   = इस सेट की एक सूरह, अल-मुमिनून (23), Assabile से ली गई है और GitHub पर रखी Urooj की कॉपी से चलती है।
 [228] One-seventh above 48°, middle of the night below
-  = 48° से ऊपर सातवाँ हिस्सा, उससे नीचे आधी रात
+  = 48° से ऊपर रात का सातवाँ हिस्सा, उससे नीचे आधी रात
 [229] One-seventh of the night
   = रात का सातवाँ हिस्सा
 [230] Passing of the Prophet ﷺ
@@ -473,7 +473,7 @@
 [237] Prayed in congregation
   = जमात से पढ़ी
 [238] Prayed late (qadaʾ)
-  = देर से पढ़ी (क़ज़ा)
+  = क़ज़ा पढ़ी
 [239] Prayed on time
   = वक़्त पर पढ़ी
 [240] Prayer Tracker
@@ -567,11 +567,11 @@
 [284] Settings
   = सेटिंग्ज़
 [285] Shadow = 2× object (later Asr)
-  = साया = चीज़ का 2× (बाद वाली अस्र)
+  = साया = चीज़ की लंबाई का 2× (बाद वाली अस्र)
 [286] Shafiʿi
   = शाफ़ई
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
-  = शाफ़ई, मालिकी, हंबली: साया = चीज़ का 1×
+  = शाफ़ई, मालिकी, हंबली: साया = चीज़ की लंबाई का 1×
 [288] Shawwal
   = शव्वाल
 [289] Shaʿban
@@ -622,7 +622,7 @@
   = सूर्योदय
 [312] Sunset
   = सूर्यास्त
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = साथ दें
 [314] Surahs
   = सूरतें
@@ -772,7 +772,7 @@
   = %@ सालाना · परिवार के 6 लोगों तक
 [387] %@ adhan
   = %@ की अज़ान
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ कितनी देर बाद
 [389] %@ after sunrise
   = सूर्योदय के %@ बाद
@@ -797,7 +797,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = आज %1$@ %2$@ पर है। %3$@ में इक़ामत %4$@ पर है।
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = %@। 48° अक्षांश से ऊपर गर्मियों में फ़ज्र और इशा का धुंधलका ग़ायब हो सकता है; ऊँचे अक्षांश का नियम इन वक़्तों को मुनासिब रखता है।
+  = %@। 48° अक्षांश से ऊपर गर्मियों में धुंधलका रात भर रह सकता है; ऊँचे अक्षांश का नियम फ़ज्र और इशा के वक़्तों को मुनासिब रखता है।
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = %@। हिसाब आपके Mac पर लगाया गया; आपकी मस्जिद के टाइमटेबल में कुछ मिनट का फ़र्क़ हो सकता है।
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -841,7 +841,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = इनमें से %lld दिन बीत चुके हैं या दो महीने से ज़्यादा आगे के हैं, इसलिए रखे नहीं जाएँगे।
 [422] %lld on time, %lld late, %lld missed
-  = %lld वक़्त पर, %lld देर से, %lld छूटीं
+  = %lld वक़्त पर, %lld क़ज़ा पढ़ीं, %lld छूटीं
 [423] %lld other events (talks, classes and the like) were left out.
   = %lld दूसरे प्रोग्राम (बयान, क्लासें वग़ैरह) छोड़ दिए गए।
 [424] %lld parts
@@ -883,7 +883,7 @@
 [442] A note of thanks after you support, and a small Supporter mark in Settings.
   = साथ देने के बाद शुक्रिये का एक पैग़ाम, और सेटिंग्ज़ में सपोर्टर का एक छोटा-सा निशान।
 [443] A precaution before dawn for fasting, not a ruling.
-  = रोज़े के लिए सुबह से पहले एक एहतियात, कोई हुक्म नहीं।
+  = रोज़े के लिए फ़ज्र से पहले की एक एहतियात, कोई शरई हुक्म नहीं।
 [444] A real alarm each morning that moves with the time of Fajr.
   = हर सुबह एक असली अलार्म जो फ़ज्र के वक़्त के साथ बदलता रहता है।
 [445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
@@ -893,13 +893,13 @@
 [447] A thank-you and a Supporter mark
   = शुक्रिया और सपोर्टर का निशान
 [448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = %2$@ से लगभग %1$@ किमी। सफ़र में नमाज़ क़स्र करनी है या जमा करनी है, और कैसे, इसमें मसलकों के बीच इख़्तिलाफ़ है; अपने मसलक पर अमल करें या अपने इमाम से पूछें।
+  = %2$@ से लगभग %1$@ किमी। सफ़र में नमाज़ें क़स्र या जमा की जाएँ या नहीं, और कैसे, इसमें मसलकों के बीच इख़्तिलाफ़ है; अपने मसलक पर अमल करें या अपने इमाम से पूछें।
 [449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = घर से लगभग %@ किमी। सफ़र में नमाज़ क़स्र करनी है या जमा करनी है, और कैसे, इसमें मसलकों के बीच इख़्तिलाफ़ है; अपने मसलक पर अमल करें या अपने इमाम से पूछें।
+  = घर से लगभग %@ किमी। सफ़र में नमाज़ें क़स्र या जमा की जाएँ या नहीं, और कैसे, इसमें मसलकों के बीच इख़्तिलाफ़ है; अपने मसलक पर अमल करें या अपने इमाम से पूछें।
 [450] About this text
   = इस इबारत के बारे में
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = 48° अक्षांश से ऊपर गर्मियों में फ़ज्र और इशा का धुंधलका ग़ायब हो सकता है; ऊँचे अक्षांश का नियम इन वक़्तों को मुनासिब रखता है।
+  = 48° अक्षांश से ऊपर गर्मियों में धुंधलका रात भर रह सकता है; ऊँचे अक्षांश का नियम फ़ज्र और इशा के वक़्तों को मुनासिब रखता है।
 [452] Accent colours for the app, the widgets and Apple Watch.
   = ऐप, विजेट और Apple Watch के लिए ख़ास रंग।
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1091,7 +1091,7 @@
 [546] Clear
   = साफ़ करें
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = किसी नमाज़ को पढ़ी हुई दर्ज करने के लिए उसके गोले पर क्लिक करें, या जमात, देर से या छूटी हुई के लिए उसका मेन्यू खोलें। Mac अपना अलग रिकॉर्ड रखता है; आपके iPhone के साथ सिंक के लिए iCloud चाहिए, जो पेड डेवलपर मेंबरशिप के साथ मिलता है।
+  = किसी नमाज़ को पढ़ी हुई दर्ज करने के लिए उसके गोले पर क्लिक करें, या “जमात से”, “क़ज़ा पढ़ी” या “छूट गई” के लिए उसका मेन्यू खोलें। Mac अपना अलग रिकॉर्ड रखता है; आपके iPhone के साथ सिंक के लिए iCloud चाहिए, जो पेड डेवलपर मेंबरशिप के साथ मिलता है।
 [548] Closest matches
   = सबसे क़रीबी नतीजे
 [549] Collapsed
@@ -1288,7 +1288,7 @@
   = %lld दिन मुफ़्त, फिर %@ सालाना।
 [645] Friday: Sūrat al-Kahf
   = जुमा: सूरह अल-कहफ़
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = अवधि
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Urooj के लिए फ़ुल-स्क्रीन अलार्म बंद हैं, इसलिए अलार्म सिर्फ़ सूचना के तौर पर दिखता है। इजाज़त दें

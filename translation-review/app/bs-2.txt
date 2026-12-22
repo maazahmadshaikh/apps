@@ -85,7 +85,7 @@
 [720] Last day
   = Posljednji dan
 [721] Late
-  = Zakašnjelo
+  = Naklanjano
 [722] Leave a tip
   = Ostavite napojnicu
 [723] Leave for %@
@@ -229,7 +229,7 @@
 [792] Najaf
   = Nedžef
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Metode Nedžef, Leva ili Teheran, akšam nakon nestanka crvenila, ponoć i imsak
+  = Metode Nedžef, Leva ili Teheran, akšam nakon nestanka crvenila na istoku, ponoć i imsak
 [794] Name
   = Naziv
 [795] Nearby
@@ -253,7 +253,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = Brojevi dana nisu pronađeni, pa se redovi uzimaju kao 1., 2., 3. … dan mjeseca.
 [805] No make-up
-  = Bez nadoknade
+  = Ne mora se nadoknaditi
 [806] No masjids found nearby on Apple Maps.
   = U Apple Maps nisu pronađene džamije u blizini.
 [807] No masjids found.
@@ -279,7 +279,7 @@
 [817] Not now
   = Ne sada
 [818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
-  = Nije dio ezana ni ikameta; preporučeno ga je izgovoriti nakon drugog svjedočenja, s namjerom približavanja Allahu (Sistani, Islamic Laws, pravilo 905; Minhaj al-Salihin).
+  = Nije dio ezana ni ikameta; preporučeno ga je izgovoriti nakon drugog šehadeta, s namjerom približavanja Allahu (Sistani, Islamic Laws, pravilo 905; Minhaj al-Salihin).
 [819] Not pronounced
   = Ne izgovara se
 [820] Not set
@@ -398,14 +398,14 @@
   = Namaska vremena nije bilo moguće izračunati za ovo mjesto i datum.
 [877] Prayer times provided by Masjidbox
   = Namaska vremena osigurava Masjidbox
-[878] Prayer times through %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
   = Namaska vremena tokom %@. godine
 [879] Prayer times – %@
   = Namaska vremena – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Namaska vremena, putanja sunca i kibla, izračunato na vašem Macu.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = Namazi označeni kao „Propušteno, bez nadoknade” u vašem praćenju ne dodaju se ovdje.
+  = Namazi označeni kao „Propušteno, ne mora se nadoknaditi” u vašem praćenju ne dodaju se ovdje.
 [882] Prayers on these days are not counted as missed.
   = Namazi u ovim danima se ne računaju kao propušteni.
 [883] Preset
@@ -443,7 +443,7 @@
 [899] Reminders
   = Podsjetnici
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Podsjetnici za oba namaza stižu u podne i akšam.
+  = Podsjetnik za podne i ikindiju stiže kad nastupi podne, a za akšam i jaciju kad nastupi akšam.
 [901] Remove
   = Ukloni
 [902] Remove masjid
@@ -562,7 +562,7 @@
   = Počni brojati
 [959] Start excused days
   = Započni opravdane dane
-[960] Starts in
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
   = Početni mjesec
 [961] Startup
   = Pokretanje
@@ -643,7 +643,7 @@
 [999] Tajweed colours
   = Boje tedžvida
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Dodirnite krug da označite namaz; dodirnite i držite za opcije: u džematu, zakašnjelo ili propušteno. Praćenje se sinhronizuje s vašim Apple Watchom.
+  = Dodirnite krug da označite namaz; dodirnite i držite za opcije: u džematu, naklanjano ili propušteno. Praćenje se sinhronizuje s vašim Apple Watchom.
 [1001] Tap an extra to try it for 30 seconds.
   = Dodirnite dodatak da ga isprobate 30 sekundi.
 [1002] Tap anywhere to count

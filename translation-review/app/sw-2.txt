@@ -5,7 +5,7 @@
 [683] Importing your own adhan recording is available on the iPhone.
   = Kuleta rekodi yako mwenyewe ya adhana kunapatikana kwenye iPhone.
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = Kwa Kiurdu, urooj ina maana ya zeniti, sehemu ya juu kabisa ya jua. Adhuhuri huanza wakati wa zawāl, jua linapopita kilele hicho, hivyo urooj-o-zawāl ni jina la wakati unaobainisha wakati wa swala. Neno hili pia lina maana ya kupanda, likishiriki mzizi mmoja na Miʿrāj, safari ya usiku ambayo ndani yake swala tano za kila siku ziliwajibishwa.
+  = Kwa Kiurdu, urooj ina maana ya kilele cha jua, sehemu ya juu kabisa ambayo jua hufikia. Adhuhuri huanza wakati wa zawāl, jua linapopita kilele hicho, hivyo urooj-o-zawāl ni jina la wakati unaobainisha wakati wa swala. Neno hili pia lina maana ya kupanda, likishiriki mzizi mmoja na Miʿrāj, safari ya usiku ambayo ndani yake swala tano za kila siku ziliwajibishwa.
 [685] In the Arabic text
   = Katika maandishi ya Kiarabu
 [686] In the translation
@@ -79,7 +79,7 @@
 [720] Last day
   = Siku ya mwisho
 [721] Late
-  = Imechelewa
+  = Imelipwa
 [722] Leave a tip
   = Toa bakshishi
 [723] Leave for %@
@@ -223,7 +223,7 @@
 [792] Najaf
   = Najaf
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Mbinu za Najaf, Leva au Tehran, Magharibi baada ya wekundu kuondoka, katikati ya usiku na Imsak
+  = Mbinu za Najaf, Leva au Tehran, Magharibi baada ya wekundu wa mashariki kuondoka, katikati ya usiku na Imsak
 [794] Name
   = Jina
 [795] Nearby
@@ -247,7 +247,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = Hakuna namba za siku zilizopatikana, hivyo safu zinachukuliwa kuwa tarehe 1, 2, 3 … ya mwezi.
 [805] No make-up
-  = Hakuna kulipa
+  = Si wajibu kulipa
 [806] No masjids found nearby on Apple Maps.
   = Hakuna misikiti iliyopatikana karibu nawe kwenye Apple Maps.
 [807] No masjids found.
@@ -377,7 +377,7 @@
 [869] Prayed
   = Imeswaliwa
 [870] Prayed together
-  = Zimeswaliwa pamoja
+  = Zimeunganishwa
 [871] Prayer
   = Swala
 [872] Prayer Countdown
@@ -392,14 +392,14 @@
   = Nyakati za swala hazikuweza kuhesabiwa kwa mahali na tarehe hii.
 [877] Prayer times provided by Masjidbox
   = Nyakati za swala zimetolewa na Masjidbox
-[878] Prayer times through %@
-  = Nyakati za swala hadi %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = Nyakati za swala mwaka %@
 [879] Prayer times – %@
   = Nyakati za swala – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Nyakati za swala, njia ya jua na kibla, zinazohesabiwa kwenye Mac yako.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = Swala zilizowekwa alama “Imepitwa, hakuna kulipa” kwenye kifuatiliaji chako hazijumuishwi hapa.
+  = Swala zilizowekwa alama “Imepitwa, si wajibu kuilipa” kwenye kifuatiliaji chako hazijumuishwi hapa.
 [882] Prayers on these days are not counted as missed.
   = Swala za siku hizi hazihesabiwi kama zilizopitwa.
 [883] Preset
@@ -437,7 +437,7 @@
 [899] Reminders
   = Vikumbusho
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Vikumbusho huja Adhuhuri na Magharibi kwa swala zote mbili.
+  = Kikumbusho cha Adhuhuri ni cha Adhuhuri na Alasiri; cha Magharibi ni cha Magharibi na Isha.
 [901] Remove
   = Ondoa
 [902] Remove masjid
@@ -525,7 +525,7 @@
 [943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
   = Huonyesha muda uliosalia hadi swala inayofuata kwenye Skrini Iliyofungwa na katika Dynamic Island.
 [944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
-  = Huonyesha ujumbe kwenye Leo ukiwa mbali na nyumbani. Urooj haitoi hukumu kuhusu kupunguza au kuchanganya swala.
+  = Huonyesha ujumbe kwenye Leo ukiwa mbali na nyumbani. Urooj haitoi hukumu kuhusu kupunguza au kuunganisha swala.
 [945] Sign in to iCloud in Settings to share times.
   = Ingia kwenye iCloud katika Mipangilio ili kushiriki nyakati.
 [946] Since %@
@@ -556,8 +556,8 @@
   = Anza kuhesabu
 [959] Start excused days
   = Anza siku za udhuru
-[960] Starts in
-  = Inaanza baada ya
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Mwezi wa kuanza
 [961] Startup
   = Kuwasha
 [962] Statistics
@@ -637,7 +637,7 @@
 [999] Tajweed colours
   = Rangi za tajwidi
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Gusa duara ili kuweka alama kwa swala; bonyeza na ushikilie kwa jamaa, kuchelewa au kukosa. Kifuatiliaji husawazishwa na Apple Watch yako.
+  = Gusa duara ili kuweka alama kwa swala; bonyeza na ushikilie ili kuchagua kwa jamaa, imelipwa au imepitwa. Kifuatiliaji husawazishwa na Apple Watch yako.
 [1001] Tap an extra to try it for 30 seconds.
   = Gusa ziada ili uijaribu kwa sekunde 30.
 [1002] Tap anywhere to count
@@ -857,7 +857,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = Urooj ni bure, bila matangazo kamwe. Kila unachohitaji kuswali, pamoja na miongozo kamili na Qur'ani, kitabaki bure kwa kila mtu. Ikiwa inakufaa, unaweza kusaidia uundaji wake na kupata ziada chache kama shukrani.
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = Urooj ni zeniti, sehemu ya juu kabisa ya jua. Adhuhuri huanza wakati wa zawāl, jua linapopita kilele hicho, hivyo urooj-o-zawāl ni jina la wakati unaobainisha wakati wa swala. Neno hili pia lina maana ya kupanda, likishiriki mzizi mmoja na Miʿrāj, safari ya usiku ambayo ndani yake swala tano za kila siku ziliwajibishwa.
+  = Urooj ni kilele cha jua, sehemu ya juu kabisa ambayo jua hufikia. Adhuhuri huanza wakati wa zawāl, jua linapopita kilele hicho, hivyo urooj-o-zawāl ni jina la wakati unaobainisha wakati wa swala. Neno hili pia lina maana ya kupanda, likishiriki mzizi mmoja na Miʿrāj, safari ya usiku ambayo ndani yake swala tano za kila siku ziliwajibishwa.
 [1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
   = Urooj imeoanisha kila safu wima na swala kwa kuilinganisha na nyakati zilizohesabiwa. Badilisha yoyote inayoonekana si sahihi.
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
@@ -953,7 +953,7 @@
 [1157] Your purchases have been restored.
   = Ununuzi wako umerejeshwa.
 [1158] Zenith today %.0f°
-  = Zeniti leo %.0f°
+  = Kilele cha jua leo %.0f°
 [1159] e.g. women's entrance, parking
   = k.m. mlango wa wanawake, maegesho
 [1160] from %@

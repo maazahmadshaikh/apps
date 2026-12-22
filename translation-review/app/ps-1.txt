@@ -12,7 +12,7 @@
   = تر مکې %@ کیلومتره
 [7] %@ lit · %@ days old
   = ‏%1$@ روښانه · عمر یې %2$@ ورځې
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = د %@ وخت
 [9] %@ · Ramadan
   = ‏%@ · رمضان
@@ -149,7 +149,7 @@
 [74] Day of ʿArafah
   = د عرفې ورځ
 [75] Daylight
-  = د ورځې رڼا
+  = د ورځې اوږدوالی
 [76] Days of Tashriq
   = د تشریق ورځې
 [77] Delete
@@ -171,7 +171,7 @@
 [85] Download
   = ډاونلوډ کړئ
 [86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
-  = د ورځې د تېرولو لپاره پر ډایل کش کړئ. ټکي هر لمونځ د لمر پر لاره په خپل ځای ښيي؛ تر ټولو لوړه نقطه سمت الرأس (عروج) ده، او ماسپښین سمدستي له هغې وروسته پیلېږي.
+  = د ورځې د تېرولو لپاره پر ډایل کش کړئ. ټکي هر لمونځ د لمر پر لاره په خپل ځای ښيي؛ څوکه یې د لمر تر ټولو لوړه نقطه (عروج) ده، او ماسپښین سمدستي له هغې وروسته پیلېږي.
 [87] Dubai (UAE)
   = دوبۍ (متحده عربي امارات)
 [88] Duha
@@ -191,7 +191,7 @@
 [95] Excused
   = عذر
 [96] Excused (to make up)
-  = معذور (قضا راوړل پکار دي)
+  = عذر (قضا راوړل پکار دي)
 [97] Fajr
   = سهار
 [98] Fajr 15°, Isha 15°
@@ -223,7 +223,7 @@
 [111] Fajr 20°, Isha 18°
   = سهار ۲۰°، ماسخوتن ۱۸°
 [112] Fajr and Isha never cross the midpoint of the night
-  = سهار او ماسخوتن هېڅکله د شپې له نیمایي نه اوړي
+  = سهار د شپې له نیمایي مخکې نه، ماسخوتن تر هغې وروسته نه
 [113] Fajr angle
   = د سهار زاویه
 [114] Fajr ends at sunrise
@@ -231,7 +231,7 @@
 [115] Fajr no earlier than the last seventh; Isha no later than the first seventh
   = سهار د شپې له وروستۍ اوومې برخې مخکې نه؛ ماسخوتن د شپې له لومړۍ اوومې برخې وروسته نه
 [116] Fajr precaution
-  = د سهار احتیاط
+  = د سهار احتیاطي ځنډ
 [117] Fajr time
   = د سهار وخت
 [118] Farḍ
@@ -405,7 +405,7 @@
 [202] Most virtuous days of the year
   = د کال تر ټولو غوره ورځې
 [203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
-  = نښه پر ډایل وخوځوئ چې وګورئ لمر په هره شېبه کې چېرته دی. تر ټولو لوړه نقطه سمت الرأس (عروج) ده؛ ماسپښین سمدستي له هغې وروسته پیلېږي.
+  = نښه پر ډایل وخوځوئ چې وګورئ لمر په هره شېبه کې چېرته دی. څوکه یې د لمر تر ټولو لوړه نقطه (عروج) ده؛ ماسپښین سمدستي له هغې وروسته پیلېږي.
 [204] Mubāhala
   = مباهله
 [205] Muharram
@@ -455,7 +455,7 @@
 [227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
   = د دې ټولګې یو سورت، المؤمنون (۲۳)، له Assabile څخه دی او په GitHub کې د Urooj له کاپۍ څخه غږېږي.
 [228] One-seventh above 48°, middle of the night below
-  = له ۴۸° پورته اوومه برخه، تر هغې لاندې د شپې نیمایي
+  = له ۴۸° پورته د شپې اوومه برخه، تر هغې لاندې د شپې نیمایي
 [229] One-seventh of the night
   = د شپې اوومه برخه
 [230] Passing of the Prophet ﷺ
@@ -475,7 +475,7 @@
 [237] Prayed in congregation
   = په جماعت سره ادا شو
 [238] Prayed late (qadaʾ)
-  = په ځنډ ادا شو (قضا)
+  = قضایي ادا شو
 [239] Prayed on time
   = په خپل وخت ادا شو
 [240] Prayer Tracker
@@ -625,7 +625,7 @@
   = لمر ختل
 [312] Sunset
   = لمر لوېدل
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = ملاتړ
 [314] Surahs
   = سورتونه
@@ -742,7 +742,7 @@
 [370] Your school
   = ستاسې مذهب
 [371] Zenith
-  = سمت الرأس
+  = د لمر تر ټولو لوړه نقطه
 [372] at %@
   = په %@
 [373] in %lld days
@@ -776,7 +776,7 @@
   = په کال کې %@ · د کورنۍ تر ۶ غړو پورې
 [387] %@ adhan
   = د %@ اذان
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = ‏%@ څو دقیقې وروسته
 [389] %@ after sunrise
   = له لمر ختلو %@ وروسته
@@ -801,7 +801,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = نن %1$@ په %2$@ دی. په %3$@ کې اقامت په %4$@ دی.
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = ‏%@. له ۴۸° عرض البلد پورته، د سهار او ماسخوتن شفق په اوړي کې ورکېدای شي؛ د لوړ عرض البلد قاعده دا وختونه معقول ساتي.
+  = ‏%@. له ۴۸° عرض البلد پورته، په اوړي کې شفق ټوله شپه پاتې کېدای شي؛ د لوړ عرض البلد قاعده د سهار او ماسخوتن وختونه معقول ساتي.
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = ‏%@. ستاسو په Mac کې محاسبه شوی؛ ستاسو د جومات مهالوېش ښايي څو دقیقې توپیر ولري.
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -846,7 +846,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = له دې ورځو څخه %lld تېرې شوې دي یا له دوو میاشتو زیاتې وړاندې دي، نو نه ساتل کېږي.
 [422] %lld on time, %lld late, %lld missed
-  = ‏%lld په وخت، %lld په ځنډ، %lld پاتې شوي
+  = ‏%lld په وخت، %lld قضایي، %lld پاتې شوي
 [423] %lld other events (talks, classes and the like) were left out.
   = ‏%lld نورې پېښې (ویناوې، درسونه او داسې نور) پرېښودل شوې.
 [424] %lld parts
@@ -905,7 +905,7 @@
 [450] About this text
   = د دې متن په اړه
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = له ۴۸° عرض البلد پورته، په اوړي کې د سهار او ماسخوتن شفق ورکېدای شي؛ د لوړ عرض البلد قاعده دا وختونه معقول ساتي.
+  = له ۴۸° عرض البلد پورته، په اوړي کې شفق ټوله شپه پاتې کېدای شي؛ د لوړ عرض البلد قاعده د سهار او ماسخوتن وختونه معقول ساتي.
 [452] Accent colours for the app, the widgets and Apple Watch.
   = د اپ، ویجټونو او Apple Watch لپاره ځانګړي رنګونه.
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1097,7 +1097,7 @@
 [546] Clear
   = پاکول
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = پر یوې کړۍ کلیک وکړئ چې لمونځ ادا شوی په نښه کړئ، یا د جماعت، ځنډ یا پاتې شوي لپاره یې مینو پرانیزئ. Mac خپل جلا ثبت ساتي؛ له iPhone سره همغږي iCloud ته اړتیا لري، چې د پراختیاکوونکي له پیسه‌ییز غړیتوب سره راځي.
+  = پر یوې کړۍ کلیک وکړئ چې لمونځ ادا شوی په نښه کړئ، یا د «په جماعت سره»، «قضایي» یا «پاتې شوی» لپاره یې مینو پرانیزئ. Mac خپل جلا ثبت ساتي؛ له iPhone سره همغږي iCloud ته اړتیا لري، چې د پراختیاکوونکي له پیسه‌ییز غړیتوب سره راځي.
 [548] Closest matches
   = تر ټولو نږدې پایلې
 [549] Collapsed
@@ -1295,7 +1295,7 @@
   = ‏%lld ورځې وړیا، بیا په کال کې %@.
 [645] Friday: Sūrat al-Kahf
   = جمعه: سورة الکهف
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = موده
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = د Urooj د بشپړې پردې الارمونه بند دي، نو الارم یوازې د خبرتیا په توګه ښکاري. اجازه ورکړئ

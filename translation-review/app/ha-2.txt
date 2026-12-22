@@ -73,7 +73,7 @@
 [720] Last day
   = Rana ta ƙarshe
 [721] Late
-  = A makare
+  = An rama
 [722] Leave a tip
   = Ba da tukwici
 [723] Leave for %@
@@ -87,7 +87,7 @@
 [727] Living Sky
   = Sama Mai Rai
 [728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
-  = Lokutan agogon gida ne, don haka layukan suna tsallakawa a lokacin sauyin agogo na daylight saving. A latitud %@°, dokar manyan latitud tana sa Asuba da Lisha na lokacin zafi su kasance masu yiwuwa.
+  = Lokutan agogon yankinku ne, don haka layukan suna tsallakawa a lokacin sauyin agogo na daylight saving. A latitud %@°, dokar manyan latitud tana sa Asuba da Lisha na lokacin zafi su kasance masu yiwuwa.
 [729] Locating…
   = Ana gano wuri…
 [730] Location access is off. You can turn it on in Settings, or choose a city instead.
@@ -217,7 +217,7 @@
 [792] Najaf
   = Najaf
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Hanyoyin Najaf, Leva ko Tehran, Magariba bayan jan sararin sama ya tafi, tsakar dare da Imsak
+  = Hanyoyin Najaf, Leva ko Tehran, Magariba bayan jan sararin gabas ya ɓace, tsakar dare da Imsak
 [794] Name
   = Suna
 [795] Nearby
@@ -241,7 +241,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = Ba a sami lambobin kwanaki ba, don haka an ɗauki layukan a matsayin rana ta 1, ta 2, ta 3 … ta wata.
 [805] No make-up
-  = Babu ramuwa
+  = Ba dole ba ne a rama
 [806] No masjids found nearby on Apple Maps.
   = Ba a sami masallatai a kusa a Apple Maps ba.
 [807] No masjids found.
@@ -371,7 +371,7 @@
 [869] Prayed
   = An yi
 [870] Prayed together
-  = An yi su tare
+  = An haɗa su
 [871] Prayer
   = Salla
 [872] Prayer Countdown
@@ -386,14 +386,14 @@
   = Ba a iya lissafa lokutan salla na wannan wuri da kwanan wata ba.
 [877] Prayer times provided by Masjidbox
   = Masjidbox ne ya samar da lokutan salla
-[878] Prayer times through %@
-  = Lokutan salla har zuwa %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = Lokutan salla a shekarar %@
 [879] Prayer times – %@
   = Lokutan salla – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Lokutan salla, hanyar rana da Alƙibla, waɗanda ake lissafawa a kan Mac ɗinku.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = Sallolin da ka yi wa alamar “An rasa, babu ramuwa” a bibiyarka ba a ƙara su a nan.
+  = Sallolin da ka yi wa alamar “An rasa, ba dole ba ne a rama” a bibiyarka ba a ƙara su a nan.
 [882] Prayers on these days are not counted as missed.
   = Ba a ƙidaya sallolin waɗannan kwanaki a matsayin waɗanda aka rasa.
 [883] Preset
@@ -431,7 +431,7 @@
 [899] Reminders
   = Tunatarwa
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Tunatarwa na zuwa a Azahar da Magariba don sallolin biyu.
+  = Tunatarwar Azahar ta Azahar da La'asar ce, ta Magariba kuma ta Magariba da Lisha ce.
 [901] Remove
   = Cire
 [902] Remove masjid
@@ -550,8 +550,8 @@
   = Fara ƙirga
 [959] Start excused days
   = Fara kwanakin uzuri
-[960] Starts in
-  = Farawa nan da
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Watan farawa
 [961] Startup
   = Kunnawa
 [962] Statistics
@@ -631,7 +631,7 @@
 [999] Tajweed colours
   = Launukan tajwidi
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Taɓa da'ira don rubuta salla; danna kuma riƙe don zaɓar jam'i, a makare ko an rasa. Bibiyar salla tana daidaita da Apple Watch ɗinku.
+  = Taɓa da'ira don rubuta salla; danna kuma riƙe don zaɓar jam'i, an rama ko an rasa. Bibiyar salla tana daidaita da Apple Watch ɗinku.
 [1001] Tap an extra to try it for 30 seconds.
   = Taɓa wani ƙari don gwada shi na daƙiƙa 30.
 [1002] Tap anywhere to count
@@ -701,7 +701,7 @@
 [1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
   = Koren layin shi ne hanya mafi gajarta a kan duniya, shi ya sa yake lanƙwasa a kan taswira mai lebur. Mac ɗinku ba shi da kamfas, don haka ku yi amfani da wannan kusurwa tare da kamfas ko allon Alƙibla na Urooj a iPhone ko agogonku.
 [1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
-  = Jagororin suna nuna ra'ayin mazhabarku da farko, sauran kuma a ƙasansa. Zaɓin Hanafi kuma yana saita lokacin La'asar na baya. Kuna iya canza wannan a kowane lokaci a Saituna.
+  = Jagororin suna nuna ra'ayin mazhabarku da farko, sauran kuma a ƙasansa. Zaɓin Hanafi kuma yana saita lokacin La'asar mafi jinkiri. Kuna iya canza wannan a kowane lokaci a Saituna.
 [1036] The last third of the night has begun.
   = Sulusin ƙarshe na dare ya shigo.
 [1037] The middle of the night is at %@.

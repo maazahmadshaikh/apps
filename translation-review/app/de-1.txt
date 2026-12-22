@@ -1,18 +1,18 @@
 [1] %.1f° from true north (%@)
-  = %1$.1f° von geografisch Nord (%2$@)
+  = %1$.1f° vom geografischen Norden aus (%2$@)
 [2] %.1f° high
   = %.1f° hoch
 [3] %.2f× height (Asr at %.2f×)
   = %1$.2f× Höhe (Asr bei %2$.2f×)
 [4] %1$@ %2$@ %3$@ AH
-  = %1$@ %2$@ %3$@ n. H.
+  = %1$@. %2$@ %3$@ n. H.
 [5] %@ Asr
   = Asr (%@)
 [6] %@ km to Makkah
   = %@ km bis Mekka
 [7] %@ lit · %@ days old
   = %1$@ beleuchtet · %2$@ Tage alt
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@-Zeit
 [9] %@ · Ramadan
   = %@ · Ramadan
@@ -223,7 +223,7 @@
 [111] Fajr 20°, Isha 18°
   = Fadschr 20°, Ischa 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Fadschr und Ischa überschreiten nie die Mitte der Nacht
+  = Fadschr nicht vor der Mitte der Nacht, Ischa nicht danach
 [113] Fajr angle
   = Fadschr-Winkel
 [114] Fajr ends at sunrise
@@ -231,7 +231,7 @@
 [115] Fajr no earlier than the last seventh; Isha no later than the first seventh
   = Fadschr nicht vor dem letzten Siebtel; Ischa nicht nach dem ersten Siebtel
 [116] Fajr precaution
-  = Vorsichtsmaßnahme Fadschr
+  = Fadschr aus Vorsicht später
 [117] Fajr time
   = Fadschr-Zeit
 [118] Farḍ
@@ -243,7 +243,7 @@
 [121] Fasts to make up
   = Nachzuholende Fastentage
 [122] First Night of Qadr
-  = Erste Nacht von Qadr
+  = Erste Qadr-Nacht
 [123] First day of fasting
   = Erster Fastentag
 [124] First quarter
@@ -421,7 +421,7 @@
 [210] Najaf (Sistani's office)
   = Nadschaf (Büro Sistanis)
 [211] Nearest day with a sunrise and sunset
-  = Nächster Tag mit Sonnenauf- und -untergang
+  = Zeitlich nächstgelegener Tag mit Sonnenauf- und -untergang
 [212] Nearest place with a day and a night
   = Nächster Ort mit Tag und Nacht
 [213] New moon
@@ -475,7 +475,7 @@
 [237] Prayed in congregation
   = In Gemeinschaft gebetet
 [238] Prayed late (qadaʾ)
-  = Verspätet gebetet (qadaʾ)
+  = Nachgeholt (qadaʾ)
 [239] Prayed on time
   = Pünktlich gebetet
 [240] Prayer Tracker
@@ -559,7 +559,7 @@
 [279] Search surahs and ayahs
   = Suren und Verse durchsuchen
 [280] Second Night of Qadr
-  = Zweite Nacht von Qadr
+  = Zweite Qadr-Nacht
 [281] See the sun's path in the sky
   = Sonnenbahn am Himmel ansehen
 [282] Seek Laylat al-Qadr on the odd nights
@@ -624,7 +624,7 @@
   = Sonnenaufgang
 [312] Sunset
   = Sonnenuntergang
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Unterstützen
 [314] Surahs
   = Suren
@@ -657,7 +657,7 @@
 [328] The recitation couldn't be loaded. Check your connection and try again.
   = Die Rezitation konnte nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.
 [329] Third Night of Qadr
-  = Dritte Nacht von Qadr
+  = Dritte Qadr-Nacht
 [330] This ayah doesn't exist
   = Diesen Vers gibt es nicht
 [331] This device has no compass. Face %lld° from north.
@@ -713,11 +713,11 @@
 [356] Waning crescent
   = Abnehmende Sichel
 [357] Waning gibbous
-  = Abnehmender Mond
+  = Abnehmender Dreiviertelmond
 [358] Waxing crescent
   = Zunehmende Sichel
 [359] Waxing gibbous
-  = Zunehmender Mond
+  = Zunehmender Dreiviertelmond
 [360] What the schools say
   = Was die Rechtsschulen sagen
 [361] Which school (madhhab) do you follow?
@@ -764,7 +764,7 @@
 [381] %1$@ begins at %2$@.
   = %1$@ beginnt um %2$@.
 [382] %1$@ ends in %2$@ minutes
-  = %1$@ endet in %2$@ Minuten
+  = %1$@ endet in %2$@ Min.
 [383] %1$@ in %2$@ min
   = %1$@ in %2$@ Min.
 [384] %1$@ · %2$@ parts
@@ -775,7 +775,7 @@
   = %@ pro Jahr · bis zu 6 Familienmitglieder
 [387] %@ adhan
   = %@-Adhan
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ nach
 [389] %@ after sunrise
   = %@ nach Sonnenaufgang
@@ -846,7 +846,7 @@
   one: %lld dieser Tage liegt in der Vergangenheit oder mehr als zwei Monate in der Zukunft und wird nicht übernommen.
   other: %lld dieser Tage liegen in der Vergangenheit oder mehr als zwei Monate in der Zukunft und werden nicht übernommen.
 [422] %lld on time, %lld late, %lld missed
-  = %lld pünktlich, %lld verspätet, %lld versäumt
+  = %lld pünktlich, %lld nachgeholt, %lld versäumt
 [423] %lld other events (talks, classes and the like) were left out.
   one: %lld weiterer Termin (Vortrag, Unterricht o. Ä.) wurde ausgelassen.
   other: %lld weitere Termine (Vorträge, Unterricht und Ähnliches) wurden ausgelassen.
@@ -868,7 +868,7 @@
   one: +%lld Tag
   other: +%lld Tage
 [431] +%lld minutes
-  = +%lld Minuten
+  = +%lld Min.
 [432] -%lld days
   one: -%lld Tag
   other: -%lld Tage
@@ -899,7 +899,7 @@
 [445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
   = Ein echter Wecker, der sich jeden Tag mit Fadschr verschiebt. Er klingelt in Weckerlautstärke, auch wenn dein Telefon stummgeschaltet ist.
 [446] A reminder to read Sūrat al-Kahf today.
-  = Eine Erinnerung, heute die Sura al-Kahf zu lesen.
+  = Eine Erinnerung, heute die Sure al-Kahf zu lesen.
 [447] A thank-you and a Supporter mark
   = Ein Dankeschön und ein Unterstützer-Abzeichen
 [448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
@@ -921,7 +921,7 @@
 [456] Add Urooj to your Home Screen or Lock Screen, and to any watch face as a complication.
   = Füge Urooj zu deinem Home-Bildschirm oder Sperrbildschirm hinzu und als Komplikation zu jedem Zifferblatt.
 [457] Add a Jumuʿah time
-  = Zeit für Freitagsgebet hinzufügen
+  = Zeit für das Freitagsgebet hinzufügen
 [458] Add a masjid from the list below, then scan its monthly timetable, subscribe to its calendar link, or enter its times.
   = Füge eine Moschee aus der Liste unten hinzu. Scanne dann ihren Monatsplan, abonniere ihren Kalenderlink oder gib ihre Zeiten ein.
 [459] Add a timetable
@@ -955,7 +955,7 @@
 [473] Alerts
   = Hinweise
 [474] Alerts are scheduled through %@, %@. iOS allows 64 pending alerts per app, so Urooj tops them up whenever you open it and in the background.
-  = Hinweise sind bis %1$@, %2$@ geplant. iOS erlaubt 64 ausstehende Hinweise pro App, daher füllt Urooj sie bei jedem Öffnen und im Hintergrund auf.
+  = Hinweise sind bis %1$@, %2$@ geplant. iOS erlaubt 64 ausstehende Hinweise pro App. Deshalb plant Urooj bei jedem Öffnen und im Hintergrund weitere Hinweise ein.
 [475] Alerts mirror to your Apple Watch when your iPhone is locked.
   = Hinweise werden auf deine Apple Watch gespiegelt, wenn dein iPhone gesperrt ist.
 [476] Alhamdulillah
@@ -989,7 +989,7 @@
 [490] Altitude
   = Höhe
 [491] An echoing bounce on the letter.
-  = Ein federnder Nachhall auf dem Buchstaben.
+  = Der Buchstabe wird mit einem kurzen Nachhall ausgesprochen.
 [492] Angle
   = Winkel
 [493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
@@ -1051,7 +1051,7 @@
 [521] Between %lld and %lld.
   = Zwischen %lld und %lld.
 [522] Between clear and merged, with a held nasal sound.
-  = Zwischen deutlich und verschmolzen, mit gehaltenem nasalem Klang.
+  = Zwischen klarer Aussprache und Verschmelzung, mit einem gehaltenen Nasallaut.
 [523] By prayer
   = Nach Gebet
 [524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
@@ -1069,7 +1069,7 @@
 [530] Camera access is off. Allow it for Urooj in Settings › Privacy & Security › Camera.
   = Der Kamerazugriff ist deaktiviert. Erlaube ihn für Urooj unter Einstellungen › Datenschutz & Sicherheit › Kamera.
 [531] Camera tracking isn't available
-  = Kameraverfolgung ist nicht verfügbar
+  = Kameratracking ist nicht verfügbar
 [532] Certainly, the prayer has been established.
   = Wahrlich, das Gebet hat begonnen.
 [533] Change calendar link
@@ -1101,7 +1101,7 @@
 [546] Clear
   = Löschen
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = Klicke auf einen Kreis, um ein Gebet als gebetet zu markieren, oder öffne sein Menü für „In Gemeinschaft“, „Verspätet“ oder „Versäumt“. Der Mac führt sein eigenes Protokoll; die Synchronisierung mit deinem iPhone erfordert iCloud, das in der kostenpflichtigen Entwicklermitgliedschaft enthalten ist.
+  = Klicke auf einen Kreis, um ein Gebet als gebetet zu markieren, oder öffne sein Menü für „In Gemeinschaft“, „Nachgeholt“ oder „Versäumt“. Der Mac führt sein eigenes Protokoll. Die Synchronisierung mit deinem iPhone erfordert iCloud, das in der kostenpflichtigen Entwicklermitgliedschaft enthalten ist.
 [548] Closest matches
   = Ähnlichste Treffer
 [549] Collapsed
@@ -1145,7 +1145,7 @@
 [568] Date
   = Datum
 [569] Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.
-  = Die Daten folgen der Umm-al-Qura-Berechnung mit einer Anpassung von %+ld Tagen. Die örtliche Mondsichtung kann abweichen; passe dies in den Einstellungen an.
+  = Die Daten folgen der Umm-al-Qura-Berechnung (Anpassung in Tagen: %+ld). Die örtliche Mondsichtung kann abweichen. Passe das Datum bei Bedarf in den Einstellungen an.
 [570] Dates follow the Umm al-Qura calculation. Local moon sighting may differ; adjust in Settings.
   = Die Daten folgen der Umm-al-Qura-Berechnung. Die örtliche Mondsichtung kann abweichen; passe dies in den Einstellungen an.
 [571] Day
@@ -1163,7 +1163,7 @@
 [577] Delete saved surahs
   = Gespeicherte Suren löschen
 [578] Delete these excused days?
-  = Diese befreiten Tage löschen?
+  = Diese Tage ohne Gebetspflicht löschen?
 [579] Desert
   = Wüste
 [580] Dhikr
@@ -1191,7 +1191,7 @@
 [591] Edit
   = Bearbeiten
 [592] Edit excused days
-  = Befreite Tage bearbeiten
+  = Tage ohne Gebetspflicht bearbeiten
 [593] Edit phrase and target
   = Formel und Ziel bearbeiten
 [594] Edit target
@@ -1201,7 +1201,7 @@
 [596] End
   = Ende
 [597] End excused days
-  = Befreite Tage beenden
+  = Befreiung von der Gebetspflicht beenden
 [598] End today
   = Heute beenden
 [599] Enjoying Urooj? It's free and ad-free. Support it if you can.
@@ -1209,7 +1209,7 @@
 [600] Estimated times: the sun doesn't rise or set here on this day. These are the times at latitude %@, the nearest with a day and a night.
   = Geschätzte Zeiten: Die Sonne geht hier an diesem Tag nicht auf oder nicht unter. Dies sind die Zeiten am Breitengrad %@, dem nächstgelegenen Breitengrad mit Tag und Nacht.
 [601] Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.
-  = Geschätzte Zeiten: Die Sonne geht hier an diesem Tag nicht auf oder nicht unter. Dies sind die Zeiten vom %@, dem nächsten Tag mit Sonnenauf- und -untergang.
+  = Geschätzte Zeiten: Die Sonne geht hier an diesem Tag nicht auf oder nicht unter. Dies sind die Zeiten vom %@, dem zeitlich nächstgelegenen Tag mit Sonnenauf- und -untergang.
 [602] Event notifications
   = Mitteilungen zu Ereignissen
 [603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
@@ -1221,7 +1221,7 @@
 [606] Every reference was checked against the page it links to; tap a reference to read it in full.
   = Jede Quelle wurde mit der verlinkten Seite abgeglichen; tippe auf eine Quelle, um sie vollständig zu lesen.
 [607] Excused days
-  = Befreite Tage
+  = Tage ohne Gebetspflicht
 [608] Excused since %@
   = Befreit seit %@
 [609] Expanded
@@ -1298,8 +1298,8 @@
 [644] Free for %lld days, then %@ a year.
   = %lld Tage kostenlos, danach %@ pro Jahr.
 [645] Friday: Sūrat al-Kahf
-  = Freitag: Sura al-Kahf
-[646] From
+  = Freitag: Sure al-Kahf
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Zeitraum
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Vollbild-Wecker sind für Urooj deaktiviert, daher erscheint der Wecker nur als Mitteilung. Erlauben
@@ -1358,9 +1358,9 @@
 [674] I testify that there is no god but Allah.
   = Ich bezeuge, dass es keinen Gott gibt außer Allah.
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
-  = Ich bezeuge, dass Ali der Fürst der Gläubigen und der Wali Allahs ist.
+  = Ich bezeuge, dass Ali der Fürst der Gläubigen und der Statthalter Allahs ist.
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
-  = Ibn Taimiyya, Ibn Baz und Ibn Uthaimin vertraten, dass ein Gebet, das absichtlich ausgelassen wurde, bis seine Zeit vorbei war, nicht nachgeholt wird: Man bereut und betet mehr freiwillige Gebete. Ein durch Schlaf oder Vergessen versäumtes Gebet wird nachgeholt. Zähle nur, was du nach der Ansicht schuldest, der du folgst.
+  = Ibn Taimiyya, Ibn Baz und Ibn Uthaimin vertraten die Auffassung, dass ein Gebet, das absichtlich bis zum Ende seiner Zeit ausgelassen wurde, nicht nachgeholt wird. Stattdessen bereut man und verrichtet mehr freiwillige Gebete. Ein wegen Schlafs oder Vergessens versäumtes Gebet wird nachgeholt. Zähle nur die Gebete, die du nach der von dir vertretenen Auffassung nachholen musst.
 [677] Idgham with ghunnah
   = Idgham mit Ghunna
 [678] Idgham without ghunnah

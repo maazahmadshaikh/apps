@@ -173,7 +173,7 @@
 [767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
   = Os métodos diferem nos ângulos usados para o Fajr e o Maghrib. Siga o seu marjaʿ ou o seu centro local.
 [768] Middle of the night in %@ minutes
-  = Meio da noite em %@ minutos
+  = Meio da noite em %@ min
 [769] Minimal
   = Minimalista
 [770] Minutes after adhan
@@ -247,7 +247,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = Nenhum número de dia foi encontrado, então as linhas são consideradas como os dias 1, 2, 3 … do mês.
 [805] No make-up
-  = Sem reposição
+  = Não é preciso repor
 [806] No masjids found nearby on Apple Maps.
   = Nenhuma mesquita encontrada por perto no Apple Maps.
 [807] No masjids found.
@@ -392,14 +392,14 @@
   = Não foi possível calcular os horários de oração para este lugar e esta data.
 [877] Prayer times provided by Masjidbox
   = Horários de oração fornecidos pelo Masjidbox
-[878] Prayer times through %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
   = Horários de oração ao longo de %@
 [879] Prayer times – %@
   = Horários de oração – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Horários de oração, a trajetória do sol e a qibla, calculados no seu Mac.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = As orações marcadas como “Perdida, sem reposição” no seu registro não são adicionadas aqui.
+  = As orações marcadas como “Perdida, sem obrigação de repor” no seu registro não são adicionadas aqui.
 [882] Prayers on these days are not counted as missed.
   = As orações destes dias não contam como perdidas.
 [883] Preset
@@ -437,7 +437,7 @@
 [899] Reminders
   = Lembretes
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Os lembretes chegam no Dhuhr e no Maghrib para as duas orações.
+  = O lembrete do Dhuhr inclui o Asr, e o do Maghrib inclui o Isha.
 [901] Remove
   = Remover
 [902] Remove masjid
@@ -556,7 +556,7 @@
   = Começar a contar
 [959] Start excused days
   = Iniciar dias de dispensa
-[960] Starts in
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
   = Mês de início
 [961] Startup
   = Inicialização
@@ -699,7 +699,7 @@
 [1030] The camera view stopped: %@
   = A visualização da câmera parou: %@
 [1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
-  = As cores seguem a leitura de Hafs transmitida de Asim, pela via de ash-Shatibiyyah. As vogais longas comuns não são coloridas. As cores são um auxílio à leitura, não um substituto para aprender com um professor.
+  = As cores seguem a leitura de Asim transmitida por Hafs pela via de ash-Shatibiyyah. As vogais longas comuns não são coloridas. As cores ajudam na leitura, mas não substituem o aprendizado com um professor.
 [1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
   = A direção do caminho mais curto sobre a superfície da Terra até a Caaba.
 [1033] The evening before

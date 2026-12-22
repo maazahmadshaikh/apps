@@ -1,0 +1,21 @@
+{
+ "Fajr and Isha never cross the midpoint of the night": "Sabahu jo para mesit të natës, jacia jo pas tij",
+ "Missed, no make-up owed": "I lënë, nuk kërkohet kaza",
+ "Prayed late (qadaʾ)": "U fal kaza",
+ "Shadow = 2× object (later Asr)": "Hija = 2× objekti (ikindia e mëvonshme)",
+ "Witr is listed for those who make it up; schools differ on whether it is required.": "Vitri është renditur për ata që e bëjnë kaza; medhhebet kanë mendime të ndryshme nëse kjo është e detyrueshme.",
+ "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "%@. Mbi gjerësinë gjeografike 48°, në verë mund të mungojnë shenjat e agimit dhe të muzgut që përcaktojnë sabahun dhe jacinë; rregulli për gjerësi të larta i mban këto vakte brenda kufijve të arsyeshëm.",
+ "%lld on time, %lld late, %lld missed": "Në kohë: %lld, të falura kaza: %lld, të lëna: %lld",
+ "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "Mbi gjerësinë gjeografike 48°, në verë mund të mungojnë shenjat e agimit dhe të muzgut që përcaktojnë sabahun dhe jacinë; rregulli për gjerësi të larta i mban këto vakte brenda kufijve të arsyeshëm.",
+ "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.": "Klikoni një rreth për ta shënuar një namaz si të falur, ose hapni menynë e tij për opsionet: me xhemat, i falur kaza ose i lënë. Mac-u mban regjistrin e vet; sinkronizimi me iPhone-in kërkon iCloud, që vjen me anëtarësimin me pagesë si zhvillues.",
+ "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.": "Dëshmoj se Aliu është Prijësi i besimtarëve dhe mëkëmbësi i Allahut.",
+ "Late": "I falur kaza",
+ "Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.": "Kohë sipas orës lokale, prandaj vijat kërcejnë kur ndërrohet ora verore. Në gjerësinë gjeografike %@°, rregulli për gjerësi të larta i mban sabahun dhe jacinë e verës brenda kufijve të arsyeshëm.",
+ "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak": "Metodat e Nexhefit, Levës ose Teheranit, akshami pas zhdukjes së kuqërrimit në anën lindore të qiellit, mesnata dhe imsaku",
+ "No make-up": "Nuk kërkohet kaza",
+ "Prayer times through %@": "Vaktet e namazit gjatë vitit %@",
+ "Prayers marked “Missed, no make-up owed” in your tracker are not added here.": "Namazet e shënuara „I lënë, nuk kërkohet kaza” në regjistrin tuaj nuk shtohen këtu.",
+ "Reminders come at Dhuhr and Maghrib for both prayers.": "Kujtesa për drekën dhe ikindinë vjen kur hyn dreka, kurse ajo për akshamin dhe jacinë kur hyn akshami.",
+ "Starts in": "Muaji i fillimit",
+ "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.": "Prekni një rreth për të shënuar një namaz; mbajeni të shtypur për opsionet: me xhemat, i falur kaza ose i lënë. Regjistri sinkronizohet me Apple Watch."
+}

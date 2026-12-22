@@ -71,7 +71,7 @@
 [720] Last day
   = اخیرلا دن
 [721] Late
-  = دیر نال
+  = قضا پڑھی
 [722] Leave a tip
   = ٹپ دیو
 [723] Leave for %@
@@ -215,7 +215,7 @@
 [792] Najaf
   = نجف
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = نجف، لیوا یا تہران دے طریقے، لالی مُکن توں بعد مغرب، ادھی رات تے امساک
+  = نجف، لیوا یا تہران دے طریقے، مشرق دی لالی مُکن توں بعد مغرب، ادھی رات تے امساک
 [794] Name
   = ناں
 [795] Nearby
@@ -239,7 +239,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = دناں دے نمبر نئیں لبھے، ایس لئی قطاراں نوں مہینے دی پہلی، دوجی، تیجی … تاریخ منیا گیا اے۔
 [805] No make-up
-  = قضا نہیں
+  = قضا لازم نئیں
 [806] No masjids found nearby on Apple Maps.
   = ‏Apple Maps تے نیڑے کوئی مسیت نئیں لبھی۔
 [807] No masjids found.
@@ -267,7 +267,7 @@
 [818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
   = ایہہ اذان یا اقامت دا حصہ نئیں؛ دوجی شہادت توں بعد اللہ دی قربت دی نیت نال آکھنا مستحب اے (سیستانی، Islamic Laws، مسئلہ ۹۰۵؛ منہاج الصالحین)۔
 [819] Not pronounced
-  = پڑھیا نہیں جاندا
+  = پڑھیا نئیں جاندا
 [820] Not set
   = مقرر نئیں
 [821] Not used
@@ -369,7 +369,7 @@
 [869] Prayed
   = پڑھی
 [870] Prayed together
-  = اکٹھیاں پڑھیاں
+  = جمع کر کے پڑھیاں
 [871] Prayer
   = نماز
 [872] Prayer Countdown
@@ -384,14 +384,14 @@
   = ایس تھاں تے تاریخ لئی نماز دے ویلیاں دا حساب نئیں لگ سکیا۔
 [877] Prayer times provided by Masjidbox
   = نماز دے ویلے Masjidbox ولوں
-[878] Prayer times through %@
-  = ‏%@ تک نماز دے ویلے
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = ‏سال %@ دے نماز دے ویلے
 [879] Prayer times – %@
   = نماز دے ویلے – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = نماز دے ویلے، سورج دا راہ تے قبلہ، تہاڈے Mac تے حساب لائے ہوئے۔
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = ٹریکر وچ «رہ گئی، قضا نہیں» لکھیاں نمازاں ایتھے نہیں جڑدیاں۔
+  = ٹریکر وچ «رہ گئی، قضا لازم نئیں» لکھیاں نمازاں ایتھے نئیں جڑدیاں۔
 [882] Prayers on these days are not counted as missed.
   = ایہناں دناں دیاں نمازاں رہ گئیاں نئیں گنیاں جاندیاں۔
 [883] Preset
@@ -429,7 +429,7 @@
 [899] Reminders
   = یاد دہانیاں
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = دوہاں نمازاں دیاں یاد دہانیاں ظہر تے مغرب ویلے آندیاں نیں۔
+  = ظہر ویلے ظہر تے عصر دی، تے مغرب ویلے مغرب تے عشاء دی یاد دہانی آندی اے۔
 [901] Remove
   = ہٹاؤ
 [902] Remove masjid
@@ -523,7 +523,7 @@
 [946] Since %@
   = ‏%@ توں
 [947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
-  = سیستانی دا امریکی دفتر (I.M.A.M.) کہندا اے کہ جیہڑا چاہوے اوہ احتیاط دے طور تے فجر نوں لگ بھگ ۱۵ منٹ پچھے کر سکدا اے۔
+  = سیستانی دا امریکی دفتر (I.M.A.M.) کہندا اے کہ جیہڑا چاہوے اوہ احتیاط دے طور تے فجر دی نماز لگ بھگ ۱۵ منٹ دیر نال پڑھ سکدا اے۔
 [948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
   = سیستانی، Islamic Laws، مسئلہ ۹۰۴ (https://www.sistani.org/english/book/48/2228/) تے منہاج الصالحین، جلد ۱ (https://www.sistani.org/arabic/book/23720/4637/)
 [949] Sky
@@ -548,8 +548,8 @@
   = گنتی شروع کرو
 [959] Start excused days
   = عذر دے دن شروع کرو
-[960] Starts in
-  = شروع ہون وچ
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = شروع دا مہینا
 [961] Startup
   = سٹارٹ اپ
 [962] Statistics
@@ -629,7 +629,7 @@
 [999] Tajweed colours
   = تجوید دے رنگ
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = نماز نشان لان لئی کسے دائرے تے ٹیپ کرو؛ جماعت، دیر یاں رہ گئی لئی دبا کے رکھو۔ ٹریکر تہاڈی Apple Watch نال سنک ہوندا اے۔
+  = نماز نشان لان لئی کسے دائرے تے ٹیپ کرو؛ “جماعت نال”، “قضا پڑھی” یاں “رہ گئی” لئی دبا کے رکھو۔ ٹریکر تہاڈی Apple Watch نال سنک ہوندا اے۔
 [1001] Tap an extra to try it for 30 seconds.
   = کسے ایکسٹرا نوں ۳۰ سیکنڈ ازمان لئی اوہدے تے ٹیپ کرو۔
 [1002] Tap anywhere to count
@@ -681,7 +681,7 @@
 [1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
   = نبی ﷺ نے فرمایا کہ جیہدے نال کوئی بھلائی کیتی جاوے تے اوہ بھلائی کرن والے نوں آکھے، “اللہ تہانوں جزائے خیر دیوے”، تے اوہنے اوہدی پوری تعریف کر دتی۔
 [1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
-  = قرآن دی لکھت تے ترجمہ بالکل اوسے طرح وکھائے جاندے نیں جیویں چھپے نیں۔ Urooj ایہناں وچ کوئی تبدیلی نہیں کردا۔
+  = قرآن دی لکھت تے ترجمہ بالکل اوسے طرح وکھائے جاندے نیں جیویں چھپے نیں۔ Urooj ایہناں وچ کوئی تبدیلی نئیں کردا۔
 [1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
   = اج والی سکرین دا اسمان تہاڈی تھاں تے سورج دی اصل اُچائی نال، منٹ منٹ بدلدا اے۔
 [1028] The ayah timings couldn't be loaded.
@@ -691,7 +691,7 @@
 [1030] The camera view stopped: %@
   = کیمرے دا منظر رُک گیا: %@
 [1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
-  = رنگ حفص عن عاصم دی روایت، شاطبیہ دے طریق توں، دے مطابق نیں۔ عام مد والے حرف رنگین نہیں۔ ایہہ پڑھن وچ مدد لئی نیں، استاد کولوں سکھن دا بدل نہیں۔
+  = رنگ حفص عن عاصم دی روایت دے مطابق نیں، شاطبیہ دے طریق نال۔ عام مد والے حرف رنگین نئیں۔ ایہہ پڑھن وچ مدد لئی نیں، استاد کولوں سکھن دا بدل نئیں۔
 [1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
   = دھرتی دی سطح اُتے کعبہ تک سب توں چھوٹے رستے دا رُخ۔
 [1033] The evening before
@@ -849,11 +849,11 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = ‏Urooj مفت اے، ایہدے وچ کدی کوئی اشتہار نئیں ہووے گا۔ نماز لئی لوڑیندی ہر شے، پوریاں گائیڈاں تے قرآن سمیت، سبھناں لئی مفت ای رہوے گی۔ جے ایہہ تہاڈے کم آؤندا اے تے تُسیں ایہنوں اگے ودھان وچ ساتھ دے سکدے او، تے شکریے دے طور تے کجھ ایکسٹرا لے سکدے او۔
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = عروج سمت الراس اے، یعنی سورج دا سب توں اُچا نقطہ۔ ظہر زوال تے شروع ہوندی اے، جدوں سورج اوس چوٹی توں لنگھ جاندا اے، ایس لئی “عروج و زوال” اوس لمحے دا ناں اے جیہڑا اک نماز دا ویلا مقرر کردا اے۔ ایس لفظ دا مطلب اُتے چڑھنا وی اے، تے ایہدی جڑ معراج والی اے، اوہ رات دا سفر جیہدے وچ پنج ویلے دیاں نمازاں فرض ہوئیاں۔
+  = عروج نصف النہار اے، یعنی دن وچ سورج دا سب توں اُچا نقطہ۔ ظہر زوال تے شروع ہوندی اے، جدوں سورج اوس چوٹی توں لنگھ جاندا اے، ایس لئی “عروج و زوال” اوس لمحے دا ناں اے جیہڑا اک نماز دا ویلا مقرر کردا اے۔ ایس لفظ دا مطلب اُتے چڑھنا وی اے، تے ایہدی جڑ معراج والی اے، اوہ رات دا سفر جیہدے وچ پنج ویلے دیاں نمازاں فرض ہوئیاں۔
 [1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
   = ‏Urooj نے ہر کالم نوں حساب والے ویلیاں نال ملا کے کسے نماز نال جوڑیا اے۔ جیہڑا غلط لگے، اوہنوں بدلو۔
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
-  = ‏Urooj ایس مسیت دے ٹائم ٹیبل وچ دتے ہوئے اذان دے ویلے ورتدا اے تے باقی ویلے حساب نال کڈھدا اے۔ جے ٹائم ٹیبل وچ دتا کوئی ویلا حساب نال کڈھے ویلے توں بہت وکھرا ہووے، تے اوہ ویلا نہیں ورتیا جاندا۔
+  = ‏Urooj ایس مسیت دے ٹائم ٹیبل وچ دتے ہوئے اذان دے ویلے ورتدا اے تے باقی ویلے حساب نال کڈھدا اے۔ جے ٹائم ٹیبل وچ دتا کوئی ویلا حساب نال کڈھے ویلے توں بہت وکھرا ہووے، تے اوہ ویلا نئیں ورتیا جاندا۔
 [1113] Urooj · zawāl %@
   = ‏Urooj · زوال %@
 [1114] Use
@@ -913,7 +913,7 @@
 [1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
   = سورج دی پوزیشن توں تہاڈے طریقے دے %@° شفق دے زاویے نال لائیو حساب کیتا گیا۔ اج دے ویلے تہاڈے اُچے عرض بلد دے اصول (%@) مطابق نیں۔
 [1142] Written, but not pronounced when you read on.
-  = لکھیا ہوندا اے، پر رلا کے پڑھن ویلے پڑھیا نہیں جاندا۔
+  = لکھیا ہوندا اے، پر رلا کے پڑھن ویلے پڑھیا نئیں جاندا۔
 [1143] Wrong masjid
   = غلط مسیت
 [1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
@@ -945,7 +945,7 @@
 [1157] Your purchases have been restored.
   = تہاڈی خریداری بحال ہو گئی اے۔
 [1158] Zenith today %.0f°
-  = اج سمت الراس %.0f°
+  = اج نصف النہار %.0f°
 [1159] e.g. women's entrance, parking
   = جیویں زنانیاں دا دروازہ، پارکنگ
 [1160] from %@

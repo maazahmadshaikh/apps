@@ -12,7 +12,7 @@
   = مکہ تک %@ کلومیٹر
 [7] %@ lit · %@ days old
   = ‏%1$@ روشن · %2$@ دناں دا
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = ‏%@ دا ویلا
 [9] %@ · Ramadan
   = ‏%@ · رمضان
@@ -148,7 +148,7 @@
 [74] Day of ʿArafah
   = عرفہ دا دن
 [75] Daylight
-  = دن دا چانن
+  = دن دی لمبائی
 [76] Days of Tashriq
   = ایامِ تشریق
 [77] Delete
@@ -170,7 +170,7 @@
 [85] Download
   = ڈاؤن لوڈ کرو
 [86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
-  = دن وچ اگے پچھے جان لئی ڈائل تے انگل پھیرو۔ نقطے ہر نماز نوں سورج دے راہ تے اوہدی تھاں تے وکھاندے نیں؛ سب توں اُچا نقطہ سمت الراس (عروج) اے، تے ظہر اوہدے بالکل بعد شروع ہوندی اے۔
+  = دن وچ اگے پچھے جان لئی ڈائل تے انگل پھیرو۔ نقطے ہر نماز نوں سورج دے راہ تے اوہدی تھاں تے وکھاندے نیں؛ سب توں اُچا نقطہ نصف النہار (عروج) اے، تے ظہر اوہدے بالکل بعد شروع ہوندی اے۔
 [87] Dubai (UAE)
   = دبئی (متحدہ عرب امارات)
 [88] Duha
@@ -190,7 +190,7 @@
 [95] Excused
   = عذر
 [96] Excused (to make up)
-  = معذوری (قضا کرنی اے)
+  = عذر (قضا کرنی اے)
 [97] Fajr
   = فجر
 [98] Fajr 15°, Isha 15°
@@ -222,7 +222,7 @@
 [111] Fajr 20°, Isha 18°
   = فجر ۲۰°، عشاء ۱۸°
 [112] Fajr and Isha never cross the midpoint of the night
-  = فجر تے عشاء کدے وی ادھی رات توں اگے نئیں جاندیاں
+  = فجر ادھی رات توں پہلاں نئیں، عشاء ادھی رات توں بعد نئیں
 [113] Fajr angle
   = فجر دا زاویہ
 [114] Fajr ends at sunrise
@@ -230,7 +230,7 @@
 [115] Fajr no earlier than the last seventh; Isha no later than the first seventh
   = فجر رات دے اخیرلے ستویں حصے توں پہلاں نئیں؛ عشاء پہلے ستویں حصے توں بعد نئیں
 [116] Fajr precaution
-  = فجر وچ احتیاط
+  = فجر وچ احتیاطی دیر
 [117] Fajr time
   = فجر دا ویلا
 [118] Farḍ
@@ -394,7 +394,7 @@
 [197] Missed
   = رہ گئی
 [198] Missed, no make-up owed
-  = رہ گئی، قضا نہیں
+  = رہ گئی، قضا لازم نئیں
 [199] Moonsighting Committee
   = ‏Moonsighting Committee
 [200] More
@@ -404,7 +404,7 @@
 [202] Most virtuous days of the year
   = ورھے دے سب توں فضیلت والے دن
 [203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
-  = کسے وی ویلے سورج کتھے اے ویکھن لئی پوائنٹر نوں ڈائل اُتے پھیرو۔ سب توں اُچا نقطہ سمت الراس (عروج) اے؛ ظہر اوہدے بالکل بعد شروع ہوندی اے۔
+  = کسے وی ویلے سورج کتھے اے ویکھن لئی پوائنٹر نوں ڈائل اُتے پھیرو۔ سب توں اُچا نقطہ نصف النہار (عروج) اے؛ ظہر اوہدے بالکل بعد شروع ہوندی اے۔
 [204] Mubāhala
   = مباہلہ
 [205] Muharram
@@ -454,7 +454,7 @@
 [227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
   = ایس سیٹ دی اک سورت، المؤمنون (۲۳)، Assabile توں اے تے GitHub اُتے Urooj دی کاپی توں چلدی اے۔
 [228] One-seventh above 48°, middle of the night below
-  = ۴۸° توں اُتے ستواں حصہ، تھلے ادھی رات
+  = ۴۸° توں اُتے رات دا ستواں حصہ، تھلے ادھی رات
 [229] One-seventh of the night
   = رات دا ستواں حصہ
 [230] Passing of the Prophet ﷺ
@@ -474,7 +474,7 @@
 [237] Prayed in congregation
   = جماعت نال پڑھی
 [238] Prayed late (qadaʾ)
-  = دیر نال پڑھی (قضا)
+  = قضا پڑھی
 [239] Prayed on time
   = ویلے سر پڑھی
 [240] Prayer Tracker
@@ -568,11 +568,11 @@
 [284] Settings
   = سیٹنگاں
 [285] Shadow = 2× object (later Asr)
-  = پرچھاواں = چیز دا ۲× (عصر بعد وچ)
+  = پرچھاواں = ۲ مثل (بعد والی عصر)
 [286] Shafiʿi
   = شافعی
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
-  = شافعی، مالکی، حنبلی: پرچھاواں = چیز دا ۱×
+  = شافعی، مالکی، حنبلی: پرچھاواں = ۱ مثل
 [288] Shawwal
   = شوال
 [289] Shaʿban
@@ -623,7 +623,7 @@
   = سورج چڑھنا
 [312] Sunset
   = سورج ڈُبنا
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = ساتھ دیو
 [314] Surahs
   = سورتاں
@@ -640,7 +640,7 @@
 [320] The Prayer in Jaʿfari Practice
   = جعفری فقہ وچ نماز
 [321] The Quran text could not be loaded.
-  = قرآن دی لکھت لوڈ نہیں ہو سکی۔
+  = قرآن دی لکھت لوڈ نئیں ہو سکی۔
 [322] The Sun
   = سورج
 [323] The download didn't finish. Check your connection and try again.
@@ -722,7 +722,7 @@
 [361] Which school (madhhab) do you follow?
   = تسیں کہڑے فقہی مسلک (مذہب) دی پیروی کردے او؟
 [362] Which tradition do you follow?
-  = تسی کہڑے مسلک دی پیروی کردے او؟
+  = تسیں کہڑے مسلک دی پیروی کردے او؟
 [363] Witr
   = وتر
 [364] Witr is listed for those who make it up; schools differ on whether it is required.
@@ -740,7 +740,7 @@
 [370] Your school
   = تہاڈا مسلک
 [371] Zenith
-  = سمت الراس
+  = نصف النہار
 [372] at %@
   = ‏%@ تے
 [373] in %lld days
@@ -774,7 +774,7 @@
   = ‏%@ سالانہ · ٹبر دے ۶ جیاں تک
 [387] %@ adhan
   = ‏%@ دی اذان
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = ‏%@ کنی دیر بعد
 [389] %@ after sunrise
   = سورج چڑھن توں %@ بعد
@@ -799,7 +799,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = اج %1$@ %2$@ تے اے۔ %3$@ وچ اقامت %4$@ تے اے۔
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = ‏%@۔ ۴۸° عرض بلد توں اُتے، گرمیاں وچ فجر تے عشاء دی شفق غائب ہو سکدی اے؛ اُچے عرض بلد دا اصول ایہناں ویلیاں نوں مناسب رکھدا اے۔
+  = ‏%@۔ ۴۸° عرض بلد توں اُتے، گرمیاں وچ شفق ساری رات رہ سکدی اے؛ اُچے عرض بلد دا اصول فجر تے عشاء دے ویلیاں نوں مناسب رکھدا اے۔
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = ‏%@۔ تہاڈے Mac تے حساب لایا گیا اے؛ تہاڈی مسیت دے ٹائم ٹیبل وچ کجھ منٹاں دا فرق ہو سکدا اے۔
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -843,7 +843,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = ایہناں دناں وچوں %lld لنگھ چکے نیں یاں دو مہینیاں توں ودھ اگے نیں، ایس لئی ایہہ نئیں رکھے جان گے۔
 [422] %lld on time, %lld late, %lld missed
-  = ‏%lld ویلے سر، %lld دیر نال، %lld رہ گئیاں
+  = ‏%lld ویلے سر، %lld قضا پڑھیاں، %lld رہ گئیاں
 [423] %lld other events (talks, classes and the like) were left out.
   = ‏%lld ہور پروگرام (بیان، کلاساں تے ایہو جہے) چھڈ دتے گئے۔
 [424] %lld parts
@@ -901,7 +901,7 @@
 [450] About this text
   = ایس لکھت بارے
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = ۴۸° عرض بلد توں اُتے گرمیاں وچ فجر تے عشاء دی شفق غائب ہو سکدی اے؛ اُچے عرض بلد دا اصول ایہناں ویلیاں نوں مناسب رکھدا اے۔
+  = ۴۸° عرض بلد توں اُتے گرمیاں وچ شفق ساری رات رہ سکدی اے؛ اُچے عرض بلد دا اصول فجر تے عشاء دے ویلیاں نوں مناسب رکھدا اے۔
 [452] Accent colours for the app, the widgets and Apple Watch.
   = ایپ، وجیٹاں تے Apple Watch لئی خاص رنگ۔
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1093,7 +1093,7 @@
 [546] Clear
   = صاف کرو
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = نماز نوں پڑھی ہوئی نشان لان لئی کسے دائرے تے کلک کرو، یاں جماعت، دیر یاں رہ گئی لئی اوہدا مینیو کھولو۔ Mac اپنا وکھرا ریکارڈ رکھدا اے؛ iPhone نال سنک کرن لئی iCloud چاہیدا اے، جیہڑا پیسیاں والی ڈویلپر ممبرشپ نال ملدا اے۔
+  = نماز نوں پڑھی ہوئی نشان لان لئی کسے دائرے تے کلک کرو، یاں “جماعت نال”، “قضا پڑھی” یاں “رہ گئی” لئی اوہدا مینیو کھولو۔ Mac اپنا وکھرا ریکارڈ رکھدا اے؛ iPhone نال سنک کرن لئی iCloud چاہیدا اے، جیہڑا پیسیاں والی ڈویلپر ممبرشپ نال ملدا اے۔
 [548] Closest matches
   = سب توں نیڑے دے نتیجے
 [549] Collapsed
@@ -1127,7 +1127,7 @@
 [563] Count
   = گِنو
 [564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
-  = ٹریکر وچ رہ گئیاں دے طور تے نشان لگیاں نمازاں پچھلے دن تک گندا اے۔ ہر نماز اک وار جڑدی اے۔
+  = ٹریکر وچ رہ گئیاں دے طور تے نشان لگیاں نمازاں دی پچھلے دن تک گنتی کردا اے۔ ہر نماز اک وار جڑدی اے۔
 [565] Current
   = موجودہ
 [566] Current streak
@@ -1291,7 +1291,7 @@
   = ‏%lld دن مفت، فیر %@ سالانہ۔
 [645] Friday: Sūrat al-Kahf
   = جمعہ: سورۃ الکہف
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = مدت
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = ‏Urooj لئی فل سکرین الارم بند نیں، ایس لئی الارم صرف اطلاع وانگوں دسدا اے۔ اجازت دیو
@@ -1368,4 +1368,4 @@
 [683] Importing your own adhan recording is available on the iPhone.
   = اپنی اذان دی ریکارڈنگ امپورٹ کرن دی سہولت iPhone تے اے۔
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = اردو وچ عروج دا مطلب سمت الراس اے، یعنی سورج دا سب توں اُچا نقطہ۔ ظہر زوال تے شروع ہوندی اے، جدوں سورج اوس چوٹی توں لنگھ جاندا اے، ایس لئی “عروج و زوال” اوس لمحے دا ناں اے جیہڑا اک نماز دا ویلا مقرر کردا اے۔ ایس لفظ دا مطلب اُتے چڑھنا وی اے، تے ایہدی جڑ معراج والی اے، اوہ رات دا سفر جیہدے وچ پنج ویلے دیاں نمازاں فرض ہوئیاں۔
+  = اردو وچ عروج دا مطلب نصف النہار اے، یعنی دن وچ سورج دا سب توں اُچا نقطہ۔ ظہر زوال تے شروع ہوندی اے، جدوں سورج اوس چوٹی توں لنگھ جاندا اے، ایس لئی “عروج و زوال” اوس لمحے دا ناں اے جیہڑا اک نماز دا ویلا مقرر کردا اے۔ ایس لفظ دا مطلب اُتے چڑھنا وی اے، تے ایہدی جڑ معراج والی اے، اوہ رات دا سفر جیہدے وچ پنج ویلے دیاں نمازاں فرض ہوئیاں۔

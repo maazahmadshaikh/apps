@@ -4,7 +4,7 @@ Urooj is a free prayer times app for Muslims, on phones, watches and the web. Yo
 
 ## Read
 
-Open both files of the language and read every entry. In them, `[12]` is the entry's number, the text after it is the English, `(note: …)` is a hint for translators, and the lines below are the translation. `one:`, `few:`, `other:` and so on are plural forms. If you can't open a file or see only part of it, say exactly which part and stop. Never review from memory.
+Open both files of the language and read every entry. In them, `[12]` is the entry's number, the text after it is the English, `(note: …)` is a hint for translators, `(where it is used: …)` says what a short label means on the screen and is always right, and the lines below are the translation. `one:`, `few:`, `other:` and so on are plural forms. If you can't open a file or see only part of it, say exactly which part and stop. Never review from memory.
 
 The app's code and web pages are in the same repository (`urooj-web/src`). Look there when a short label could mean two things.
 

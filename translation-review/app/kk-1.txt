@@ -12,7 +12,7 @@
   = Меккеге дейін %@ км
 [7] %@ lit · %@ days old
   = Жарығы %1$@ · жасы %2$@ күн
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@ уақыты
 [9] %@ · Ramadan
   = %@ · Рамазан
@@ -221,7 +221,7 @@
 [111] Fajr 20°, Isha 18°
   = Таң 20°, Құптан 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Таң мен Құптан ешқашан түннің ортасынан аспайды
+  = Таң түннің ортасынан бұрын емес, Құптан одан кейін емес
 [113] Fajr angle
   = Таң бұрышы
 [114] Fajr ends at sunrise
@@ -393,7 +393,7 @@
 [197] Missed
   = Оқылмады
 [198] Missed, no make-up owed
-  = Оқылмады, қазасы жоқ
+  = Оқылмады, қазасын өтеу міндет емес
 [199] Moonsighting Committee
   = Moonsighting Committee
 [200] More
@@ -473,7 +473,7 @@
 [237] Prayed in congregation
   = Жамағатпен оқылды
 [238] Prayed late (qadaʾ)
-  = Кешігіп оқылды (қаза)
+  = Қазасы өтелді
 [239] Prayed on time
   = Уақытында оқылды
 [240] Prayer Tracker
@@ -567,11 +567,11 @@
 [284] Settings
   = Параметрлер
 [285] Shadow = 2× object (later Asr)
-  = Көлеңке = заттың 2× (кейінгі екінті)
+  = Көлеңке = 2× зат биіктігі (кейінгі екінті)
 [286] Shafiʿi
   = Шафиғи
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
-  = Шафиғи, Мәлики, Ханбали: көлеңке = заттың 1×
+  = Шафиғи, Мәлики, Ханбали: көлеңке = 1× зат биіктігі
 [288] Shawwal
   = Шәууәл
 [289] Shaʿban
@@ -599,7 +599,7 @@
 [300] Suhoor ends
   = Сәресі аяқталады
 [301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
-  = Есептеу параметрлеріңізге сәйкес сәресі Таңда аяқталады, ауызашар Ақшамда болады. Рамазанның басы мен соңы һижри күнтізбесі бойынша анықталады; қауымыңыздың ай көруіне сәйкестендіру үшін оны Параметрлерде түзетіңіз.
+  = Есептеу параметрлеріңізге сәйкес сәресі Таң уақыты кіргенде аяқталады, ауызашар Ақшам уақытында болады. Рамазанның басы мен соңы һижри күнтізбесі бойынша анықталады; қауымыңыздың ай көруіне сәйкестендіру үшін оны Параметрлерде түзетіңіз.
 [302] Sun
   = Күн
 [303] Sun %.0f degrees above the horizon. %@.
@@ -622,7 +622,7 @@
   = Күн шығуы
 [312] Sunset
   = Күн батуы
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Қолдау
 [314] Surahs
   = Сүрелер
@@ -725,7 +725,7 @@
 [363] Witr
   = Үтір
 [364] Witr is listed for those who make it up; schools differ on whether it is required.
-  = Үтір оны қаза етушілер үшін көрсетілген; оның уәжіп екендігі туралы мәзһабтар әртүрлі пікірде.
+  = Үтір намазы оның қазасын өтейтіндер үшін көрсетілген; оны өтеудің міндеттілігі туралы мәзһабтардың пікірі әртүрлі.
 [365] Wudu and Tayammum
   = Дәрет және тәйәммум
 [366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
@@ -772,7 +772,7 @@
   = Жылына %@ · 6 отбасы мүшесіне дейін
 [387] %@ adhan
   = %@ азаны
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ (минуттан кейін)
 [389] %@ after sunrise
   = Күн шыққаннан кейін %@ өткенде
@@ -797,7 +797,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = Бүгін %1$@ уақыты — %2$@. Қамат (%3$@): %4$@.
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = %@. 48° ендіктен жоғары жерлерде жазда Таң мен Құптанның іңірі білінбей қалуы мүмкін; жоғары ендік ережесі бұл уақыттарды қисынды шекте ұстайды.
+  = %@. 48° ендіктен жоғары жерлерде жазда Таң мен Құптан уақытын белгілейтін аспан белгілері байқалмауы мүмкін; жоғары ендік ережесі бұл уақыттарды қисынды шекте ұстайды.
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = %@. Mac құрылғыңызда есептелді; мешітіңіздің кестесі бірнеше минутқа өзгеше болуы мүмкін.
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -823,7 +823,7 @@
 [412] %lld m away
   = %lld м қашықта
 [413] %lld min after Fajr begins
-  = Таң кіргеннен кейін %lld мин өткенде
+  = Таң уақыты кіргеннен кейін %lld мин өткенде
 [414] %lld min after Maghrib
   = Ақшамнан %lld мин кейін
 [415] %lld min after sunrise
@@ -841,7 +841,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = Бұл күндердің ішінде %lld күн өткен немесе екі айдан астам алда, сондықтан олар сақталмайды.
 [422] %lld on time, %lld late, %lld missed
-  = Уақытында: %lld, кешігіп: %lld, оқылмады: %lld
+  = Уақытында: %lld, қазасы өтелді: %lld, оқылмады: %lld
 [423] %lld other events (talks, classes and the like) were left out.
   = Басқа %lld іс-шара (уағыздар, сабақтар т.б.) қосылмады.
 [424] %lld parts
@@ -899,7 +899,7 @@
 [450] About this text
   = Бұл мәтін туралы
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = 48° ендіктен жоғары жазда Таң мен Құптан іңірі жоғалуы мүмкін; жоғары ендік ережесі бұл уақыттарды қисынды етіп сақтайды.
+  = 48° ендіктен жоғары жерлерде жазда Таң мен Құптан уақытын белгілейтін аспан белгілері байқалмауы мүмкін; жоғары ендік ережесі бұл уақыттарды қисынды шекте ұстайды.
 [452] Accent colours for the app, the widgets and Apple Watch.
   = Қолданба, виджеттер және Apple Watch үшін акцент түстері.
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -935,7 +935,7 @@
 [468] Adjustment
   = Түзету
 [469] After Fajr begins
-  = Таң кіргеннен кейін
+  = Таң уақыты кіргеннен кейін
 [470] After prayer
   = Намаздан кейін
 [471] Alarm
@@ -1005,7 +1005,7 @@
 [503] Asr at %.2f×
   = Екінті %.2f× кезінде
 [504] Asr begins at %@.
-  = Екінті басталу уақыты: %@.
+  = Екінтінің басталу уақыты: %@.
 [505] Astaghfirullah
   = Астағфируллаһ
 [506] At a glance
@@ -1091,7 +1091,7 @@
 [546] Clear
   = Тазалау
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = Намазды оқылды деп белгілеу үшін шеңберді басыңыз немесе жамағатпен, кешігіп не оқылмады деп белгілеу үшін оның мәзірін ашыңыз. Mac өз журналын жүргізеді; iPhone-мен синхрондау үшін ақылы әзірлеуші мүшелігімен бірге берілетін iCloud қажет.
+  = Намазды оқылды деп белгілеу үшін шеңберді басыңыз немесе жамағатпен оқылды, қазасы өтелді не оқылмады деп белгілеу үшін оның мәзірін ашыңыз. Mac өз журналын жүргізеді; iPhone-мен синхрондау үшін ақылы әзірлеуші мүшелігімен бірге берілетін iCloud қажет.
 [548] Closest matches
   = Ең жақын нәтижелер
 [549] Collapsed
@@ -1288,7 +1288,7 @@
   = %lld күн тегін, кейін жылына %@.
 [645] Friday: Sūrat al-Kahf
   = Жұма: «Кәһф» сүресі
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Кезең
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Urooj үшін толық экранды оятқыштар өшірулі, сондықтан оятқыш тек хабарландыру ретінде көрсетіледі. Рұқсат беру
@@ -1347,9 +1347,9 @@
 [674] I testify that there is no god but Allah.
   = Алладан басқа құдай жоқ екеніне куәлік етемін.
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
-  = Әлидің мүміндердің әміршісі және Алланың уәлиі екеніне куәлік етемін.
+  = Әлидің мүміндердің әміршісі және Алланың орынбасары екеніне куәлік етемін.
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
-  = Ибн Таймия, Ибн Баз және Ибн Усаймин уақыты өткенше әдейі қалдырылған намаз қаза етілмейді деп санаған: адам тәубе етіп, нәпіл намазды көбейтеді. Ұйықтап қалу немесе ұмытып кету себебінен қалған намаз қаза етіледі. Өзіңіз ұстанатын көзқарас бойынша қазасын өтеуге міндетті намаздарды ғана есептеңіз.
+  = Ибн Таймия, Ибн Баз және Ибн Усаймин уақыты өткенше әдейі қалдырылған намаздың қазасы өтелмейді деп санаған: адам тәубе етіп, нәпіл намазды көбейтеді. Ұйықтап қалу немесе ұмытып кету себебінен қалған намаздың қазасы өтеледі. Өзіңіз ұстанатын көзқарас бойынша қазасын өтеуге міндетті намаздарды ғана есептеңіз.
 [677] Idgham with ghunnah
   = Ғунналы идғам
 [678] Idgham without ghunnah

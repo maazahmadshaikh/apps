@@ -12,7 +12,7 @@
   = %@ km deri në Mekë
 [7] %@ lit · %@ days old
   = %1$@ e ndriçuar · %2$@ ditë e vjetër
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@ – vakti
 [9] %@ · Ramadan
   = %@ · Ramazan
@@ -222,7 +222,7 @@
 [111] Fajr 20°, Isha 18°
   = Sabahu 20°, jacia 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Sabahu dhe jacia nuk e kalojnë kurrë mesin e natës
+  = Sabahu jo para mesit të natës, jacia jo pas tij
 [113] Fajr angle
   = Këndi i sabahut
 [114] Fajr ends at sunrise
@@ -394,7 +394,7 @@
 [197] Missed
   = I lënë
 [198] Missed, no make-up owed
-  = I lënë, pa kaza
+  = I lënë, nuk kërkohet kaza
 [199] Moonsighting Committee
   = Moonsighting Committee
 [200] More
@@ -474,7 +474,7 @@
 [237] Prayed in congregation
   = U fal me xhemat
 [238] Prayed late (qadaʾ)
-  = U fal me vonesë (kaza)
+  = U fal kaza
 [239] Prayed on time
   = U fal në kohë
 [240] Prayer Tracker
@@ -568,7 +568,7 @@
 [284] Settings
   = Cilësimet
 [285] Shadow = 2× object (later Asr)
-  = Hija = 2× objekti (ikindia më vonë)
+  = Hija = 2× objekti (ikindia e mëvonshme)
 [286] Shafiʿi
   = Shafii
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
@@ -623,7 +623,7 @@
   = Lindja e diellit
 [312] Sunset
   = Perëndimi i diellit
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Mbështetni
 [314] Surahs
   = Suret
@@ -726,7 +726,7 @@
 [363] Witr
   = Vitri
 [364] Witr is listed for those who make it up; schools differ on whether it is required.
-  = Vitri është renditur për ata që e bëjnë kaza; medhhebet ndryshojnë nëse është i detyrueshëm.
+  = Vitri është renditur për ata që e bëjnë kaza; medhhebet kanë mendime të ndryshme nëse kjo është e detyrueshme.
 [365] Wudu and Tayammum
   = Abdesti dhe tejemumi
 [366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
@@ -774,7 +774,7 @@
   = %@ në vit · deri në 6 anëtarë të familjes
 [387] %@ adhan
   = %@ – ezani
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ më vonë
 [389] %@ after sunrise
   = %@ pas lindjes së diellit
@@ -799,7 +799,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = Sot %1$@ është në %2$@. Ikameti te %3$@ është në %4$@.
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = %@. Mbi gjerësinë gjeografike 48°, muzgu i sabahut dhe i jacisë mund të zhduket në verë; rregulli për gjerësi të larta i mban këto vakte të arsyeshme.
+  = %@. Mbi gjerësinë gjeografike 48°, në verë mund të mungojnë shenjat e agimit dhe të muzgut që përcaktojnë sabahun dhe jacinë; rregulli për gjerësi të larta i mban këto vakte brenda kufijve të arsyeshëm.
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = %@. Llogaritur në Mac-un tuaj; takvimi i xhamisë suaj mund të ndryshojë me disa minuta.
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -844,7 +844,7 @@
   one: %lld nga këto ditë është në të kaluarën ose më shumë se dy muaj përpara dhe nuk do të ruhet.
   other: %lld nga këto ditë janë në të kaluarën ose më shumë se dy muaj përpara dhe nuk do të ruhen.
 [422] %lld on time, %lld late, %lld missed
-  = Në kohë: %lld, me vonesë: %lld, të lëna: %lld
+  = Në kohë: %lld, të falura kaza: %lld, të lëna: %lld
 [423] %lld other events (talks, classes and the like) were left out.
   one: %lld ngjarje tjetër (ligjërata, mësime e të ngjashme) u la jashtë.
   other: %lld ngjarje të tjera (ligjërata, mësime e të ngjashme) u lanë jashtë.
@@ -905,7 +905,7 @@
 [450] About this text
   = Rreth këtij teksti
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = Mbi gjerësinë 48°, muzgu i sabahut dhe i jacisë mund të zhduket në verë; rregulli për gjerësi të larta i mban këto vakte të arsyeshme.
+  = Mbi gjerësinë gjeografike 48°, në verë mund të mungojnë shenjat e agimit dhe të muzgut që përcaktojnë sabahun dhe jacinë; rregulli për gjerësi të larta i mban këto vakte brenda kufijve të arsyeshëm.
 [452] Accent colours for the app, the widgets and Apple Watch.
   = Ngjyra theksi për aplikacionin, widget-et dhe Apple Watch.
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1097,7 +1097,7 @@
 [546] Clear
   = Pastro
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = Klikoni një rreth për ta shënuar një namaz si të falur, ose hapni menynë e tij për me xhemat, me vonesë ose të lënë. Mac-u mban regjistrin e vet; sinkronizimi me iPhone-in kërkon iCloud, që vjen me anëtarësimin me pagesë si zhvillues.
+  = Klikoni një rreth për ta shënuar një namaz si të falur, ose hapni menynë e tij për opsionet: me xhemat, i falur kaza ose i lënë. Mac-u mban regjistrin e vet; sinkronizimi me iPhone-in kërkon iCloud, që vjen me anëtarësimin me pagesë si zhvillues.
 [548] Closest matches
   = Përputhjet më të afërta
 [549] Collapsed
@@ -1294,7 +1294,7 @@
   = Falas për %lld ditë, pastaj %@ në vit.
 [645] Friday: Sūrat al-Kahf
   = E premte: Sureja El-Kehf
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Periudha
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Alarmet në ekran të plotë janë të çaktivizuara për Urooj, prandaj alarmi shfaqet vetëm si njoftim. Lejoji
@@ -1353,7 +1353,7 @@
 [674] I testify that there is no god but Allah.
   = Dëshmoj se nuk ka zot tjetër përveç Allahut.
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
-  = Dëshmoj se Aliu është Prijësi i besimtarëve dhe veliu i Allahut.
+  = Dëshmoj se Aliu është Prijësi i besimtarëve dhe mëkëmbësi i Allahut.
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
   = Ibn Tejmije, Ibn Baz dhe Ibn Uthejmin mendonin se namazi i lënë qëllimisht derisa t'i kalojë koha nuk falet kaza: njeriu pendohet dhe fal më shumë namaze nafile. Namazi i humbur për shkak të gjumit ose harresës falet kaza. Numëroni vetëm namazet që jeni të detyruar t'i falni kaza sipas mendimit që ndiqni.
 [677] Idgham with ghunnah

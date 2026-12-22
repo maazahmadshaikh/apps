@@ -71,7 +71,7 @@
 [720] Last day
   = आख़िरी दिन
 [721] Late
-  = देर से
+  = क़ज़ा पढ़ी
 [722] Leave a tip
   = टिप दें
 [723] Leave for %@
@@ -215,7 +215,7 @@
 [792] Najaf
   = नजफ़
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = नजफ़, लेवा या तेहरान के तरीक़े, लाली के बाद मग़रिब, आधी रात और इमसाक
+  = नजफ़, लेवा या तेहरान के तरीक़े, मशरिक़ की लाली ख़त्म होने के बाद मग़रिब, आधी रात और इमसाक
 [794] Name
   = नाम
 [795] Nearby
@@ -239,7 +239,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = दिन की तारीख़ें नहीं मिलीं, इसलिए पंक्तियों को महीने की 1, 2, 3 … तारीख़ माना गया है।
 [805] No make-up
-  = क़ज़ा नहीं
+  = क़ज़ा लाज़िम नहीं
 [806] No masjids found nearby on Apple Maps.
   = Apple Maps पर आस-पास कोई मस्जिद नहीं मिली।
 [807] No masjids found.
@@ -384,14 +384,14 @@
   = इस जगह और तारीख़ के लिए नमाज़ के वक़्त का हिसाब नहीं लग सका।
 [877] Prayer times provided by Masjidbox
   = नमाज़ के वक़्त Masjidbox की तरफ़ से
-[878] Prayer times through %@
-  = %@ तक नमाज़ के वक़्त
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = पूरे %@ के नमाज़ के वक़्त
 [879] Prayer times – %@
   = नमाज़ के वक़्त – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = नमाज़ के वक़्त, सूरज का रास्ता और क़िबला, सबका हिसाब आपके Mac पर।
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = ट्रैकर में “छूट गई, क़ज़ा नहीं” के तौर पर दर्ज नमाज़ें यहाँ नहीं जुड़तीं।
+  = ट्रैकर में “छूट गई, क़ज़ा लाज़िम नहीं” के तौर पर दर्ज नमाज़ें यहाँ नहीं जुड़तीं।
 [882] Prayers on these days are not counted as missed.
   = इन दिनों की नमाज़ें छूटी हुई नहीं गिनी जातीं।
 [883] Preset
@@ -429,7 +429,7 @@
 [899] Reminders
   = रिमाइंडर
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = दोनों नमाज़ों के रिमाइंडर ज़ुहर और मग़रिब पर आते हैं।
+  = ज़ुहर के वक़्त ज़ुहर और अस्र का, और मग़रिब के वक़्त मग़रिब और इशा का रिमाइंडर आता है।
 [901] Remove
   = हटाएँ
 [902] Remove masjid
@@ -548,8 +548,8 @@
   = गिनती शुरू करें
 [959] Start excused days
   = उज़्र के दिन शुरू करें
-[960] Starts in
-  = शुरू होने में
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = शुरू का महीना
 [961] Startup
   = स्टार्टअप
 [962] Statistics
@@ -629,7 +629,7 @@
 [999] Tajweed colours
   = तजवीद के रंग
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = नमाज़ दर्ज करने के लिए गोले पर टैप करें; जमात, देर से या छूटी हुई के लिए दबाकर रखें। ट्रैकर आपकी Apple Watch से सिंक होता है।
+  = नमाज़ दर्ज करने के लिए गोले पर टैप करें; “जमात से”, “क़ज़ा पढ़ी” या “छूट गई” के लिए दबाकर रखें। ट्रैकर आपकी Apple Watch से सिंक होता है।
 [1001] Tap an extra to try it for 30 seconds.
   = किसी एक्स्ट्रा को 30 सेकंड आज़माने के लिए उस पर टैप करें।
 [1002] Tap anywhere to count

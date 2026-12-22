@@ -11,8 +11,8 @@
 [6] %@ km to Makkah
   = %@ km jusqu’à La Mecque
 [7] %@ lit · %@ days old
-  = %1$@ éclairée · âgée de %2$@ jours
-[8] %@ time
+  = Éclairée à %1$@ · âge : %2$@ j
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = Heure de %@
 [9] %@ · Ramadan
   = %@ · Ramadan
@@ -51,7 +51,7 @@
 [25] Add missed prayers from my tracker (%lld)
   = Ajouter les prières manquées de mon suivi (%lld)
 [26] Add one
-  = Ajouter un
+  = Augmenter de 1
 [27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
   = Ajoute les prières marquées comme manquées dans votre suivi, jusqu’à hier. Chacune n’est ajoutée qu’une fois.
 [28] Adjust times (minutes)
@@ -224,7 +224,7 @@
 [111] Fajr 20°, Isha 18°
   = Fajr 20°, Icha 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Fajr et Icha ne dépassent jamais le milieu de la nuit
+  = Fajr jamais avant le milieu de la nuit, Icha jamais après
 [113] Fajr angle
   = Angle de Fajr
 [114] Fajr ends at sunrise
@@ -286,7 +286,7 @@
 [142] Imsak
   = Imsak
 [143] In congregation
-  = En congrégation
+  = En assemblée
 [144] Include Shia guides
   = Inclure les guides chiites
 [145] Include Sunni guides
@@ -302,7 +302,7 @@
 [150] Islamic midnight
   = Minuit islamique
 [151] It is time for %1$@ (%2$@).
-  = C’est l’heure de %1$@ (%2$@).
+  = C’est l’heure de prier : %1$@ (%2$@).
 [152] Jaʿfari
   = Jaʿfarite
 [153] Jumada al-Akhirah
@@ -318,7 +318,7 @@
 [158] Karachi (Islamic Sciences)
   = Karachi (Sciences islamiques)
 [159] Keep count of prayers and fasts owed from the past.
-  = Tenez le compte des prières et des jeûnes dus du passé.
+  = Tenez le compte des prières et des jeûnes qu’il vous reste à rattraper.
 [160] Kuwait
   = Koweït
 [161] Language
@@ -396,7 +396,7 @@
 [197] Missed
   = Manquée
 [198] Missed, no make-up owed
-  = Manquée, sans rattrapage
+  = Manquée, rattrapage non requis
 [199] Moonsighting Committee
   = Moonsighting Committee
 [200] More
@@ -428,7 +428,7 @@
 [213] New moon
   = Nouvelle lune
 [214] Next
-  = Suivante
+  = Suivant
 [215] Next prayer
   = Prochaine prière
 [216] Next surah
@@ -446,7 +446,7 @@
 [222] Not in this recitation
   = Absent de cette récitation
 [223] Not logged
-  = Non enregistrée
+  = Aucun enregistrement
 [224] Notes
   = Notes
 [225] On this device
@@ -474,9 +474,9 @@
 [236] Polar night: the sun doesn't rise
   = Nuit polaire : le soleil ne se lève pas
 [237] Prayed in congregation
-  = Accomplie en congrégation
+  = Accomplie en assemblée
 [238] Prayed late (qadaʾ)
-  = Accomplie en retard (qadaʾ)
+  = Rattrapée (qadaʾ)
 [239] Prayed on time
   = Accomplie à l’heure
 [240] Prayer Tracker
@@ -536,7 +536,7 @@
 [267] Remove bookmark
   = Supprimer le signet
 [268] Remove one
-  = Retirer un
+  = Diminuer de 1
 [269] Repeat %lld times
   = Répéter %lld fois
 [270] Report an error in the translation
@@ -606,9 +606,9 @@
 [302] Sun
   = Soleil
 [303] Sun %.0f degrees above the horizon. %@.
-  = Soleil à %1$.0f degrés au-dessus de l’horizon. %2$@.
+  = Soleil à %1$.0f° au-dessus de l’horizon. %2$@.
 [304] Sun %.0f degrees below the horizon. %@.
-  = Soleil à %1$.0f degrés sous l’horizon. %2$@.
+  = Soleil à %1$.0f° sous l’horizon. %2$@.
 [305] Sun at its zenith (zawāl)
   = Soleil au zénith (zawāl)
 [306] Sunnah after
@@ -625,7 +625,7 @@
   = Lever du soleil
 [312] Sunset
   = Coucher du soleil
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Soutenir
 [314] Surahs
   = Sourates
@@ -664,7 +664,7 @@
 [331] This device has no compass. Face %lld° from north.
   = Cet appareil n’a pas de boussole. Orientez-vous à %lld° du nord.
 [332] Times are computed on your device from the sun's position. For congregational prayers, follow your masjid's timetable.
-  = Les heures sont calculées sur votre appareil à partir de la position du soleil. Pour les prières en congrégation, suivez l’horaire de votre mosquée.
+  = Les heures sont calculées sur votre appareil à partir de la position du soleil. Pour les prières en assemblée, suivez l’horaire de votre mosquée.
 [333] Times shown
   = Heures affichées
 [334] Timetable
@@ -765,7 +765,7 @@
 [381] %1$@ begins at %2$@.
   = %1$@ commence à %2$@.
 [382] %1$@ ends in %2$@ minutes
-  = %1$@ se termine dans %2$@ minutes
+  = %1$@ se termine dans %2$@ min
 [383] %1$@ in %2$@ min
   = %1$@ dans %2$@ min
 [384] %1$@ · %2$@ parts
@@ -775,8 +775,8 @@
 [386] %@ a year · up to 6 family members
   = %@ par an · jusqu’à 6 membres de la famille
 [387] %@ adhan
-  = Adhan de %@
-[388] %@ after
+  = Adhan pour %@
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ après
 [389] %@ after sunrise
   = %@ après le lever du soleil
@@ -785,7 +785,7 @@
 [391] %@ has no recording of this surah. Choose another reciter in Reading options.
   = %@ n’a pas d’enregistrement de cette sourate. Choisissez un autre récitateur dans Options de lecture.
 [392] %@ iqamah
-  = Iqama de %@
+  = Iqama pour %@
 [393] %@ iqamah %@
   = %1$@ iqama %2$@
 [394] %@ is at %@, in %@.
@@ -801,7 +801,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = Aujourd’hui, %1$@ est à %2$@. L’iqama à %3$@ est à %4$@.
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = %@. Au-delà de 48° de latitude, le crépuscule de Fajr et d’Icha peut disparaître en été ; la règle des hautes latitudes maintient ces heures raisonnables.
+  = %@. Au-delà de 48° de latitude, les signes crépusculaires qui permettent de déterminer les heures de Fajr et d’Icha peuvent disparaître en été. La règle des hautes latitudes permet alors de fixer des horaires raisonnables.
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = %@. Calculé sur votre Mac ; l’horaire de votre mosquée peut différer de quelques minutes.
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -848,7 +848,7 @@
   one: %lld de ces jours est passé ou se situe à plus de deux mois et ne sera pas conservé.
   other: %lld de ces jours sont passés ou se situent à plus de deux mois et ne seront pas conservés.
 [422] %lld on time, %lld late, %lld missed
-  = %lld à l’heure, %lld en retard, %lld manquées
+  = À l’heure : %lld · Rattrapées : %lld · Manquées : %lld
 [423] %lld other events (talks, classes and the like) were left out.
   one: %lld autre événement (conférence, cours, etc.) a été écarté.
   other: %lld autres événements (conférences, cours, etc.) ont été écartés.
@@ -870,7 +870,7 @@
   one: +%lld jour
   other: +%lld jours
 [431] +%lld minutes
-  = +%lld minutes
+  = +%lld min
 [432] -%lld days
   one: -%lld jour
   other: -%lld jours
@@ -905,13 +905,13 @@
 [447] A thank-you and a Supporter mark
   = Un remerciement et un badge Soutien
 [448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = Environ %1$@ km de %2$@. La question de savoir s’il faut raccourcir ou regrouper les prières en voyage, et comment, diffère selon les écoles ; suivez votre propre madhhab ou demandez à votre imam.
+  = Distance : environ %1$@ km depuis %2$@. En voyage, les règles concernant le raccourcissement et le regroupement des prières varient selon les écoles. Suivez votre madhhab ou consultez votre imam.
 [449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
-  = Environ %@ km de chez vous. La question de savoir s’il faut raccourcir ou regrouper les prières en voyage, et comment, diffère selon les écoles ; suivez votre propre madhhab ou demandez à votre imam.
+  = À environ %@ km de chez vous. En voyage, les règles concernant le raccourcissement et le regroupement des prières varient selon les écoles. Suivez votre madhhab ou consultez votre imam.
 [450] About this text
   = À propos de ce texte
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = Au-delà de 48° de latitude, le crépuscule de Fajr et d’Icha peut disparaître en été ; la règle des hautes latitudes maintient ces heures raisonnables.
+  = Au-delà de 48° de latitude, les signes crépusculaires qui permettent de déterminer les heures de Fajr et d’Icha peuvent disparaître en été. La règle des hautes latitudes permet alors de fixer des horaires raisonnables.
 [452] Accent colours for the app, the widgets and Apple Watch.
   = Des couleurs d’accentuation pour l’app, les widgets et l’Apple Watch.
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1053,7 +1053,7 @@
 [521] Between %lld and %lld.
   = Entre %lld et %lld.
 [522] Between clear and merged, with a held nasal sound.
-  = Entre clair et fusionné, avec un son nasal tenu.
+  = Entre la prononciation distincte et l’assimilation, avec un son nasal tenu.
 [523] By prayer
   = Par prière
 [524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
@@ -1103,7 +1103,7 @@
 [546] Clear
   = Effacer
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = Cliquez sur un cercle pour marquer une prière comme accomplie, ou ouvrez son menu pour « en congrégation », « en retard » ou « manquée ». Le Mac tient son propre journal ; la synchronisation avec votre iPhone nécessite iCloud, inclus dans l’abonnement développeur payant.
+  = Cliquez sur un cercle pour marquer une prière comme accomplie. Ouvrez son menu pour choisir « Accomplie en assemblée », « Rattrapée (qadaʾ) » ou « Manquée ». Le Mac tient son propre journal. La synchronisation avec votre iPhone nécessite iCloud, inclus dans l’abonnement développeur payant.
 [548] Closest matches
   = Résultats les plus proches
 [549] Collapsed
@@ -1115,7 +1115,7 @@
 [552] Columns
   = Colonnes
 [553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
-  = Le regroupement est permis dans le fiqh jaʿfarite ; accomplir chaque prière en son temps préférable est décrit comme meilleur.
+  = Le fiqh jaʿfarite autorise le regroupement des prières. Il est toutefois jugé préférable d’accomplir chaque prière au moment recommandé pour celle-ci.
 [554] Community sharing isn't switched on in this build.
   = Le partage communautaire n’est pas activé dans cette version.
 [555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
@@ -1216,7 +1216,7 @@
 [602] Event notifications
   = Notifications d’événements
 [603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
-  = Chaque référence de hadith a été vérifiée sur sa page Sunnah.com ; touchez une référence pour y lire le texte complet et son authentification.
+  = Chaque référence de hadith a été vérifiée sur Sunnah.com. Touchez une référence pour y lire le texte intégral du hadith et connaître son degré d’authenticité.
 [604] Every phrase uses this target. Swipe left or right on the phrase to change it.
   = Chaque formule utilise cet objectif. Balayez la formule vers la gauche ou la droite pour en changer.
 [605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
@@ -1236,8 +1236,8 @@
 [612] Export to Calendar…
   = Exporter vers Calendrier…
 [613] Exported %lld days of prayer times
-  one: %lld jour d’heures de prière exporté
-  other: %lld jours d’heures de prière exportés
+  one: Horaires de prière exportés pour %lld jour
+  other: Horaires de prière exportés pour %lld jours
 [614] Extra prayers
   = Prières supplémentaires
 [615] Extra widget designs
@@ -1287,13 +1287,13 @@
 [637] Fixed time
   = Heure fixe
 [638] Following your location keeps times correct when you travel.
-  = Suivre votre position garde les heures exactes lorsque vous voyagez.
+  = Le suivi de votre position permet de calculer les bonnes heures de prière en voyage.
 [639] Follows along ayah by ayah
   = Suit verset par verset
 [640] Font
   = Police
 [641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
-  = Pour les jours de règles ou de saignements post-natals, où les prières ne sont pas accomplies. Ils ne sont pas comptés parmi vos prières manquées et votre série continue. Enregistré sur cet appareil et dans sa sauvegarde, s’il en a une.
+  = Pour les jours de règles ou de saignements après l’accouchement, pendant lesquels vous ne priez pas. Les prières de ces jours ne sont pas comptées comme manquées et votre série continue. Ces données sont enregistrées sur cet appareil et dans sa sauvegarde, s’il en a une.
 [642] For now, that is Yasser al-Dosari's Taraweeh 1425.
   = Pour l’instant, il s’agit des tarawih de 1425 de Yasser al-Dosari.
 [643] Found
@@ -1302,7 +1302,7 @@
   = Gratuit pendant %lld jours, puis %@ par an.
 [645] Friday: Sūrat al-Kahf
   = Vendredi : sourate al-Kahf
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = Période
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Les alarmes plein écran sont désactivées pour Urooj : l’alarme s’affiche donc seulement comme notification. Les autoriser
@@ -1373,4 +1373,4 @@
 [680] Import recording…
   = Importer un enregistrement…
 [681] Imported %.0f seconds.
-  = %.0f secondes importées.
+  = Durée importée : %.0f s

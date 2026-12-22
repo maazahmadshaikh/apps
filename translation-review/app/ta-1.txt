@@ -12,7 +12,7 @@
   = மக்காவுக்கு %@ கி.மீ.
 [7] %@ lit · %@ days old
   = %1$@ ஒளிர்வு · %2$@ நாள் பிறை
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@ நேரம்
 [9] %@ · Ramadan
   = %@ · ரமளான்
@@ -223,7 +223,7 @@
 [111] Fajr 20°, Isha 18°
   = ஃபஜ்ர் 20°, இஷா 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = ஃபஜ்ரும் இஷாவும் இரவின் நடுப்புள்ளியை ஒருபோதும் தாண்டாது
+  = ஃபஜ்ர் இரவின் நடுப்புள்ளிக்கு முன் அல்ல, இஷா அதற்குப் பின் அல்ல
 [113] Fajr angle
   = ஃபஜ்ர் கோணம்
 [114] Fajr ends at sunrise
@@ -395,7 +395,7 @@
 [197] Missed
   = தவறியது
 [198] Missed, no make-up owed
-  = தவறியது, களா இல்லை
+  = தவறியது, களா தேவையில்லை
 [199] Moonsighting Committee
   = Moonsighting Committee
 [200] More
@@ -475,7 +475,7 @@
 [237] Prayed in congregation
   = ஜமாஅத்துடன் தொழுதேன்
 [238] Prayed late (qadaʾ)
-  = தாமதமாகத் தொழுதேன் (களா)
+  = களாவாகத் தொழுதேன்
 [239] Prayed on time
   = உரிய நேரத்தில் தொழுதேன்
 [240] Prayer Tracker
@@ -625,7 +625,7 @@
   = சூரிய உதயம்
 [312] Sunset
   = சூரிய அஸ்தமனம்
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = ஆதரவு
 [314] Surahs
   = சூராக்கள்
@@ -776,7 +776,7 @@
   = ஆண்டுக்கு %@ · 6 குடும்ப உறுப்பினர்கள் வரை
 [387] %@ adhan
   = %@ பாங்கு
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ எத்தனை நிமிடம் கழித்து
 [389] %@ after sunrise
   = சூரிய உதயத்திற்கு %@ பின்
@@ -847,7 +847,7 @@
   one: இவற்றில் %lld நாள் கடந்தகாலத்தில் அல்லது இரண்டு மாதங்களுக்கு மேல் முன்னால் உள்ளதால், அது சேமிக்கப்படாது.
   other: இவற்றில் %lld நாட்கள் கடந்தகாலத்தில் அல்லது இரண்டு மாதங்களுக்கு மேல் முன்னால் உள்ளதால், அவை சேமிக்கப்படாது.
 [422] %lld on time, %lld late, %lld missed
-  = உரிய நேரத்தில் %lld, தாமதம் %lld, தவறியது %lld
+  = உரிய நேரத்தில் %lld, களாவாகத் தொழுதது %lld, தவறியது %lld
 [423] %lld other events (talks, classes and the like) were left out.
   one: வேறு %lld நிகழ்வு (பயான், வகுப்புகள் போன்றவை) விடுபட்டது.
   other: வேறு %lld நிகழ்வுகள் (பயான், வகுப்புகள் போன்றவை) விடுபட்டன.
@@ -894,7 +894,7 @@
 [442] A note of thanks after you support, and a small Supporter mark in Settings.
   = நீங்கள் ஆதரித்த பிறகு ஒரு நன்றிக் குறிப்பு, அமைப்புகளில் ஒரு சிறிய ஆதரவாளர் அடையாளம்.
 [443] A precaution before dawn for fasting, not a ruling.
-  = நோன்புக்காக விடியலுக்கு முன் ஒரு முன்னெச்சரிக்கை, சட்டத் தீர்ப்பு அல்ல.
+  = நோன்புக்காக விடியலுக்கு முன் ஒரு முன்னெச்சரிக்கை, மார்க்கத் தீர்ப்பு அல்ல.
 [444] A real alarm each morning that moves with the time of Fajr.
   = ஒவ்வொரு காலையும் ஃபஜ்ர் நேரத்திற்கேற்ப நகரும் உண்மையான அலாரம்.
 [445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
@@ -1102,7 +1102,7 @@
 [546] Clear
   = அழி
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = ஒரு தொழுகையைத் தொழுததாகக் குறிக்க வட்டத்தைக் கிளிக் செய்யவும்; ஜமாஅத், தாமதம் அல்லது தவறியது என்பதற்கு அதன் மெனுவைத் திறக்கவும். Mac தனிப் பதிவேட்டை வைத்திருக்கும்; உங்கள் iPhone-உடன் ஒத்திசைக்க iCloud தேவை, அது கட்டண டெவலப்பர் உறுப்பினர் சேர்க்கையுடன் வருகிறது.
+  = ஒரு தொழுகையைத் தொழுததாகக் குறிக்க வட்டத்தைக் கிளிக் செய்யவும்; ஜமாஅத், களாவாகத் தொழுதது அல்லது தவறியது என்பதற்கு அதன் மெனுவைத் திறக்கவும். Mac தனிப் பதிவேட்டை வைத்திருக்கும்; உங்கள் iPhone-உடன் ஒத்திசைக்க iCloud தேவை, அது கட்டண டெவலப்பர் உறுப்பினர் சேர்க்கையுடன் வருகிறது.
 [548] Closest matches
   = நெருக்கமான பொருத்தங்கள்
 [549] Collapsed
@@ -1300,7 +1300,7 @@
   = %lld நாட்கள் இலவசம், பிறகு ஆண்டுக்கு %@.
 [645] Friday: Sūrat al-Kahf
   = வெள்ளிக்கிழமை: ஸூரத்துல் கஹ்ஃப்
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = காலம்
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Urooj-க்கான முழுத்திரை அலாரங்கள் முடக்கப்பட்டுள்ளதால், அலாரம் அறிவிப்பாக மட்டுமே காட்டப்படும். அனுமதி
@@ -1359,7 +1359,7 @@
 [674] I testify that there is no god but Allah.
   = அல்லாஹ்வைத் தவிர வணக்கத்திற்குரியவன் வேறு யாருமில்லை என்று நான் சாட்சி கூறுகிறேன்.
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
-  = அலீ அமீருல் முஃமினீன் என்றும் அல்லாஹ்வின் வலீ என்றும் நான் சாட்சி கூறுகிறேன்.
+  = அலீ அமீருல் முஃமினீன் என்றும் அல்லாஹ்வின் வலீ (பிரதிநிதி) என்றும் நான் சாட்சி கூறுகிறேன்.
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
   = நேரம் முடியும் வரை வேண்டுமென்றே விடப்பட்ட தொழுகைக்குக் களா செய்யப்படாது என்றும், அதற்குப் பதிலாக தவ்பா செய்து அதிக உபரித் தொழுகைகளைத் தொழ வேண்டும் என்றும் இப்னு தைமிய்யா, இப்னு பாஸ், இப்னு உஸைமீன் கருதினர். தூக்கம் அல்லது மறதியால் தவறிய தொழுகைக்குக் களா செய்யப்படும். நீங்கள் பின்பற்றும் கருத்தின்படி களா செய்ய வேண்டிய கடமையுள்ள தொழுகைகளை மட்டும் எண்ணுங்கள்.
 [677] Idgham with ghunnah

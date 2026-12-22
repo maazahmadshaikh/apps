@@ -1,5 +1,5 @@
 [681] Imported %.0f seconds.
-  = %.0f Sekunden importiert.
+  = %.0f Sek. importiert.
 [682] Imported timetable
   = Importierter Gebetsplan
 [683] Importing your own adhan recording is available on the iPhone.
@@ -61,7 +61,7 @@
 [711] Keep while excused
   = Während der Befreiung beibehalten
 [712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
-  = Hält den Countdown in deiner Menüleiste und deine Gebetshinweise auf dem aktuellen Stand.
+  = Sorgt dafür, dass der Countdown in deiner Menüleiste bleibt und deine Gebetshinweise rechtzeitig erscheinen.
 [713] La hawla wa la quwwata illa billah
   = La hawla wa la quwwata illa billah
 [714] La ilaha illallah
@@ -79,7 +79,7 @@
 [720] Last day
   = Letzter Tag
 [721] Late
-  = Verspätet
+  = Nachgeholt
 [722] Leave a tip
   = Trinkgeld geben
 [723] Leave for %@
@@ -93,7 +93,7 @@
 [727] Living Sky
   = Lebendiger Himmel
 [728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
-  = Ortszeiten, daher springen die Linien bei der Zeitumstellung. Bei %@° Breite hält die Regel für hohe Breiten Fadschr und Ischa im Sommer in erreichbarem Rahmen.
+  = Die Grafik zeigt Ortszeiten. Deshalb springen die Linien bei der Zeitumstellung. Bei %@° Breite sorgt die Regel für hohe Breiten dafür, dass Fadschr im Sommer nicht zu früh und Ischa nicht zu spät angesetzt werden.
 [729] Locating…
   = Standort wird ermittelt …
 [730] Location access is off. You can turn it on in Settings, or choose a city instead.
@@ -173,7 +173,7 @@
 [767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
   = Die Methoden unterscheiden sich in den Winkeln für Fadschr und Maghrib. Folge deinem Mardschaʿ oder deinem örtlichen Zentrum.
 [768] Middle of the night in %@ minutes
-  = Mitte der Nacht in %@ Minuten
+  = Mitte der Nacht in %@ Min.
 [769] Minimal
   = Minimal
 [770] Minutes after adhan
@@ -223,7 +223,7 @@
 [792] Najaf
   = Nadschaf
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Methoden Nadschaf, Leva oder Teheran, Maghrib nach der Röte, Mitternacht und Imsak
+  = Methoden von Nadschaf, Leva oder Teheran, Maghrib nach dem Verschwinden der Röte, Mitternacht und Imsak
 [794] Name
   = Name
 [795] Nearby
@@ -392,8 +392,8 @@
   = Für diesen Ort und dieses Datum konnten keine Gebetszeiten berechnet werden.
 [877] Prayer times provided by Masjidbox
   = Gebetszeiten bereitgestellt von Masjidbox
-[878] Prayer times through %@
-  = Gebetszeiten bis %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = Gebetszeiten im Jahr %@
 [879] Prayer times – %@
   = Gebetszeiten – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
@@ -531,7 +531,7 @@
 [946] Since %@
   = Seit %@
 [947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
-  = Laut Sistanis US-Büro (I.M.A.M.) kann, wer möchte, Fadschr aus Vorsicht um etwa 15 Minuten verschieben.
+  = Laut Sistanis US-Büro (I.M.A.M.) kann, wer möchte, Fadschr aus Vorsicht etwa 15 Minuten später verrichten.
 [948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
   = Sistani, Islamic Laws, Regel 904 (https://www.sistani.org/english/book/48/2228/) und Minhaj al-Salihin Bd. 1 (https://www.sistani.org/arabic/book/23720/4637/)
 [949] Sky
@@ -555,9 +555,9 @@
 [958] Start counting
   = Zählen beginnen
 [959] Start excused days
-  = Befreite Tage beginnen
-[960] Starts in
-  = Beginnt in
+  = Beginn der Befreiung eintragen
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Startmonat
 [961] Startup
   = Start
 [962] Statistics
@@ -565,7 +565,7 @@
 [963] Stop
   = Stopp
 [964] Stop following the calendar link
-  = Kalenderlink nicht mehr folgen
+  = Kalenderabo beenden
 [965] SubhanAllah
   = Subhanallah
 [966] SubhanAllahi wa bihamdihi
@@ -637,7 +637,7 @@
 [999] Tajweed colours
   = Tadschwid-Farben
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Tippe auf einen Kreis, um ein Gebet zu markieren; halte ihn gedrückt für „In Gemeinschaft“, „Verspätet“ oder „Versäumt“. Der Tracker wird mit deiner Apple Watch synchronisiert.
+  = Tippe auf einen Kreis, um ein Gebet zu markieren. Halte ihn gedrückt für „In Gemeinschaft“, „Nachgeholt“ oder „Versäumt“. Der Tracker wird mit deiner Apple Watch synchronisiert.
 [1001] Tap an extra to try it for 30 seconds.
   = Tippe auf ein Extra, um es 30 Sekunden lang auszuprobieren.
 [1002] Tap anywhere to count
@@ -817,7 +817,7 @@
 [1089] Today: %lld
   = Heute: %lld
 [1090] Tomorrow is an excused day, so the alarm won't ring.
-  = Morgen ist ein befreiter Tag, daher klingelt der Wecker nicht.
+  = Morgen bist du von der Gebetspflicht befreit, daher klingelt der Wecker nicht.
 [1091] Tomorrow, %@
   = Morgen, %@
 [1092] Tomorrow: %@ (Fajr %@, sunrise %@)
@@ -829,7 +829,7 @@
 [1095] Total
   = Gesamt
 [1096] Tracking is limited
-  = Verfolgung ist eingeschränkt
+  = Kameratracking eingeschränkt
 [1097] Traditional (rhumb line)
   = Traditionell (Loxodrome)
 [1098] Translator's notes

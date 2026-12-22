@@ -12,7 +12,7 @@
   = মক্কা পর্যন্ত %@ কিমি
 [7] %@ lit · %@ days old
   = %1$@ আলোকিত · চাঁদের বয়স %2$@ দিন
-[8] %@ time
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
   = %@-এর সময়
 [9] %@ · Ramadan
   = %@ · রমজান
@@ -221,7 +221,7 @@
 [111] Fajr 20°, Isha 18°
   = ফজর ২০°, এশা ১৮°
 [112] Fajr and Isha never cross the midpoint of the night
-  = ফজর ও এশা কখনো রাতের মধ্যবিন্দু পার হয় না
+  = ফজর রাতের মধ্যবিন্দুর আগে নয়, এশা তার পরে নয়
 [113] Fajr angle
   = ফজরের কোণ
 [114] Fajr ends at sunrise
@@ -229,7 +229,7 @@
 [115] Fajr no earlier than the last seventh; Isha no later than the first seventh
   = ফজর রাতের শেষ সপ্তমাংশের আগে নয়; এশা প্রথম সপ্তমাংশের পরে নয়
 [116] Fajr precaution
-  = ফজরের সতর্কতা
+  = ফজরে সতর্কতামূলক বিলম্ব
 [117] Fajr time
   = ফজরের সময়
 [118] Farḍ
@@ -393,7 +393,7 @@
 [197] Missed
   = ছুটে গেছে
 [198] Missed, no make-up owed
-  = ছুটে গেছে, কাজা নেই
+  = ছুটে গেছে, কাজা লাগবে না
 [199] Moonsighting Committee
   = মুনসাইটিং কমিটি
 [200] More
@@ -473,7 +473,7 @@
 [237] Prayed in congregation
   = জামাতে আদায়
 [238] Prayed late (qadaʾ)
-  = দেরিতে আদায় (কাজা)
+  = কাজা আদায়
 [239] Prayed on time
   = সময়মতো আদায়
 [240] Prayer Tracker
@@ -567,7 +567,7 @@
 [284] Settings
   = সেটিংস
 [285] Shadow = 2× object (later Asr)
-  = ছায়া = বস্তুর ২× (পরবর্তী আসর)
+  = ছায়া = বস্তুর ২× (দেরির আসর)
 [286] Shafiʿi
   = শাফেয়ি
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
@@ -622,7 +622,7 @@
   = সূর্যোদয়
 [312] Sunset
   = সূর্যাস্ত
-[313] Support
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = সমর্থন করুন
 [314] Surahs
   = সূরা
@@ -772,7 +772,7 @@
   = %@ প্রতি বছর · পরিবারের সর্বোচ্চ ৬ জন
 [387] %@ adhan
   = %@-এর আযান
-[388] %@ after
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
   = %@ কত মিনিট পরে
 [389] %@ after sunrise
   = সূর্যোদয়ের %@ পর
@@ -797,7 +797,7 @@
 [399] %@ today is at %@. Iqamah at %@ is at %@.
   = আজ %1$@ %2$@-এ। %3$@-এ ইকামত %4$@-এ।
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = %@। ৪৮° অক্ষাংশের ওপরে গ্রীষ্মকালে ফজর ও এশার আকাশের আভা মিলিয়ে যেতে পারে; উচ্চ অক্ষাংশের নিয়ম এই সময়গুলোকে যুক্তিসংগত রাখে।
+  = %@। ৪৮° অক্ষাংশের ওপরে গ্রীষ্মকালে ফজর ও এশার সময়ের আলামত আকাশে না-ও দেখা যেতে পারে; উচ্চ অক্ষাংশের নিয়ম এই সময়গুলোকে যুক্তিসংগত রাখে।
 [401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
   = %@। আপনার Mac-এ হিসাব করা; আপনার মসজিদের সময়সূচির সাথে কয়েক মিনিট পার্থক্য হতে পারে।
 [402] %@: %@ (Fajr %@, sunrise %@)
@@ -841,7 +841,7 @@
 [421] %lld of these days are in the past or more than two months ahead and won't be kept.
   = এর মধ্যে %lld দিন অতীতের বা দুই মাসের বেশি পরের, তাই রাখা হবে না।
 [422] %lld on time, %lld late, %lld missed
-  = সময়মতো %lld, দেরিতে %lld, ছুটে গেছে %lld
+  = সময়মতো %lld, কাজা আদায় %lld, ছুটে গেছে %lld
 [423] %lld other events (talks, classes and the like) were left out.
   = আরও %lldটি অনুষ্ঠান (বয়ান, ক্লাস ইত্যাদি) বাদ দেওয়া হয়েছে।
 [424] %lld parts
@@ -883,7 +883,7 @@
 [442] A note of thanks after you support, and a small Supporter mark in Settings.
   = সমর্থন করার পর একটি ধন্যবাদ বার্তা, আর সেটিংসে একটি ছোট সমর্থক চিহ্ন।
 [443] A precaution before dawn for fasting, not a ruling.
-  = রোজার জন্য ভোরের আগে একটি সতর্কতা, কোনো বিধান নয়।
+  = রোজার জন্য ভোরের আগে একটি সতর্কতামূলক ব্যবস্থা, কোনো বিধান নয়।
 [444] A real alarm each morning that moves with the time of Fajr.
   = প্রতিদিন সকালে ফজরের সময়ের সাথে সরে যাওয়া একটি আসল অ্যালার্ম।
 [445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
@@ -899,7 +899,7 @@
 [450] About this text
   = এই পাঠ সম্পর্কে
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = ৪৮° অক্ষাংশের ওপরে গ্রীষ্মকালে ফজর ও এশার আকাশের আভা মিলিয়ে যেতে পারে; উচ্চ অক্ষাংশের নিয়ম এই সময়গুলোকে যুক্তিসংগত রাখে।
+  = ৪৮° অক্ষাংশের ওপরে গ্রীষ্মকালে ফজর ও এশার সময়ের আলামত আকাশে না-ও দেখা যেতে পারে; উচ্চ অক্ষাংশের নিয়ম এই সময়গুলোকে যুক্তিসংগত রাখে।
 [452] Accent colours for the app, the widgets and Apple Watch.
   = অ্যাপ, উইজেট ও Apple Watch-এর জন্য বিশেষ রং।
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
@@ -1091,7 +1091,7 @@
 [546] Clear
   = মুছুন
 [547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
-  = কোনো নামাজ আদায় হয়েছে বলে চিহ্নিত করতে একটি বৃত্তে ক্লিক করুন, অথবা জামাত, দেরিতে বা ছুটে যাওয়ার জন্য এর মেনু খুলুন। Mac নিজের আলাদা লগ রাখে; আপনার iPhone-এর সাথে সিংক করতে iCloud দরকার, যা পেইড ডেভেলপার মেম্বারশিপের সাথে আসে।
+  = কোনো নামাজ আদায় হয়েছে বলে চিহ্নিত করতে একটি বৃত্তে ক্লিক করুন, অথবা জামাত, কাজা আদায় বা ছুটে যাওয়ার জন্য এর মেনু খুলুন। Mac নিজের আলাদা লগ রাখে; আপনার iPhone-এর সাথে সিংক করতে iCloud দরকার, যা পেইড ডেভেলপার মেম্বারশিপের সাথে আসে।
 [548] Closest matches
   = কাছাকাছি ফলাফল
 [549] Collapsed
@@ -1288,7 +1288,7 @@
   = %lld দিন বিনামূল্যে, তারপর প্রতি বছর %@।
 [645] Friday: Sūrat al-Kahf
   = জুমাবার: সূরা আল-কাহফ
-[646] From
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
   = সময়কাল
 [647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
   = Urooj-এর ফুল-স্ক্রিন অ্যালার্ম বন্ধ আছে, তাই অ্যালার্মটি শুধু নোটিফিকেশন হিসেবে দেখায়। অনুমতি দিন
@@ -1347,7 +1347,7 @@
 [674] I testify that there is no god but Allah.
   = আমি সাক্ষ্য দিচ্ছি যে আল্লাহ ছাড়া কোনো ইলাহ নেই।
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
-  = আমি সাক্ষ্য দিচ্ছি যে আলী আমিরুল মুমিনিন এবং আল্লাহর ওলি।
+  = আমি সাক্ষ্য দিচ্ছি যে আলী আমিরুল মুমিনিন এবং আল্লাহর ওয়ালি (প্রতিনিধি)।
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
   = ইবনে তাইমিয়া, ইবনে বায ও ইবনে উসাইমিনের মতে, কোনো নামাজ ইচ্ছাকৃতভাবে ছেড়ে দেওয়ার ফলে তার সময় পার হয়ে গেলে তার কাজা নেই: ব্যক্তি তওবা করবে এবং বেশি করে নফল নামাজ পড়বে। ঘুম বা ভুলে যাওয়ার কারণে ছুটে যাওয়া নামাজ কাজা করতে হয়। আপনি যে মত অনুসরণ করেন, সে অনুযায়ী যেসব নামাজের কাজা আপনার ওপর আবশ্যক, শুধু সেগুলোই গণনা করুন।
 [677] Idgham with ghunnah

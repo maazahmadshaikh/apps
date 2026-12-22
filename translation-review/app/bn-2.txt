@@ -71,7 +71,7 @@
 [720] Last day
   = শেষ দিন
 [721] Late
-  = দেরিতে
+  = কাজা আদায়
 [722] Leave a tip
   = টিপ দিন
 [723] Leave for %@
@@ -191,9 +191,9 @@
 [780] Move your phone in a figure-eight to calibrate the compass.
   = কম্পাস ক্যালিব্রেট করতে আপনার ফোন ৮-এর আকারে ঘোরান।
 [781] Moved to 5 minutes before sunrise
-  = সূর্যোদয়ের ৫ মিনিট আগে সরানো হয়েছে
+  = সূর্যোদয়ের ৫ মিনিট আগের সময়ে সরানো হয়েছে
 [782] Moved to 5 minutes before sunrise.
-  = সূর্যোদয়ের ৫ মিনিট আগে সরানো হয়েছে।
+  = সূর্যোদয়ের ৫ মিনিট আগের সময়ে সরানো হয়েছে।
 [783] Moved to the start of Fajr.
   = ফজরের শুরুতে সরানো হয়েছে।
 [784] Moved to when Fajr begins
@@ -215,7 +215,7 @@
 [792] Najaf
   = নাজাফ
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = নাজাফ, লেভা বা তেহরান পদ্ধতি, লালিমার পরে মাগরিব, মধ্যরাত ও ইমসাক
+  = নাজাফ, লেভা বা তেহরান পদ্ধতি, পূর্ব আকাশের লালিমা মিলিয়ে গেলে মাগরিব, মধ্যরাত ও ইমসাক
 [794] Name
   = নাম
 [795] Nearby
@@ -239,7 +239,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = দিনের নম্বর পাওয়া যায়নি, তাই সারিগুলোকে মাসের ১, ২, ৩ … তারিখ ধরা হয়েছে।
 [805] No make-up
-  = কাজা নেই
+  = কাজা লাগবে না
 [806] No masjids found nearby on Apple Maps.
   = Apple Maps-এ কাছাকাছি কোনো মসজিদ পাওয়া যায়নি।
 [807] No masjids found.
@@ -369,7 +369,7 @@
 [869] Prayed
   = আদায় হয়েছে
 [870] Prayed together
-  = একত্রে আদায়
+  = দুই ওয়াক্ত একত্রে আদায়
 [871] Prayer
   = নামাজ
 [872] Prayer Countdown
@@ -384,14 +384,14 @@
   = এই জায়গা ও তারিখের জন্য নামাজের সময় হিসাব করা যায়নি।
 [877] Prayer times provided by Masjidbox
   = নামাজের সময় সরবরাহ করেছে Masjidbox
-[878] Prayer times through %@
-  = %@ পর্যন্ত নামাজের সময়
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = %@ সাল জুড়ে নামাজের সময়
 [879] Prayer times – %@
   = নামাজের সময় – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = নামাজের সময়, সূর্যের পথ ও কিবলা, আপনার Mac-এ হিসাব করা।
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = ট্র্যাকারে “ছুটে গেছে, কাজা নেই” চিহ্নিত নামাজ এখানে যোগ হয় না।
+  = ট্র্যাকারে “ছুটে গেছে, কাজা লাগবে না” চিহ্নিত নামাজ এখানে যোগ হয় না।
 [882] Prayers on these days are not counted as missed.
   = এই দিনগুলোর নামাজ ছুটে যাওয়া হিসেবে গণ্য হয় না।
 [883] Preset
@@ -429,7 +429,7 @@
 [899] Reminders
   = রিমাইন্ডার
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = দুই ওয়াক্তের রিমাইন্ডারই যোহর ও মাগরিবে আসে।
+  = যোহরের রিমাইন্ডার যোহর ও আসরের জন্য, মাগরিবেরটি মাগরিব ও এশার জন্য।
 [901] Remove
   = সরান
 [902] Remove masjid
@@ -548,8 +548,8 @@
   = গণনা শুরু করুন
 [959] Start excused days
   = ওজরের দিন শুরু করুন
-[960] Starts in
-  = শুরু হতে বাকি
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = শুরুর মাস
 [961] Startup
   = স্টার্টআপ
 [962] Statistics
@@ -629,7 +629,7 @@
 [999] Tajweed colours
   = তাজবিদের রং
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = নামাজ চিহ্নিত করতে একটি বৃত্তে ট্যাপ করুন; জামাত, দেরিতে বা ছুটে যাওয়ার জন্য চেপে ধরে রাখুন। ট্র্যাকারটি আপনার Apple Watch-এর সাথে সিংক হয়।
+  = নামাজ চিহ্নিত করতে একটি বৃত্তে ট্যাপ করুন; জামাত, কাজা আদায় বা ছুটে যাওয়ার জন্য চেপে ধরে রাখুন। ট্র্যাকারটি আপনার Apple Watch-এর সাথে সিংক হয়।
 [1001] Tap an extra to try it for 30 seconds.
   = কোনো বাড়তি সুবিধা ৩০ সেকেন্ড চালিয়ে দেখতে সেটিতে ট্যাপ করুন।
 [1002] Tap anywhere to count

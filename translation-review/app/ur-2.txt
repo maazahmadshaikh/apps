@@ -1,5 +1,5 @@
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = اردو میں عروج کا مطلب سمت الراس ہے، یعنی سورج کا سب سے بلند مقام۔ ظہر زوال پر شروع ہوتی ہے، جب سورج اس چوٹی سے گزر جاتا ہے، اسی لیے “عروج و زوال” اس لمحے کا نام ہے جو ایک نماز کا وقت متعین کرتا ہے۔ اس لفظ کے معنی بلندی کی طرف چڑھنا بھی ہیں، اور اس کا مادہ معراج سے مشترک ہے، وہ رات کا سفر جس میں پانچ وقت کی نمازیں فرض کی گئیں۔
+  = اردو میں عروج سے مراد نصف النہار ہے، یعنی دن میں سورج کا سب سے بلند مقام۔ ظہر زوال پر شروع ہوتی ہے، جب سورج اس چوٹی سے گزر جاتا ہے، اسی لیے “عروج و زوال” اس لمحے کا نام ہے جو ایک نماز کا وقت متعین کرتا ہے۔ اس لفظ کے معنی بلندی کی طرف چڑھنا بھی ہیں، اور اس کا مادہ معراج سے مشترک ہے، وہ رات کا سفر جس میں پانچ وقت کی نمازیں فرض کی گئیں۔
 [685] In the Arabic text
   = عربی متن میں
 [686] In the translation
@@ -73,7 +73,7 @@
 [720] Last day
   = آخری دن
 [721] Late
-  = تاخیر سے
+  = قضا ادا کی
 [722] Leave a tip
   = ٹپ دیں
 [723] Leave for %@
@@ -217,7 +217,7 @@
 [792] Najaf
   = نجف
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = نجف، لیوا یا تہران کے طریقے، سرخی زائل ہونے کے بعد مغرب، نصف شب اور امساک
+  = نجف، لیوا یا تہران کے طریقے، مشرق کی سرخی زائل ہونے کے بعد مغرب، نصف شب اور امساک
 [794] Name
   = نام
 [795] Nearby
@@ -241,7 +241,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = دنوں کے نمبر نہیں ملے، اس لیے قطاروں کو مہینے کی 1، 2، 3 … تاریخ مانا گیا ہے۔
 [805] No make-up
-  = قضا نہیں
+  = قضا لازم نہیں
 [806] No masjids found nearby on Apple Maps.
   = ‏Apple Maps پر قریب کوئی مسجد نہیں ملی۔
 [807] No masjids found.
@@ -386,14 +386,14 @@
   = اس جگہ اور تاریخ کے لیے اوقاتِ نماز کا حساب نہیں ہو سکا۔
 [877] Prayer times provided by Masjidbox
   = اوقاتِ نماز Masjidbox کی جانب سے
-[878] Prayer times through %@
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
   = ‏%@ بھر کے اوقاتِ نماز
 [879] Prayer times – %@
   = اوقاتِ نماز – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = اوقاتِ نماز، سورج کا راستہ اور قبلہ، آپ کے Mac پر حساب شدہ۔
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = ٹریکر میں «چھوٹ گئی، قضا نہیں» کے طور پر درج نمازیں یہاں شامل نہیں ہوتیں۔
+  = ٹریکر میں «چھوٹ گئی، قضا لازم نہیں» کے طور پر درج نمازیں یہاں شامل نہیں ہوتیں۔
 [882] Prayers on these days are not counted as missed.
   = ان دنوں کی نمازیں چھوٹی ہوئی شمار نہیں ہوتیں۔
 [883] Preset
@@ -431,7 +431,7 @@
 [899] Reminders
   = یاد دہانیاں
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = دونوں نمازوں کی یاد دہانی ظہر اور مغرب کے وقت آتی ہے۔
+  = ظہر کے وقت ظہر اور عصر کی، اور مغرب کے وقت مغرب اور عشاء کی یاد دہانی آتی ہے۔
 [901] Remove
   = ہٹائیں
 [902] Remove masjid
@@ -550,7 +550,7 @@
   = گنتی شروع کریں
 [959] Start excused days
   = عذر کے دن شروع کریں
-[960] Starts in
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
   = آغاز کا مہینہ
 [961] Startup
   = آغاز
@@ -589,7 +589,7 @@
 [978] Sun path · %@
   = سورج کا راستہ · %@
 [979] Sun up
-  = سورج طلوع
+  = سورج نکلا ہوا ہے
 [980] Sun's angle below the horizon
   = افق سے نیچے سورج کا زاویہ
 [981] Sun's path, hourly
@@ -631,7 +631,7 @@
 [999] Tajweed colours
   = تجوید کے رنگ
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = نماز نشان زد کرنے کے لیے دائرے کو ٹیپ کریں؛ باجماعت، تاخیر سے یا چھوٹ گئی کے لیے دبا کر رکھیں۔ ٹریکر آپ کی Apple Watch سے ہم آہنگ ہوتا ہے۔
+  = نماز نشان زد کرنے کے لیے دائرے کو ٹیپ کریں؛ “باجماعت”، “قضا ادا کی” یا “چھوٹ گئی” کے لیے دبا کر رکھیں۔ ٹریکر آپ کی Apple Watch سے ہم آہنگ ہوتا ہے۔
 [1001] Tap an extra to try it for 30 seconds.
   = کسی اضافی چیز کو 30 سیکنڈ آزمانے کے لیے اسے ٹیپ کریں۔
 [1002] Tap anywhere to count
@@ -851,7 +851,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = ‏Urooj مفت ہے، اس میں کبھی کوئی اشتہار نہیں ہوگا۔ نماز کے لیے درکار ہر چیز، مکمل رہنمائی اور قرآن سمیت، سب کے لیے مفت ہی رہے گی۔ اگر یہ آپ کے کام آتا ہے تو آپ اس کی تیاری میں تعاون کر سکتے ہیں اور شکریے کے طور پر چند اضافی چیزیں پا سکتے ہیں۔
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = ‏Urooj (عروج) سمت الراس ہے، یعنی سورج کا سب سے بلند مقام۔ ظہر زوال پر شروع ہوتی ہے، جب سورج اس چوٹی سے گزر جاتا ہے، اسی لیے “عروج و زوال” اس لمحے کا نام ہے جو ایک نماز کا وقت متعین کرتا ہے۔ اس لفظ کے معنی بلندی کی طرف چڑھنا بھی ہیں، اور اس کا مادہ معراج سے مشترک ہے، وہ رات کا سفر جس میں پانچ وقت کی نمازیں فرض کی گئیں۔
+  = ‏Urooj (عروج) نصف النہار ہے، یعنی دن میں سورج کا سب سے بلند مقام۔ ظہر زوال پر شروع ہوتی ہے، جب سورج اس چوٹی سے گزر جاتا ہے، اسی لیے “عروج و زوال” اس لمحے کا نام ہے جو ایک نماز کا وقت متعین کرتا ہے۔ اس لفظ کے معنی بلندی کی طرف چڑھنا بھی ہیں، اور اس کا مادہ معراج سے مشترک ہے، وہ رات کا سفر جس میں پانچ وقت کی نمازیں فرض کی گئیں۔
 [1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
   = ‏Urooj نے ہر کالم کا حساب شدہ اوقات سے موازنہ کر کے اسے کسی نماز سے ملایا ہے۔ جو غلط لگے اسے تبدیل کریں۔
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)

@@ -73,7 +73,7 @@
 [720] Last day
   = Oxirgi kun
 [721] Late
-  = Kechikkan
+  = Qazosi oʻqilgan
 [722] Leave a tip
   = Choychaqa qoldiring
 [723] Leave for %@
@@ -217,7 +217,7 @@
 [792] Najaf
   = Najaf
 [793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
-  = Najaf, Leva yoki Tehron usullari, qizillik yoʻqolgandan keyingi Shom, yarim tun va imsok
+  = Najaf, Leva yoki Tehron usullari, sharq tomondagi qizillik yoʻqolgandan keyingi Shom, yarim tun va imsok
 [794] Name
   = Nomi
 [795] Nearby
@@ -241,7 +241,7 @@
 [804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
   = Kun raqamlari topilmadi, shuning uchun qatorlar oyning 1-, 2-, 3- … kunlari deb olindi.
 [805] No make-up
-  = Qazo yoʻq
+  = Qazo shart emas
 [806] No masjids found nearby on Apple Maps.
   = Apple Maps’da yaqin atrofda masjid topilmadi.
 [807] No masjids found.
@@ -386,14 +386,14 @@
   = Bu joy va sana uchun namoz vaqtlarini hisoblab boʻlmadi.
 [877] Prayer times provided by Masjidbox
   = Namoz vaqtlari Masjidbox tomonidan taqdim etilgan
-[878] Prayer times through %@
-  = Namoz vaqtlari: %@ sanasigacha
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = %@-yil namoz vaqtlari
 [879] Prayer times – %@
   = Namoz vaqtlari – %@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Namoz vaqtlari, quyosh yoʻli va qibla; Mac qurilmangizda hisoblanadi.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = Kuzatuvchida “Qoldirilgan, qazosi yoʻq” deb belgilangan namozlar bu yerga qoʻshilmaydi.
+  = Kuzatuvchida “Qoldirilgan, qazo qilish shart emas” deb belgilangan namozlar bu yerga qoʻshilmaydi.
 [882] Prayers on these days are not counted as missed.
   = Bu kunlardagi namozlar qoldirilgan hisoblanmaydi.
 [883] Preset
@@ -431,7 +431,7 @@
 [899] Reminders
   = Eslatmalar
 [900] Reminders come at Dhuhr and Maghrib for both prayers.
-  = Ikkala namoz uchun eslatmalar Peshin va Shomda keladi.
+  = Peshin va Asr uchun eslatma Peshin vaqtida, Shom va Xufton uchun esa Shom vaqtida keladi.
 [901] Remove
   = Olib tashlash
 [902] Remove masjid
@@ -550,8 +550,8 @@
   = Sanashni boshlash
 [959] Start excused days
   = Uzrli kunlarni boshlash
-[960] Starts in
-  = Boshlanishiga
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Boshlanish oyi
 [961] Startup
   = Ishga tushish
 [962] Statistics
@@ -631,7 +631,7 @@
 [999] Tajweed colours
   = Tajvid ranglari
 [1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
-  = Namozni belgilash uchun doirachaga bosing; jamoat bilan, kechikib yoki qoldirilgan uchun bosib turing. Kuzatuvchi Apple Watch bilan sinxronlanadi.
+  = Namozni belgilash uchun doirachaga bosing; jamoat bilan, qazosi oʻqilgan yoki qoldirilgan variantlari uchun bosib turing. Kuzatuvchi Apple Watch bilan sinxronlanadi.
 [1001] Tap an extra to try it for 30 seconds.
   = Qoʻshimcha imkoniyatni 30 soniya sinab koʻrish uchun ustiga bosing.
 [1002] Tap anywhere to count
@@ -777,7 +777,7 @@
 [1072] Times from Masjidbox
   = Masjidbox’dan olingan vaqtlar
 [1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
-  = Boshqa Urooj foydalanuvchilari bu masjid uchun ulashgan vaqtlar. Oʻz vaqtlar jadvallaringiz doimo ustuvor. Ulashilgan vaqtlar toʻgʻri boʻlishiga yordam berish uchun ularni tasdiqlang yoki shikoyat qiling.
+  = Boshqa Urooj foydalanuvchilari bu masjid uchun ulashgan vaqtlar. Oʻz vaqtlar jadvallaringiz doimo ustuvor. Ulashilgan vaqtlar toʻgʻri boʻlishiga yordam berish uchun ularni tasdiqlang yoki xatosi haqida xabar bering.
 [1074] Times shared
   = Ulashilgan vaqtlar
 [1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
