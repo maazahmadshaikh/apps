@@ -42,5 +42,6 @@
  "Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.": "Die Grafik zeigt Ortszeiten. Deshalb springen die Linien bei der Zeitumstellung. Bei %@° Breite sorgt die Regel für hohe Breiten dafür, dass Fadschr im Sommer nicht zu früh und Ischa nicht zu spät angesetzt werden.",
  "Stop following the calendar link": "Kalenderabo beenden",
  "Starts in": "Startmonat",
- "Prayer times through %@": "Gebetszeiten im Jahr %@"
+ "Prayer times through %@": "Gebetszeiten im Jahr %@",
+ "Support": "Hilfe und Kontakt"
 }

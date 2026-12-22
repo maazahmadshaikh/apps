@@ -36,7 +36,7 @@ export function Onboarding() {
               <button key={v} type="button" class="big" onClick={() => {
                 updateSettings((s) => chooseSchool(s, v))
                 setStep('place')
-              }}>{t(SCHOOL_TITLES[v])}</button>
+              }}>{v === 'unspecified' ? t("I don't know, or no particular school") : t(SCHOOL_TITLES[v])}</button>
             ))}
           </div>
           <p class="muted small">{t('You can change this any time in Settings.')}</p>
