@@ -140,7 +140,7 @@ function RamadanCard() {
   return (
     <a class="card preview" data-sky="fajr" href="#ramadan">
       <h2>{t('Ramadan')}</h2>
-      <svg class="crescent" viewBox="7 4 40 40" aria-hidden="true">
+      <svg class="crescent" viewBox="5 4 40 40" aria-hidden="true">
         <path d="M29 5a19 19 0 1 0 14 26A16 16 0 0 1 29 5z" />
         <path d="M37 11l1.5 4.2l4.2 1.5l-4.2 1.5l-1.5 4.2l-1.5-4.2l-4.2-1.5l4.2-1.5z" />
       </svg>
