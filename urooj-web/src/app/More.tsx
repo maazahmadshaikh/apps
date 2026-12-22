@@ -1,31 +1,37 @@
+import { Fragment } from 'preact'
 import { schedule, timeOf, zoneOf } from '../core/calculator'
-import { sunPath, sunPosition } from '../core/astronomy'
-import { upcoming } from '../core/events'
+import { HORIZON, sunCrossings, sunPath, sunPosition } from '../core/astronomy'
+import { type UpcomingEvent, upcoming } from '../core/events'
 import { hijriDate, HIJRI_MONTHS } from '../core/hijri'
-import { daysBetween, timetable } from '../core/ramadan'
+import { daysBetween, ramadanDays } from '../core/ramadan'
+import type { Tradition } from '../core/settings'
 import { addingDays, dayKey, startOfDay } from '../core/tz'
 import { longDate, time } from '../format'
-import { type GuideFile, guideFiles } from '../guides'
-import { formatNumber, locale, t, tf } from '../i18n'
+import { guideFiles } from '../guides'
+import { formatNumber, language, locale, t, tf } from '../i18n'
 import { useNow, useStore } from '../store'
-import { countsAsPrayed, effectiveStatus, OBLIGATORY, selectableStatuses, useTracker } from '../tracker'
+import { effectiveStatus, OBLIGATORY, selectableStatuses, useTracker } from '../tracker'
+import { GuideTiles } from './Guides'
 import { NAMES, StatusPick } from './Tracker'
 
-// The apps' GuideKind titles and symbols (drop, book, airplane, sun.horizon), so the tiles need no guide text loaded.
-const DROP = 'M12 3.5c3.2 4 6 7.2 6 10.6a6 6 0 0 1-12 0c0-3.4 2.8-6.6 6-10.6zM9 14.5a3 3 0 0 0 2.5 2.8'
-const BOOK = 'M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5c2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19'
-const PLANE = 'M10.5 13.5L3.5 11l1.3-1.3l7 .6l4.7-4.7c1-1 2.7-1.5 3.4-.8s.2 2.4-.8 3.4l-4.7 4.7l.6 7l-1.3 1.3l-2.5-7l-3.2 3.2l.3 2.3l-1 1l-1.5-3l-3-1.5l1-1l2.3.3z'
-const HORIZON = 'M3 17h18M6.5 17a5.5 5.5 0 0 1 11 0M12 6.5v2.5M5.3 9.3l1.6 1.6M18.7 9.3l-1.6 1.6M7 20.5h10'
-const GUIDES: Record<GuideFile, [title: string, icon: string]> = {
-  wudu_guide: ['Wudu and Tayammum', DROP],
-  sunnah_guide: ['Sunnah of Prayer', BOOK],
-  travel_guide: ['Prayer While Travelling', PLANE],
-  high_latitude_guide: ['Prayer at High Latitudes', HORIZON],
-  shia_wudu_guide: ['Wudu and Tayammum', DROP],
-  shia_prayer_guide: ['The Prayer in Jaʿfari Practice', BOOK],
-  shia_travel_guide: ['Prayer While Travelling', PLANE],
-  shia_high_latitude_guide: ['Prayer at High Latitudes', HORIZON],
+const DISPUTED = 'Dates differ between sources'
+
+/** Keeps the last answer: the cards redraw each minute, but these year-long scans change once a day. */
+function lastOnly<A extends (string | number)[], R>(f: (...args: A) => R): (key: string, ...args: A) => R {
+  let last: { key: string; value: R } | null = null
+  return (key, ...args) => {
+    const full = [key, ...args.slice(1)].join('|')
+    if (last?.key !== full) last = { key: full, value: f(...args) }
+    return last.value
+  }
 }
+const ramadanOf = lastOnly(ramadanDays)
+/** The events of the next day that has any (most are within two months, so the full year is rarely scanned). */
+const nextEvents = lastOnly((now: number, tz: string, offset: number, tradition: Tradition): UpcomingEvent[] => {
+  let list = upcoming(now, tz, offset, tradition, 60)
+  if (!list.length) list = upcoming(now, tz, offset, tradition)
+  return list.filter((e) => e.date === list[0]!.date)
+})
 
 /**
  * The pages that are not on the narrow-screen tab bar. Each card shows today's content of the page it opens
@@ -44,11 +50,17 @@ export function More() {
         <RamadanCard />
         <SunCard />
       </div>
-      <h2 class="group">{t('Guides')}</h2>
+      {/* The Guides page has the search and the switch for the other tradition's guides. */}
+      <h2 class="group veil">
+        <a href="#guides">
+          {t('Guides')}
+          <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+        </a>
+      </h2>
       <GuideTiles files={own} />
       {other.length > 0 && (
         <>
-          <h2 class="group">{t(settings.tradition === 'shia' ? 'Sunni guides' : 'Shia guides')}</h2>
+          <h2 class="group veil">{t(settings.tradition === 'shia' ? 'Sunni guides' : 'Shia guides')}</h2>
           <GuideTiles files={other} />
         </>
       )}
@@ -56,43 +68,41 @@ export function More() {
   )
 }
 
-function GuideTiles({ files }: { files: readonly GuideFile[] }) {
-  return (
-    <ul class="guide-tiles">
-      {files.map((file) => (
-        <li key={file}>
-          <a class="card" href={`#guides/${file}`}>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d={GUIDES[file][1]} /></svg>
-            <span>{t(GUIDES[file][0])}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
-  )
-}
-
-/** Today's five prayers, marked right here once their time has begun; the rest of the card opens the tracker. */
+/**
+ * Today's five prayers, marked right here once their time has begun; the rest of the card opens the tracker.
+ * Until Fajr it keeps the day before, so Isha can still be marked after midnight.
+ */
 function TrackerCard() {
   const { place, settings } = useStore()
   const { log } = useTracker()
   const now = useNow(60_000)
   if (!place) return null
-  const today = dayKey(now, zoneOf(place))
-  const s = schedule(now, place, settings)
+  const tz = zoneOf(place)
+  const today = schedule(now, place, settings)
+  const fajr = today ? timeOf(today, 'fajr') : null
+  const beforeFajr = fajr !== null && now < fajr
+  const day = beforeFajr ? addingDays(now, -1, tz) : now
+  const key = dayKey(day, tz)
+  const s = beforeFajr ? schedule(day, place, settings) : today
   const options = selectableStatuses(settings.school)
-  const statuses = OBLIGATORY.map((kind) => ({ kind, status: effectiveStatus(today, kind, log), start: s ? timeOf(s, kind) : null }))
+  const prayers = OBLIGATORY.map((kind) => {
+    const start = s ? timeOf(s, kind) : null
+    return { kind, status: effectiveStatus(key, kind, log), begun: start !== null && start <= now }
+  })
+  // The prayer whose time it is, while it isn't marked, invites a tap.
+  const current = prayers.filter((p) => p.begun).pop()
   return (
     <div class="card preview wide" data-sky="isha">
       <h2><a class="cover" href="#tracker">{t('Prayer Tracker')}</a></h2>
       <div class="five">
-        {statuses.map(({ kind, status, start }) => (
-          <span key={kind}>
-            <StatusPick day={today} kind={kind} status={status} options={options} enabled={start !== null && start <= now} label={t(NAMES[kind])} />
+        {prayers.map(({ kind, status, begun }) => (
+          <span key={kind} class={begun ? (kind === current?.kind && status === 'none' ? 'invite' : '') : 'later'}>
+            <StatusPick day={key} kind={kind} status={status} options={options} enabled={begun} label={t(NAMES[kind])} />
             <span aria-hidden="true">{t(NAMES[kind])}</span>
           </span>
         ))}
       </div>
-      <p>{tf('%lld of 5 prayers logged today', statuses.filter((x) => countsAsPrayed(x.status)).length)}</p>
+      <p>{beforeFajr ? longDate(day, tz) : tf('%lld of 5 prayers logged today', prayers.filter((p) => p.status !== 'none').length)}</p>
     </div>
   )
 }
@@ -104,53 +114,78 @@ function CalendarCard() {
   if (!place) return null
   const tz = zoneOf(place)
   const s = settings.hijriAdvancesAtMaghrib ? schedule(now, place, settings) : null
-  const h = hijriDate(now, tz, settings.hijriOffset, s ? timeOf(s, 'maghrib') : null)
-  const event = upcoming(now, tz, settings.hijriOffset, settings.tradition)[0]
+  const maghrib = s ? timeOf(s, 'maghrib') : null
+  const h = hijriDate(now, tz, settings.hijriOffset, maghrib)
+  const year = new Intl.NumberFormat(locale(), { useGrouping: false }).format(h.year)
+  const month = t(HIJRI_MONTHS[h.month - 1] ?? '')
+  const events = nextEvents(dayKey(now, tz), now, tz, settings.hijriOffset, settings.tradition)
+  const first = events[0]
   // The Ramadan card beside this one already counts down to 1 Ramadan.
-  const next = event && !(event.event.month === 9 && event.event.day === 1) ? event : null
+  const shown = first && !(first.hijri.month === 9 && first.hijri.day === 1) ? events : []
+  // Once the Hijri date has moved on at Maghrib, "Tomorrow" would contradict it; give the everyday day instead.
+  const evening = maghrib !== null && now >= maghrib
+  const when = (e: UpcomingEvent) =>
+    evening && e.daysAway < 2 ? new Intl.DateTimeFormat(locale(), { timeZone: tz, weekday: 'long', day: 'numeric', month: 'long' }).format(e.date * 1000)
+      : e.daysAway === 0 ? t('Today') : e.daysAway === 1 ? t('Tomorrow') : tf('in %lld days', e.daysAway)
   return (
     <a class="card preview" data-sky="maghrib" href="#calendar">
       <h2>{t('Hijri Calendar')}</h2>
       <p class="hijri-today">
         <strong>{formatNumber(h.day)}</strong>
-        <span>{t(HIJRI_MONTHS[h.month - 1] ?? '')} {new Intl.NumberFormat(locale(), { useGrouping: false }).format(h.year)}</span>
+        <span>{['ja', 'ko', 'zh-Hans'].includes(language()) ? `${year} ${month}` : `${month} ${year}`}</span>
       </p>
       <p>{longDate(now, tz)}</p>
-      {next && (
+      {shown.length > 0 && (
         <p>
-          <b>{t(next.event.title)}</b>
-          <span>{next.daysAway === 0 ? t('Today') : next.daysAway === 1 ? t('Tomorrow') : tf('in %lld days', next.daysAway)}</span>
+          {shown.map(({ event }) => (
+            <Fragment key={event.title}>
+              <b>{t(event.title)}</b>
+              {/* A disputed date never stands alone; the other notes are on the calendar page. */}
+              {event.note === DISPUTED && <small>{t(DISPUTED)}</small>}
+            </Fragment>
+          ))}
+          <span>{when(shown[0]!)}</span>
         </p>
       )}
     </a>
   )
 }
 
-/** The days left until Ramadan or, during it, today's suhoor and iftar. */
+/** The days left until Ramadan or, during it, suhoor and iftar: today's, and tomorrow's once today's fast is over. */
 function RamadanCard() {
   const { place, settings } = useStore()
   const now = useNow(60_000)
   if (!place) return null
   const tz = zoneOf(place)
-  const table = timetable(now, place, settings)
-  const todayKey = dayKey(now, tz)
-  const today = table.find((d) => d.dayKey === todayKey)
-  const first = table[0]
-  const days = first ? daysBetween(now, first.date, tz) : 0
+  const today = dayKey(now, tz)
+  const days = ramadanOf(today, now, tz, settings.hijriOffset)
+  const first = days[0]
+  const s = schedule(now, place, settings)
+  const maghrib = s ? timeOf(s, 'maghrib') : null
+  const tomorrow = maghrib !== null && now >= maghrib ? dayKey(addingDays(now, 1, tz), tz) : null
+  const fast = days.find((d) => dayKey(d, tz) === tomorrow) ?? days.find((d) => dayKey(d, tz) === today)
+  const f = fast !== undefined ? schedule(fast, place, settings) : null
+  const at = (kind: 'fajr' | 'maghrib') => {
+    const date = f ? timeOf(f, kind) : null
+    return date !== null ? time(date, tz) : '—'
+  }
+  const left = first !== undefined ? daysBetween(now, first, tz) : 0
   return (
     <a class="card preview" data-sky="fajr" href="#ramadan">
       <h2>{t('Ramadan')}</h2>
-      <svg class="crescent" viewBox="5 4 40 40" aria-hidden="true">
-        <path d="M29 5a19 19 0 1 0 14 26A16 16 0 0 1 29 5z" />
-        <path d="M37 11l1.5 4.2l4.2 1.5l-4.2 1.5l-1.5 4.2l-1.5-4.2l-4.2-1.5l4.2-1.5z" />
-      </svg>
-      {today ? (
-        <dl>
-          <div><dt>{t('Suhoor ends')}</dt><dd><bdi>{today.suhoorEnds !== null ? time(today.suhoorEnds, tz) : '—'}</bdi></dd></div>
-          <div><dt>{t('Iftar')}</dt><dd><bdi>{today.iftar !== null ? time(today.iftar, tz) : '—'}</bdi></dd></div>
+      {fast !== undefined ? (
+        <dl class="fast-times">
+          <div><dt>{t('Suhoor ends')}</dt><dd><bdi>{at('fajr')}</bdi></dd></div>
+          <div><dt>{t('Iftar')}</dt><dd><bdi>{at('maghrib')}</bdi></dd></div>
         </dl>
       ) : (
-        first && <p>{days === 1 ? t('Begins tomorrow, in shā’ Allāh') : tf('Begins in %lld days, in shā’ Allāh', days)}</p>
+        <>
+          <svg class="crescent" viewBox="5 4 40 40" aria-hidden="true">
+            <path d="M29 5a19 19 0 1 0 14 26A16 16 0 0 1 29 5z" />
+            <path d="M37 11l1.5 4.2l4.2 1.5l-4.2 1.5l-1.5 4.2l-1.5-4.2l-4.2-1.5l4.2-1.5z" />
+          </svg>
+          {first !== undefined && <p>{left === 1 ? t('Begins tomorrow, in shā’ Allāh') : tf('Begins in %lld days, in shā’ Allāh', left)}</p>}
+        </>
       )}
     </a>
   )
@@ -167,26 +202,28 @@ function SunCard() {
   const end = addingDays(start, 1, tz)
   const path = sunPath(start, end, latitude, longitude, 15)
   const s = schedule(now, place, settings)
-  const sunrise = s ? timeOf(s, 'sunrise') : null
-  const sunset = s ? s.sunset ?? timeOf(s, 'maghrib') : null
+  // On estimated days (near polar day and night) the schedule's times are not the sun's; use the sun's own.
+  const real = s?.estimate ? sunCrossings(start, end, latitude, longitude) : null
+  const sunrise = real ? real.rise : s ? timeOf(s, 'sunrise') : null
+  const sunset = real ? real.set : s ? s.sunset ?? timeOf(s, 'maghrib') : null
   const altitudes = path.map((p) => p.position.altitude)
   // Both ends of the scale take in the horizon, so it stays in view in polar day and night.
   const top = Math.max(...altitudes, 5)
   const bottom = Math.min(...altitudes, -5)
-  // In polar day and night the schedule holds estimated times; say what the sun really does instead.
-  const polar = Math.max(...altitudes) < -0.833 ? "Polar night: the sun doesn't rise" : Math.min(...altitudes) > -0.833 ? "Midnight sun: the sun doesn't set" : null
+  const polar = Math.max(...altitudes) < HORIZON ? "Polar night: the sun doesn't rise" : Math.min(...altitudes) > HORIZON ? "Midnight sun: the sun doesn't set" : null
   const x = (at: number) => 8 + (304 * (at - start)) / (end - start)
   const y = (altitude: number) => 10 + (74 * (top - altitude)) / (top - bottom)
   const altitude = sunPosition(now, latitude, longitude).altitude
+  const up = altitude > HORIZON
   return (
-    <a class="card preview wide sun-preview" data-sky="dhuhr" href="#sun">
+    <a class="card preview wide sun-preview" data-sky={up ? 'dhuhr' : 'isha'} href="#sun">
       <h2>{t('The Sun')}</h2>
       {/* Left to right in every language, as the dial is. */}
       <svg viewBox="0 0 320 94" aria-hidden="true">
         <line x1="8" x2="312" y1={y(0)} y2={y(0)} />
         <path d={path.map((p, i) => `${i ? 'L' : 'M'}${x(p.date).toFixed(1)} ${y(p.position.altitude).toFixed(1)}`).join('')} />
-        <circle class={altitude > -0.833 ? 'glow up' : 'glow'} cx={x(now)} cy={y(altitude)} r="9" />
-        <circle class={altitude > -0.833 ? 'disc up' : 'disc'} cx={x(now)} cy={y(altitude)} r="5" />
+        <circle class={up ? 'glow up' : 'glow'} cx={x(now)} cy={y(altitude)} r="9" />
+        <circle class={up ? 'disc up' : 'disc'} cx={x(now)} cy={y(altitude)} r="5" />
       </svg>
       {!polar && sunrise !== null && sunset !== null ? (
         <dl dir="ltr">
