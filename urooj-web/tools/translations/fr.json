@@ -44,5 +44,6 @@
  "%1$@ ends in %2$@ minutes": "%1$@ se termine dans %2$@ min",
  "Middle of the night in %@ minutes": "Milieu de la nuit dans %@ min",
  "+%lld minutes": "+%lld min",
- "Imported %.0f seconds.": "Durée importée : %.0f s"
+ "Imported %.0f seconds.": "Durée importée : %.0f s",
+ "Support": "Assistance"
 }
