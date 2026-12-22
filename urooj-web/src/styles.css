@@ -489,8 +489,8 @@ li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
 .more h1 { font-size: 1.9rem; margin-bottom: 0.75rem; text-shadow: 0 1px 8px rgba(10, 22, 54, 0.6); }
 .more .group { width: fit-content; margin: 1.5rem 0 0.6rem; padding: 6px 14px; font-size: 1.15rem; }
 .more .group a { display: flex; align-items: center; gap: 4px; color: inherit; text-decoration: none; }
-.more .group .chev { width: 18px; height: 18px; fill: none; stroke: var(--gold); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
-[dir='rtl'] .more .group .chev { transform: scaleX(-1); }
+.more .chev { flex: none; width: 18px; height: 18px; fill: none; stroke: var(--gold); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+[dir='rtl'] .more .chev { transform: scaleX(-1); }
 .to-more .back { margin: 0 0 0.5rem; padding: 4px 12px 4px 6px; border-radius: 999px; background: rgba(10, 22, 54, 0.6); }
 [dir='rtl'] .to-more .back { padding: 4px 6px 4px 12px; }
 @media (min-width: 900px) { .to-more { display: none; } }
@@ -511,7 +511,10 @@ li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
 .preview[data-sky='dhuhr'] { --sky1: #246bcc; --sky2: #5c9eeb; --sky3: #9ed1f7; }
 .preview[data-sky='maghrib'] { --sky1: #382966; --sky2: #bd5c5c; --sky3: #faa35c; }
 .preview[data-sky='isha'] { --tint: transparent; --sky1: #050d24; --sky2: #0f1a42; --sky3: #1f2b61; }
-.preview h2 { margin: 0; font-size: 1.05rem; }
+.preview h2 { margin: 0; font-size: 1.05rem; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.preview h2 > .chev { opacity: 0.85; }
+/* Above the link that covers the card. */
+.preview .mark-prayed { position: relative; z-index: 1; min-height: 44px; border-color: var(--gold); border-radius: 12px; background: rgba(244, 206, 128, 0.16); font-weight: 600; }
 .preview p { margin: 0; font-size: 0.9rem; line-height: 1.35; }
 :lang(ur) .preview p, :lang(pa-Arab) .preview p { line-height: 1.8; }
 .preview > p:last-child { margin-top: auto; }
