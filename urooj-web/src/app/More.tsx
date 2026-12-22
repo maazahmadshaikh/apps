@@ -4,12 +4,12 @@ import { upcoming } from '../core/events'
 import { hijriDate, HIJRI_MONTHS } from '../core/hijri'
 import { daysBetween, timetable } from '../core/ramadan'
 import { addingDays, dayKey, startOfDay } from '../core/tz'
-import { time } from '../format'
+import { longDate, time } from '../format'
 import { type GuideFile, guideFiles } from '../guides'
 import { formatNumber, locale, t, tf } from '../i18n'
 import { useNow, useStore } from '../store'
-import { countsAsPrayed, effectiveStatus, OBLIGATORY, useTracker } from '../tracker'
-import { NAMES, STATUS_ICON } from './Tracker'
+import { countsAsPrayed, effectiveStatus, OBLIGATORY, selectableStatuses, useTracker } from '../tracker'
+import { NAMES, StatusPick } from './Tracker'
 
 // The apps' GuideKind titles and symbols (drop, book, airplane, sun.horizon), so the tiles need no guide text loaded.
 const DROP = 'M12 3.5c3.2 4 6 7.2 6 10.6a6 6 0 0 1-12 0c0-3.4 2.8-6.6 6-10.6zM9 14.5a3 3 0 0 0 2.5 2.8'
@@ -71,31 +71,33 @@ function GuideTiles({ files }: { files: readonly GuideFile[] }) {
   )
 }
 
-/** Today's five prayers as they stand in the tracker. */
+/** Today's five prayers, marked right here once their time has begun; the rest of the card opens the tracker. */
 function TrackerCard() {
-  const { place } = useStore()
+  const { place, settings } = useStore()
   const { log } = useTracker()
   const now = useNow(60_000)
   if (!place) return null
   const today = dayKey(now, zoneOf(place))
-  const statuses = OBLIGATORY.map((kind) => ({ kind, status: effectiveStatus(today, kind, log) }))
+  const s = schedule(now, place, settings)
+  const options = selectableStatuses(settings.school)
+  const statuses = OBLIGATORY.map((kind) => ({ kind, status: effectiveStatus(today, kind, log), start: s ? timeOf(s, kind) : null }))
   return (
-    <a class="card preview wide" data-sky="isha" href="#tracker">
-      <h2>{t('Prayer Tracker')}</h2>
-      <div class="five" aria-hidden="true">
-        {statuses.map(({ kind, status }) => (
-          <span key={kind} class={status}>
-            <svg viewBox="0 0 24 24"><path d={STATUS_ICON[status]} /></svg>
-            {t(NAMES[kind])}
+    <div class="card preview wide" data-sky="isha">
+      <h2><a class="cover" href="#tracker">{t('Prayer Tracker')}</a></h2>
+      <div class="five">
+        {statuses.map(({ kind, status, start }) => (
+          <span key={kind}>
+            <StatusPick day={today} kind={kind} status={status} options={options} enabled={start !== null && start <= now} label={t(NAMES[kind])} />
+            <span aria-hidden="true">{t(NAMES[kind])}</span>
           </span>
         ))}
       </div>
-      <p>{tf('%lld of 5 prayers logged today', statuses.filter((s) => countsAsPrayed(s.status)).length)}</p>
-    </a>
+      <p>{tf('%lld of 5 prayers logged today', statuses.filter((x) => countsAsPrayed(x.status)).length)}</p>
+    </div>
   )
 }
 
-/** Today's Hijri date, large, and the next event. */
+/** Today's Hijri date, large, with the everyday date under it, and the next event. */
 function CalendarCard() {
   const { place, settings } = useStore()
   const now = useNow(60_000)
@@ -103,7 +105,9 @@ function CalendarCard() {
   const tz = zoneOf(place)
   const s = settings.hijriAdvancesAtMaghrib ? schedule(now, place, settings) : null
   const h = hijriDate(now, tz, settings.hijriOffset, s ? timeOf(s, 'maghrib') : null)
-  const next = upcoming(now, tz, settings.hijriOffset, settings.tradition)[0]
+  const event = upcoming(now, tz, settings.hijriOffset, settings.tradition)[0]
+  // The Ramadan card beside this one already counts down to 1 Ramadan.
+  const next = event && !(event.event.month === 9 && event.event.day === 1) ? event : null
   return (
     <a class="card preview" data-sky="maghrib" href="#calendar">
       <h2>{t('Hijri Calendar')}</h2>
@@ -111,6 +115,7 @@ function CalendarCard() {
         <strong>{formatNumber(h.day)}</strong>
         <span>{t(HIJRI_MONTHS[h.month - 1] ?? '')} {new Intl.NumberFormat(locale(), { useGrouping: false }).format(h.year)}</span>
       </p>
+      <p>{longDate(now, tz)}</p>
       {next && (
         <p>
           <b>{t(next.event.title)}</b>
