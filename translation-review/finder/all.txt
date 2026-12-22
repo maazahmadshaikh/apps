@@ -1,0 +1,960 @@
+# Urooj school finder: texts to review
+
+English first, then every language in the same order. A line starting with 1 to 27 is one text.
+
+## en
+1. I don't know, help me find out
+2. Think of the people you learnt to pray from. If you have seen different ways or cannot remember, choose “Not sure”.
+3. Do they raise both hands when they bow and when they stand up from bowing?
+4. Yes
+5. No
+6. Not sure
+7. No, only at the start of the prayer
+8. Where are their hands while they stand and recite?
+9. Hanging by their sides
+10. Folded below the navel
+11. Folded between the navel and the chest
+12. Folded on the chest
+13. In the second rakʿah of Fajr, do they stop for an extra supplication (qunut)?
+14. Yes, before bowing
+15. Yes, after standing up from bowing
+16. Not that I have noticed
+17. When the imam recites aloud, do you hear “Bismillah” before al-Fatihah?
+18. How do they pray Witr, the odd-numbered prayer after Isha?
+19. Three rakʿahs together, sitting after the second as in Maghrib
+20. Two rakʿahs with a salam, then one on its own
+21. Your answers stay on this device and are not saved.
+22. Closest to what you described
+23. No clear match
+24. Muslims of other schools may pray this way too, so take this only as a suggestion. An imam or teacher you trust can confirm it.
+25. Your answers do not point to one school, and that is common. You can continue without choosing, or ask an imam or teacher you trust.
+26. See all schools
+27. Continue without choosing
+
+## ar
+1. لا أعرف، ساعدني على معرفته
+2. فكِّر في من تعلمت منهم الصلاة. إن رأيت طرقًا مختلفة أو لم تتذكر، فاختر «لست متأكدًا».
+3. هل يرفعون أيديهم عند الركوع وعند الرفع منه؟
+4. نعم
+5. لا
+6. لست متأكدًا
+7. لا، في بداية الصلاة فقط
+8. أين تكون أيديهم أثناء القيام والقراءة؟
+9. مرسلة إلى الجنبين
+10. مقبوضة تحت السرة
+11. مقبوضة بين السرة والصدر
+12. مقبوضة على الصدر
+13. في الركعة الثانية من الفجر، هل يقفون لدعاء إضافي (القنوت)؟
+14. نعم، قبل الركوع
+15. نعم، بعد الرفع من الركوع
+16. لم ألاحظ ذلك
+17. حين يجهر الإمام بالقراءة، هل تسمع «بسم الله الرحمن الرحيم» قبل الفاتحة؟
+18. كيف يصلّون الوتر، وهي الصلاة ذات العدد الفردي بعد العشاء؟
+19. ثلاث ركعات متصلة، مع الجلوس بعد الثانية كما في المغرب
+20. ركعتان بسلام، ثم ركعة منفردة
+21. تبقى إجاباتك على هذا الجهاز ولا تُحفظ.
+22. الأقرب إلى ما وصفته
+23. لا يوجد تطابق واضح
+24. قد يصلي مسلمون من مذاهب أخرى بهذه الطريقة أيضًا، فاعتبر هذا مجرد اقتراح. ويمكن لإمام أو معلم تثق به أن يؤكده لك.
+25. لا تشير إجاباتك إلى مذهب واحد، وهذا أمر شائع. يمكنك المتابعة دون اختيار، أو سؤال إمام أو معلم تثق به.
+26. عرض كل المذاهب
+27. المتابعة دون اختيار
+
+## az
+1. Bilmirəm, tapmağa kömək edin
+2. Namazı kimlərdən öyrəndiyinizi düşünün. Fərqli qaydalar görmüsünüzsə və ya xatırlamırsınızsa, “Əmin deyiləm” seçin.
+3. Onlar rükuya gedəndə və rükudan qalxanda hər iki əlini qaldırırlarmı?
+4. Bəli
+5. Xeyr
+6. Əmin deyiləm
+7. Xeyr, yalnız namazın əvvəlində
+8. Ayaq üstə qiraət edərkən əlləri harada olur?
+9. Yanlara sallanmış
+10. Göbəyin altında bağlanmış
+11. Göbəklə sinə arasında bağlanmış
+12. Sinənin üstündə bağlanmış
+13. Sübh namazının ikinci rükətində əlavə dua (qunut) üçün dayanırlarmı?
+14. Bəli, rükudan əvvəl
+15. Bəli, rükudan qalxdıqdan sonra
+16. Belə bir şey görməmişəm
+17. İmam ucadan qiraət edəndə Fatihədən əvvəl “Bismillah” eşidirsinizmi?
+18. İşadan sonrakı tək rükətli namazı, yəni vitri necə qılırlar?
+19. Üç rükət birlikdə, məğribdəki kimi ikincidən sonra oturaraq
+20. Salamla bitən iki rükət, sonra ayrıca bir rükət
+21. Cavablarınız bu cihazda qalır və yadda saxlanılmır.
+22. Təsvir etdiyinizə ən yaxın olan
+23. Aydın uyğunluq yoxdur
+24. Başqa məzhəblərdən olan müsəlmanlar da belə namaz qıla bilər, ona görə bunu yalnız təklif kimi qəbul edin. Etibar etdiyiniz imam və ya müəllim bunu təsdiqləyə bilər.
+25. Cavablarınız tək bir məzhəbi göstərmir və bu, tez-tez olur. Seçim etmədən davam edə və ya etibar etdiyiniz imamdan, yaxud müəllimdən soruşa bilərsiniz.
+26. Bütün məzhəblərə bax
+27. Seçim etmədən davam et
+
+## bn
+1. জানি না, জানতে সাহায্য করুন
+2. যাঁদের কাছ থেকে নামাজ শিখেছেন, তাঁদের কথা ভাবুন। ভিন্ন ভিন্ন নিয়ম দেখে থাকলে বা মনে না থাকলে “নিশ্চিত নই” বেছে নিন।
+3. তাঁরা কি রুকুতে যাওয়ার সময় এবং রুকু থেকে ওঠার সময় দুই হাত তোলেন?
+4. হ্যাঁ
+5. না
+6. নিশ্চিত নই
+7. না, শুধু নামাজের শুরুতে
+8. দাঁড়িয়ে তিলাওয়াত করার সময় তাঁদের হাত কোথায় থাকে?
+9. দুই পাশে ঝোলানো
+10. নাভির নিচে বাঁধা
+11. নাভি ও বুকের মাঝখানে বাঁধা
+12. বুকের ওপর বাঁধা
+13. ফজরের দ্বিতীয় রাকাতে তাঁরা কি বাড়তি একটি দোয়ার (কুনুত) জন্য থামেন?
+14. হ্যাঁ, রুকুর আগে
+15. হ্যাঁ, রুকু থেকে দাঁড়ানোর পরে
+16. তেমন কিছু লক্ষ করিনি
+17. ইমাম যখন উচ্চস্বরে তিলাওয়াত করেন, তখন কি সূরা ফাতিহার আগে “বিসমিল্লাহ” শুনতে পান?
+18. এশার পরের বেজোড় রাকাতের নামাজ বিতর তাঁরা কীভাবে পড়েন?
+19. একসঙ্গে তিন রাকাত, মাগরিবের মতো দ্বিতীয় রাকাতের পরে বসে
+20. সালামসহ দুই রাকাত, তারপর আলাদা এক রাকাত
+21. আপনার উত্তর এই ডিভাইসেই থাকে এবং সংরক্ষণ করা হয় না।
+22. আপনার বর্ণনার সবচেয়ে কাছাকাছি
+23. স্পষ্ট কোনো মিল নেই
+24. অন্য মাজহাবের মুসলিমরাও এভাবে নামাজ পড়তে পারেন, তাই এটিকে শুধু একটি পরামর্শ হিসেবে নিন। আপনার আস্থাভাজন কোনো ইমাম বা শিক্ষক এটি নিশ্চিত করতে পারেন।
+25. আপনার উত্তরগুলো কোনো একটি মাজহাবের দিকে ইঙ্গিত করে না, আর এটি স্বাভাবিক। আপনি না বেছে এগিয়ে যেতে পারেন, অথবা আস্থাভাজন কোনো ইমাম বা শিক্ষককে জিজ্ঞাসা করতে পারেন।
+26. সব মাজহাব দেখুন
+27. না বেছে এগিয়ে যান
+
+## bs
+1. Ne znam, pomozite mi da saznam
+2. Sjetite se ljudi od kojih ste naučili klanjati. Ako ste vidjeli različite načine ili se ne sjećate, odaberite „Nisam siguran/na”.
+3. Podižu li obje ruke kada idu na ruku i kada se vraćaju s rukua?
+4. Da
+5. Ne
+6. Nisam siguran/na
+7. Ne, samo na početku namaza
+8. Gdje su im ruke dok stoje i uče?
+9. Opuštene niz tijelo
+10. Vezane ispod pupka
+11. Vezane između pupka i prsa
+12. Vezane na prsima
+13. Zastaju li na drugom rekatu sabaha radi dodatne dove (kunut)?
+14. Da, prije rukua
+15. Da, nakon povratka s rukua
+16. Nisam to primijetio/la
+17. Kada imam uči naglas, čujete li „Bismillu” prije Fatihe?
+18. Kako klanjaju vitr, namaz s neparnim brojem rekata poslije jacije?
+19. Tri rekata zajedno, sa sjedenjem nakon drugog kao na akšamu
+20. Dva rekata sa selamom, zatim jedan zasebno
+21. Vaši odgovori ostaju na ovom uređaju i ne spremaju se.
+22. Najbliže onome što ste opisali
+23. Nema jasnog podudaranja
+24. I muslimani drugih mezheba mogu ovako klanjati, pa ovo shvatite samo kao prijedlog. Imam ili učitelj kojem vjerujete može to potvrditi.
+25. Vaši odgovori ne upućuju na jedan mezheb, i to je uobičajeno. Možete nastaviti bez odabira ili pitati imama ili učitelja kojem vjerujete.
+26. Prikaži sve mezhebe
+27. Nastavi bez odabira
+
+## de
+1. Weiß ich nicht, hilf mir beim Herausfinden
+2. Denk an die Menschen, von denen du das Beten gelernt hast. Wenn du verschiedene Weisen gesehen hast oder dich nicht erinnerst, wähle „Nicht sicher“.
+3. Heben sie beim Verbeugen und beim Aufrichten aus der Verbeugung beide Hände?
+4. Ja
+5. Nein
+6. Nicht sicher
+7. Nein, nur zu Beginn des Gebets
+8. Wo sind ihre Hände, während sie stehen und rezitieren?
+9. Seitlich herabhängend
+10. Unterhalb des Nabels verschränkt
+11. Zwischen Nabel und Brust verschränkt
+12. Auf der Brust verschränkt
+13. Halten sie in der zweiten Rak'a des Fadschr für ein zusätzliches Bittgebet (Qunut) inne?
+14. Ja, vor der Verbeugung
+15. Ja, nach dem Aufrichten aus der Verbeugung
+16. Nicht, dass es mir aufgefallen wäre
+17. Wenn der Imam laut rezitiert, hörst du dann vor al-Fatiha „Bismillah“?
+18. Wie beten sie Witr, das Gebet mit ungerader Zahl nach Ischa?
+19. Drei Rak'at zusammen, mit Sitzen nach der zweiten wie beim Maghrib
+20. Zwei Rak'at mit einem Salam, dann eine einzelne
+21. Deine Antworten bleiben auf diesem Gerät und werden nicht gespeichert.
+22. Am nächsten an deiner Beschreibung
+23. Keine klare Übereinstimmung
+24. Auch Muslime anderer Rechtsschulen können so beten, nimm dies also nur als Vorschlag. Ein Imam oder Lehrer, dem du vertraust, kann es bestätigen.
+25. Deine Antworten deuten nicht auf eine einzelne Rechtsschule hin, und das ist häufig so. Du kannst ohne Auswahl fortfahren oder einen Imam oder Lehrer fragen, dem du vertraust.
+26. Alle Rechtsschulen ansehen
+27. Ohne Auswahl fortfahren
+
+## es
+1. No lo sé, ayúdame a averiguarlo
+2. Piensa en las personas de quienes aprendiste a rezar. Si has visto formas distintas o no lo recuerdas, elige «No sé con certeza».
+3. ¿Levantan ambas manos al inclinarse y al incorporarse de la inclinación?
+4. Sí
+5. No
+6. No sé con certeza
+7. No, solo al comienzo de la oración
+8. ¿Dónde tienen las manos mientras recitan de pie?
+9. Caídas a los costados
+10. Cruzadas por debajo del ombligo
+11. Cruzadas entre el ombligo y el pecho
+12. Cruzadas sobre el pecho
+13. En la segunda raka del Fajr, ¿se detienen para una súplica adicional (qunut)?
+14. Sí, antes de inclinarse
+15. Sí, después de incorporarse de la inclinación
+16. No que yo haya notado
+17. Cuando el imam recita en voz alta, ¿oyes «Bismillah» antes de al-Fatiha?
+18. ¿Cómo rezan el witr, la oración de número impar después del Isha?
+19. Tres rakat seguidas, sentándose después de la segunda como en el Maghrib
+20. Dos rakat con un salam y luego una por separado
+21. Tus respuestas se quedan en este dispositivo y no se guardan.
+22. Lo más cercano a lo que describiste
+23. Sin una coincidencia clara
+24. Musulmanes de otras escuelas también pueden rezar así, así que tómalo solo como una sugerencia. Un imam o maestro de tu confianza puede confirmarlo.
+25. Tus respuestas no apuntan a una sola escuela, y eso es habitual. Puedes continuar sin elegir o preguntar a un imam o maestro de tu confianza.
+26. Ver todas las escuelas
+27. Continuar sin elegir
+
+## fa
+1. نمی‌دانم، کمکم کنید پیدا کنم
+2. به کسانی فکر کنید که نماز را از آن‌ها یاد گرفته‌اید. اگر شیوه‌های مختلفی دیده‌اید یا به یاد ندارید، «مطمئن نیستم» را انتخاب کنید.
+3. آیا هنگام رفتن به رکوع و برخاستن از آن هر دو دست را بالا می‌برند؟
+4. بله
+5. خیر
+6. مطمئن نیستم
+7. خیر، فقط در آغاز نماز
+8. هنگام ایستادن و قرائت، دست‌هایشان کجاست؟
+9. رها در دو طرف بدن
+10. بسته، زیر ناف
+11. بسته، میان ناف و سینه
+12. بسته، روی سینه
+13. آیا در رکعت دوم نماز صبح برای دعایی اضافه (قنوت) می‌ایستند؟
+14. بله، پیش از رکوع
+15. بله، پس از برخاستن از رکوع
+16. متوجه چنین چیزی نشده‌ام
+17. وقتی امام بلند قرائت می‌کند، آیا پیش از سورهٔ فاتحه «بسم الله» را می‌شنوید؟
+18. وتر، نماز با رکعت‌های فرد پس از عشا، را چگونه می‌خوانند؟
+19. سه رکعت پیوسته، با نشستن پس از رکعت دوم مانند نماز مغرب
+20. دو رکعت با سلام، سپس یک رکعت جداگانه
+21. پاسخ‌های شما روی همین دستگاه می‌ماند و ذخیره نمی‌شود.
+22. نزدیک‌ترین به آنچه توصیف کردید
+23. مورد مشخصی پیدا نشد
+24. مسلمانان مذاهب دیگر نیز ممکن است همین‌گونه نماز بخوانند، پس این را فقط یک پیشنهاد بدانید. امام یا معلمی که به او اعتماد دارید می‌تواند آن را تأیید کند.
+25. پاسخ‌های شما به یک مذهب خاص اشاره نمی‌کند و این رایج است. می‌توانید بدون انتخاب ادامه دهید، یا از امام یا معلمی که به او اعتماد دارید بپرسید.
+26. دیدن همهٔ مذاهب
+27. ادامه بدون انتخاب
+
+## fr
+1. Je ne sais pas, aidez-moi à trouver
+2. Pensez aux personnes qui vous ont appris à prier. Si vous avez vu différentes façons de faire ou si vous ne vous en souvenez pas, choisissez « Pas sûr ».
+3. Lèvent-elles les deux mains en s’inclinant et en se relevant de l’inclinaison ?
+4. Oui
+5. Non
+6. Pas sûr
+7. Non, seulement au début de la prière
+8. Où sont leurs mains lorsqu’elles récitent debout ?
+9. Le long du corps
+10. Croisées sous le nombril
+11. Croisées entre le nombril et la poitrine
+12. Croisées sur la poitrine
+13. Dans la deuxième rak’a du Fajr, s’arrêtent-elles pour une invocation supplémentaire (qunut) ?
+14. Oui, avant l’inclinaison
+15. Oui, après s’être relevées de l’inclinaison
+16. Pas que j’aie remarqué
+17. Quand l’imam récite à voix haute, entendez-vous « Bismillah » avant al-Fatiha ?
+18. Comment prient-elles le witr, la prière au nombre impair de rak’as après Icha ?
+19. Trois rak’as d’un seul tenant, assises après la deuxième comme au Maghrib
+20. Deux rak’as avec un salam, puis une seule à part
+21. Vos réponses restent sur cet appareil et ne sont pas enregistrées.
+22. Le plus proche de ce que vous avez décrit
+23. Aucune correspondance claire
+24. Des musulmans d’autres écoles peuvent aussi prier ainsi : ne voyez donc là qu’une suggestion. Un imam ou un enseignant de confiance peut la confirmer.
+25. Vos réponses n’indiquent pas une école en particulier, et c’est courant. Vous pouvez continuer sans choisir, ou demander à un imam ou à un enseignant de confiance.
+26. Voir toutes les écoles
+27. Continuer sans choisir
+
+## gu
+1. મને ખબર નથી, શોધવામાં મદદ કરો
+2. તમે જેમની પાસેથી નમાઝ શીખ્યા તેમને યાદ કરો. જો તમે જુદી જુદી રીતો જોઈ હોય અથવા યાદ ન હોય, તો “ખાતરી નથી” પસંદ કરો.
+3. શું તેઓ રુકૂમાં જતી વખતે અને રુકૂમાંથી ઊભા થતી વખતે બંને હાથ ઉઠાવે છે?
+4. હા
+5. ના
+6. ખાતરી નથી
+7. ના, ફક્ત નમાઝની શરૂઆતમાં
+8. ઊભા રહીને કિરાઅત કરતી વખતે તેમના હાથ ક્યાં હોય છે?
+9. બાજુઓમાં લટકતા
+10. નાભિની નીચે બાંધેલા
+11. નાભિ અને છાતીની વચ્ચે બાંધેલા
+12. છાતી પર બાંધેલા
+13. શું તેઓ ફજરની બીજી રકઅતમાં એક વધારાની દુઆ (કુનૂત) માટે રોકાય છે?
+14. હા, રુકૂ પહેલાં
+15. હા, રુકૂમાંથી ઊભા થયા પછી
+16. મેં એવું જોયું નથી
+17. ઇમામ મોટા અવાજે કિરાઅત કરે ત્યારે શું સૂરહ ફાતિહા પહેલાં “બિસ્મિલ્લાહ” સંભળાય છે?
+18. તેઓ ઇશા પછીની એકી રકઅતોવાળી નમાઝ, એટલે કે વિત્ર, કેવી રીતે પઢે છે?
+19. ત્રણ રકઅત એકસાથે, મગરિબની જેમ બીજી રકઅત પછી બેસીને
+20. સલામ સાથે બે રકઅત, પછી એક રકઅત અલગથી
+21. તમારા જવાબો આ ડિવાઇસ પર જ રહે છે અને સાચવવામાં આવતા નથી.
+22. તમે વર્ણવેલી રીતની સૌથી નજીક
+23. કોઈ સ્પષ્ટ મેળ નથી
+24. બીજા મસલકોના મુસ્લિમો પણ આ રીતે નમાઝ પઢી શકે છે, તેથી આને ફક્ત એક સૂચન ગણો. તમને ભરોસો હોય તેવા ઇમામ કે ઉસ્તાદ આની પુષ્ટિ કરી શકે છે.
+25. તમારા જવાબો કોઈ એક મસલક તરફ ઇશારો કરતા નથી, અને આ સામાન્ય વાત છે. તમે પસંદ કર્યા વિના આગળ વધી શકો છો, અથવા ભરોસાપાત્ર ઇમામ કે ઉસ્તાદને પૂછી શકો છો.
+26. બધા મસલક જુઓ
+27. પસંદ કર્યા વિના આગળ વધો
+
+## ha
+1. Ban sani ba, ku taimaka mini in gano
+2. Yi tunanin mutanen da kuka koyi salla daga wurinsu. Idan kun ga hanyoyi daban-daban ko ba ku tuna ba, zaɓi “Ban tabbata ba”.
+3. Shin suna ɗaga hannaye biyu yayin da suke yin ruku'u da kuma yayin da suke ɗagowa daga ruku'u?
+4. I
+5. A'a
+6. Ban tabbata ba
+7. A'a, a farkon salla kawai
+8. Ina hannayensu suke yayin da suke tsaye suna karatu?
+9. A sake a gefen jiki
+10. A ɗaure ƙasa da cibiya
+11. A ɗaure tsakanin cibiya da ƙirji
+12. A ɗaure a kan ƙirji
+13. A raka'a ta biyu ta Asuba, shin suna tsayawa don ƙarin addu'a (alƙunuti)?
+14. I, kafin ruku'u
+15. I, bayan ɗagowa daga ruku'u
+16. Ban lura da haka ba
+17. Idan liman yana karatu a bayyane, shin kuna jin “Bismillah” kafin Fatiha?
+18. Yaya suke yin wutiri, sallar mai adadin mara bayan Lisha?
+19. Raka'a uku a haɗe, tare da zama bayan ta biyu kamar a Magariba
+20. Raka'a biyu da sallama, sannan ɗaya ita kaɗai
+21. Amsoshinku suna nan a kan wannan na'urar kuma ba a adana su.
+22. Mafi kusa da abin da kuka bayyana
+23. Babu wadda ta dace a fili
+24. Musulmai na wasu mazhabobi ma suna iya yin salla haka, don haka ku ɗauki wannan a matsayin shawara kawai. Liman ko malamin da kuka amince da shi zai iya tabbatarwa.
+25. Amsoshinku ba su nuna mazhaba guda ɗaya ba, kuma hakan ya zama ruwan dare. Kuna iya ci gaba ba tare da zaɓi ba, ko ku tambayi liman ko malamin da kuka amince da shi.
+26. Duba dukkan mazhabobi
+27. Ci gaba ba tare da zaɓi ba
+
+## hi
+1. मुझे पता नहीं, पता करने में मदद करें
+2. उन लोगों के बारे में सोचिए जिनसे आपने नमाज़ सीखी। अगर आपने अलग-अलग तरीक़े देखे हैं या याद नहीं, तो “यक़ीन नहीं” चुनिए।
+3. क्या वे रुकू में जाते वक़्त और रुकू से उठते वक़्त दोनों हाथ उठाते हैं?
+4. हाँ
+5. नहीं
+6. यक़ीन नहीं
+7. नहीं, सिर्फ़ नमाज़ के शुरू में
+8. खड़े होकर क़ुरआन पढ़ते वक़्त उनके हाथ कहाँ होते हैं?
+9. पहलुओं की तरफ़ लटके हुए
+10. नाफ़ के नीचे बँधे हुए
+11. नाफ़ और सीने के बीच बँधे हुए
+12. सीने पर बँधे हुए
+13. क्या वे फ़ज्र की दूसरी रकअत में एक और दुआ (क़ुनूत) के लिए रुकते हैं?
+14. हाँ, रुकू से पहले
+15. हाँ, रुकू से खड़े होने के बाद
+16. मैंने ऐसा नहीं देखा
+17. जब इमाम बुलंद आवाज़ से पढ़ते हैं, तो क्या सूरह फ़ातिहा से पहले “बिस्मिल्लाह” सुनाई देती है?
+18. वे इशा के बाद की ताक़ रकअतों वाली नमाज़, यानी वित्र, कैसे पढ़ते हैं?
+19. तीन रकअत एक साथ, मग़रिब की तरह दूसरी रकअत के बाद बैठकर
+20. दो रकअत सलाम के साथ, फिर एक रकअत अलग
+21. आपके जवाब इसी डिवाइस पर रहते हैं और सेव नहीं किए जाते।
+22. आपके बताए तरीक़े के सबसे क़रीब
+23. कोई साफ़ मेल नहीं मिला
+24. दूसरे मसलकों के मुसलमान भी इस तरह नमाज़ पढ़ सकते हैं, इसलिए इसे सिर्फ़ एक सुझाव समझिए। कोई इमाम या उस्ताद जिन पर आपको भरोसा हो, इसकी तसदीक़ कर सकते हैं।
+25. आपके जवाब किसी एक मसलक की तरफ़ इशारा नहीं करते, और यह आम बात है। आप कुछ चुने बिना आगे बढ़ सकते हैं, या किसी भरोसेमंद इमाम या उस्ताद से पूछ सकते हैं।
+26. सारे मसलक देखें
+27. चुने बिना जारी रखें
+
+## id
+1. Saya tidak tahu, bantu saya mencari tahu
+2. Ingatlah orang-orang yang mengajari Anda salat. Jika Anda pernah melihat cara yang berbeda-beda atau tidak ingat, pilih “Tidak yakin”.
+3. Apakah mereka mengangkat kedua tangan ketika hendak rukuk dan ketika bangkit dari rukuk?
+4. Ya
+5. Tidak
+6. Tidak yakin
+7. Tidak, hanya di awal salat
+8. Di mana posisi tangan mereka saat berdiri dan membaca?
+9. Terjulur di sisi badan
+10. Bersedekap di bawah pusar
+11. Bersedekap di antara pusar dan dada
+12. Bersedekap di dada
+13. Pada rakaat kedua salat Subuh, apakah mereka berhenti untuk doa tambahan (kunut)?
+14. Ya, sebelum rukuk
+15. Ya, setelah bangkit dari rukuk
+16. Sejauh yang saya perhatikan, tidak
+17. Ketika imam membaca dengan suara keras, apakah Anda mendengar “Bismillah” sebelum al-Fatihah?
+18. Bagaimana mereka mengerjakan witir, salat berbilangan ganjil setelah Isya?
+19. Tiga rakaat sekaligus, duduk setelah rakaat kedua seperti pada salat Magrib
+20. Dua rakaat dengan salam, lalu satu rakaat tersendiri
+21. Jawaban Anda tetap di perangkat ini dan tidak disimpan.
+22. Paling dekat dengan yang Anda gambarkan
+23. Tidak ada yang jelas cocok
+24. Muslim dari mazhab lain mungkin juga salat dengan cara ini, jadi anggaplah ini hanya sebagai saran. Imam atau guru yang Anda percayai dapat memastikannya.
+25. Jawaban Anda tidak mengarah ke satu mazhab, dan itu hal yang umum. Anda dapat melanjutkan tanpa memilih, atau bertanya kepada imam atau guru yang Anda percayai.
+26. Lihat semua mazhab
+27. Lanjutkan tanpa memilih
+
+## it
+1. Non lo so, aiutami a scoprirlo
+2. Pensa alle persone da cui hai imparato a pregare. Se hai visto modi diversi o non ricordi, scegli “Non so di preciso”.
+3. Alzano entrambe le mani quando si inchinano e quando si rialzano dall'inchino?
+4. Sì
+5. No
+6. Non so di preciso
+7. No, solo all'inizio della preghiera
+8. Dove tengono le mani mentre recitano in piedi?
+9. Lungo i fianchi
+10. Congiunte sotto l'ombelico
+11. Congiunte tra l'ombelico e il petto
+12. Congiunte sul petto
+13. Nella seconda rak'a del Fajr si fermano per un'invocazione aggiuntiva (qunut)?
+14. Sì, prima dell'inchino
+15. Sì, dopo essersi rialzate dall'inchino
+16. Non che io abbia notato
+17. Quando l'imam recita ad alta voce, senti “Bismillah” prima di al-Fatiha?
+18. Come pregano il witr, la preghiera di numero dispari dopo l'Isha?
+19. Tre rak'a di seguito, sedendosi dopo la seconda come nel Maghrib
+20. Due rak'a con un salam, poi una da sola
+21. Le tue risposte restano su questo dispositivo e non vengono salvate.
+22. Il più vicino a ciò che hai descritto
+23. Nessuna corrispondenza chiara
+24. Anche musulmani di altre scuole possono pregare così, quindi consideralo solo un suggerimento. Un imam o un insegnante di cui ti fidi può confermarlo.
+25. Le tue risposte non indicano una sola scuola, ed è normale. Puoi continuare senza scegliere o chiedere a un imam o a un insegnante di cui ti fidi.
+26. Vedi tutte le scuole
+27. Continua senza scegliere
+
+## ja
+1. わからないので、調べるのを手伝ってほしい
+2. 礼拝を教えてくれた人たちを思い浮かべてください。いろいろなやり方を見たことがある場合や思い出せない場合は、「はっきりしない」を選んでください。
+3. その人たちは、お辞儀をするときと、お辞儀から立ち上がるときに両手を上げますか？
+4. はい
+5. いいえ
+6. はっきりしない
+7. いいえ、礼拝の始めだけ
+8. 立って読誦している間、両手はどこにありますか？
+9. 体の横に垂らしている
+10. へその下で重ねている
+11. へそと胸の間で重ねている
+12. 胸の上で重ねている
+13. ファジュルの2ラカア目で、追加の祈願（クヌート）のために立ち止まりますか？
+14. はい、お辞儀の前に
+15. はい、お辞儀から立ち上がった後に
+16. 気づいたことはない
+17. イマームが声に出して読誦するとき、ファーティハ章の前に「ビスミッラー」が聞こえますか？
+18. イシャーの後の奇数の礼拝であるウィトルは、どのように行っていますか？
+19. 3ラカアを続けて行い、マグリブのように2ラカア目の後で座る
+20. 2ラカアをサラームで終え、その後1ラカアを別に行う
+21. 回答はこのデバイスの中だけにとどまり、保存されません。
+22. お答えに最も近い学派
+23. はっきり一致するものはありません
+24. ほかの学派のムスリムもこのように礼拝することがあるため、あくまで目安としてください。信頼できるイマームや先生に確認してもらえます。
+25. お答えは一つの学派を示していませんが、これはよくあることです。選ばずに続けることも、信頼できるイマームや先生に尋ねることもできます。
+26. すべての学派を見る
+27. 選ばずに続ける
+
+## kk
+1. Білмеймін, анықтауға көмектесіңіз
+2. Намазды кімдерден үйренгеніңізді еске түсіріңіз. Түрлі тәсілдерді көрген болсаңыз немесе есіңізде болмаса, «Нақты білмеймін» дегенді таңдаңыз.
+3. Олар рүкүғқа иілгенде және рүкүғтан тұрғанда екі қолын көтере ме?
+4. Иә
+5. Жоқ
+6. Нақты білмеймін
+7. Жоқ, тек намаздың басында
+8. Олар тік тұрып қырағат оқығанда қолдары қайда болады?
+9. Екі жанына түсірілген
+10. Кіндіктің астында байланған
+11. Кіндік пен кеуденің арасында байланған
+12. Кеуденің үстінде байланған
+13. Таң намазының екінші рәкатында олар қосымша дұға (құнұт) үшін тоқтай ма?
+14. Иә, рүкүғтан бұрын
+15. Иә, рүкүғтан тұрғаннан кейін
+16. Байқаған емеспін
+17. Имам дауыстап оқығанда, Фатихадан бұрын «Бисмилләһті» естисіз бе?
+18. Олар құптаннан кейінгі тақ рәкатты намазды — үтірді қалай оқиды?
+19. Үш рәкат бірге, ақшамдағыдай екіншісінен кейін отырып
+20. Сәлеммен екі рәкат, содан кейін жеке бір рәкат
+21. Жауаптарыңыз осы құрылғыда қалады және сақталмайды.
+22. Сіз сипаттағанға ең жақыны
+23. Нақты сәйкестік жоқ
+24. Басқа мәзһабтардағы мұсылмандар да осылай намаз оқуы мүмкін, сондықтан мұны тек ұсыныс деп қабылдаңыз. Өзіңіз сенетін имам не ұстаз мұны растай алады.
+25. Жауаптарыңыз бір мәзһабты көрсетпейді, бұл жиі кездеседі. Таңдамай жалғастыра аласыз немесе өзіңіз сенетін имамнан не ұстаздан сұрай аласыз.
+26. Барлық мәзһабты көру
+27. Таңдамай жалғастыру
+
+## ko
+1. 잘 모르겠습니다. 찾도록 도와주세요
+2. 예배를 가르쳐 준 사람들을 떠올려 보십시오. 여러 방식을 보았거나 기억나지 않으면 ‘확실하지 않음’을 선택하십시오.
+3. 그분들은 허리를 굽힐 때와 굽혔다가 일어설 때 두 손을 듭니까?
+4. 예
+5. 아니요
+6. 확실하지 않음
+7. 아니요, 예배를 시작할 때만
+8. 서서 낭송하는 동안 손은 어디에 둡니까?
+9. 몸 옆으로 늘어뜨림
+10. 배꼽 아래에 포갬
+11. 배꼽과 가슴 사이에 포갬
+12. 가슴 위에 포갬
+13. 파즈르의 두 번째 라카아에서 추가 기원(꾸누트)을 위해 멈추어 섭니까?
+14. 예, 허리를 굽히기 전에
+15. 예, 허리를 굽혔다가 일어선 뒤에
+16. 그런 것은 본 적이 없음
+17. 이맘이 소리 내어 낭송할 때 알파티하 앞에 ‘비스밀라’가 들립니까?
+18. 이샤 뒤에 드리는 홀수 예배인 위트르를 어떻게 드립니까?
+19. 세 라카아를 이어서, 마그립처럼 두 번째 뒤에 앉음
+20. 두 라카아를 살람으로 마친 뒤 한 라카아를 따로
+21. 답변은 이 기기에만 남으며 저장되지 않습니다.
+22. 설명하신 내용과 가장 가까운 학파
+23. 뚜렷하게 일치하는 학파 없음
+24. 다른 학파의 무슬림도 이렇게 예배할 수 있으므로 제안으로만 받아들이십시오. 신뢰하는 이맘이나 선생님이 확인해 줄 수 있습니다.
+25. 답변이 한 학파를 가리키지는 않으며, 이는 흔한 일입니다. 선택하지 않고 계속하거나 신뢰하는 이맘이나 선생님께 물어보십시오.
+26. 모든 학파 보기
+27. 선택하지 않고 계속
+
+## ml
+1. എനിക്കറിയില്ല, കണ്ടെത്താൻ സഹായിക്കൂ
+2. നിങ്ങൾ നമസ്കാരം പഠിച്ചത് ആരിൽ നിന്നാണോ അവരെ ഓർക്കുക. വ്യത്യസ്ത രീതികൾ കണ്ടിട്ടുണ്ടെങ്കിലോ ഓർമ്മയില്ലെങ്കിലോ “ഉറപ്പില്ല” തിരഞ്ഞെടുക്കുക.
+3. റുകൂഇലേക്ക് പോകുമ്പോഴും റുകൂഇൽ നിന്ന് ഉയരുമ്പോഴും അവർ ഇരുകൈകളും ഉയർത്താറുണ്ടോ?
+4. ഉണ്ട്
+5. ഇല്ല
+6. ഉറപ്പില്ല
+7. ഇല്ല, നമസ്കാരത്തിന്റെ തുടക്കത്തിൽ മാത്രം
+8. നിന്ന് ഓതുമ്പോൾ അവരുടെ കൈകൾ എവിടെയാണ്?
+9. വശങ്ങളിലേക്ക് താഴ്ത്തിയിട്ട്
+10. പൊക്കിളിന് താഴെ കെട്ടിയ നിലയിൽ
+11. പൊക്കിളിനും നെഞ്ചിനും ഇടയിൽ കെട്ടിയ നിലയിൽ
+12. നെഞ്ചിൽ കെട്ടിയ നിലയിൽ
+13. സുബ്ഹിന്റെ രണ്ടാം റക്അത്തിൽ അധികമായ ഒരു പ്രാർത്ഥനയ്ക്കായി (ഖുനൂത്) അവർ നിൽക്കാറുണ്ടോ?
+14. ഉണ്ട്, റുകൂഇന് മുമ്പ്
+15. ഉണ്ട്, റുകൂഇൽ നിന്ന് ഉയർന്ന ശേഷം
+16. ഞാൻ ശ്രദ്ധിച്ചിട്ടില്ല
+17. ഇമാം ഉറക്കെ ഓതുമ്പോൾ ഫാതിഹയ്ക്ക് മുമ്പ് “ബിസ്മില്ലാഹ്” കേൾക്കാറുണ്ടോ?
+18. ഇശായ്ക്ക് ശേഷമുള്ള ഒറ്റസംഖ്യയിലുള്ള നമസ്കാരമായ വിത്ർ അവർ എങ്ങനെയാണ് നമസ്കരിക്കുന്നത്?
+19. മൂന്ന് റക്അത്ത് ഒരുമിച്ച്, മഗ്‌രിബിലെപ്പോലെ രണ്ടാമത്തേതിന് ശേഷം ഇരുന്ന്
+20. സലാം വീട്ടി രണ്ട് റക്അത്ത്, പിന്നെ ഒരു റക്അത്ത് വേറെ
+21. നിങ്ങളുടെ ഉത്തരങ്ങൾ ഈ ഉപകരണത്തിൽ തന്നെ നിൽക്കും; അവ സൂക്ഷിച്ചുവെക്കില്ല.
+22. നിങ്ങൾ വിവരിച്ചതിനോട് ഏറ്റവും അടുത്തത്
+23. വ്യക്തമായ പൊരുത്തമില്ല
+24. മറ്റ് മദ്ഹബുകളിലെ മുസ്‌ലിംകളും ഇങ്ങനെ നമസ്കരിച്ചേക്കാം, അതിനാൽ ഇതിനെ ഒരു നിർദ്ദേശമായി മാത്രം കാണുക. നിങ്ങൾക്ക് വിശ്വാസമുള്ള ഒരു ഇമാമിനോ അധ്യാപകനോ ഇത് സ്ഥിരീകരിക്കാനാകും.
+25. നിങ്ങളുടെ ഉത്തരങ്ങൾ ഒരൊറ്റ മദ്ഹബിലേക്ക് വിരൽചൂണ്ടുന്നില്ല, ഇത് സാധാരണമാണ്. തിരഞ്ഞെടുക്കാതെ തുടരാം, അല്ലെങ്കിൽ നിങ്ങൾക്ക് വിശ്വാസമുള്ള ഒരു ഇമാമിനോടോ അധ്യാപകനോടോ ചോദിക്കാം.
+26. എല്ലാ മദ്ഹബുകളും കാണുക
+27. തിരഞ്ഞെടുക്കാതെ തുടരുക
+
+## ms
+1. Saya tidak tahu, bantu saya mencarinya
+2. Ingatlah orang yang mengajar anda solat. Jika anda pernah melihat cara yang berbeza atau tidak ingat, pilih “Tidak pasti”.
+3. Adakah mereka mengangkat kedua-dua tangan ketika hendak rukuk dan ketika bangkit daripada rukuk?
+4. Ya
+5. Tidak
+6. Tidak pasti
+7. Tidak, hanya pada permulaan solat
+8. Di manakah tangan mereka semasa berdiri dan membaca?
+9. Dilepaskan di sisi badan
+10. Bersedekap di bawah pusat
+11. Bersedekap antara pusat dan dada
+12. Bersedekap di atas dada
+13. Pada rakaat kedua solat Subuh, adakah mereka berhenti untuk doa tambahan (qunut)?
+14. Ya, sebelum rukuk
+15. Ya, selepas bangkit daripada rukuk
+16. Setakat yang saya perasan, tidak
+17. Apabila imam membaca dengan suara kuat, adakah anda mendengar “Bismillah” sebelum al-Fatihah?
+18. Bagaimanakah mereka menunaikan witir, solat berbilangan ganjil selepas Isyak?
+19. Tiga rakaat sekali gus, duduk selepas rakaat kedua seperti solat Maghrib
+20. Dua rakaat dengan salam, kemudian satu rakaat berasingan
+21. Jawapan anda kekal pada peranti ini dan tidak disimpan.
+22. Paling hampir dengan yang anda gambarkan
+23. Tiada padanan yang jelas
+24. Muslim daripada mazhab lain mungkin juga solat dengan cara ini, jadi anggaplah ini sebagai cadangan sahaja. Imam atau guru yang anda percayai boleh mengesahkannya.
+25. Jawapan anda tidak menunjukkan satu mazhab, dan perkara ini biasa. Anda boleh teruskan tanpa memilih, atau bertanya kepada imam atau guru yang anda percayai.
+26. Lihat semua mazhab
+27. Teruskan tanpa memilih
+
+## nl
+1. Weet ik niet, help me het uit te zoeken
+2. Denk aan de mensen van wie je hebt leren bidden. Heb je verschillende manieren gezien of weet je het niet meer, kies dan ‘Weet ik niet zeker’.
+3. Heffen ze beide handen als ze buigen en als ze uit de buiging omhoogkomen?
+4. Ja
+5. Nee
+6. Weet ik niet zeker
+7. Nee, alleen aan het begin van het gebed
+8. Waar zijn hun handen terwijl ze staan en reciteren?
+9. Hangend langs het lichaam
+10. Gevouwen onder de navel
+11. Gevouwen tussen de navel en de borst
+12. Gevouwen op de borst
+13. Houden ze in de tweede rak'a van de Fajr stil voor een extra smeekbede (qunut)?
+14. Ja, vóór de buiging
+15. Ja, na het omhoogkomen uit de buiging
+16. Niet dat ik heb gemerkt
+17. Als de imam hardop reciteert, hoor je dan ‘Bismillah’ vóór al-Fatiha?
+18. Hoe bidden ze de witr, het gebed met een oneven aantal na de Isha?
+19. Drie rak'at achter elkaar, met zitten na de tweede zoals bij de Maghrib
+20. Twee rak'at met een salam, daarna één apart
+21. Je antwoorden blijven op dit apparaat en worden niet bewaard.
+22. Het dichtst bij wat je beschreef
+23. Geen duidelijke overeenkomst
+24. Moslims van andere rechtsscholen kunnen ook zo bidden, dus zie dit alleen als een suggestie. Een imam of leraar die je vertrouwt kan het bevestigen.
+25. Je antwoorden wijzen niet naar één rechtsschool, en dat komt vaak voor. Je kunt doorgaan zonder te kiezen, of het vragen aan een imam of leraar die je vertrouwt.
+26. Alle rechtsscholen bekijken
+27. Doorgaan zonder te kiezen
+
+## pa-Arab
+1. مینوں پتا نئیں، پتا کرن وچ مدد کرو
+2. اوہناں لوکاں بارے سوچو جنہاں کولوں تسیں نماز سکھی۔ جے تسیں وکھرے وکھرے طریقے ویکھے نیں یا یاد نئیں، تے ”پک نئیں“ چنو۔
+3. کیہ اوہ رکوع وچ جاندے ویلے تے رکوع توں اٹھدے ویلے دوویں ہتھ چکدے نیں؟
+4. ہاں
+5. نئیں
+6. پک نئیں
+7. نئیں، صرف نماز دے شروع وچ
+8. قیام تے قراءت ویلے اوہناں دے ہتھ کتھے ہوندے نیں؟
+9. پاسیاں ول لمکدے ہوئے
+10. دھنی دے تھلے بنھے ہوئے
+11. دھنی تے سینے دے وچکار بنھے ہوئے
+12. سینے اتے بنھے ہوئے
+13. کیہ اوہ فجر دی دوجی رکعت وچ اک ہور دعا (قنوت) لئی رکدے نیں؟
+14. ہاں، رکوع توں پہلاں
+15. ہاں، رکوع توں کھلون مگروں
+16. میں ایہو جیہا نئیں ویکھیا
+17. جدوں امام اچی آواز وچ قراءت کردے نیں، تے کیہ سورۂ فاتحہ توں پہلاں ”بسم اللہ“ سنائی دیندی اے؟
+18. اوہ عشاء مگروں طاق رکعتاں والی نماز، یعنی وتر، کیویں پڑھدے نیں؟
+19. تن رکعتاں اکٹھیاں، مغرب وانگ دوجی رکعت مگروں بہہ کے
+20. دو رکعتاں سلام نال، فیر اک رکعت وکھری
+21. تہاڈے جواب ایسے ڈیوائس اتے رہندے نیں تے محفوظ نئیں کیتے جاندے۔
+22. تہاڈے دسے ہوئے طریقے دے سبھ توں نیڑے
+23. کوئی صاف میل نئیں ملیا
+24. دوجے مسلکاں دے مسلمان وی ایسے طرحاں نماز پڑھ سکدے نیں، ایس لئی ایہنوں صرف اک صلاح سمجھو۔ کوئی امام یا استاد جنہاں تے تہانوں بھروسا ہووے، ایہدی تصدیق کر سکدے نیں۔
+25. تہاڈے جواب کسے اک مسلک ول اشارہ نئیں کردے، تے ایہ عام گل اے۔ تسیں چنے بغیر اگے ودھ سکدے او، یا کسے بھروسے والے امام یا استاد کولوں پچھ سکدے او۔
+26. سارے مسلک ویکھو
+27. چنے بغیر جاری رکھو
+
+## ps
+1. نه پوهېږم، په موندلو کې مې مرسته وکړئ
+2. د هغو خلکو په اړه فکر وکړئ چې لمونځ مو ترې زده کړی دی. که مو بېلابېلې طریقې لیدلې وي یا مو په یاد نه وي، نو «ډاډه نه یم» وټاکئ.
+3. ایا هغوی رکوع ته د تللو او له رکوع څخه د پورته کېدو پر مهال دواړه لاسونه پورته کوي؟
+4. هو
+5. نه
+6. ډاډه نه یم
+7. نه، یوازې د لمانځه په پیل کې
+8. د ولاړې او قراءت پر مهال یې لاسونه چېرته وي؟
+9. د بدن دواړو خواوو ته ځوړند
+10. تر نامه لاندې تړلي
+11. د نامه او سینې ترمنځ تړلي
+12. پر سینه تړلي
+13. ایا د سهار په دویم رکعت کې د یوې اضافي دعا (قنوت) لپاره درېږي؟
+14. هو، تر رکوع مخکې
+15. هو، له رکوع څخه تر پورته کېدو وروسته
+16. ما داسې نه دي لیدلي
+17. کله چې امام په لوړ غږ قراءت کوي، ایا تر فاتحې مخکې «بسم الله» اورئ؟
+18. هغوی وتر، تر ماسخوتن وروسته د طاقو رکعتونو لمونځ، څنګه کوي؟
+19. درې رکعته یو ځای، د ماښام په څېر تر دویم رکعت وروسته په ناسته
+20. دوه رکعته له سلام سره، بیا یو رکعت جلا
+21. ستاسې ځوابونه په همدې وسیله کې پاتې کېږي او نه خوندي کېږي.
+22. ستاسې له بیان سره تر ټولو نږدې
+23. څرګند ورته والی نشته
+24. د نورو مذهبونو مسلمانان هم ښايي همداسې لمونځ وکړي، نو دا یوازې یو وړاندیز وګڼئ. هغه امام یا ښوونکی چې باور پرې لرئ، دا تاییدولای شي.
+25. ستاسې ځوابونه یوه مذهب ته اشاره نه کوي، او دا عامه خبره ده. تاسې پرته له ټاکلو دوام ورکولای شئ، یا له هغه امام یا ښوونکي وپوښتئ چې باور پرې لرئ.
+26. ټول مذهبونه وګورئ
+27. پرته له ټاکلو دوام ورکړئ
+
+## pt-BR
+1. Não sei, me ajude a descobrir
+2. Pense nas pessoas com quem você aprendeu a orar. Se você já viu maneiras diferentes ou não se lembra, escolha “Não tenho certeza”.
+3. Elas levantam as duas mãos ao se inclinar e ao se erguer da inclinação?
+4. Sim
+5. Não
+6. Não tenho certeza
+7. Não, só no início da oração
+8. Onde ficam as mãos delas enquanto recitam em pé?
+9. Soltas ao lado do corpo
+10. Cruzadas abaixo do umbigo
+11. Cruzadas entre o umbigo e o peito
+12. Cruzadas sobre o peito
+13. No segundo rakah do Fajr, elas param para uma súplica extra (qunut)?
+14. Sim, antes de se inclinar
+15. Sim, depois de se erguer da inclinação
+16. Não que eu tenha notado
+17. Quando o imame recita em voz alta, você ouve “Bismillah” antes da al-Fatiha?
+18. Como elas fazem o witr, a oração de número ímpar depois do Isha?
+19. Três rakat seguidos, sentando-se depois do segundo como no Maghrib
+20. Dois rakat com um salam e depois um separado
+21. Suas respostas ficam neste dispositivo e não são salvas.
+22. O mais próximo do que você descreveu
+23. Nenhuma correspondência clara
+24. Muçulmanos de outras escolas também podem orar assim, então considere isto apenas uma sugestão. Um imame ou professor de sua confiança pode confirmar.
+25. Suas respostas não apontam para uma única escola, e isso é comum. Você pode continuar sem escolher ou perguntar a um imame ou professor de sua confiança.
+26. Ver todas as escolas
+27. Continuar sem escolher
+
+## ru
+1. Не знаю, помогите определить
+2. Вспомните людей, у которых вы учились совершать намаз. Если вы видели разные способы или не помните, выберите «Не уверен(а)».
+3. Поднимают ли они обе руки, когда совершают поясной поклон и когда выпрямляются после него?
+4. Да
+5. Нет
+6. Не уверен(а)
+7. Нет, только в начале намаза
+8. Где находятся их руки, когда они стоят и читают Коран?
+9. Опущены вдоль тела
+10. Сложены ниже пупка
+11. Сложены между пупком и грудью
+12. Сложены на груди
+13. Останавливаются ли они во втором ракаате Фаджра для дополнительной мольбы (кунут)?
+14. Да, перед поясным поклоном
+15. Да, после выпрямления из поясного поклона
+16. Такого не замечал(а)
+17. Когда имам читает вслух, слышно ли «Бисмиллях» перед аль-Фатихой?
+18. Как они совершают витр — намаз с нечётным числом ракаатов после Иша?
+19. Три ракаата вместе, с сидением после второго, как в Магрибе
+20. Два ракаата с саламом, затем один отдельно
+21. Ваши ответы остаются на этом устройстве и не сохраняются.
+22. Ближе всего к вашему описанию
+23. Явного совпадения нет
+24. Мусульмане других мазхабов тоже могут так молиться, поэтому считайте это только предположением. Подтвердить его может имам или учитель, которому вы доверяете.
+25. Ваши ответы не указывают на один мазхаб, и так бывает часто. Вы можете продолжить без выбора или спросить имама или учителя, которому доверяете.
+26. Показать все мазхабы
+27. Продолжить без выбора
+
+## so
+1. Ma aqaan, iga caawi inaan ogaado
+2. Ka fikir dadkii aad salaadda ka baratay. Haddii aad aragtay siyaabo kala duwan ama aadan xusuusan, dooro “Ma hubo”.
+3. Ma kor u qaadaan labada gacmood marka ay rukuucayaan iyo marka ay rukuucda ka soo kacayaan?
+4. Haa
+5. Maya
+6. Ma hubo
+7. Maya, bilowga salaadda oo keliya
+8. Xaggee bay gacmahoodu yaalliin marka ay taagan yihiin oo ay wax akhrinayaan?
+9. Dhinacyada ayay ka laalaadaan
+10. Waxay isku saaran yihiin xudunta hoosteeda
+11. Waxay isku saaran yihiin inta u dhaxaysa xudunta iyo laabta
+12. Waxay isku saaran yihiin laabta dusheeda
+13. Rakcadda labaad ee Subax, ma u istaagaan duco dheeraad ah (qunuut)?
+14. Haa, rukuucda ka hor
+15. Haa, marka rukuucda laga soo kaco ka dib
+16. Taas ma arag
+17. Marka imaamku kor u akhriyo, ma maqashaa “Bismillaah” ka hor al-Faatixa?
+18. Sidee bay u tukadaan witirka, salaadda tirada kisiga ah ee Cishe ka dib?
+19. Saddex rakcadood oo isku xiran, iyagoo fadhiista tan labaad ka dib sida Maqrib
+20. Laba rakcadood oo salaan leh, kadib hal rakcad oo gooni ah
+21. Jawaabahaagu waxay ku sii jiraan qalabkan lamana kaydiyo.
+22. Midka ugu dhow waxaad sharraxday
+23. Ma jiro mid si cad ugu eg
+24. Muslimiinta madhabaha kale sidaas oo kale way u tukan karaan, markaa tan u qaado talo soo jeedin oo keliya. Imaam ama macallin aad ku kalsoon tahay ayaa xaqiijin kara.
+25. Jawaabahaagu hal madhab ma tilmaamayaan, taasina waa wax caadi ah. Waxaad sii wadi kartaa adigoo aan dooran, ama weydii imaam ama macallin aad ku kalsoon tahay.
+26. Eeg dhammaan madhabaha
+27. Sii wad adigoon dooran
+
+## sq
+1. Nuk e di, më ndihmoni ta gjej
+2. Mendoni për njerëzit nga të cilët keni mësuar të falni namazin. Nëse keni parë mënyra të ndryshme ose nuk ju kujtohet, zgjidhni “Nuk jam i sigurt”.
+3. A i ngrenë të dyja duart kur përkulen në ruku dhe kur ngrihen nga rukuja?
+4. Po
+5. Jo
+6. Nuk jam i sigurt
+7. Jo, vetëm në fillim të namazit
+8. Ku i mbajnë duart ndërsa qëndrojnë në këmbë dhe lexojnë?
+9. Të lëshuara anash trupit
+10. Të lidhura nën kërthizë
+11. Të lidhura mes kërthizës dhe gjoksit
+12. Të lidhura mbi gjoks
+13. Në rekatin e dytë të sabahut, a ndalen për një lutje shtesë (kunut)?
+14. Po, para rukusë
+15. Po, pasi ngrihen nga rukuja
+16. Nuk e kam vënë re
+17. Kur imami lexon me zë, a dëgjoni “Bismilah” para Fatihasë?
+18. Si e falin vitrin, namazin me numër tek rekatesh pas jacisë?
+19. Tri rekate bashkë, duke u ulur pas të dytit si në aksham
+20. Dy rekate me selam, pastaj një më vete
+21. Përgjigjet tuaja mbeten në këtë pajisje dhe nuk ruhen.
+22. Më afër asaj që përshkruat
+23. Nuk ka përputhje të qartë
+24. Edhe muslimanë të medhhebeve të tjera mund të falen kështu, prandaj merreni vetëm si sugjerim. Një imam ose mësues të cilit i besoni mund ta konfirmojë.
+25. Përgjigjet tuaja nuk tregojnë një medhheb të vetëm, dhe kjo është e zakonshme. Mund të vazhdoni pa zgjedhur, ose të pyesni një imam a mësues të cilit i besoni.
+26. Shihni të gjitha medhhebet
+27. Vazhdoni pa zgjedhur
+
+## sw
+1. Sijui, nisaidie kutambua
+2. Wafikirie watu waliokufundisha kuswali. Ikiwa umeona njia tofauti au hukumbuki, chagua “Sina uhakika”.
+3. Je, huinua mikono yote miwili wanaporukuu na wanapoinuka kutoka kwenye rukuu?
+4. Ndiyo
+5. Hapana
+6. Sina uhakika
+7. Hapana, mwanzoni mwa swala tu
+8. Mikono yao huwa wapi wanaposimama na kusoma?
+9. Imeachwa ikining'inia ubavuni
+10. Imefungwa chini ya kitovu
+11. Imefungwa kati ya kitovu na kifua
+12. Imefungwa juu ya kifua
+13. Katika rakaa ya pili ya Alfajiri, je, husimama kwa dua ya ziada (qunuti)?
+14. Ndiyo, kabla ya kurukuu
+15. Ndiyo, baada ya kuinuka kutoka kwenye rukuu
+16. Sijaona hivyo
+17. Imamu anaposoma kwa sauti, je, husikia “Bismillah” kabla ya al-Fatiha?
+18. Wanaswalije witri, swala ya idadi isiyogawanyika kwa mbili baada ya Isha?
+19. Rakaa tatu pamoja, wakikaa baada ya ya pili kama katika Magharibi
+20. Rakaa mbili kwa salamu, kisha moja peke yake
+21. Majibu yako hubaki kwenye kifaa hiki na hayahifadhiwi.
+22. Yanayokaribiana zaidi na ulichoeleza
+23. Hakuna yanayolingana wazi
+24. Waislamu wa madhehebu mengine pia wanaweza kuswali hivi, kwa hiyo chukulia hili kuwa pendekezo tu. Imamu au mwalimu unayemwamini anaweza kulithibitisha.
+25. Majibu yako hayaelekezi kwenye madhehebu moja, na hilo ni la kawaida. Unaweza kuendelea bila kuchagua, au umuulize imamu au mwalimu unayemwamini.
+26. Tazama madhehebu yote
+27. Endelea bila kuchagua
+
+## ta
+1. தெரியவில்லை, கண்டறிய உதவுங்கள்
+2. நீங்கள் யாரிடமிருந்து தொழக் கற்றுக்கொண்டீர்களோ அவர்களை நினைத்துப் பாருங்கள். வெவ்வேறு முறைகளைப் பார்த்திருந்தால் அல்லது நினைவில்லை என்றால், “உறுதியாகத் தெரியவில்லை” என்பதைத் தேர்ந்தெடுங்கள்.
+3. அவர்கள் ருகூஃ செய்யும்போதும் ருகூஃவிலிருந்து எழும்போதும் இரு கைகளையும் உயர்த்துகிறார்களா?
+4. ஆம்
+5. இல்லை
+6. உறுதியாகத் தெரியவில்லை
+7. இல்லை, தொழுகையின் தொடக்கத்தில் மட்டும்
+8. நின்று ஓதும்போது அவர்களின் கைகள் எங்கே இருக்கும்?
+9. பக்கவாட்டில் தொங்கவிட்டபடி
+10. தொப்புளுக்குக் கீழே கட்டியபடி
+11. தொப்புளுக்கும் நெஞ்சுக்கும் இடையே கட்டியபடி
+12. நெஞ்சின் மீது கட்டியபடி
+13. ஃபஜ்ரின் இரண்டாவது ரக்அத்தில் கூடுதல் துஆவுக்காக (குனூத்) அவர்கள் நிற்கிறார்களா?
+14. ஆம், ருகூஃவுக்கு முன்
+15. ஆம், ருகூஃவிலிருந்து எழுந்து நின்ற பின்
+16. நான் அப்படிக் கவனித்ததில்லை
+17. இமாம் சத்தமாக ஓதும்போது, ஃபாத்திஹாவுக்கு முன் “பிஸ்மில்லாஹ்” என்பது கேட்கிறதா?
+18. இஷாவுக்குப் பின் தொழப்படும் ஒற்றைப்படைத் தொழுகையான வித்ரை அவர்கள் எப்படித் தொழுகிறார்கள்?
+19. மூன்று ரக்அத்களைச் சேர்த்து, மஃரிபைப் போல இரண்டாவதற்குப் பின் அமர்ந்து
+20. இரண்டு ரக்அத்கள் ஸலாமுடன், பிறகு தனியாக ஒரு ரக்அத்
+21. உங்கள் பதில்கள் இந்தச் சாதனத்திலேயே இருக்கும்; அவை சேமிக்கப்படாது.
+22. நீங்கள் விவரித்ததற்கு மிக நெருக்கமானது
+23. தெளிவான பொருத்தம் இல்லை
+24. மற்ற மத்ஹப்களைச் சேர்ந்த முஸ்லிம்களும் இவ்வாறு தொழலாம், எனவே இதை ஒரு பரிந்துரையாக மட்டும் எடுத்துக்கொள்ளுங்கள். நீங்கள் நம்பும் இமாம் அல்லது ஆசிரியர் இதை உறுதிப்படுத்தலாம்.
+25. உங்கள் பதில்கள் ஒரே மத்ஹபைச் சுட்டவில்லை; இது சாதாரணமானதே. தேர்ந்தெடுக்காமல் தொடரலாம், அல்லது நீங்கள் நம்பும் இமாமிடமோ ஆசிரியரிடமோ கேட்கலாம்.
+26. எல்லா மத்ஹப்களையும் காண்க
+27. தேர்ந்தெடுக்காமல் தொடர்க
+
+## tr
+1. Bilmiyorum, bulmama yardım edin
+2. Namazı kendilerinden öğrendiğiniz kişileri düşünün. Farklı uygulamalar gördüyseniz veya hatırlamıyorsanız “Emin değilim” seçeneğini seçin.
+3. Rükûya giderken ve rükûdan kalkarken iki ellerini de kaldırıyorlar mı?
+4. Evet
+5. Hayır
+6. Emin değilim
+7. Hayır, yalnızca namazın başında
+8. Ayakta okurken elleri nerede duruyor?
+9. İki yana salınmış
+10. Göbeğin altında bağlanmış
+11. Göbek ile göğüs arasında bağlanmış
+12. Göğsün üzerinde bağlanmış
+13. Sabah namazının ikinci rekâtında ek bir dua (kunut) için duruyorlar mı?
+14. Evet, rükûdan önce
+15. Evet, rükûdan kalktıktan sonra
+16. Fark etmedim
+17. İmam sesli okurken Fâtiha’dan önce “Bismillah” duyuyor musunuz?
+18. Yatsıdan sonraki tek rekâtlı namaz olan vitri nasıl kılıyorlar?
+19. Üç rekât birlikte, akşam namazındaki gibi ikinci rekâttan sonra oturarak
+20. Selamla biten iki rekât, ardından ayrı bir rekât
+21. Yanıtlarınız bu cihazda kalır ve kaydedilmez.
+22. Anlattıklarınıza en yakın olan
+23. Net bir eşleşme yok
+24. Diğer mezheplerden Müslümanlar da böyle namaz kılabilir; bu yüzden bunu yalnızca bir öneri olarak görün. Güvendiğiniz bir imam veya hoca bunu doğrulayabilir.
+25. Yanıtlarınız tek bir mezhebe işaret etmiyor; bu sık görülen bir durumdur. Seçim yapmadan devam edebilir veya güvendiğiniz bir imama ya da hocaya sorabilirsiniz.
+26. Tüm mezhepleri gör
+27. Seçim yapmadan devam et
+
+## ur
+1. مجھے معلوم نہیں، معلوم کرنے میں مدد کریں
+2. ان لوگوں کا سوچیں جن سے آپ نے نماز سیکھی۔ اگر آپ نے مختلف طریقے دیکھے ہیں یا یاد نہیں، تو ”یقین نہیں“ چنیں۔
+3. کیا وہ رکوع میں جاتے وقت اور رکوع سے اٹھتے وقت دونوں ہاتھ اٹھاتے ہیں؟
+4. ہاں
+5. نہیں
+6. یقین نہیں
+7. نہیں، صرف نماز کے شروع میں
+8. قیام اور قراءت کے دوران ان کے ہاتھ کہاں ہوتے ہیں؟
+9. پہلوؤں کی طرف لٹکے ہوئے
+10. ناف کے نیچے بندھے ہوئے
+11. ناف اور سینے کے درمیان بندھے ہوئے
+12. سینے پر بندھے ہوئے
+13. کیا وہ فجر کی دوسری رکعت میں ایک اضافی دعا (قنوت) کے لیے رکتے ہیں؟
+14. ہاں، رکوع سے پہلے
+15. ہاں، رکوع سے کھڑے ہونے کے بعد
+16. میں نے ایسا نہیں دیکھا
+17. جب امام بلند آواز سے قراءت کرتے ہیں، تو کیا سورۂ فاتحہ سے پہلے ”بسم اللہ“ سنائی دیتی ہے؟
+18. وہ عشاء کے بعد کی طاق رکعتوں والی نماز، یعنی وتر، کیسے پڑھتے ہیں؟
+19. تین رکعت ایک ساتھ، مغرب کی طرح دوسری رکعت کے بعد بیٹھ کر
+20. دو رکعت سلام کے ساتھ، پھر ایک رکعت الگ
+21. آپ کے جوابات اسی ڈیوائس پر رہتے ہیں اور محفوظ نہیں کیے جاتے۔
+22. آپ کے بتائے ہوئے طریقے کے سب سے قریب
+23. کوئی واضح مماثلت نہیں
+24. دوسرے مسالک کے مسلمان بھی اس طرح نماز پڑھ سکتے ہیں، اس لیے اسے صرف ایک تجویز سمجھیں۔ کوئی امام یا استاد جن پر آپ کو بھروسا ہو، اس کی تصدیق کر سکتے ہیں۔
+25. آپ کے جوابات کسی ایک مسلک کی طرف اشارہ نہیں کرتے، اور یہ عام بات ہے۔ آپ کچھ چنے بغیر آگے بڑھ سکتے ہیں، یا کسی بھروسے کے امام یا استاد سے پوچھ سکتے ہیں۔
+26. تمام مسالک دیکھیں
+27. چنے بغیر جاری رکھیں
+
+## uz
+1. Bilmayman, aniqlashga yordam bering
+2. Namozni kimlardan oʻrgangan boʻlsangiz, oʻshalarni eslang. Turli usullarni koʻrgan boʻlsangiz yoki eslay olmasangiz, “Aniq bilmayman”ni tanlang.
+3. Ular rukuga egilayotganda va rukudan turayotganda ikki qoʻlini koʻtaradimi?
+4. Ha
+5. Yoʻq
+6. Aniq bilmayman
+7. Yoʻq, faqat namoz boshida
+8. Ular tik turib qiroat qilayotganda qoʻllari qayerda boʻladi?
+9. Ikki yonga tushirilgan
+10. Kindik ostida bogʻlangan
+11. Kindik bilan koʻkrak orasida bogʻlangan
+12. Koʻkrak ustida bogʻlangan
+13. Bomdodning ikkinchi rakatida ular qoʻshimcha duo (qunut) uchun toʻxtaydimi?
+14. Ha, rukudan oldin
+15. Ha, rukudan turgandan keyin
+16. Bunga eʼtibor bermaganman
+17. Imom ovoz chiqarib qiroat qilganda, Fotihadan oldin “Bismilloh”ni eshitasizmi?
+18. Ular xuftondan keyingi toq rakatli namoz — vitrni qanday oʻqiydi?
+19. Uch rakat birga, shomdagidek ikkinchisidan keyin oʻtirib
+20. Salom bilan ikki rakat, keyin alohida bir rakat
+21. Javoblaringiz shu qurilmada qoladi va saqlanmaydi.
+22. Siz tasvirlaganga eng yaqini
+23. Aniq moslik yoʻq
+24. Boshqa mazhabdagi musulmonlar ham shunday namoz oʻqishi mumkin, shuning uchun buni faqat taklif deb biling. Oʻzingiz ishongan imom yoki ustoz buni tasdiqlashi mumkin.
+25. Javoblaringiz bitta mazhabni koʻrsatmayapti, bu odatiy hol. Tanlamasdan davom etishingiz yoki oʻzingiz ishongan imom yoki ustozdan soʻrashingiz mumkin.
+26. Barcha mazhablarni koʻrish
+27. Tanlamasdan davom etish
+
+## zh-Hans
+1. 不清楚，帮我找出来
+2. 想一想教你礼拜的人。如果你见过不同的做法或记不清，请选择“不确定”。
+3. 他们鞠躬时和从鞠躬起身时，会抬起双手吗？
+4. 是
+5. 否
+6. 不确定
+7. 不会，只在礼拜开始时抬手
+8. 他们站立诵读时，双手放在哪里？
+9. 垂于身体两侧
+10. 抱手于脐下
+11. 抱手于脐与胸之间
+12. 抱手于胸前
+13. 在晨礼的第二拜中，他们会停下来念额外的祈祷词（古努特）吗？
+14. 会，在鞠躬之前
+15. 会，在鞠躬起身之后
+16. 我没有留意到
+17. 伊玛目高声诵读时，你会在《法谛哈》之前听到“比斯敏拉”吗？
+18. 他们怎样礼威特尔拜（宵礼后的奇数拜）？
+19. 连续礼三拜，像昏礼一样在第二拜后坐下
+20. 先礼两拜并出色兰，再单独礼一拜
+21. 你的回答只留在这台设备上，不会被保存。
+22. 与你的描述最接近的学派
+23. 没有明确的匹配
+24. 其他学派的穆斯林也可能这样礼拜，所以请只把它当作一个建议。你信任的伊玛目或老师可以帮你确认。
+25. 你的回答没有指向某一个学派，这很常见。你可以不选择而继续，也可以请教你信任的伊玛目或老师。
+26. 查看所有学派
+27. 不选择，继续
+
+## zh-Hant
+1. 不清楚，幫我找出來
+2. 想一想教你禮拜的人。如果你見過不同的做法或記不清，請選擇「不確定」。
+3. 他們鞠躬時和從鞠躬起身時，會舉起雙手嗎？
+4. 是
+5. 否
+6. 不確定
+7. 不會，只在禮拜開始時舉手
+8. 他們站立誦讀時，雙手放在哪裡？
+9. 垂於身體兩側
+10. 抱手於臍下
+11. 抱手於臍與胸之間
+12. 抱手於胸前
+13. 在晨禮的第二拜中，他們會停下來念額外的祈禱詞（古努特）嗎？
+14. 會，在鞠躬之前
+15. 會，在鞠躬起身之後
+16. 我沒有留意到
+17. 教長高聲誦讀時，你會在《法諦哈》之前聽到「比斯敏拉」嗎？
+18. 他們怎樣禮威特爾拜（宵禮後的奇數拜）？
+19. 連續禮三拜，像昏禮一樣在第二拜後坐下
+20. 先禮兩拜並出色蘭，再單獨禮一拜
+21. 你的回答只留在這台裝置上，不會被儲存。
+22. 與你的描述最接近的學派
+23. 沒有明確的相符結果
+24. 其他學派的穆斯林也可能這樣禮拜，所以請只把它當作一個建議。你信任的教長或老師可以幫你確認。
+25. 你的回答沒有指向某一個學派，這很常見。你可以不選擇而繼續，也可以請教你信任的教長或老師。
+26. 查看所有學派
+27. 不選擇，繼續
