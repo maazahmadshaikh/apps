@@ -2,7 +2,7 @@
 // inside Urooj whatever the browser is set to, as in the apps.
 
 export const LANGUAGES = ['en', 'ar', 'ur', 'hi', 'fa', 'tr', 'id', 'ms', 'fr', 'es', 'pt-BR', 'de', 'it', 'nl', 'ru',
-  'zh-Hans', 'ja', 'ko', 'bn', 'pa-Arab', 'ta', 'ml', 'gu', 'sw', 'so', 'ha', 'uz', 'kk', 'az', 'bs', 'sq', 'ps'] as const
+  'zh-Hans', 'zh-Hant', 'ja', 'ko', 'bn', 'pa-Arab', 'ta', 'ml', 'gu', 'sw', 'so', 'ha', 'uz', 'kk', 'az', 'bs', 'sq', 'ps'] as const
 
 const RTL = new Set(['ar', 'ur', 'fa', 'ps', 'pa-Arab'])
 
@@ -19,7 +19,8 @@ export function deviceLanguage(): string {
     if (exact) return exact
     const base = pref.split('-')[0]!.toLowerCase()
     if (base === 'pa' && /arab|pk/i.test(pref)) return 'pa-Arab'
-    if (base === 'zh') return 'zh-Hans'
+    // Traditional characters in Taiwan, Hong Kong and Macau.
+    if (base === 'zh') return /^zh-(hant|tw|hk|mo)/i.test(pref) ? 'zh-Hant' : 'zh-Hans'
     if (base === 'pt') return 'pt-BR'
     const match = LANGUAGES.find((l) => l === base)
     if (match) return match
@@ -41,9 +42,9 @@ export async function loadLanguage(code: string): Promise<void> {
 
 export const language = () => current
 
-/** BCP 47 locale for dates and numbers. */
+/** BCP 47 locale for dates and numbers. Traditional Chinese is written for Taiwan. */
 export function locale(): string {
-  return current === 'pa-Arab' ? 'pa-Arab-PK' : current
+  return current === 'pa-Arab' ? 'pa-Arab-PK' : current === 'zh-Hant' ? 'zh-Hant-TW' : current
 }
 
 /** The interface string for an English key (the key itself when untranslated). */

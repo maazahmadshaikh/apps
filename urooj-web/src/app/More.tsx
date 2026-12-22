@@ -145,7 +145,7 @@ function CalendarCard() {
       <h2>{t('Hijri Calendar')}<Chevron /></h2>
       <p class="hijri-today">
         <strong>{formatNumber(h.day)}</strong>
-        <span>{['ja', 'ko', 'zh-Hans'].includes(language()) ? `${year} ${month}` : `${month} ${year}`}</span>
+        <span>{['ja', 'ko', 'zh-Hans', 'zh-Hant'].includes(language()) ? `${year} ${month}` : `${month} ${year}`}</span>
       </p>
       <p>{longDate(now, tz)}</p>
       {shown.length > 0 && (

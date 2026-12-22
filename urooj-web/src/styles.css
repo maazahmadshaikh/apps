@@ -568,3 +568,14 @@ li.translation-row { flex-direction: row !important; flex-wrap: wrap; }
 .guide-tiles .card:hover { border-color: var(--accent); }
 :lang(ur) .guide-tiles .card, :lang(pa-Arab) .guide-tiles .card { line-height: 1.8; }
 .guide-tiles svg { width: 30px; height: 30px; fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* The narrowest phones (320 px): the week and the Ramadan timetable fit the screen. */
+@media (max-width: 370px) {
+  .card.week { padding-inline: 8px; }
+  .week-row { grid-template-columns: minmax(3rem, auto) repeat(7, minmax(0, 1fr)); gap: 0; }
+  .week-row .name { font-size: 0.85rem; }
+  .status-pick { width: 28px; }
+  .ramadan-days li { gap: 6px; padding-inline: 4px; }
+  .ramadan-days .when { min-width: 0; }
+  .ramadan-days .at { min-width: 0; font-size: 0.9rem; text-align: end; }
+}

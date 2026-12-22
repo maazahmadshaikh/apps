@@ -1,5 +1,5 @@
 {
-  "_note": "Strings only the web app has, in all 32 languages (19 Dec 2026: drafted per language by Claude, reviewed by Gemini then ChatGPT; the app's existing terms and register kept).",
+  "_note": "Strings only the web app has, in all 33 languages (19 Dec 2026: drafted per language by Claude, reviewed by Gemini then ChatGPT; the app's existing terms and register kept).",
   "Alerts come only while Urooj is open, in a browser tab or as an installed app. A minimised window still rings; a closed one doesn't.": {
     "ar": "لا تصل التنبيهات إلا عندما يكون Urooj مفتوحًا، في تبويب بالمتصفح أو كتطبيق مثبّت. النافذة المصغّرة تظلّ ترنّ، أما المغلقة فلا.",
     "az": "Xəbərdarlıqlar yalnız Urooj açıq olanda gəlir: brauzer tabında və ya quraşdırılmış tətbiq kimi. Kiçildilmiş pəncərə yenə də səslənir, bağlanmış pəncərə isə yox.",
@@ -31,7 +31,8 @@
     "tr": "Uyarılar yalnızca Urooj açıkken gelir: bir tarayıcı sekmesinde ya da yüklü uygulama olarak. Simge durumuna küçültülmüş pencere yine de çalar, kapalı pencere çalmaz.",
     "ur": "الرٹس صرف اسی وقت آتے ہیں جب Urooj کھلا ہو، براؤزر کے ٹیب میں یا انسٹال کی گئی ایپ کے طور پر۔ منیمائز کی گئی ونڈو میں بھی الرٹ بجتا ہے، بند ونڈو میں نہیں۔",
     "uz": "Ogohlantirishlar faqat Urooj ochiq turganda keladi: brauzer varagʻida yoki oʻrnatilgan ilova sifatida. Kichraytirilgan oyna baribir jiringlaydi, yopilgani esa yoʻq.",
-    "zh-Hans": "只有在 Urooj 打开时（在浏览器标签页中或作为已安装的应用）才会收到提醒。最小化的窗口仍会响铃，关闭的窗口则不会。"
+    "zh-Hans": "只有在 Urooj 打开时（在浏览器标签页中或作为已安装的应用）才会收到提醒。最小化的窗口仍会响铃，关闭的窗口则不会。",
+    "zh-Hant": "只有在 Urooj 開啟時（在瀏覽器分頁中或作為已安裝的 App）才會收到提醒。視窗最小化時仍會響鈴，關閉後則不會。"
   },
   "Notifications are blocked for this site. Allow them in your browser's site settings, then turn alerts on again.": {
     "ar": "الإشعارات محظورة لهذا الموقع. اسمح بها من إعدادات الموقع في متصفحك، ثم شغّل التنبيهات مرة أخرى.",
@@ -64,7 +65,8 @@
     "tr": "Bu site için bildirimler engellendi. Tarayıcınızın site ayarlarından bildirimlere izin verin, ardından uyarıları yeniden açın.",
     "ur": "اس سائٹ کے لیے اطلاعات بلاک ہیں۔ اپنے براؤزر میں سائٹ کی ترتیبات سے ان کی اجازت دیں، پھر الرٹس دوبارہ آن کریں۔",
     "uz": "Bu sayt uchun bildirishnomalar bloklangan. Brauzeringizning sayt sozlamalarida ularga ruxsat bering, soʻng ogohlantirishlarni qayta yoqing.",
-    "zh-Hans": "此网站的通知已被阻止。请在浏览器的网站设置中允许通知，然后重新开启提醒。"
+    "zh-Hans": "此网站的通知已被阻止。请在浏览器的网站设置中允许通知，然后重新开启提醒。",
+    "zh-Hant": "此網站的通知已被封鎖。請在瀏覽器的網站設定中允許通知，然後重新開啟提醒。"
   },
   "This browser can't show notifications. Urooj will still play the chime while it's open.": {
     "ar": "لا يستطيع هذا المتصفح عرض الإشعارات. سيظل Urooj يشغّل النغمة ما دام مفتوحًا.",
@@ -97,7 +99,8 @@
     "tr": "Bu tarayıcı bildirim gösteremiyor. Urooj açık olduğu sürece zil sesini yine de çalar.",
     "ur": "یہ براؤزر اطلاعات نہیں دکھا سکتا۔ جب تک Urooj کھلا ہے، ٹون پھر بھی بجے گی۔",
     "uz": "Bu brauzer bildirishnomalarni koʻrsata olmaydi. Urooj ochiq turgan ekan, qoʻngʻiroq baribir chalinadi.",
-    "zh-Hans": "此浏览器无法显示通知。只要 Urooj 处于打开状态，仍会播放提示音。"
+    "zh-Hans": "此浏览器无法显示通知。只要 Urooj 处于打开状态，仍会播放提示音。",
+    "zh-Hant": "此瀏覽器無法顯示通知。只要 Urooj 處於開啟狀態，仍會播放提示音。"
   },
   "Click or tap an ayah's number to bookmark it.": {
     "ar": "انقر على رقم أي آية أو المسه لإضافة علامة مرجعية إليها.",
@@ -130,6 +133,7 @@
     "tr": "Yer işareti eklemek için bir ayetin numarasına tıklayın veya dokunun.",
     "ur": "کسی آیت پر بُک مارک لگانے کے لیے اس کے نمبر پر کلک یا ٹیپ کریں۔",
     "uz": "Xatchoʻp qoʻshish uchun oyat raqamini bosing yoki unga teging.",
-    "zh-Hans": "点击经文编号即可添加书签。"
+    "zh-Hans": "点击经文编号即可添加书签。",
+    "zh-Hant": "點一下經文編號即可加入書籤。"
   }
 }

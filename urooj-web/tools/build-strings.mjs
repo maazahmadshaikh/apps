@@ -1,11 +1,11 @@
 // Writes public/i18n/<lang>.json from the app's Localizable.xcstrings, keeping only the keys the web app uses (every
 // string literal in src/ that is a key in the catalogue). Translations are the apps' own, already reviewed; the web
 // app adds no new strings without a translation round. Run: node tools/build-strings.mjs <path/to/Localizable.xcstrings>
-import { readFileSync, readdirSync, statSync, writeFileSync, mkdirSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync, statSync, writeFileSync, mkdirSync } from 'node:fs'
 import { join } from 'node:path'
 
 export const LANGUAGES = ['en', 'ar', 'ur', 'hi', 'fa', 'tr', 'id', 'ms', 'fr', 'es', 'pt-BR', 'de', 'it', 'nl', 'ru',
-  'zh-Hans', 'ja', 'ko', 'bn', 'pa-Arab', 'ta', 'ml', 'gu', 'sw', 'so', 'ha', 'uz', 'kk', 'az', 'bs', 'sq', 'ps']
+  'zh-Hans', 'zh-Hant', 'ja', 'ko', 'bn', 'pa-Arab', 'ta', 'ml', 'gu', 'sw', 'so', 'ha', 'uz', 'kk', 'az', 'bs', 'sq', 'ps']
 
 const catalogue = JSON.parse(readFileSync(process.argv[2], 'utf8'))
 const files = (dir) => readdirSync(dir).flatMap((f) => (statSync(join(dir, f)).isDirectory() ? files(join(dir, f)) : [join(dir, f)]))
@@ -24,6 +24,10 @@ for (const [key, values] of Object.entries(web)) {
   if (key in catalogue.strings) throw new Error(`web string already in the catalogue: ${key}`)
   catalogue.strings[key] = { localizations: Object.fromEntries(Object.entries(values).map(([l, v]) => [l, { stringUnit: { value: v } }])) }
 }
+// Corrections from ChatGPT's review of every language (22 Dec 2026), and all of Traditional Chinese, which the catalogue
+// does not have yet: tools/translations/<lang>.json, { key: value or { plural form: value } }.
+const reviewed = Object.fromEntries(LANGUAGES.filter((l) => existsSync(new URL(`./translations/${l}.json`, import.meta.url)))
+  .map((l) => [l, JSON.parse(readFileSync(new URL(`./translations/${l}.json`, import.meta.url), 'utf8'))]))
 const used = [...literals].filter((k) => k && k in catalogue.strings).sort()
 
 function unitValue(loc) {
@@ -38,7 +42,7 @@ const missing = {}
 for (const lang of LANGUAGES) {
   const out = {}
   for (const key of used) {
-    const value = unitValue(catalogue.strings[key].localizations?.[lang])
+    const value = reviewed[lang]?.[key] ?? unitValue(catalogue.strings[key].localizations?.[lang])
     if (value !== undefined) out[key] = value
     else if (lang === 'en') out[key] = key
     else (missing[lang] ??= []).push(key)
