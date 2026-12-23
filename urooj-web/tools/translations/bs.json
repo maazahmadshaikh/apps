@@ -1,19 +1,27 @@
 {
  "Fajr and Isha never cross the midpoint of the night": "Sabah ne prije polovine noći, jacija ne poslije nje",
+ "Include Sunni guides": "Uključi sunijske vodiče",
  "Missed, no make-up owed": "Propušteno, ne mora se nadoknaditi",
  "One of the white days (al-Ayyām al-Bīḍ), recommended for fasting": "Jedan od bijelih dana (ejjamul-bid), u kojima je preporučeno postiti",
  "Prayed late (qadaʾ)": "Naklanjano",
  "Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.": "Sehur završava nastupom zore, kada počinje sabah, a iftar je u vrijeme akšama, prema vašim postavkama proračuna. Početak i kraj ramazana slijede hidžretski kalendar; podesite ga u Postavkama prema viđenju mlađaka u vašoj zajednici.",
+ "Sunni": "Sunijska",
+ "Sunni guides": "Sunijski vodiči",
  "Support": "Podrška",
  "%lld on time, %lld late, %lld missed": "Na vrijeme: %lld, naklanjano: %lld, propušteno: %lld",
  "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "Iznad 48° geografske širine sumrak za sabah i jaciju ljeti može izostati; pravilo za visoke geografske širine drži ta vremena u razumnim granicama.",
+ "Camera access is off. Allow it for Urooj in Settings › Privacy & Security › Camera.": "Pristup kameri je isključen. Dozvolite ga za Urooj u Postavkama › Privatnost i sigurnost › Kamera.",
  "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.": "Kliknite krug da označite namaz kao klanjan ili otvorite njegov meni za opcije: u džematu, naklanjano ili propušteno. Mac vodi vlastitu evidenciju; za sinhronizaciju s iPhoneom potreban je iCloud, koji dolazi uz plaćeno članstvo za developere.",
+ "Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.": "Sabah završava izlaskom sunca. Podne završava kada nastupi ikindija, ikindija s akšamom, a jacija na polovini noći (kod sunija) ili kako je određeno vašom tradicijom.",
  "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.": "Svjedočim da je Alija vođa pravovjernih i Allahov namjesnik.",
  "Late": "Naklanjano",
+ "Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.": "Mnoge aplikacije za namaz isplate se reklamama ili prikupljanjem podataka. Urooj nema ni jedno ni drugo: besplatan je, ne traži račun i čuva vaša namaska vremena i podatke praćenja na vašem uređaju. Namijenjen je muslimanima sunijama i šiijama, dostupan je na 32 jezika, a njegovi vodiči navode svoje izvore. Održavaju ga podržavaoci.",
  "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak": "Metode Nedžef, Leva ili Teheran, akšam nakon nestanka crvenila na istoku, ponoć i imsak",
  "No make-up": "Ne mora se nadoknaditi",
  "Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).": "Nije dio ezana ni ikameta; preporučeno ga je izgovoriti nakon drugog šehadeta, s namjerom približavanja Allahu (Sistani, Islamic Laws, pravilo 905; Minhaj al-Salihin).",
+ "Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.": "Obavještenja za Urooj su isključena. Uključite ih u Postavkama sistema › Obavještenja › Urooj.",
  "Prayers marked “Missed, no make-up owed” in your tracker are not added here.": "Namazi označeni kao „Propušteno, ne mora se nadoknaditi” u vašem praćenju ne dodaju se ovdje.",
  "Reminders come at Dhuhr and Maghrib for both prayers.": "Podsjetnik za podne i ikindiju stiže kad nastupi podne, a za akšam i jaciju kad nastupi akšam.",
- "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.": "Dodirnite krug da označite namaz; dodirnite i držite za opcije: u džematu, naklanjano ili propušteno. Praćenje se sinhronizuje s vašim Apple Watchom."
+ "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.": "Dodirnite krug da označite namaz; dodirnite i držite za opcije: u džematu, naklanjano ili propušteno. Praćenje se sinhronizuje s vašim Apple Watchom.",
+ "You can choose your own adhan recording in Settings › Notifications.": "Vlastiti snimak ezana možete odabrati u Postavkama › Obavještenja."
 }
