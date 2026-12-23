@@ -1,0 +1,564 @@
+# Punjabi (Shahmukhi)
+[3] %.2f× height (Asr at %.2f×)
+  = ‏%1$.2f× اُچائی (عصر %2$.2f× تے)
+[5] %@ Asr
+  = عصر (%@)
+[16] %lld prayers · %lld fasts
+  = نمازاں: %lld · روزے: %lld
+[22] A precaution before Fajr
+  = فجر توں پہلاں احتیاط
+[25] Add missed prayers from my tracker (%lld)
+  = میرے ٹریکر توں رہ گئیاں نمازاں جوڑو (%lld)
+[27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
+  = ٹریکر وچ رہ گئیاں دے طور تے نشان لگیاں نمازاں پچھلے دن تک جوڑدا اے۔ ہر نماز صرف اک وار جڑدی اے۔
+[29] After Maghrib
+  = مغرب توں بعد
+[32] Approaching Dhuhr
+  = ظہر نیڑے اے
+[34] Asr
+  = عصر
+[35] Asr (prime time)
+  = عصر (فضیلت دا ویلا)
+[36] Asr time
+  = عصر دا ویلا
+[75] Daylight
+  = دن دی لمبائی
+[80] Dhuhr
+  = ظہر
+[81] Didn't fast
+  = روزہ نئیں رکھیا
+[82] Differences between schools
+  = مسلکاں وچ فرق
+[86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
+  = دن وچ اگے پچھے جان لئی ڈائل تے انگل پھیرو۔ نقطے ہر نماز نوں سورج دے راہ تے اوہدی تھاں تے وکھاندے نیں؛ سب توں اُچا نقطہ نصف النہار (عروج) اے، تے ظہر اوہدے بالکل بعد شروع ہوندی اے۔
+[96] Excused (to make up)
+  = عذر (قضا کرنی اے)
+[97] Fajr
+  = فجر
+[98] Fajr 15°, Isha 15°
+  = فجر ۱۵°، عشاء ۱۵°
+[99] Fajr 16°, Isha 14°, Maghrib 4°
+  = فجر ۱۶°، عشاء ۱۴°، مغرب ۴°
+[100] Fajr 17.7°, Isha 14°, Maghrib 4.5°
+  = فجر ۱۷٫۷°، عشاء ۱۴°، مغرب ۴٫۵°
+[101] Fajr 18.2°, Isha 18.2°
+  = فجر ۱۸٫۲°، عشاء ۱۸٫۲°
+[102] Fajr 18.5°, Isha 90 min after Maghrib
+  = فجر ۱۸٫۵°، عشاء مغرب توں ۹۰ منٹ بعد
+[103] Fajr 18°, Isha 17.5°
+  = فجر ۱۸°، عشاء ۱۷٫۵°
+[104] Fajr 18°, Isha 17°
+  = فجر ۱۸°، عشاء ۱۷°
+[105] Fajr 18°, Isha 17°, Diyanet offsets
+  = فجر ۱۸°، عشاء ۱۷°، دیانت دا ردوبدل
+[106] Fajr 18°, Isha 18°
+  = فجر ۱۸°، عشاء ۱۸°
+[107] Fajr 18°, Isha 18°, seasonal adjustment
+  = فجر ۱۸°، عشاء ۱۸°، موسمی ردوبدل
+[108] Fajr 18°, Isha 90 min after Maghrib
+  = فجر ۱۸°، عشاء مغرب توں ۹۰ منٹ بعد
+[109] Fajr 18°, Maghrib 4.5°
+  = فجر ۱۸°، مغرب ۴٫۵°
+[110] Fajr 19.5°, Isha 17.5°
+  = فجر ۱۹٫۵°، عشاء ۱۷٫۵°
+[111] Fajr 20°, Isha 18°
+  = فجر ۲۰°، عشاء ۱۸°
+[112] Fajr and Isha never cross the midpoint of the night
+  = فجر ادھی رات توں پہلاں نئیں، عشاء ادھی رات توں بعد نئیں
+[113] Fajr angle
+  = فجر دا زاویہ
+[114] Fajr ends at sunrise
+  = فجر دا ویلا سورج چڑھن تے ختم ہوندا اے
+[115] Fajr no earlier than the last seventh; Isha no later than the first seventh
+  = فجر رات دے اخیرلے ستویں حصے توں پہلاں نئیں؛ عشاء پہلے ستویں حصے توں بعد نئیں
+[116] Fajr precaution
+  = فجر وچ احتیاطی دیر
+[117] Fajr time
+  = فجر دا ویلا
+[119] Fasted
+  = روزہ رکھیا
+[120] Fasts
+  = روزے
+[121] Fasts to make up
+  = قضا روزے
+[123] First day of fasting
+  = روزیاں دا پہلا دن
+[126] First third of the night
+  = رات دا پہلا تیجا حصہ
+[136] Hijri date changes at Maghrib
+  = ہجری تاریخ مغرب ویلے بدلدی اے
+[140] Iftar
+  = افطاری
+[142] Imsak
+  = امساک
+[146] Isha
+  = عشاء
+[147] Isha angle
+  = عشاء دا زاویہ
+[148] Isha time
+  = عشاء دا ویلا
+[150] Islamic midnight
+  = شرعی ادھی رات
+[155] Jumuʿah
+  = جمعہ
+[159] Keep count of prayers and fasts owed from the past.
+  = پچھلیاں رہندیاں نمازاں تے روزیاں دی گنتی رکھو۔
+[168] Last third of the night
+  = رات دا اخیرلا تیجا حصہ
+[170] Loading the Quran…
+  = قرآن لوڈ ہو رہیا اے…
+[173] Maghrib
+  = مغرب
+[174] Maghrib angle
+  = مغرب دا زاویہ
+[175] Maghrib time
+  = مغرب دا ویلا
+[176] Make-up prayers
+  = قضا نمازاں
+[194] Midnight sun: the sun doesn't set
+  = ادھی رات دا سورج: سورج نئیں ڈُبدا
+[195] Minutes after Maghrib
+  = مغرب توں بعد منٹ
+[196] Minutes after sunset
+  = سورج ڈُبن توں بعد منٹ
+[197] Missed
+  = رہ گئی
+[198] Missed, no make-up owed
+  = رہ گئی، قضا لازم نئیں
+[203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
+  = کسے وی ویلے سورج کتھے اے ویکھن لئی پوائنٹر نوں ڈائل اُتے پھیرو۔ سب توں اُچا نقطہ نصف النہار (عروج) اے؛ ظہر اوہدے بالکل بعد شروع ہوندی اے۔
+[211] Nearest day with a sunrise and sunset
+  = سورج چڑھن تے ڈبن والا سب توں نیڑے دا دن
+[217] Night portion derived from the twilight angle (angle ÷ 60)
+  = رات دا حصہ شفق دے زاویے توں (زاویہ ÷ ۶۰)
+[218] Night · Isha time
+  = رات · عشاء دا ویلا
+[219] No ads, now or ever. No account is needed, and your prayer times are worked out on your device.
+  = کوئی اشتہار نئیں، نہ ہن نہ کدی۔ کسے اکاؤنٹ دی لوڑ نئیں، تے تہاڈے نماز دے ویلیاں دا حساب تہاڈی ڈیوائس تے ای لگدا اے۔
+[220] No particular school
+  = کوئی خاص مسلک نئیں
+[221] Noon shadow
+  = دوپہر دا پرچھاواں
+[226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
+  = ایامِ بیض (الأيام البيض) وچوں اک دن، جیہدے وچ روزہ رکھنا مستحب اے
+[228] One-seventh above 48°, middle of the night below
+  = ۴۸° توں اُتے رات دا ستواں حصہ، تھلے ادھی رات
+[229] One-seventh of the night
+  = رات دا ستواں حصہ
+[238] Prayed late (qadaʾ)
+  = قضا پڑھی
+[239] Prayed on time
+  = ویلے سر پڑھی
+[244] Prayer times
+  = نماز دے ویلے
+[251] Qibla
+  = قبلہ
+[252] Quran
+  = قرآن
+[253] Quran text
+  = قرآن دی لکھت
+[261] Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.
+  = تلاوتاں mp3quran.net توں آؤندیاں نیں، جیہدیاں ریکارڈنگاں شیئر کرن دی اجازت ہر کسے نوں اے۔ Urooj اوہناں نوں بغیر کسے تبدیلی دے چلاؤندا اے۔
+[263] Recommended fast
+  = مستحب روزہ
+[264] Recommended fast before ʿAshura
+  = عاشورہ توں پہلاں مستحب روزہ
+[265] Recommended fast for non-pilgrims
+  = حج نہ کرن والیاں لئی مستحب روزہ
+[275] Salafi (Ahl al-Hadith)
+  = سلفی (اہلِ حدیث)
+[277] School (madhhab)
+  = فقہی مسلک (مذہب)
+[285] Shadow = 2× object (later Asr)
+  = پرچھاواں = ۲ مثل (بعد والی عصر)
+[287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
+  = شافعی، مالکی، حنبلی: پرچھاواں = ۱ مثل
+[293] Show Asr (prime time)
+  = عصر (فضیلت دا ویلا) وکھاؤ
+[294] Show Isha
+  = عشاء وکھاؤ
+[300] Suhoor ends
+  = سحری ختم
+[301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
+  = تہاڈیاں حساب دیاں سیٹنگاں مطابق سحری فجر تے ختم ہوندی اے تے افطاری مغرب تے ہوندی اے۔ رمضان دا شروع تے اخیر ہجری کیلنڈر مطابق اے؛ اپنے علاقے دی رویتِ ہلال نال رلان لئی ایہنوں سیٹنگاں وچ ٹھیک کرو۔
+[305] Sun at its zenith (zawāl)
+  = سورج اپنے سب توں اُچے نقطے تے (زوال)
+[311] Sunrise
+  = سورج چڑھنا
+[312] Sunset
+  = سورج ڈُبنا
+[317] Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.
+  = تراویح دیاں ریکارڈنگاں QuranicAudio.com (Quran Foundation) توں آؤندیاں نیں۔ Urooj اوہناں نوں بغیر کسے تبدیلی دے چلاؤندا اے۔
+[321] The Quran text could not be loaded.
+  = قرآن دی لکھت لوڈ نئیں ہو سکی۔
+[327] The method's conventional Isha angle
+  = ایس طریقے دا رواجی عشاء دا زاویہ
+[338] Tradition
+  = مسلک
+[341] Translations download from QuranEnc.com exactly as published. QuranEnc sees the request like any website visit; Urooj adds nothing about you.
+  = ترجمے QuranEnc.com توں بالکل اونج ای ڈاؤن لوڈ ہوندے نیں جیویں چھپے نیں۔ QuranEnc ایس درخواست نوں کسے وی ویب سائٹ دی وزٹ وانگ ویکھدا اے؛ Urooj تہاڈے بارے کجھ نئیں جوڑدا۔
+[344] Twilight angle
+  = شفق دا زاویہ
+[347] Until shortly before Dhuhr
+  = ظہر توں کجھ پہلاں تک
+[360] What the schools say
+  = مسلک کی کہندے نیں
+[361] Which school (madhhab) do you follow?
+  = تسیں کہڑے فقہی مسلک (مذہب) دی پیروی کردے او؟
+[362] Which tradition do you follow?
+  = تسیں کہڑے مسلک دی پیروی کردے او؟
+[363] Witr
+  = وتر
+[364] Witr is listed for those who make it up; schools differ on whether it is required.
+  = وتر اوہناں لئی دتا گیا اے جیہڑے ایہدی قضا کردے نیں؛ ایہدے واجب ہون بارے مسلکاں وچ اختلاف اے۔
+[365] Wudu and Tayammum
+  = وضو تے تیمم
+[366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
+  = یاسر الدوسری دیاں ۱۴۲۵ دیاں تراویح دیاں ریکارڈنگاں %@ دی اجازت نال دتیاں گئیاں نیں۔ Urooj اوہناں نوں بغیر کسے تبدیلی دے چلاؤندا اے۔
+[367] You are facing the Qibla
+  = تہاڈا منہ قبلے ول اے
+[369] Your own Fajr, Isha and Maghrib settings
+  = فجر، عشاء تے مغرب دیاں تہاڈیاں اپنیاں سیٹنگاں
+[370] Your school
+  = تہاڈا مسلک
+[371] Zenith
+  = نصف النہار
+[389] %@ after sunrise
+  = سورج چڑھن توں %@ بعد
+[390] %@ before Fajr
+  = فجر توں %@ پہلاں
+[400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = ‏%@۔ ۴۸° عرض بلد توں اُتے، گرمیاں وچ شفق ساری رات رہ سکدی اے؛ اُچے عرض بلد دا اصول فجر تے عشاء دے ویلیاں نوں مناسب رکھدا اے۔
+[402] %@: %@ (Fajr %@, sunrise %@)
+  = ‏%@: %@ (فجر %@، سورج چڑھنا %@)
+[413] %lld min after Fajr begins
+  = فجر شروع ہون توں %lld منٹ بعد
+[414] %lld min after Maghrib
+  = مغرب توں %lld منٹ بعد
+[415] %lld min after sunrise
+  = سورج چڑھن توں %lld منٹ بعد
+[416] %lld min after sunset
+  = سورج ڈُبن توں %lld منٹ بعد
+[417] %lld min before Fajr
+  = فجر توں %lld منٹ پہلاں
+[418] %lld min before sunrise
+  = سورج چڑھن توں %lld منٹ پہلاں
+[422] %lld on time, %lld late, %lld missed
+  = ‏%lld ویلے سر، %lld قضا پڑھیاں، %lld رہ گئیاں
+[429] (estimated: twilight lasts all night)
+  = (اندازہ: شفق ساری رات رہندی اے)
+[443] A precaution before dawn for fasting, not a ruling.
+  = روزے لئی فجر توں پہلاں اک احتیاط، کوئی حکم نئیں۔
+[444] A real alarm each morning that moves with the time of Fajr.
+  = ہر سویر اک اصلی الارم جیہڑا فجر دے ویلے نال بدلدا رہندا اے۔
+[445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
+  = اک اصلی الارم جیہڑا ہر روز فجر نال بدلدا اے۔ ایہ الارم دی آواز تے وجدا اے، بھاویں فون سائلنٹ تے ہووے۔
+[448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = ‏%2$@ توں لگ بھگ %1$@ کلومیٹر۔ سفر وچ نمازاں قصر یاں جمع کرنیاں نیں یاں نئیں، تے کیویں، ایہہ وکھ وکھ فقہی مسلکاں وچ وکھرا اے؛ اپنے مسلک دی پیروی کرو یاں اپنے امام توں پچھو۔
+[449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = گھر توں لگ بھگ %@ کلومیٹر۔ سفر وچ نمازاں قصر یاں جمع کرنیاں نیں یاں نئیں، تے کیویں، ایہہ وکھ وکھ فقہی مسلکاں وچ وکھرا اے؛ اپنے مسلک دی پیروی کرو یاں اپنے امام توں پچھو۔
+[451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = ۴۸° عرض بلد توں اُتے گرمیاں وچ شفق ساری رات رہ سکدی اے؛ اُچے عرض بلد دا اصول فجر تے عشاء دے ویلیاں نوں مناسب رکھدا اے۔
+[453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
+  = ‏iPhone تے Apple Watch لئی نماز دے ٹھیک ویلے، قبلہ تے نماز ٹریکر، سب کجھ تہاڈی ڈیوائس تے حساب لایا ہویا۔
+[457] Add a Jumuʿah time
+  = جمعہ دا ویلا جوڑو
+[469] After Fajr begins
+  = فجر شروع ہون توں بعد
+[479] All praise is for Allah
+  = ساری تعریف اللہ لئی اے
+[480] Allah is greater [than what He is described as].
+  = اللہ وڈا اے [ایس توں کہ اوہدا وصف بیان کیتا جاوے]۔
+[481] Allah is sufficient for us, and He is the best Guardian
+  = سانوں اللہ کافی اے، تے اوہ سب توں چنگا کارساز اے
+[482] Allah is the Greatest
+  = اللہ سب توں وڈا اے
+[483] Allahu Akbar
+  = اللہ اکبر
+[484] Allahumma salli ʿala Muhammadin wa āli Muhammad
+  = اللہم صل علی محمد وآل محمد
+[485] Allahumma salli ʿala Muhammadin wa ʿala āli Muhammad
+  = اللہم صل علی محمد وعلی آل محمد
+[493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
+  = جواب گائیڈاں دی اوہی لکھت نیں جیہڑی پرکھی جا چکی اے۔ تہاڈے مسلک دی رائے پہلاں وکھائی جاندی اے۔ تہاڈے سوال ایس ای ڈیوائس تے رہندے نیں۔
+[499] Ask a question, e.g. Does sleeping break wudu?
+  = سوال لکھو، جیویں: کیہ سون نال وضو ٹٹ جاندا اے؟
+[503] Asr at %.2f×
+  = عصر %.2f× تے
+[504] Asr begins at %@.
+  = عصر دا ویلا %@ تے شروع ہوندا اے۔
+[507] At sunset
+  = سورج ڈُبن ویلے
+[514] Before sunrise
+  = سورج چڑھن توں پہلاں
+[547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
+  = نماز نوں پڑھی ہوئی نشان لان لئی کسے دائرے تے کلک کرو، یاں “جماعت نال”، “قضا پڑھی” یاں “رہ گئی” لئی اوہدا مینیو کھولو۔ Mac اپنا وکھرا ریکارڈ رکھدا اے؛ iPhone نال سنک کرن لئی iCloud چاہیدا اے، جیہڑا پیسیاں والی ڈویلپر ممبرشپ نال ملدا اے۔
+[553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
+  = جعفری فقہ وچ نمازاں جمع کرنا جائز اے؛ ہر نماز نوں اوہدے فضیلت دے ویلے پڑھنا بہتر دسیا گیا اے۔
+[564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
+  = ٹریکر وچ رہ گئیاں دے طور تے نشان لگیاں نمازاں دی پچھلے دن تک گنتی کردا اے۔ ہر نماز اک وار جڑدی اے۔
+[581] Dhuhr and Asr
+  = ظہر تے عصر
+[601] Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.
+  = اندازے دے ویلے: اس دن ایتھے سورج نئیں چڑھدا یا نئیں ڈبدا۔ ایہہ نماز دے ویلے %@ دے نیں، جیہڑا سورج چڑھن تے ڈبن والا سب توں نیڑے دا دن اے۔
+[603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
+  = ہر حدیث دا حوالہ Sunnah.com تے اوہدے صفحے نال ملا کے چیک کیتا گیا اے؛ اوتھے پورا متن تے درجہ پڑھن لئی حوالے تے ٹیپ کرو۔
+[605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
+  = ہر حوالہ اوس صفحے نال ملا کے چیک کیتا گیا اے جیہدا لنک دتا گیا اے۔ ایہہ احکام سید سیستانی دے نیں؛ جے تُسیں کسے ہور مرجعِ تقلید دی تقلید کردے او تاں اوہناں دے احکام ویکھ لؤ۔
+[610] Export Prayer Times
+  = نماز دے ویلے ایکسپورٹ کرو
+[611] Export Prayer Times to Calendar…
+  = نماز دے ویلے کیلنڈر وچ ایکسپورٹ کرو…
+[613] Exported %lld days of prayer times
+  one: ‏%lld دن دے نماز دے ویلے ایکسپورٹ ہو گئے
+  other: ‏%lld دناں دے نماز دے ویلے ایکسپورٹ ہو گئے
+[616] FAJR ENDS
+  = فجر ختم
+[618] Fajr 18°, Maghrib 4.5° (Sistani's office)
+  = فجر ۱۸°، مغرب ۴٫۵° (سیستانی دا دفتر)
+[619] Fajr adhan
+  = فجر دی اذان
+[620] Fajr began at %1$@. Sunrise is at %2$@.
+  = فجر دا ویلا %1$@ تے شروع ہویا۔ سورج %2$@ تے چڑھے گا۔
+[621] Fajr begins at %@.
+  = فجر دا ویلا %@ تے شروع ہوندا اے۔
+[622] Fajr ends
+  = فجر ختم
+[623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
+  = فجر سورج چڑھن تے ختم ہوندی اے۔ ظہر عصر شروع ہون تے ختم ہوندی اے، عصر مغرب ویلے تے عشاء ادھی رات ویلے (سنی)، یا جیویں تہاڈے مسلک وچ مقرر ہووے۔
+[624] Fajr sound
+  = فجر دی آواز
+[625] Fajr time has ended.
+  = فجر دا ویلا ختم ہو گیا اے۔
+[626] Fajr wake-up alarm
+  = فجر لئی جگاؤن والا الارم
+[627] Fasts to make up: %lld
+  = قضا روزے: %lld
+[641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
+  = حیض یا نفاس دے دناں لئی، جدوں نماز نئیں پڑھی جاندی۔ ایہ دن تہاڈیاں رہ گئیاں نمازاں وچ نئیں گنے جاندے تے تہاڈا لگاتار سلسلہ جاری رہندا اے۔ ایسے ڈیوائس تے، تے جے بیک اپ ہووے تے اوہدے وچ وی، محفوظ رہندا اے۔
+[648] Full-width reminder banner at prayer time
+  = نماز دے ویلے پوری چوڑائی والا یاد دہانی بینر
+[650] Get an alert at each prayer time, with the option to add your own adhan recording later.
+  = ہر نماز دے ویلے الرٹ لؤ، تے بعد وچ اپنی اذان دی ریکارڈنگ جوڑن دا آپشن وی اے۔
+[653] Glory be to Allah
+  = اللہ پاک اے
+[654] Glory be to Allah, and praise be to Him
+  = اللہ پاک اے، تے حمد اوسے دی اے
+[655] Glory be to Allah, the Magnificent
+  = پاک اے اللہ، جیہڑا عظمت والا اے
+[660] Hasbunallahu wa niʿmal-wakil
+  = حسبنا اللہ ونعم الوکیل
+[671] I combine my prayers
+  = نمازاں جمع کر کے پڑھنا
+[672] I seek Allah's forgiveness
+  = میں اللہ توں بخشش منگدا ہاں
+[673] I testify that Muhammad is the Messenger of Allah.
+  = میں گواہی دیندا ہاں کہ محمد اللہ دے رسول نیں۔
+[674] I testify that there is no god but Allah.
+  = میں گواہی دیندا ہاں کہ اللہ توں سوا کوئی معبود نئیں۔
+[675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
+  = میں گواہی دیندا ہاں کہ علی امیر المومنین تے ولیُ اللہ نیں۔
+[676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
+  = ابن تیمیہ، ابن باز تے ابن عثیمین دی رائے سی پئی جیہڑی نماز جان بوجھ کے ایتھے تک چھڈ دِتّی جاوے پئی اوہدا ویلا لنگھ جاوے، اوہدی قضا نئیں کیتی جاندی۔ بندہ توبہ کرے تے ہور نفل پڑھے۔ نیندر یا بھل نال رہ گئی نماز دی قضا کیتی جاندی اے۔ صرف اوہ نمازاں گنو جنہاں دی قضا تہاڈے ذمے اے، اوس رائے مطابق جیہڑی تسی منّ دے او۔
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = اردو وچ عروج دا مطلب نصف النہار اے، یعنی دن وچ سورج دا سب توں اُچا نقطہ۔ ظہر زوال تے شروع ہوندی اے، جدوں سورج اوس چوٹی توں لنگھ جاندا اے، ایس لئی “عروج و زوال” اوس لمحے دا ناں اے جیہڑا اک نماز دا ویلا مقرر کردا اے۔ ایس لفظ دا مطلب اُتے چڑھنا وی اے، تے ایہدی جڑ معراج والی اے، اوہ رات دا سفر جیہدے وچ پنج ویلے دیاں نمازاں فرض ہوئیاں۔
+[695] Isha begins after Maghrib, which today is at %@.
+  = عشاء دا وقت مغرب توں بعد شروع ہوندا اے، تے اج مغرب %@ تے اے۔
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = عشاء دا وقت مغرب توں بعد شروع ہوندا اے، تے اج مغرب %1$@ تے اے۔ %2$@ وچ اقامت %3$@ تے اے۔
+[697] Isha begins at %@.
+  = عشاء دا ویلا %@ تے شروع ہوندا اے۔
+[698] Isha ends at
+  = عشاء دا اختتام
+[699] Islamic midnight is at %@.
+  = شرعی ادھی رات %@ تے اے۔
+[707] Jumuʿah %@
+  = جمعہ %@
+[708] Jumuʿah %lld
+  = جمعہ %lld
+[709] Jumuʿah and Asr
+  = جمعہ تے عصر
+[714] La ilaha illallah
+  = لا الہ الا اللہ
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = لا الہ الا اللہ وحدہ لا شریک لہ، لہ الملک ولہ الحمد وہو علی کل شیء قدیر
+[721] Late
+  = قضا پڑھی
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = ایہہ مقامی گھڑی دے ویلے نیں، ایس لئی ڈے لائٹ سیونگ دی تبدیلی تے لکیراں چھال ماردیاں نیں۔ %@° عرض بلد تے، اُچے عرض بلد دا اصول گرمیاں دی فجر تے عشاء نوں پہنچ وچ رکھدا اے۔
+[733] Logs one of today's prayers as prayed on time.
+  = اج دیاں نمازاں وچوں اک نوں ویلے سر پڑھی ہوئی درج کردا اے۔
+[734] Logs the current prayer as prayed on time.
+  = موجودہ نماز نوں ویلے سر پڑھی ہوئی درج کردا اے۔
+[743] Maghrib and Isha
+  = مغرب تے عشاء
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = بہت ساریاں نماز ایپاں اپنا خرچہ اشتہاراں راہیں یاں ڈیٹا اکٹھا کر کے کڈھدیاں نیں۔ Urooj وچ ایہناں دوواں وچوں کجھ وی نئیں: ایہہ مفت اے، ایہدے لئی کسے اکاؤنٹ دی لوڑ نئیں، تے ایہہ تہاڈے نماز دے ویلے تے ٹریکر تہاڈی ڈیوائس تے ای رکھدی اے۔ ایہہ سنی تے شیعہ دوویں مسلماناں لئی اے، ۳۲ زباناں وچ موجود اے، تے ایہدیاں گائیڈاں اپنے ماخذاں دا حوالہ دیندیاں نیں۔ سپورٹر ایہنوں چلدا رکھدے نیں۔
+[755] Marked %@ as prayed. May Allah accept it.
+  = ‏%@ پڑھی ہوئی نشان لگ گئی۔ اللہ قبول کرے۔
+[763] May Allah reward you with good
+  = اللہ تہانوں جزائے خیر دیوے
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = طریقیاں وچ فجر تے مغرب دے زاویاں دا فرق اے۔ اپنے مرجعِ تقلید یا مقامی مرکز دی پیروی کرو۔
+[781] Moved to 5 minutes before sunrise
+  = سورج چڑھن توں ۵ منٹ پہلاں کر دتا گیا
+[782] Moved to 5 minutes before sunrise.
+  = سورج چڑھن توں ۵ منٹ پہلاں کر دتا گیا۔
+[783] Moved to the start of Fajr.
+  = فجر دے شروع تے کر دتا گیا۔
+[784] Moved to when Fajr begins
+  = فجر شروع ہون دے ویلے تے کر دتا گیا
+[786] My Fajr adhan recording
+  = فجر دی اذان دی میری ریکارڈنگ
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = نجف، لیوا یا تہران دے طریقے، مشرق دی لالی مُکن توں بعد مغرب، ادھی رات تے امساک
+[797] New day begins at Maghrib
+  = نواں دن مغرب توں شروع ہوندا اے
+[805] No make-up
+  = قضا لازم نئیں
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = نماز دا کوئی ویلا پچھانیا نئیں گیا۔ ہور صاف فوٹو لے کے ویکھو جیہدے وچ پورا ٹیبل دسے۔
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = ایہہ اذان یا اقامت دا حصہ نئیں؛ دوجی شہادت توں بعد اللہ دی قربت دی نیت نال آکھنا مستحب اے (سیستانی، Islamic Laws، مسئلہ ۹۰۵؛ منہاج الصالحین)۔
+[819] Not pronounced
+  = پڑھیا نئیں جاندا
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = اے اللہ، محمد تے آلِ محمد اُتے رحمتاں نازل فرما
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = جمعے دے دن جمعہ دا پہلا ویلا ظہر دی اقامت دی تھاں لیندا اے۔
+[836] On time
+  = ویلے سر
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = قطبی رات: سورج نئیں چڑھدا، دوپہرے بس شفق ہوندی اے
+[868] Pray before Maghrib (%@).
+  = مغرب (%@) توں پہلاں نماز پڑھ لؤ۔
+[870] Prayed together
+  = جمع کر کے پڑھیاں
+[873] Prayer Time
+  = نماز دا ویلا
+[874] Prayer Time Ring
+  = نماز دے ویلے دا چھلا
+[875] Prayer times by the four schools' methods
+  = چاراں فقہی مسلکاں دے طریقیاں مطابق نماز دے ویلے
+[876] Prayer times could not be calculated for this place and date.
+  = ایس تھاں تے تاریخ لئی نماز دے ویلیاں دا حساب نئیں لگ سکیا۔
+[877] Prayer times provided by Masjidbox
+  = نماز دے ویلے Masjidbox ولوں
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = ‏سال %@ دے نماز دے ویلے
+[879] Prayer times – %@
+  = نماز دے ویلے – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = نماز دے ویلے، سورج دا راہ تے قبلہ، تہاڈے Mac تے حساب لائے ہوئے۔
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = ٹریکر وچ «رہ گئی، قضا لازم نئیں» لکھیاں نمازاں ایتھے نئیں جڑدیاں۔
+[882] Prayers on these days are not counted as missed.
+  = ایہناں دناں دیاں نمازاں رہ گئیاں نئیں گنیاں جاندیاں۔
+[891] Qibla · Makkah
+  = قبلہ · مکہ
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = تلاوتاں mp3quran.net توں چلدیاں نیں، یا اوہناں سورتاں توں جیہڑیاں تسیں آف لائن سنن لئی محفوظ کرو۔ mp3quran.net اس درخواست نوں کسے وی ویب سائٹ تے جان وانگ ویکھدا اے؛ Urooj تہاڈے بارے کجھ وی نئیں جوڑدا۔
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = ظہر ویلے ظہر تے عصر دی، تے مغرب ویلے مغرب تے عشاء دی یاد دہانی آندی اے۔
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = اپنے کیمرے راہیں سورج دا راہ ویکھو، ورھے دا کوئی وی دن ویکھو، تے ویکھو کہ ورھے بھر وچ نماز دے ویلے کیویں بدلدے نیں۔ اج دا سورج ڈائل سب لئی مفت اے۔
+[934] Shadow
+  = پرچھاواں
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = جدوں تُسیں گھر توں دور ہووو، “اج” والے صفحے تے اک نوٹ وکھاندا اے۔ Urooj نمازاں دے قصر یاں جمع کرن بارے کوئی فتویٰ نئیں دیندا۔
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = سیستانی دا امریکی دفتر (I.M.A.M.) کہندا اے کہ جیہڑا چاہوے اوہ احتیاط دے طور تے فجر دی نماز لگ بھگ ۱۵ منٹ دیر نال پڑھ سکدا اے۔
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = سیستانی، Islamic Laws، مسئلہ ۹۰۴ (https://www.sistani.org/english/book/48/2228/) تے منہاج الصالحین، جلد ۱ (https://www.sistani.org/arabic/book/23720/4637/)
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = کجھ مسیتاں اپنے نماز دے ویلے اجیہے کیلنڈر دے طور تے چھاپدیاں نیں جیہنوں تُسیں سبسکرائب کر سکدے او؛ MasjidBox ورتن والیاں مسیتاں اپنے ڈیش بورڈ توں ایہہ بنا سکدیاں نیں۔ اپنی مسیت توں لنک منگو۔ Urooj نویں ویلیاں لئی دن وچ دو واری ایہنوں چیک کردا اے۔
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = شروع دا مہینا
+[965] SubhanAllah
+  = سبحان اللہ
+[966] SubhanAllahi wa bihamdihi
+  = سبحان اللہ وبحمدہ
+[967] SubhanAllahil-ʿAzim
+  = سبحان اللہ العظیم
+[979] Sun up
+  = سورج چڑھیا ہویا
+[983] Sunrise is at %@.
+  = سورج %@ تے چڑھدا اے۔
+[984] Sunrise · %@
+  = سورج چڑھنا · %@
+[985] Sunset is at %@.
+  = سورج %@ تے ڈُبدا اے۔
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = سپورٹر ورھے دا کوئی وی دن ویکھ سکدے نیں تے ویکھ سکدے نیں کہ ورھے بھر وچ نماز دے ویلے کیویں بدلدے نیں۔
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = سپورٹر کیمرے راہیں سورج دا راہ ویکھ سکدے نیں، ورھے دا کوئی وی دن ویکھ سکدے نیں، تے ویکھ سکدے نیں کہ ورھے بھر وچ نماز دے ویلے کیویں بدلدے نیں۔
+[997] Tahajjud and Witr
+  = تہجد تے وتر
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = نماز نشان لان لئی کسے دائرے تے ٹیپ کرو؛ “جماعت نال”، “قضا پڑھی” یاں “رہ گئی” لئی دبا کے رکھو۔ ٹریکر تہاڈی Apple Watch نال سنک ہوندا اے۔
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = تراویح دیاں ریکارڈنگاں ایسے طرح QuranicAudio.com (Quran Foundation) توں چلدیاں نیں۔
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = انڈو پاک متن Ayman Siddiqui تے R. Siddiqua دا اے، جیہڑا Quranic Universal Library (Tarteel) توں لیا گیا اے۔ ایہدا فونٹ AlQuran IndoPak by QuranWBW Ayman Siddiqui نے Al Qalam فونٹاں دی بنیاد تے بنایا اے۔ Urooj دوواں نوں بغیر بدلے تے سب لئی مفت وکھاندا اے۔
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = نبی ﷺ نے فرمایا کہ جیہدے نال کوئی بھلائی کیتی جاوے تے اوہ بھلائی کرن والے نوں آکھے، “اللہ تہانوں جزائے خیر دیوے”، تے اوہنے اوہدی پوری تعریف کر دتی۔
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = قرآن دی لکھت تے ترجمہ بالکل اوسے طرح وکھائے جاندے نیں جیویں چھپے نیں۔ Urooj ایہناں وچ کوئی تبدیلی نئیں کردا۔
+[1029] The calendar has no prayer times Urooj could recognise.
+  = ایس کیلنڈر وچ نماز دے اجیہے ویلے نئیں جنہاں نوں Urooj پچھان سکے۔
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = رنگ حفص عن عاصم دی روایت دے مطابق نیں، شاطبیہ دے طریق نال۔ عام مد والے حرف رنگین نئیں۔ ایہہ پڑھن وچ مدد لئی نیں، استاد کولوں سکھن دا بدل نئیں۔
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = ہری لکیر دھرتی دے گولے اُتے سب توں چھوٹا راہ اے، ایسے لئی پدھرے نقشے تے ایہہ ونگی دسدی اے۔ تہاڈے Mac وچ قطب نما نئیں، ایس لئی ایہہ سمت کسے قطب نما نال یاں اپنے iPhone یاں گھڑی تے Urooj دی قبلہ سکرین نال ورتو۔
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = گائیڈاں وچ پہلاں تہاڈے مسلک دی رائے وکھائی جاندی اے، تے باقی اوہدے تھلے۔ حنفی چُنن نال عصر دا بعد والا ویلا وی لگ جاندا اے۔ تسیں ایہنوں کدے وی سیٹنگاں وچ بدل سکدے او۔
+[1036] The last third of the night has begun.
+  = رات دا اخیرلا تیجا حصہ شروع ہو گیا اے۔
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = تجوید دے رنگ quran-tajweed (CC BY 4.0) توں لئے گئے نیں، جیہناں نوں Urooj نے کجھ تصحیحاں نال ایس لکھت دے مطابق کیتا اے۔
+[1048] There is no god but Allah
+  = اللہ توں سوا کوئی معبود نئیں
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = اللہ توں سوا کوئی معبود نئیں، اوہ اکلا اے، اوہدا کوئی شریک نئیں۔ بادشاہی اوہدی اے تے حمد اوہدی اے، تے اوہ ہر شے اُتے قادر اے۔
+[1050] There is no god but Allah.
+  = اللہ توں سوا کوئی معبود نئیں۔
+[1051] There is no power and no strength except through Allah
+  = نہ کوئی طاقت اے نہ قوت، پر اللہ راہیں ای
+[1070] Time for Fajr
+  = فجر دا ویلا ہو گیا
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = اوہ ویلے جیہڑے Urooj دے دوجے ورتن والیاں نے ایس مسیت لئی شیئر کیتے۔ تہاڈے اپنے ٹائم ٹیبل نوں ہمیشہ پہل ملدی اے۔ شیئر کیتے ویلیاں نوں ٹھیک رکھن لئی اوہناں دی تصدیق کرو یاں رپورٹ کرو۔
+[1081] To make up
+  = قضا کرنی اے
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = اج: %@ (فجر %@، سورج چڑھنا %@)
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = کل: %@ (فجر %@، سورج چڑھنا %@)
+[1097] Traditional (rhumb line)
+  = روایتی (اِکو رُخ دی لکیر)
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = اپنے لفظاں وچ سوال لکھو۔ Urooj گائیڈاں دے اوہ حصے لبھ دیوے گا جنہاں وچ ایہدا جواب اے، تے تہاڈے مسلک دی رائے پہلاں وکھاوے گا۔ گائیڈاں سبھناں لئی مفت رہن گیاں۔
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = اپنے لفظاں وچ سوال لکھو، جیویں ”کیہ سون نال وضو ٹٹ جاندا اے؟“۔ Urooj گائیڈاں دے اوہ حصے لبھ دیوے گا جنہاں وچ ایہدا جواب اے، تے تہاڈے مسلک دی رائے پہلاں وکھاوے گا۔
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = جدوں تک الارماں دی اجازت نئیں دتی جاندی، جگاؤن والا الارم اک اطلاع رہوے گا تے فون سائلنٹ تے ہووے تاں نئیں وجے گا۔
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = ‏Urooj مفت اے، ایہدے وچ کدی کوئی اشتہار نئیں ہووے گا۔ نماز لئی لوڑیندی ہر شے، پوریاں گائیڈاں تے قرآن سمیت، سبھناں لئی مفت ای رہوے گی۔ جے ایہہ تہاڈے کم آؤندا اے تے تُسیں ایہنوں اگے ودھان وچ ساتھ دے سکدے او، تے شکریے دے طور تے کجھ ایکسٹرا لے سکدے او۔
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = عروج نصف النہار اے، یعنی دن وچ سورج دا سب توں اُچا نقطہ۔ ظہر زوال تے شروع ہوندی اے، جدوں سورج اوس چوٹی توں لنگھ جاندا اے، ایس لئی “عروج و زوال” اوس لمحے دا ناں اے جیہڑا اک نماز دا ویلا مقرر کردا اے۔ ایس لفظ دا مطلب اُتے چڑھنا وی اے، تے ایہدی جڑ معراج والی اے، اوہ رات دا سفر جیہدے وچ پنج ویلے دیاں نمازاں فرض ہوئیاں۔
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = ‏Urooj ایس مسیت دے ٹائم ٹیبل وچ دتے ہوئے اذان دے ویلے ورتدا اے تے باقی ویلے حساب نال کڈھدا اے۔ جے ٹائم ٹیبل وچ دتا کوئی ویلا حساب نال کڈھے ویلے توں بہت وکھرا ہووے، تے اوہ ویلا نئیں ورتیا جاندا۔
+[1113] Urooj · zawāl %@
+  = ‏Urooj · زوال %@
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = جدوں فجر لئی “اذان دی میری ریکارڈنگ” چنی ہووے تے فجر لئی ورتی جاندی اے۔ جے تُسیں کوئی امپورٹ نہ کرو تے عام ریکارڈنگ ورتی جاندی اے۔
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = سب توں نیڑے دی تھاں دے نماز دے ویلے ورتن والا طریقہ سعودی ہیئتِ کبار العلماء، AMJA تے سید سیستانی ہوراں سمیت کئی علما تے اداریاں دی رائے اے۔ اُچے عرضِ بلد والی گائیڈ وچ دسیا گیا اے پئی کہڑا طریقہ کون مندا اے۔
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = سورج دی پوزیشن توں تہاڈے طریقے دے %@° شفق دے زاویے نال لائیو حساب کیتا گیا۔ اج دے ویلے تہاڈے اُچے عرض بلد دے اصول (%@) مطابق نیں۔
+[1142] Written, but not pronounced when you read on.
+  = لکھیا ہوندا اے، پر رلا کے پڑھن ویلے پڑھیا نئیں جاندا۔
+[1158] Zenith today %.0f°
+  = اج نصف النہار %.0f°
+[1164] twilight never ends
+  = شفق مُکدی نئیں

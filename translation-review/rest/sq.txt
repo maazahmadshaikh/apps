@@ -1,0 +1,1783 @@
+# Albanian
+[1] %.1f° from true north (%@)
+  = %1$.1f° nga veriu i vërtetë (%2$@)
+[2] %.1f° high
+  = %.1f° lartësi
+[4] %1$@ %2$@ %3$@ AH
+  = %1$@ %2$@ %3$@ h.
+[6] %@ km to Makkah
+  = %@ km deri në Mekë
+[7] %@ lit · %@ days old
+  = %1$@ e ndriçuar · %2$@ ditë e vjetër
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
+  = %@ – vakti
+[9] %@ · Ramadan
+  = %@ · Ramazan
+[10] %@ · day %lld of the lunar month
+  = %1$@ · dita %2$lld e muajit hënor
+[11] %d h %02d min
+  = %1$d orë %2$02d min
+[12] %lld Ramadan
+  = %lld Ramazan
+[13] %lld day streak
+  = %lld ditë radhazi
+[14] %lld min
+  = %lld min
+[15] %lld of 5 prayers logged today
+  = Sot janë regjistruar %lld nga 5 namaze
+[17] 1 Muharram
+  = 1 Muharrem
+[18] 1 Shawwal
+  = 1 Sheval
+[19] 1/7 night rule
+  = Rregulli i 1/7 të natës
+[20] 10 Dhu al-Hijjah
+  = 10 Dhulhixhe
+[21] 11–13 Dhu al-Hijjah
+  = 11–13 Dhulhixhe
+[23] About
+  = Rreth
+[24] Add bookmark
+  = Shto faqeshënues
+[26] Add one
+  = Shto një
+[28] Adjust times (minutes)
+  = Rregullo vaktet (minuta)
+[30] Alert sound
+  = Tingulli i sinjalizimit
+[31] Altitude %.1f°  ·  Direction %.0f° %@
+  = Lartësia %1$.1f°  ·  Drejtimi %2$.0f° %3$@
+[33] Arbaʿīn of Imam al-Ḥusayn
+  = Erbeini i Imam Husejnit
+[37] Automatic
+  = Automatik
+[38] Available to download
+  = Të disponueshme për shkarkim
+[39] Ayahs
+  = Ajetet
+[40] Ayahs: %lld
+  = Numri i ajeteve: %lld
+[41] Begins in %lld days, in shā’ Allāh
+  one: Fillon pas %lld dite, inshallah
+  other: Fillon pas %lld ditësh, inshallah
+[42] Begins tomorrow, in shā’ Allāh
+  = Fillon nesër, inshallah
+[43] Below the horizon
+  = Nën horizont
+[44] Birth of Fāṭima al-Zahrāʾ
+  = Lindja e Fatime Zehrasë
+[45] Birth of Imam Muḥammad al-Bāqir
+  = Lindja e Imam Muhamed Bakirit
+[46] Birth of Imam Muḥammad al-Jawād
+  = Lindja e Imam Muhamed Xhevadit
+[47] Birth of Imam Mūsā al-Kāẓim
+  = Lindja e Imam Musa Kazimit
+[48] Birth of Imam al-Mahdī
+  = Lindja e Imam Mehdiut
+[49] Birth of Imam al-Ḥasan
+  = Lindja e Imam Hasanit
+[50] Birth of Imam al-Ḥasan al-ʿAskarī
+  = Lindja e Imam Hasan Askeriut
+[51] Birth of Imam al-Ḥusayn
+  = Lindja e Imam Husejnit
+[52] Birth of Imam ʿAlī al-Hādī
+  = Lindja e Imam Ali Hadiut
+[53] Birth of Imam ʿAlī al-Riḍā
+  = Lindja e Imam Ali Ridës
+[54] Birth of Imam ʿAlī al-Sajjād
+  = Lindja e Imam Ali Sexhadit
+[55] Birth of Imam ʿAlī ibn Abī Ṭālib
+  = Lindja e Imam Ali ibn Ebu Talibit
+[56] Birth of al-ʿAbbās ibn ʿAlī
+  = Lindja e Abas ibn Aliut
+[57] Birth of the Prophet ﷺ and of Imam Jaʿfar al-Ṣādiq
+  = Lindja e Pejgamberit ﷺ dhe e Imam Xhafer Sadikut
+[58] Bookmarked
+  = Me faqeshënues
+[59] Bookmarks
+  = Faqeshënuesit
+[60] By the method's angle
+  = Sipas këndit të metodës
+[61] Calculations: Adhan library (MIT)
+  = Llogaritjet: libraria Adhan (MIT)
+[62] Calendar
+  = Kalendari
+[63] Cancel
+  = Anulo
+[64] Change
+  = Ndrysho
+[65] Choose a city
+  = Zgjidh një qytet
+[66] Choose a city instead
+  = Zgjidh më mirë një qytet
+[67] Close
+  = Mbyll
+[68] Continue reading
+  = Vazhdo leximin
+[69] Continue to the next surah  (note: Toggle in the Quran reader's recitation menu: when a surah's recitation ends, the next surah plays automatically.)
+  = Vazhdo me suren tjetër
+[70] Current location
+  = Vendndodhja aktuale
+[71] Custom angles
+  = Kënde të personalizuara
+[72] Date adjustment
+  = Rregullimi i datës
+[73] Dates differ between sources
+  = Datat ndryshojnë sipas burimeve
+[74] Day of ʿArafah
+  = Dita e Arafatit
+[76] Days of Tashriq
+  = Ditët e Teshrikut
+[77] Delete
+  = Fshi
+[78] Dhu al-Hijjah
+  = Dhulhixhe
+[79] Dhu al-Qaʿdah
+  = Dhulkade
+[83] Directions come from the compass; keep away from metal and magnets.
+  = Drejtimet vijnë nga busulla; qëndroni larg metaleve dhe magneteve.
+[84] Diyanet (Turkey, approx.)
+  = Diyanet (Turqi, përafërsisht)
+[85] Download
+  = Shkarko
+[87] Dubai (UAE)
+  = Dubai (EBA)
+[88] Duha
+  = Duha
+[89] E
+  = L
+[90] Egyptian General Authority
+  = Egyptian General Authority
+[91] Eid al-Adha
+  = Kurban Bajrami
+[92] Eid al-Fitr
+  = Fitër Bajrami
+[93] Eid al-Ghadīr
+  = Bajrami i Gadirit
+[94] Estimated times
+  = Orare të përafërta
+[95] Excused
+  = Me arsye
+[118] Farḍ
+  = Farz
+[122] First Night of Qadr
+  = Nata e parë e Kadrit
+[124] First quarter
+  = Çereku i parë
+[125] First ten days of Dhu al-Hijjah
+  = Dhjetë ditët e para të Dhulhixhes
+[127] Follows your location
+  = Ndjek vendndodhjen tuaj
+[128] Full moon
+  = Hënë e plotë
+[129] Guide unavailable
+  = Udhëzuesi nuk është i disponueshëm
+[130] Guides
+  = Udhëzuesit
+[131] Hanafi
+  = Hanefi
+[132] Hanbali
+  = Hanbeli
+[133] High-latitude rule
+  = Rregulli për gjerësi të larta
+[134] Hijri Calendar
+  = Kalendari hixhri
+[135] Hijri date
+  = Data hixhri
+[137] Hijri dates follow the Umm al-Qura calculation; adjust them in Settings to match local moon sighting.
+  = Datat hixhri ndjekin llogaritjen Umm al-Qura; rregullojini te Cilësimet që të përputhen me shikimin lokal të hënës.
+[138] ISNA
+  = ISNA
+[139] ISNA (North America)
+  = ISNA (Amerika e Veriut)
+[141] Imam ʿAlī was struck
+  = Plagosja e Imam Aliut
+[143] In congregation
+  = Me xhemat
+[144] Include Shia guides
+  = Përfshi udhëzuesit shiitë
+[145] Include Sunni guides
+  = Përfshi udhëzuesit sunitë
+[149] Islamic New Year
+  = Viti i Ri Hixhri
+[151] It is time for %1$@ (%2$@).
+  = Hyri vakti: %1$@ (%2$@).
+[152] Jaʿfari
+  = Xhaferi
+[153] Jumada al-Akhirah
+  = Xhemazijel-ahir
+[154] Jumada al-Ula
+  = Xhemazijel-evel
+[156] Juz
+  = Xhuzet
+[157] Juz %lld
+  = Xhuzi %lld
+[158] Karachi (Islamic Sciences)
+  = Karachi (Shkencat Islame)
+[160] Kuwait
+  = Kuvajt
+[161] Language
+  = Gjuha
+[162] Last 30 days
+  = 30 ditët e fundit
+[163] Last 30 days by prayer
+  = 30 ditët e fundit sipas namazit
+[164] Last 7 days
+  = 7 ditët e fundit
+[165] Last quarter
+  = Çereku i fundit
+[166] Last ten nights
+  = Dhjetë netët e fundit
+[167] Last third begins
+  = Fillon e treta e fundit e natës
+[169] Leva Institute, Qum
+  = Instituti Leva, Kom
+[171] Location
+  = Vendndodhja
+[172] Mabʿath: the beginning of the Prophet's ﷺ mission
+  = Mebathi: fillimi i misionit të Pejgamberit ﷺ
+[177] Maliki
+  = Maliki
+[178] Mark %@ as prayed
+  = Shëno si të falur: %@
+[179] Martyrdom of Fāṭima al-Zahrāʾ
+  = Shehadeti i Fatime Zehrasë
+[180] Martyrdom of Imam Jaʿfar al-Ṣādiq
+  = Shehadeti i Imam Xhafer Sadikut
+[181] Martyrdom of Imam Muḥammad al-Bāqir
+  = Shehadeti i Imam Muhamed Bakirit
+[182] Martyrdom of Imam Muḥammad al-Jawād
+  = Shehadeti i Imam Muhamed Xhevadit
+[183] Martyrdom of Imam Mūsā al-Kāẓim
+  = Shehadeti i Imam Musa Kazimit
+[184] Martyrdom of Imam al-Ḥasan
+  = Shehadeti i Imam Hasanit
+[185] Martyrdom of Imam al-Ḥasan al-ʿAskarī
+  = Shehadeti i Imam Hasan Askeriut
+[186] Martyrdom of Imam ʿAlī
+  = Shehadeti i Imam Aliut
+[187] Martyrdom of Imam ʿAlī al-Hādī
+  = Shehadeti i Imam Ali Hadiut
+[188] Martyrdom of Imam ʿAlī al-Riḍā
+  = Shehadeti i Imam Ali Ridës
+[189] Martyrdom of Imam ʿAlī al-Sajjād
+  = Shehadeti i Imam Ali Sexhadit
+[190] Meccan
+  = Mekase
+[191] Medinan
+  = Medinase
+[192] Method
+  = Metoda
+[193] Middle of the night
+  = Mesi i natës
+[199] Moonsighting Committee
+  = Moonsighting Committee
+[200] More
+  = Më shumë
+[201] Morning (ḍuḥā)
+  = Paradite (duha)
+[202] Most virtuous days of the year
+  = Ditët më të vlefshme të vitit
+[204] Mubāhala
+  = Mubahala
+[205] Muharram
+  = Muharrem
+[206] Muslim World League
+  = Muslim World League
+[207] N
+  = V
+[208] NE
+  = VL
+[209] NW
+  = VP
+[210] Najaf (Sistani's office)
+  = Nexhef (zyra e Sistanit)
+[212] Nearest place with a day and a night
+  = Vendi më i afërt me ditë dhe natë
+[213] New moon
+  = Hënë e re
+[214] Next
+  = Në vazhdim
+[215] Next prayer
+  = Namazi i radhës
+[216] Next surah
+  = Surja tjetër
+[222] Not in this recitation
+  = Nuk është në këtë recitim
+[223] Not logged
+  = I paregjistruar
+[224] Notes
+  = Shënime
+[225] On this device
+  = Në këtë pajisje
+[227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
+  = Një sure e këtij grupi, el-Mu'minun (23), vjen nga Assabile dhe luhet nga kopja e Urooj në GitHub.
+[230] Passing of the Prophet ﷺ
+  = Ndarja nga jeta e Pejgamberit ﷺ
+[231] Pause
+  = Pauzë
+[232] Pause recitation
+  = Ndal përkohësisht recitimin
+[233] Play
+  = Luaj
+[234] Play from this ayah
+  = Luaj nga ky ajet
+[235] Play recitation
+  = Luaj recitimin
+[236] Polar night: the sun doesn't rise
+  = Nata polare: dielli nuk lind
+[237] Prayed in congregation
+  = U fal me xhemat
+[240] Prayer Tracker
+  = Regjistri i namazeve
+[241] Prayer While Travelling
+  = Namazi gjatë udhëtimit
+[242] Prayer alerts
+  = Sinjalizimet e namazit
+[243] Prayer at High Latitudes
+  = Namazi në gjerësi të larta
+[245] Prayers
+  = Namazet
+[246] Preview
+  = Paraparje
+[247] Previous
+  = E mëparshmja
+[248] Previous surah
+  = Surja e mëparshme
+[249] Privacy Policy
+  = Politika e privatësisë
+[250] Qatar
+  = Katar
+[254] Rabiʿ al-Awwal
+  = Rebiul-evel
+[255] Rabiʿ al-Thani
+  = Rebiul-ahir
+[256] Rajab
+  = Rexheb
+[257] Ramadan
+  = Ramazani
+[258] Ramadan %@
+  = Ramazani %@
+[259] Ramadan begins
+  = Fillon Ramazani
+[260] Recitations
+  = Recitimet
+[262] Reciter
+  = Recituesi
+[266] References
+  = Referencat
+[267] Remove bookmark
+  = Hiq faqeshënuesin
+[268] Remove one
+  = Hiq një
+[269] Repeat %lld times
+  = Përsërit %lld herë
+[270] Report an error in the translation
+  = Raporto një gabim në përkthim
+[271] S
+  = J
+[272] SE
+  = JL
+[273] SW
+  = JP
+[274] Safar
+  = Safer
+[276] Same as device
+  = Si te pajisja
+[278] Search
+  = Kërko
+[279] Search surahs and ayahs
+  = Kërko suret dhe ajetet
+[280] Second Night of Qadr
+  = Nata e dytë e Kadrit
+[281] See the sun's path in the sky
+  = Shihni rrugën e diellit në qiell
+[282] Seek Laylat al-Qadr on the odd nights
+  = Kërkojeni Natën e Kadrit në netët tek
+[283] Set location
+  = Cakto vendndodhjen
+[284] Settings
+  = Cilësimet
+[286] Shafiʿi
+  = Shafii
+[288] Shawwal
+  = Sheval
+[289] Shaʿban
+  = Shaban
+[290] Shia (Jaʿfari)
+  = Shiite (xhaferite)
+[291] Shia guides
+  = Udhëzuesit shiitë
+[292] Shia times
+  = Vaktet shiite
+[295] Show all
+  = Shfaqi të gjitha
+[296] Show fewer
+  = Shfaq më pak
+[297] Show no times
+  = Mos shfaq oraret
+[298] Singapore (MUIS)
+  = Singapor (MUIS)
+[299] Standard
+  = Standard
+[302] Sun
+  = Dielli
+[303] Sun %.0f degrees above the horizon. %@.
+  = Dielli %1$.0f gradë mbi horizont. %2$@.
+[304] Sun %.0f degrees below the horizon. %@.
+  = Dielli %1$.0f gradë nën horizont. %2$@.
+[306] Sunnah after
+  = Suneti pas
+[307] Sunnah before
+  = Suneti para
+[308] Sunnah of Prayer
+  = Sunetet e namazit
+[309] Sunni
+  = Sunite
+[310] Sunni guides
+  = Udhëzuesit sunitë
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
+  = Mbështetni
+[314] Surahs
+  = Suret
+[315] Tahajjud (night prayer)
+  = Texhexhudi (namazi i natës)
+[316] Taraweeh
+  = Teravia
+[318] Tasuʿa
+  = Tasua
+[319] Tehran (Geophysics)
+  = Teheran (Gjeofizika)
+[320] The Prayer in Jaʿfari Practice
+  = Namazi sipas praktikës xhaferite
+[322] The Sun
+  = Dielli
+[323] The download didn't finish. Check your connection and try again.
+  = Shkarkimi nuk përfundoi. Kontrolloni lidhjen dhe provoni përsëri.
+[324] The downloaded file didn't match the published translation, so it wasn't kept.
+  = Skedari i shkarkuar nuk përputhej me përkthimin e botuar, prandaj nuk u ruajt.
+[325] The guide's content couldn't be loaded.
+  = Përmbajtja e udhëzuesit nuk mund të ngarkohej.
+[326] The guides don't cover this yet
+  = Udhëzuesit nuk e trajtojnë ende këtë
+[328] The recitation couldn't be loaded. Check your connection and try again.
+  = Recitimi nuk u ngarkua dot. Kontrolloni lidhjen dhe provoni përsëri.
+[329] Third Night of Qadr
+  = Nata e tretë e Kadrit
+[330] This ayah doesn't exist
+  = Ky ajet nuk ekziston
+[331] This device has no compass. Face %lld° from north.
+  = Kjo pajisje nuk ka busull. Kthehuni %lld° nga veriu.
+[332] Times are computed on your device from the sun's position. For congregational prayers, follow your masjid's timetable.
+  = Vaktet llogariten në pajisjen tuaj sipas pozicionit të diellit. Për namazet me xhemat, ndiqni takvimin e xhamisë suaj.
+[333] Times shown
+  = Vaktet që shfaqen
+[334] Timetable
+  = Takvimi
+[335] Today
+  = Sot
+[336] Tomorrow
+  = Nesër
+[337] Tracker
+  = Regjistri
+[339] Translation
+  = Përkthimi
+[340] Translations
+  = Përkthimet
+[342] Try again
+  = Provoni përsëri
+[343] Turn on prayer alerts
+  = Aktivizo sinjalizimet e namazit
+[345] Type a number
+  = Shkruaj një numër
+[346] Umm al-Qura (Makkah)
+  = Umm al-Qura (Meka)
+[348] Up now: %.0f° high, %@
+  = Tani lart: %1$.0f° lartësi, %2$@
+[349] Upcoming
+  = Në vijim
+[350] Update to version %@
+  = Përditëso në versionin %@
+[351] Urooj
+  = Urooj
+[352] Urooj %@
+  = Urooj %@
+[353] Use my location
+  = Përdor vendndodhjen time
+[354] Version %@
+  = Versioni %@
+[355] W
+  = P
+[356] Waning crescent
+  = Drapër në zvogëlim
+[357] Waning gibbous
+  = Hënë në zvogëlim
+[358] Waxing crescent
+  = Drapër në rritje
+[359] Waxing gibbous
+  = Hënë në rritje
+[368] You can change this any time in Settings.
+  = Këtë mund ta ndryshoni në çdo kohë te Cilësimet.
+[372] at %@
+  = në %@
+[373] in %lld days
+  one: pas %lld dite
+  other: pas %lld ditësh
+[374] ʿAshura
+  = Ashureja
+[375] ʿĀshūrāʾ: martyrdom of Imam al-Ḥusayn
+  = Ashureja: shehadeti i Imam Husejnit
+[376] %+ld min
+  = %+ld min
+[377] %.0f° high · %.0f° %@
+  = %1$.0f° lartësi · %2$.0f° %3$@
+[378] %.1f km away
+  = %.1f km larg
+[379] %.1f× height
+  = %.1f× e lartësisë
+[380] %1$@ begin at %2$@.
+  = %1$@ fillojnë në %2$@.
+[381] %1$@ begins at %2$@.
+  = %1$@ fillon në %2$@.
+[382] %1$@ ends in %2$@ minutes
+  = %1$@ mbaron pas %2$@ minutash
+[383] %1$@ in %2$@ min
+  = %1$@ pas %2$@ min
+[384] %1$@ · %2$@ parts
+  = %1$@ · %2$@ pjesë
+[385] %@ a year · just you, on all your devices
+  = %@ në vit · vetëm ju, në të gjitha pajisjet tuaja
+[386] %@ a year · up to 6 family members
+  = %@ në vit · deri në 6 anëtarë të familjes
+[387] %@ adhan
+  = %@ – ezani
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
+  = %@ më vonë
+[391] %@ has no recording of this surah. Choose another reciter in Reading options.
+  = %@ nuk ka regjistrim të kësaj sureje. Zgjidhni një recitues tjetër te Opsionet e leximit.
+[392] %@ iqamah
+  = %@ – ikameti
+[393] %@ iqamah %@
+  = %1$@ – ikameti %2$@
+[394] %@ is at %@, in %@.
+  = %1$@ është në %2$@, pas %3$@.
+[395] %@ km
+  = %@ km
+[396] %@ once · extras for life
+  = %@ një herë · shtesa përjetë
+[397] %@ once · extras for life, for up to 6 family members
+  = %@ një herë · shtesa përjetë, për deri në 6 anëtarë të familjes
+[398] %@ today is at %@.
+  = Sot %1$@ është në %2$@.
+[399] %@ today is at %@. Iqamah at %@ is at %@.
+  = Sot %1$@ është në %2$@. Ikameti te %3$@ është në %4$@.
+[401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
+  = %@. Llogaritur në Mac-un tuaj; takvimi i xhamisë suaj mund të ndryshojë me disa minuta.
+[403] %@: %@. Click to toggle; open the menu for more.
+  = %1$@: %2$@. Klikoni për ta ndryshuar; hapni menynë për më shumë.
+[404] %@° N
+  = %@° V
+[405] %@° S
+  = %@° J
+[406] %@’s timetable is running out
+  = %@: takvimi po mbaron
+[407] %lld adjusted
+  = U rregulluan: %lld
+[408] %lld days
+  = %lld ditë
+[409] %lld days · shared %@
+  = %1$lld ditë · ndarë më %2$@
+[410] %lld days · shared %@ · %lld confirmed
+  = %1$lld ditë · ndarë më %2$@ · konfirmuar: %3$lld
+[411] %lld km
+  = %lld km
+[412] %lld m away
+  = %lld m larg
+[419] %lld of %lld
+  = %lld nga %lld
+[420] %lld of 5
+  = %lld nga 5
+[421] %lld of these days are in the past or more than two months ahead and won't be kept.
+  one: %lld nga këto ditë është në të kaluarën ose më shumë se dy muaj përpara dhe nuk do të ruhet.
+  other: %lld nga këto ditë janë në të kaluarën ose më shumë se dy muaj përpara dhe nuk do të ruhen.
+[423] %lld other events (talks, classes and the like) were left out.
+  one: %lld ngjarje tjetër (ligjërata, mësime e të ngjashme) u la jashtë.
+  other: %lld ngjarje të tjera (ligjërata, mësime e të ngjashme) u lanë jashtë.
+[424] %lld parts
+  = %lld pjesë
+[425] %lld times
+  one: %lld vakt
+  other: %lld vakte
+[426] %lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.
+  one: %lld vakt nuk ishte shtypur për çdo ditë (qeliza të bashkuara), ndaj u plotësua nga ditët fqinje. Shfaqet me gri më poshtë.
+  other: %lld vakte nuk ishin shtypur për çdo ditë (qeliza të bashkuara), ndaj u plotësuan nga ditët fqinje. Shfaqen me gri më poshtë.
+[427] %lldh %@m
+  = %1$lld orë %2$@ min
+[428] %lldm
+  = %lld min
+[430] +%lld days
+  = +%lld ditë
+[431] +%lld minutes
+  = +%lld minuta
+[432] -%lld days
+  = -%lld ditë
+[433] 0 min
+  = 0 min
+[434] 2, 4 or 6 counts when you stop at the end of the ayah.
+  = 2, 4 ose 6 harekete kur ndaleni në fund të ajetit.
+[435] 30 days
+  = 30 ditë
+[436] 4 or 5 counts.
+  = 4 ose 5 harekete.
+[437] 6 counts (the letter ayn: 4 or 6).
+  = 6 harekete (shkronja ajn: 4 ose 6).
+[438] 7 days
+  = 7 ditë
+[439] A constant compass bearing, as drawn on a flat map. A minority practice, shown for information.
+  = Një drejtim i pandryshueshëm i busullës, si në një hartë të sheshtë. Praktikë e një pakice, shfaqet për informacion.
+[440] A free trial becomes a paid subscription unless you cancel at least 24 hours before it ends.
+  = Prova falas kthehet në abonim me pagesë, nëse nuk e anuloni të paktën 24 orë para se të mbarojë.
+[441] A nasal sound held for 2 counts.
+  = Tingull hundor që mbahet 2 harekete.
+[442] A note of thanks after you support, and a small Supporter mark in Settings.
+  = Një shënim falënderimi pasi të mbështetni dhe një shenjë e vogël mbështetësi te Cilësimet.
+[446] A reminder to read Sūrat al-Kahf today.
+  = Një kujtesë për të lexuar sot suren El-Kehf.
+[447] A thank-you and a Supporter mark
+  = Një falënderim dhe një shenjë mbështetësi
+[450] About this text
+  = Rreth këtij teksti
+[452] Accent colours for the app, the widgets and Apple Watch.
+  = Ngjyra theksi për aplikacionin, widget-et dhe Apple Watch.
+[454] Actions for %@
+  = Veprimet për %@
+[455] Add
+  = Shto
+[456] Add Urooj to your Home Screen or Lock Screen, and to any watch face as a complication.
+  = Shtoni Urooj në ekranin bazë ose në ekranin e kyçjes, si dhe në çdo faqe ore si komplikacion.
+[458] Add a masjid from the list below, then scan its monthly timetable, subscribe to its calendar link, or enter its times.
+  = Shtoni një xhami nga lista më poshtë, pastaj skanoni takvimin e saj mujor, abonohuni në lidhjen e kalendarit të saj ose shkruani vaktet e saj.
+[459] Add a timetable
+  = Shto takvim
+[460] Add masjid
+  = Shto xhami
+[461] Add next month’s timetable to keep its iqamah times.
+  = Shtoni takvimin e muajit të ardhshëm për të ruajtur vaktet e ikametit.
+[462] Add your mosque
+  = Shtoni xhaminë tuaj
+[463] Adhan
+  = Ezani
+[464] Adhan and iqamah
+  = Ezani dhe ikameti
+[465] Adhan sound
+  = Zëri i ezanit
+[466] Adhan times from %@  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Vaktet e ezanit: %@
+[467] Adjust times
+  = Rregullo vaktet
+[468] Adjustment
+  = Rregullimi
+[470] After prayer
+  = Pas namazit
+[471] Alarm
+  = Alarm
+[472] Alarms are off for Urooj. Open Settings
+  = Alarmet për Urooj janë të çaktivizuara. Hapni Settings
+[473] Alerts
+  = Sinjalizimet
+[474] Alerts are scheduled through %@, %@. iOS allows 64 pending alerts per app, so Urooj tops them up whenever you open it and in the background.
+  = Sinjalizimet janë planifikuar deri më %1$@, %2$@. iOS lejon 64 sinjalizime në pritje për çdo aplikacion, ndaj Urooj i plotëson sa herë që e hapni, si dhe në sfond.
+[475] Alerts mirror to your Apple Watch when your iPhone is locked.
+  = Kur iPhone-i juaj është i kyçur, sinjalizimet shfaqen edhe në Apple Watch.
+[476] Alhamdulillah
+  = Elhamdulilah
+[477] All five
+  = Të pesta
+[478] All of today's times. Tap a circle to log a prayer.
+  = Të gjitha vaktet e sotme. Prekni një rreth për të regjistruar një namaz.
+[486] Allow Notifications
+  = Lejo njoftimet
+[487] Allow alarms
+  = Lejo alarmet
+[488] Allow notifications
+  = Lejo njoftimet
+[489] Alternate app icons
+  = Ikona alternative të aplikacionit
+[490] Altitude
+  = Lartësia
+[491] An echoing bounce on the letter.
+  = Një kërcim me jehonë në shkronjë.
+[492] Angle
+  = Këndi
+[494] App Group not enabled: widgets can't read your location
+  = App Group nuk është aktivizuar: widget-et nuk mund ta lexojnë vendndodhjen tuaj
+[495] App icon
+  = Ikona e aplikacionit
+[496] App icons
+  = Ikonat e aplikacionit
+[497] Appearance
+  = Pamja
+[498] Applies to the Next Prayer, Today's Prayers and Hijri Date widgets.
+  = Vlen për widget-et Namazi i radhës, Namazet e sotme dhe Data hixhri.
+[500] Ask the Guides
+  = Pyetni udhëzuesit
+[501] Ask the guides
+  = Pyetni udhëzuesit
+[502] Ask the guides is a Supporter feature. The guides themselves stay free for everyone to read.
+  = „Pyetni udhëzuesit“ është veçori për mbështetësit. Vetë udhëzuesit mbeten falas për të gjithë.
+[505] Astaghfirullah
+  = Estagfirullah
+[506] At a glance
+  = Me një shikim
+[508] Aurora
+  = Drita polare
+[509] Ayah timings aren't available for %@.
+  = Kohët e ajeteve nuk janë të disponueshme për %@.
+[510] Banner only
+  = Vetëm banderolë
+[511] Based on the Umm al-Qura calendar. Shift it by a day or two to match your community's moon sighting.
+  = Bazuar në kalendarin Umm al-Qura. Zhvendoseni me një ose dy ditë që të përputhet me shikimin e hënës në bashkësinë tuaj.
+[512] Bearing
+  = Azimuti
+[513] Become a Supporter
+  = Bëhuni mbështetës
+[515] Before the time ends
+  = Para se të mbarojë vakti
+[516] Beige
+  = Bezhë
+[517] Best around %1$@, until %2$@
+  = Më mirë rreth %1$@, deri në %2$@
+[518] Best around %@, until %@
+  = Më mirë rreth %@, deri në %@
+[519] Best matches
+  = Përputhjet më të mira
+[520] Best streak
+  = Seria më e gjatë
+[521] Between %lld and %lld.
+  = Ndërmjet %lld dhe %lld.
+[522] Between clear and merged, with a held nasal sound.
+  = Mes leximit të qartë dhe bashkimit, me një tingull hundor të mbajtur.
+[523] By prayer
+  = Sipas namazit
+[524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
+  = Llogaritur në pajisjen tuaj. Takvimi i xhamisë suaj lokale mund të ndryshojë me disa minuta.
+[525] Calculated time
+  = Koha e llogaritur
+[526] Calculation
+  = Llogaritja
+[527] Calendar events
+  = Ngjarjet e kalendarit
+[528] Calligraphic
+  = Kaligrafik
+[529] Calligraphy
+  = Kaligrafia
+[530] Camera access is off. Allow it for Urooj in Settings › Privacy & Security › Camera.
+  = Qasja në kamerë është e çaktivizuar. Lejojeni për Urooj te Settings › Privacy & Security › Camera.
+[531] Camera tracking isn't available
+  = Ndjekja me kamerë nuk është e disponueshme
+[532] Certainly, the prayer has been established.
+  = Me të vërtetë, namazi filloi.
+[533] Change calendar link
+  = Ndrysho lidhjen e kalendarit
+[534] Check for updates to the text
+  = Kontrollo për përditësime të tekstit
+[535] Check link
+  = Kontrollo lidhjen
+[536] Check the month and year; they're read from the timetable when it shows them.
+  = Kontrolloni muajin dhe vitin; ato lexohen nga takvimi kur ai i shfaq.
+[537] Check the times
+  = Kontrolloni vaktet
+[538] Choose a City…
+  = Zgjidh një qytet…
+[539] Choose an audio file (MP3, M4A, WAV or AIFF) that you have the right to use. iOS limits notification sounds to 30 seconds, so Urooj keeps the first 29½ seconds and fades out the end. The full adhan isn't possible as a notification sound.
+  = Zgjidhni një skedar audio (MP3, M4A, WAV ose AIFF) që keni të drejtë ta përdorni. iOS i kufizon tingujt e njoftimeve në 30 sekonda, ndaj Urooj mban 29½ sekondat e para dhe e zbeh gradualisht fundin. Ezani i plotë nuk mund të përdoret si tingull njoftimi.
+[540] Choose file (PDF, image, CSV, .ics)
+  = Zgjidh skedar (PDF, imazh, CSV, .ics)
+[541] Choose photo or screenshot
+  = Zgjidh foto ose pamje ekrani
+[542] Choose reciter
+  = Zgjidh recituesin
+[543] City or address
+  = Qyteti ose adresa
+[544] Claim this masjid
+  = Merr përsipër administrimin e profilit të kësaj xhamie
+[545] Classic
+  = Klasik
+[546] Clear
+  = Pastro
+[548] Closest matches
+  = Përputhjet më të afërta
+[549] Collapsed
+  = I palosur
+[550] Colour theme
+  = Tema e ngjyrave
+[551] Colour themes
+  = Temat e ngjyrave
+[552] Columns
+  = Kolonat
+[554] Community sharing isn't switched on in this build.
+  = Ndarja me bashkësinë nuk është aktivizuar në këtë version.
+[555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
+  = Saktësia e busullës është e ulët. Largohuni nga metalet dhe pajisjet elektronike dhe lëvizni iPhone-in në formë tetëshi.
+[556] Connected
+  = I lidhur
+[557] Continue on your iPhone
+  = Vazhdoni në iPhone
+[558] Copied
+  = U kopjua
+[559] Copy
+  = Kopjo
+[560] Couldn't reach Masjidbox. Check your connection and try again.
+  = Nuk mund të lidhemi me Masjidbox. Kontrolloni lidhjen dhe provoni përsëri.
+[561] Couldn't reach iCloud right now.
+  = iCloud nuk mund të arrihet për momentin.
+[562] Couldn't share: %@
+  = Ndarja dështoi: %@
+[563] Count
+  = Numëro
+[565] Current
+  = Aktuale
+[566] Current streak
+  = Seria aktuale
+[567] Custom
+  = I personalizuar
+[568] Date
+  = Data
+[569] Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.
+  = Datat ndjekin llogaritjen Umm al-Qura me një rregullim prej %+ld ditësh. Shikimi lokal i hënës mund të ndryshojë; rregullojeni te Cilësimet.
+[570] Dates follow the Umm al-Qura calculation. Local moon sighting may differ; adjust in Settings.
+  = Datat ndjekin llogaritjen Umm al-Qura. Shikimi lokal i hënës mund të ndryshojë; rregullojeni te Cilësimet.
+[571] Day
+  = Dita
+[572] Day %1$@ · night %2$@
+  = Dita %1$@ · nata %2$@
+[573] Days found
+  = Ditë të gjetura
+[574] Days with times
+  = Ditë me vakte
+[575] December solstice
+  = Solstici i dhjetorit
+[576] Default
+  = Parazgjedhja
+[577] Delete saved surahs
+  = Fshi suret e ruajtura
+[578] Delete these excused days?
+  = T'i fshij këto ditë me arsye?
+[579] Desert
+  = Shkretëtirë
+[580] Dhikr
+  = Dhikri
+[582] Direction
+  = Drejtimi
+[583] Directions in Maps
+  = Udhëzime në Maps
+[584] Dismiss
+  = Hiqe
+[585] Distance to Makkah
+  = Largësia deri në Mekë
+[586] Don't show again
+  = Mos e shfaq më
+[587] Done
+  = U krye
+[588] Download a translation in your language
+  = Shkarkoni një përkthim në gjuhën tuaj
+[589] Download again
+  = Shkarko përsëri
+[590] Each prayer
+  = Çdo namaz
+[591] Edit
+  = Ndrysho
+[592] Edit excused days
+  = Ndrysho ditët me arsye
+[593] Edit phrase and target
+  = Ndrysho frazën dhe synimin
+[594] Edit target
+  = Ndrysho synimin
+[595] Edit…
+  = Ndrysho…
+[596] End
+  = Fundi
+[597] End excused days
+  = Përfundo ditët me arsye
+[598] End today
+  = Përfundo sot
+[599] Enjoying Urooj? It's free and ad-free. Support it if you can.
+  = Ju pëlqen Urooj? Është falas dhe pa reklama. Mbështeteni nëse mundeni.
+[600] Estimated times: the sun doesn't rise or set here on this day. These are the times at latitude %@, the nearest with a day and a night.
+  = Orare të përafërta: në këtë ditë këtu dielli nuk lind ose nuk perëndon. Këto janë oraret e namazit në gjerësinë gjeografike %@, më e afërta ku ka ditë dhe natë.
+[602] Event notifications
+  = Njoftimet e ngjarjeve
+[604] Every phrase uses this target. Swipe left or right on the phrase to change it.
+  = Çdo frazë përdor këtë synim. Rrëshqitni frazën majtas ose djathtas për ta ndryshuar.
+[606] Every reference was checked against the page it links to; tap a reference to read it in full.
+  = Çdo referencë është verifikuar me faqen ku të çon; prekni një referencë për ta lexuar të plotë.
+[607] Excused days
+  = Ditët me arsye
+[608] Excused since %@
+  = Me arsye që nga %@
+[609] Expanded
+  = I zgjeruar
+[612] Export to Calendar…
+  = Eksporto në Kalendar…
+[614] Extra prayers
+  = Namaze shtesë
+[615] Extra widget designs
+  = Dizajne shtesë të widget-eve
+[617] Face %lld° %@
+  = Kthehuni %1$lld° %2$@
+[628] Fewer %@
+  = %@: më pak
+[629] Find on Masjidbox
+  = Kërko në Masjidbox
+[630] Finding direction…
+  = Po gjendet drejtimi…
+[631] Finding north…
+  = Po gjendet veriu…
+[632] Finding your position…
+  = Po gjendet pozicioni juaj…
+[633] First day
+  = Dita e parë
+[634] Five alternate app icons on iPhone and iPad.
+  = Pesë ikona alternative të aplikacionit në iPhone dhe iPad.
+[635] Five more accent colours for the app and its widgets.
+  = Edhe pesë ngjyra theksi për aplikacionin dhe widget-et e tij.
+[636] Five more designs for Urooj's icon.
+  = Edhe pesë dizajne për ikonën e Urooj.
+[637] Fixed time
+  = Kohë fikse
+[638] Following your location keeps times correct when you travel.
+  = Ndjekja e vendndodhjes i mban vaktet të sakta kur udhëtoni.
+[639] Follows along ayah by ayah
+  = Ndjek ajet pas ajeti
+[640] Font
+  = Fonti
+[642] For now, that is Yasser al-Dosari's Taraweeh 1425.
+  = Për momentin, kjo është teravia e vitit 1425 nga Yasser al-Dosari.
+[643] Found
+  = U gjet
+[644] Free for %lld days, then %@ a year.
+  = Falas për %lld ditë, pastaj %@ në vit.
+[645] Friday: Sūrat al-Kahf
+  = E premte: Sureja El-Kehf
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
+  = Periudha
+[647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
+  = Alarmet në ekran të plotë janë të çaktivizuara për Urooj, prandaj alarmi shfaqet vetëm si njoftim. Lejoji
+[649] General
+  = Të përgjithshme
+[651] Get new months automatically
+  = Merr muajt e rinj automatikisht
+[652] Ghunnah
+  = Gunne
+[656] Gold
+  = Ari
+[657] Great circle (shortest path)
+  = Rrethi i madh (rruga më e shkurtër)
+[658] Great circle: %@
+  = Rrethi i madh: %@
+[659] Haptics
+  = Dridhjet
+[661] Hasten to success.
+  = Nxitoni drejt shpëtimit.
+[662] Hasten to the best act.
+  = Nxitoni drejt veprës më të mirë.
+[663] Hasten to the prayer.
+  = Nxitoni në namaz.
+[664] Held for 2 counts.
+  = Zgjatet 2 harekete.
+[665] Hijri Date
+  = Data hixhri
+[666] History
+  = Historiku
+[667] Hold your iPhone flat, away from magnets and metal.
+  = Mbajeni iPhone-in horizontalisht, larg magneteve dhe metaleve.
+[668] Home
+  = Shtëpia
+[669] How high the sun is right now, and its direction.
+  = Sa lart është dielli tani dhe drejtimi i tij.
+[670] How much of the current prayer's time has passed.
+  = Sa ka kaluar nga vakti i namazit aktual.
+[677] Idgham with ghunnah
+  = Idgam me gunne
+[678] Idgham without ghunnah
+  = Idgam pa gunne
+[679] Ikhfa
+  = Ihfa
+[680] Import recording…
+  = Importo regjistrim…
+[681] Imported %.0f seconds.
+  = U importuan %.0f sekonda.
+[682] Imported timetable
+  = Takvim i importuar
+[683] Importing your own adhan recording is available on the iPhone.
+  = Importimi i regjistrimit tuaj të ezanit është i disponueshëm në iPhone.
+[685] In the Arabic text
+  = Në tekstin arab
+[686] In the translation
+  = Në përkthim
+[687] IndoPak
+  = IndoPak
+[688] Iqamah
+  = Ikameti
+[689] Iqamah %@
+  = Ikameti %@
+[690] Iqamah at %1$@ is at %2$@.
+  = Ikameti te %1$@ është në %2$@.
+[691] Iqamah for the whole period
+  = Ikameti për gjithë periudhën
+[692] Iqamah times
+  = Vaktet e ikametit
+[693] Iqamah times at %@
+  = Vaktet e ikametit te %@
+[694] Iqlab
+  = Iklab
+[700] It is time for %@ · %@
+  = Hyri vakti: %1$@ · %2$@
+[701] It is time for %@ · %@ · Iqamah at %@ %@
+  = Hyri vakti: %1$@ · %2$@ · Ikameti te %3$@ %4$@
+[702] It isn't time for %@ yet.
+  = Ende nuk ka hyrë vakti: %@.
+[703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
+  = Xhamiʿ et-Tirmidhi 2035, vlerësuar si hasen (Darussalam)
+[704] Jamāʿah
+  = Xhemati
+[705] Journey time
+  = Koha e rrugës
+[706] Journey time sets the “leave by” reminder before each iqamah.
+  = Koha e rrugës përcakton kujtesën „koha për t'u nisur” para çdo ikameti.
+[710] June solstice
+  = Solstici i qershorit
+[711] Keep while excused
+  = Mbaje gjatë ditëve me arsye
+[712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
+  = Mban numërimin mbrapsht në shiritin e menysë dhe sinjalizimet e namazit në kohë.
+[713] La hawla wa la quwwata illa billah
+  = La havle ve la kuvvete il-la bil-lah
+[716] Large
+  = I madh
+[717] Larger
+  = Më i madh
+[718] Larger Arabic text
+  = Zmadho tekstin arab
+[719] Largest
+  = Më i madhi
+[720] Last day
+  = Dita e fundit
+[722] Leave a tip
+  = Lini një bakshish
+[723] Leave for %@
+  = Nisuni për në xhami: %@
+[724] Left %lld°
+  = Majtas %lld°
+[725] Lifetime Family
+  = Familjar përjetë
+[726] Lifetime Supporter
+  = Mbështetës përjetë
+[727] Living Sky
+  = Qiell i gjallë
+[729] Locating…
+  = Po gjendet vendndodhja…
+[730] Location access is off. You can turn it on in Settings, or choose a city instead.
+  = Qasja në vendndodhje është e çaktivizuar. Mund ta aktivizoni te Settings, ose të zgjidhni një qytet.
+[731] Lock Screen countdown
+  = Numërim mbrapsht në ekranin e kyçjes
+[732] Log prayer
+  = Regjistro namazin
+[735] Logs the current prayer in Urooj.
+  = Regjistron namazin aktual në Urooj.
+[736] Looking for shared times…
+  = Po kërkohen vaktet e ndara…
+[737] Madani pages
+  = Faqet e mushafit të Medinës
+[738] Madd before a hamza
+  = Med para hemzes
+[739] Madd before a stop
+  = Med para ndalesës
+[740] Madd with a small letter
+  = Med me shkronjë të vogël
+[741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
+  = Krijuar nga Maaz Ahmad Shaikh, Edmonton, Kanada.
+[742] Made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada.
+  = Krijuar nga Maaz Ahmad Shaikh, një zhvillues i pavarur në Edmonton, Kanada.
+[744] Makkah
+  = Meka
+[745] Manage subscription
+  = Menaxho abonimin
+[747] Mark Current Prayer as Prayed
+  = Shëno namazin aktual si të falur
+[748] Mark Prayed
+  = Shëno si të falur
+[749] Mark Prayer as Prayed
+  = Shëno namazin si të falur
+[750] Mark as prayed
+  = Shëno si të falur
+[751] Mark prayed
+  = Shëno si të falur
+[752] Mark your prayers in the tracker and your statistics will appear here.
+  = Shënoni namazet në regjistër dhe statistikat tuaja do të shfaqen këtu.
+[753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
+  = Shënoni namazet te Sot ose në regjistër dhe statistikat tuaja do të shfaqen këtu.
+[754] Marked %@ as prayed.
+  = %@: u shënua si i falur.
+[756] Masjid
+  = Xhamia
+[757] Masjid calendar link
+  = Lidhja e kalendarit të xhamisë
+[758] Masjid data provided by Masjidbox
+  = Të dhënat e xhamisë ofrohen nga Masjidbox
+[759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
+  = Vendndodhjet e xhamive vijnë nga Apple Maps. Shtoni vaktet e secilës xhami duke skanuar takvimin e saj ose duke u abonuar në lidhjen e kalendarit të saj.
+[760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
+  = Vendndodhjet e xhamive vijnë nga Apple Maps. Vaktet vijnë nga takvimi ose lidhja e kalendarit të xhamisë, ose nga përdorues të tjerë të Urooj që i kanë ndarë.
+[761] Masjid name or city
+  = Emri i xhamisë ose qyteti
+[762] Masjids
+  = Xhamitë
+[764] Meaning given in summary; see the reference for a full translation.
+  = Kuptimi jepet përmbledhtas; shihni referencën për përkthimin e plotë.
+[765] Merged into the next letter with a nasal sound.
+  = Bashkohet me shkronjën pasuese me tingull hundor.
+[766] Merged into the next letter with no nasal sound.
+  = Bashkohet me shkronjën pasuese pa tingull hundor.
+[768] Middle of the night in %@ minutes
+  = Mesi i natës pas %@ minutash
+[769] Minimal
+  = Minimaliste
+[770] Minutes after adhan
+  = Minuta pas ezanit
+[771] Minutes after start
+  = Minuta pas fillimit
+[772] Moon
+  = Hëna
+[773] Moon %lld%%
+  = Hëna %lld%%
+[774] Moon Phase
+  = Faza e hënës
+[775] More %@
+  = %@: më shumë
+[776] More of the sun
+  = Më shumë për diellin
+[777] Most Muslims in North America face north-east, along the shortest path over the globe. A minority face east or south-east, following a constant compass direction (rhumb line) as on a flat map. Urooj shows the shortest path by default.
+  = Shumica e muslimanëve në Amerikën e Veriut kthehen nga verilindja, sipas rrugës më të shkurtër mbi rruzullin tokësor. Një pakicë kthehet nga lindja ose juglindja, duke ndjekur një drejtim të pandryshueshëm të busullës (loksodromën) si në një hartë të sheshtë. Urooj si parazgjedhje tregon rrugën më të shkurtër.
+[778] Move more slowly
+  = Lëvizni më ngadalë
+[779] Move your iPhone slowly to start
+  = Lëvizni ngadalë iPhone-in për të filluar
+[780] Move your phone in a figure-eight to calibrate the compass.
+  = Lëvizni telefonin në formë tetëshi për të kalibruar busullën.
+[785] Mushaf style
+  = Stili i mushafit
+[787] My adhan recording
+  = Regjistrimi im i ezanit
+[788] My masjids
+  = Xhamitë e mia
+[789] NEXT
+  = NË VAZHDIM
+[790] Nafilah after
+  = Nafile pas
+[791] Nafilah before
+  = Nafile para
+[792] Najaf
+  = Nexhef
+[794] Name
+  = Emri
+[795] Nearby
+  = Afër
+[796] Necessary madd
+  = Meddi lazim
+[798] Next Prayer
+  = Namazi i radhës
+[799] Next iqamah
+  = Ikameti i radhës
+[800] Next page
+  = Faqja tjetër
+[801] Next phrase
+  = Fraza tjetër
+[802] Night Crescent
+  = Gjysmëhëna e natës
+[803] No Supporter purchases were found for this account.
+  = Për këtë llogari nuk u gjet asnjë blerje mbështetësi.
+[804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
+  = Nuk u gjetën numrat e ditëve, ndaj rreshtat merren si dita e 1, e 2, e 3 … e muajit.
+[806] No masjids found nearby on Apple Maps.
+  = Në Apple Maps nuk u gjet asnjë xhami afër.
+[807] No masjids found.
+  = Nuk u gjet asnjë xhami.
+[808] No one has shared this masjid's times yet. Add its timetable and share it to help others.
+  = Askush nuk i ka ndarë ende vaktet e kësaj xhamie. Shtoni takvimin e saj dhe ndajeni për të ndihmuar të tjerët.
+[809] No places found. Try adding the province or country.
+  = Nuk u gjet asnjë vend. Provoni të shtoni krahinën ose shtetin.
+[811] No prayers logged yet
+  = Ende nuk ka namaze të regjistruara
+[812] No purchases were found for this Google account.
+  = Për këtë llogari Google nuk u gjet asnjë blerje.
+[813] No text was found. Try a sharper, well-lit photo of the whole table.
+  = Nuk u gjet tekst. Provoni një foto më të qartë dhe të ndriçuar mirë të gjithë tabelës.
+[814] No times entered yet
+  = Ende nuk është shkruar asnjë vakt
+[815] None
+  = Asnjë
+[816] Noon
+  = Mesdita
+[817] Not now
+  = Jo tani
+[820] Not set
+  = I pacaktuar
+[821] Not used
+  = Nuk përdoret
+[822] Not yet time
+  = Ende nuk ka hyrë vakti
+[823] Notifications
+  = Njoftimet
+[824] Notifications are off for Urooj. Open Settings
+  = Njoftimet për Urooj janë të çaktivizuara. Hapni Settings
+[825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
+  = Njoftimet për Urooj janë të çaktivizuara. Aktivizojini te System Settings › Notifications › Urooj.
+[826] Now
+  = Tani
+[827] Number
+  = Numri
+[828] Nun or tanwin read as a mim before ba, with a nasal sound.
+  = Nuni ose tenvini para shkronjës ba lexohet si mim, me tingull hundor.
+[830] OK
+  = Në rregull
+[831] Off
+  = Joaktiv
+[832] On
+  = Aktiv
+[834] On the day
+  = Atë ditë
+[835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Në këtë version të iOS, alarmi i zgjimit është njoftim dhe nuk do të bjerë kur telefoni është në heshtje.
+[837] One set of iqamah times
+  = Një grup vaktesh ikameti
+[838] Ongoing
+  = Në vazhdim
+[839] Open Urooj
+  = Hap Urooj
+[840] Open Urooj on your iPhone to sync your location and settings.
+  = Hapni Urooj në iPhone për të sinkronizuar vendndodhjen dhe cilësimet tuaja.
+[841] Open Urooj to set your location
+  = Hapni Urooj për të caktuar vendndodhjen
+[842] Open Urooj to set your location first.
+  = Së pari hapni Urooj për të caktuar vendndodhjen.
+[843] Open Urooj to set your location.
+  = Hapni Urooj për të caktuar vendndodhjen.
+[844] Open Urooj when I log in
+  = Hap Urooj kur identifikohem
+[845] Open in Calendar
+  = Hap në Kalendar
+[846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
+  = Hapni skedarin për t'i shtuar vaktet në Kalendar. Këshillë: importojini në një kalendar të ri, që më vonë t'i fshihni ose t'i hiqni të gjitha bashkë.
+[847] Opens Ask the guides, to find what Urooj's guides say about a question.
+  = Hap „Pyetni udhëzuesit“ për të parë çfarë thonë udhëzuesit e Urooj për një pyetje.
+[848] Opens the tasbeeh counter.
+  = Hap numëruesin e tesbihut.
+[849] Options
+  = Opsionet
+[850] Other Urooj users who add %@ get these times automatically. Your name isn't shared.
+  = Përdoruesit e tjerë të Urooj që shtojnë %@ i marrin këto vakte automatikisht. Emri juaj nuk ndahet.
+[851] Out of date
+  = I vjetruar
+[852] Page %lld
+  = Faqja %lld
+[853] Page colour
+  = Ngjyra e faqes
+[854] Paste image or table
+  = Ngjit imazh ose tabelë
+[855] Pause prayer alerts while excused
+  = Pezullo sinjalizimet e namazit gjatë ditëve me arsye
+[856] Period
+  = Periudha
+[857] Phrase
+  = Fraza
+[858] Phrase %lld of %lld
+  = Fraza %lld nga %lld
+[859] Pick a date
+  = Zgjidh një datë
+[860] Pick a date…
+  = Zgjidh një datë…
+[861] Play from %@
+  = Luaj nga %@
+[862] Play from here
+  = Luaj nga këtu
+[863] Play surah from the start
+  = Luaj suren nga fillimi
+[864] Playback position
+  = Pozicioni i luajtjes
+[865] Playback speed
+  = Shpejtësia e luajtjes
+[866] Point at something with more detail, then at the sky
+  = Drejtojeni nga diçka me më shumë detaje, pastaj nga qielli
+[869] Prayed
+  = U fal
+[871] Prayer
+  = Namazi
+[872] Prayer Countdown
+  = Numërimi mbrapsht i namazit
+[883] Preset
+  = Paracaktimi
+[884] Preview Urooj chime
+  = Dëgjo tingullin e Urooj
+[885] Previous page
+  = Faqja e mëparshme
+[886] Previous phrase
+  = Fraza e mëparshme
+[887] Prices couldn't be loaded right now. Check your connection, then try again.
+  = Çmimet nuk mund të ngarkoheshin tani. Kontrolloni lidhjen dhe pastaj provoni përsëri.
+[888] Purchases couldn't be restored. Please try again.
+  = Blerjet nuk mund të riktheheshin. Provoni përsëri.
+[889] Purchases need the Google Play Store.
+  = Për blerjet nevojitet Google Play Store.
+[890] Qalqalah
+  = Kalkale
+[892] Quit
+  = Dil
+[893] Ramadan · this month
+  = Ramazani · këtë muaj
+[894] Reading options
+  = Opsionet e leximit
+[895] Reading timetable…
+  = Po lexohet takvimi…
+[897] Reciters and saved surahs
+  = Recituesit dhe suret e ruajtura
+[898] Reminder before
+  = Kujtesë paraprake
+[899] Reminders
+  = Kujtesat
+[901] Remove
+  = Hiq
+[902] Remove masjid
+  = Hiq xhaminë
+[903] Remove timetable
+  = Hiq takvimin
+[904] Replace recording…
+  = Zëvendëso regjistrimin…
+[905] Report a problem
+  = Raporto një problem
+[906] Report an error
+  = Raporto një gabim
+[907] Reset
+  = Rivendos
+[908] Reset all
+  = Rivendos të gjitha
+[909] Reset the count?
+  = Të rivendoset numërimi?
+[910] Reset the counter?
+  = Të rivendoset numëruesi?
+[911] Restore purchases
+  = Rikthe blerjet
+[912] Results
+  = Rezultatet
+[913] Rhumb line: %@
+  = Loksodroma: %@
+[914] Right %lld°
+  = Djathtas %lld°
+[915] Rings even when your phone is on silent.
+  = Bie edhe kur telefoni është në heshtje.
+[916] Rounds: %@
+  = Raunde: %@
+[917] Rounds: %lld
+  = Raunde: %lld
+[918] Salat al-Layl
+  = Salatul-lejl
+[919] Save
+  = Ruaj
+[920] Save for offline listening
+  = Ruaj për dëgjim pa internet
+[921] Saved for offline listening
+  = U ruajt për dëgjim pa internet
+[922] Saved surahs: %lld
+  = Suret e ruajtura: %lld
+[923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
+  = Skanoni ose fotografoni takvimin mujor të xhamisë, ose zgjidhni PDF-në e tij ose një pamje ekrani. Urooj e lexon në pajisjen tuaj dhe plotëson ezanin dhe ikametin e çdo dite që t'i kontrolloni.
+[924] Scan with camera
+  = Skano me kamerë
+[925] Scanned timetable
+  = Takvim i skanuar
+[926] Searching Apple Maps…
+  = Po kërkohet në Apple Maps…
+[927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
+  = Shihni çdo fjalë të theksohet ndërsa recitohet dhe prekni një fjalë për ta luajtur nga ajo, në recitimet që kanë kohët e fjalëve. Të gjitha recitimet dhe theksimi i ajeteve mbeten falas për të gjithë.
+[929] Selected
+  = I zgjedhur
+[930] Separate alert for %@
+  = Sinjalizim i veçantë për %@
+[931] Set %@ as home
+  = Cakto %@ si shtëpi
+[932] Set regular times
+  = Cakto vakte të rregullta
+[933] Settings…
+  = Cilësimet…
+[935] Share with others at this masjid
+  = Ndaje me të tjerët në këtë xhami
+[936] Shared by the community
+  = Ndarë nga bashkësia
+[937] Shared times need their iCloud indexes set up (see README, Community-shared masjid times).
+  = Vaktet e ndara kërkojnë që të konfigurohen indekset e tyre në iCloud (shihni README, Community-shared masjid times).
+[938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
+  = Zhvendosni çdo vakt deri në 30 minuta, për shembull që të përputhet me takvimin e xhamisë suaj.
+[939] Show beyond
+  = Shfaq kur je më larg se
+[940] Show translation
+  = Shfaq përkthimin
+[941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
+  = Shfaqen nën pesë namazet në regjistër. Ruhen në këtë pajisje dhe në kopjen e saj rezervë, nëse ka.
+[942] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island each time you open Urooj. To start it automatically, add “Start Prayer Countdown” to a Shortcuts automation.
+  = Shfaq numërimin mbrapsht deri te namazi i radhës në ekranin e kyçjes dhe në Dynamic Island sa herë që hapni Urooj. Për ta nisur automatikisht, shtoni „Nis numërimin mbrapsht të namazit” në një automatizim të Shortcuts.
+[943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
+  = Shfaq numërimin mbrapsht deri te namazi i radhës në ekranin e kyçjes dhe në Dynamic Island.
+[945] Sign in to iCloud in Settings to share times.
+  = Hyni në iCloud te Settings për të ndarë vaktet.
+[946] Since %@
+  = Që nga %@
+[949] Sky
+  = Qielli
+[950] Sky, Minimal and Calligraphic designs for the widgets.
+  = Dizajnet Qielli, Minimaliste dhe Kaligrafik për widget-et.
+[951] Smaller Arabic text
+  = Zvogëlo tekstin arab
+[952] Snooze 5 min
+  = Shtyj 5 min
+[953] Some
+  = Disa
+[955] Sound
+  = Tingulli
+[956] Start
+  = Fillimi
+[957] Start Prayer Countdown
+  = Nis numërimin mbrapsht të namazit
+[958] Start counting
+  = Fillo numërimin
+[959] Start excused days
+  = Fillo ditët me arsye
+[961] Startup
+  = Nisja
+[962] Statistics
+  = Statistikat
+[963] Stop
+  = Ndalo
+[964] Stop following the calendar link
+  = Ndalo ndjekjen e lidhjes së kalendarit
+[968] Subscribe
+  = Abonohu
+[969] Subscribe to the masjid's calendar link
+  = Abonohu në lidhjen e kalendarit të xhamisë
+[970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
+  = Abonimet rinovohen automatikisht çdo vit derisa t'i anuloni. Mund t'i anuloni në çdo kohë te cilësimet e llogarisë suaj të App Store.
+[971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
+  = Abonimet rinovohen automatikisht çdo vit derisa t'i anuloni. Mund t'i anuloni në çdo kohë te cilësimet e llogarisë suaj të Google Play.
+[972] Suggest this topic
+  = Propozoni këtë temë
+[973] Sun Height
+  = Lartësia e diellit
+[974] Sun at noon
+  = Dielli në mesditë
+[975] Sun data unavailable
+  = Të dhënat e diellit nuk janë të disponueshme
+[976] Sun down
+  = Dielli ka perënduar
+[977] Sun now
+  = Dielli tani
+[978] Sun path · %@
+  = Rruga e diellit · %@
+[980] Sun's angle below the horizon
+  = Këndi i diellit nën horizont
+[981] Sun's path, hourly
+  = Rruga e diellit, orë pas ore
+[982] Sunnah prayers
+  = Namazet sunet
+[986] Support Urooj
+  = Mbështetni Urooj
+[987] Supporter
+  = Mbështetës
+[988] Supporter Family · yearly
+  = Mbështetës familjar · vjetor
+[989] Supporter extras
+  = Shtesat për mbështetësit
+[990] Supporter · yearly
+  = Mbështetës · vjetor
+[993] Switch
+  = Kalo
+[994] Switch to %@ defaults?
+  = Të kalohet te cilësimet standarde (%@)?
+[995] Sync to Apple Watch now
+  = Sinkronizo tani me Apple Watch
+[996] System default
+  = Parazgjedhja e sistemit
+[998] Tajweed colour key
+  = Shpjegimi i ngjyrave të texhvidit
+[999] Tajweed colours
+  = Ngjyrat e texhvidit
+[1001] Tap an extra to try it for 30 seconds.
+  = Prekni një shtesë për ta provuar për 30 sekonda.
+[1002] Tap anywhere to count
+  = Prekni kudo për të numëruar
+[1004] Target
+  = Synimi
+[1005] Tasbeeh
+  = Tesbihu
+[1006] Tasbeeh · %lld
+  = Tesbihu · %lld
+[1007] Tasbih al-Zahraʾ
+  = Tesbihu i Zehrasë
+[1008] Tells you the next prayer and how long until it.
+  = Ju tregon namazin e radhës dhe sa kohë mbetet deri te ai.
+[1009] Tells you today's time for a prayer.
+  = Ju tregon vaktin e sotëm të një namazi.
+[1010] Terms of Use
+  = Kushtet e përdorimit
+[1011] Text size
+  = Madhësia e tekstit
+[1012] Thank you for supporting Urooj.
+  = Faleminderit që e mbështetni Urooj.
+[1013] Thank you. Your timetable is now shared with others at this masjid.
+  = Faleminderit. Takvimi juaj tani është ndarë me të tjerët në këtë xhami.
+[1014] Thanks for confirming.
+  = Faleminderit për konfirmimin.
+[1015] Thanks. Times with several reports are hidden from others.
+  = Faleminderit. Vaktet me disa raportime fshihen nga të tjerët.
+[1016] That audio file is empty.
+  = Ky skedar audio është bosh.
+[1017] That calendar isn't available over a secure (https) connection, which Apple requires.
+  = Ky kalendar nuk është i disponueshëm përmes një lidhjeje të sigurt (https), të cilën e kërkon Apple.
+[1018] That doesn't look like a calendar link. It should start with webcal:// or https://.
+  = Kjo nuk duket si lidhje kalendari. Duhet të fillojë me webcal:// ose https://.
+[1019] That file could not be read as audio. Try an MP3, M4A, WAV or AIFF file.
+  = Ky skedar nuk mund të lexohej si audio. Provoni një skedar MP3, M4A, WAV ose AIFF.
+[1020] That file couldn't be opened as an image or PDF.
+  = Ky skedar nuk mund të hapej si imazh ose PDF.
+[1021] That link didn't return a calendar.
+  = Kjo lidhje nuk ktheu asnjë kalendar.
+[1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
+  = App Store nuk mund të arrihet tani, prandaj planet nuk mund të shfaqen. Gjithçka më sipër është ajo që përfshin mbështetja.
+[1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
+  = Faqet e mushafit të Medinës janë nga King Fahd Glorious Qur'an Printing Complex, i cili lejon këdo t'i përdorë falas.
+[1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
+  = Qielli në ekranin Sot ndjek lartësinë e vërtetë të diellit aty ku jeni, minutë pas minute.
+[1028] The ayah timings couldn't be loaded.
+  = Kohët e ajeteve nuk u ngarkuan dot.
+[1030] The camera view stopped: %@
+  = Pamja e kamerës u ndal: %@
+[1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
+  = Drejtimi i rrugës më të shkurtër mbi sipërfaqen e Tokës drejt Qabes.
+[1033] The evening before
+  = Mbrëmjen më parë
+[1037] The middle of the night is at %@.
+  = Mesi i natës është në %@.
+[1038] The next iqamah at your masjid, from Masjidbox.
+  = Ikameti i radhës në xhaminë tuaj, nga Masjidbox.
+[1039] The next prayer with a live countdown.
+  = Namazi i radhës me numërim mbrapsht të drejtpërdrejtë.
+[1040] The purchase couldn't be completed. Please try again.
+  = Blerja nuk mund të përfundohej. Provoni përsëri.
+[1041] The purchase didn't go through. Please try again.
+  = Blerja nuk u krye. Provoni përsëri.
+[1042] The sun's path in the sky
+  = Rruga e diellit në qiell
+[1044] The text could not be loaded.
+  = Teksti nuk mund të ngarkohej.
+[1045] The timetable has run out. Add the new month's.
+  = Takvimi ka mbaruar. Shtoni atë të muajit të ri.
+[1046] The translation couldn't be saved on this device.
+  = Përkthimi nuk u ruajt dot në këtë pajisje.
+[1047] Then %@ at %@
+  = Pastaj %1$@ në %2$@
+[1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
+  = Në kujtesën e përkohshme nuk ka imazh ose tabelë. Së pari kopjoni një takvim nga një faqe interneti ose një pamje ekrani.
+[1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
+  = Këto data janë në të kaluarën ose më shumë se dy muaj përpara, ndaj nuk do të ruhen. Kontrolloni muajin dhe vitin.
+[1054] These may not answer your question exactly; the guides may not cover it yet.
+  = Këto mund të mos i përgjigjen saktësisht pyetjes suaj; udhëzuesit mund të mos e trajtojnë ende.
+[1055] They're right
+  = Janë të sakta
+[1056] Third testimony
+  = Dëshmia e tretë
+[1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
+  = Kjo ndryshon metodën e llogaritjes dhe vaktet që shfaqen. Rregullimet tuaja në minuta ruhen.
+[1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
+  = Kjo ndryshon metodën e llogaritjes dhe vaktet që shfaqen. Rregullimet tuaja të kohës ruhen.
+[1059] This device can't show the camera view.
+  = Kjo pajisje nuk mund ta shfaqë pamjen e kamerës.
+[1060] This guide doesn't record a %@ position on this.
+  = Ky udhëzues nuk shënon mendimin e medhhebit %@ për këtë.
+[1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
+  = Kjo është një dhuratë vullnetare për zhvilluesin për punën e tij. Nuk është sadaka dhe as zekat.
+[1062] This is an optional gift to the developer for his work. It is not zakat.
+  = Kjo është një dhuratë vullnetare për zhvilluesin për punën e tij. Nuk është zekat.
+[1063] This is my masjid
+  = Kjo është xhamia ime
+[1064] This masjid is no longer on Masjidbox.
+  = Kjo xhami nuk është më në Masjidbox.
+[1065] This month
+  = Këtë muaj
+[1066] This translation couldn't be verified, so it isn't shown.
+  = Ky përkthim nuk u verifikua dot, prandaj nuk shfaqet.
+[1067] This year
+  = Këtë vit
+[1068] Three more designs for the Home Screen widgets.
+  = Edhe tre dizajne për widget-et e ekranit bazë.
+[1069] Time
+  = Koha
+[1071] Times are wrong
+  = Vaktet janë gabim
+[1072] Times from Masjidbox
+  = Vaktet nga Masjidbox
+[1074] Times shared
+  = Vakte të ndara
+[1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
+  = Vaktet e ndara nga përdorues të tjerë të Urooj do të shfaqen këtu sapo të aktivizohet ndarja me bashkësinë në këtë version.
+[1076] Times unavailable
+  = Vaktet nuk janë të disponueshme
+[1077] Times until
+  = Vaktet deri më
+[1078] Times: Masjidbox
+  = Vaktet: Masjidbox
+[1079] Timetable until %@
+  = Takvimi deri më %@
+[1080] Tips unlock nothing; they are simply thanks.
+  = Bakshishet nuk zhbllokojnë asgjë; janë thjesht falënderim.
+[1082] Today's Prayers
+  = Namazet e sotme
+[1083] Today's date in the Islamic calendar.
+  = Data e sotme në kalendarin islam.
+[1084] Today's sky follows the real sun where you are, minute by minute.
+  = Qielli në ekranin Sot ndjek diellin e vërtetë aty ku jeni, minutë pas minute.
+[1085] Today's total is kept.
+  = Totali i sotëm ruhet.
+[1086] Today, %@
+  = Sot, %@
+[1087] Today: %@
+  = Sot: %@
+[1089] Today: %lld
+  = Sot: %lld
+[1090] Tomorrow is an excused day, so the alarm won't ring.
+  = Nesër është ditë me arsye, prandaj alarmi nuk do të bjerë.
+[1091] Tomorrow, %@
+  = Nesër, %@
+[1093] Tonight's moon and how much of it is lit.
+  = Hëna e sonte dhe sa prej saj është e ndriçuar.
+[1094] Top: adhan · bottom: iqamah.
+  = Lart: ezani · poshtë: ikameti.
+[1095] Total
+  = Gjithsej
+[1096] Tracking is limited
+  = Ndjekja është e kufizuar
+[1098] Translator's notes
+  = Shënimet e përkthyesit
+[1099] Travel
+  = Udhëtimi
+[1100] Travel notice
+  = Njoftim për udhëtimin
+[1101] Turn left %lld°
+  = Kthehuni majtas %lld°
+[1102] Turn right %lld°
+  = Kthehuni djathtas %lld°
+[1106] Urooj chime
+  = Tingulli i Urooj
+[1107] Urooj guides: topic suggestion
+  = Udhëzuesit e Urooj: propozim teme
+[1108] Urooj is free, with no ads, ever, and everything that helps you pray stays free. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj është falas, pa reklama, përgjithmonë, dhe gjithçka që ju ndihmon të faleni mbetet falas. Nëse ju ndihmon, mund ta mbështetni zhvillimin e tij dhe të merrni disa shtesa si falënderim.
+[1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
+  = Urooj e lidhi çdo kolonë me një namaz duke e krahasuar me vaktet e llogaritura. Ndryshoni ato që duken gabim.
+[1114] Use
+  = Përdor
+[1115] Use My Location
+  = Përdor vendndodhjen time
+[1116] Use my current location
+  = Përdor vendndodhjen time aktuale
+[1117] Use this masjid's adhan times  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Përdor vaktet e ezanit të kësaj xhamie
+[1118] Use times
+  = Përdor vaktet
+[1119] Use watch location
+  = Përdor vendndodhjen e orës
+[1121] Used on days the timetable doesn't cover.
+  = Përdoret në ditët që takvimi nuk i mbulon.
+[1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.
+  = Po përdoret veriu magnetik, sepse vendndodhja nuk është e disponueshme; drejtimi mund të ketë disa gradë mospërputhje.
+[1124] Uthmani
+  = Uthmani
+[1125] Uthmani with tajweed
+  = Uthmani me ngjyrat e texhvidit
+[1126] Version
+  = Versioni
+[1127] Wake me
+  = Më zgjo
+[1128] Wake-up alarm
+  = Alarmi i zgjimit
+[1129] What supporting includes
+  = Çfarë përfshin mbështetja
+[1130] When the sun doesn't rise or set
+  = Kur dielli nuk lind ose nuk perëndon
+[1131] Where do you pray?
+  = Ku faleni?
+[1132] White
+  = E bardhë
+[1133] Why another prayer app?
+  = Pse edhe një aplikacion namazi?
+[1134] Why “Urooj”?
+  = Pse „Urooj”?
+[1135] Widget designs
+  = Dizajnet e widget-eve
+[1136] Widget style
+  = Stili i widget-eve
+[1137] Widgets & Apple Watch
+  = Widget-et dhe Apple Watch
+[1138] Widgets & complications
+  = Widget-et dhe komplikacionet
+[1139] Word-by-word highlighting
+  = Theksim fjalë pas fjale
+[1140] Word-by-word highlighting is a Supporter extra.
+  = Theksimi fjalë pas fjale është shtesë për mbështetësit.
+[1143] Wrong masjid
+  = Xhami e gabuar
+[1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
+  = Regjistrimet e teravisë së vitit 1425 nga Yasser al-Dosari luhen në të njëjtën mënyrë nga serveri i yaldosry.com (media.altilawat.com).
+[1145] Year
+  = Viti
+[1146] Year overview
+  = Pasqyra e vitit
+[1147] You can choose your own adhan recording in Settings › Notifications.
+  = Regjistrimin tuaj të ezanit mund ta zgjidhni te Cilësimet › Njoftimet.
+[1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
+  = Këtë namaz mund ta shënoni pas orës %@
+[1149] You can suggest it as a topic for a future update.
+  = Mund ta propozoni si temë për një përditësim të ardhshëm.
+[1150] You're a Supporter
+  = Jeni mbështetës
+[1151] You're travelling
+  = Jeni në udhëtim
+[1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
+  = Launcher-it tuaj mund t'i duhet pak kohë për të shfaqur ikonën e re. Nëse Urooj zhduket nga ekrani bazë, shtojeni përsëri nga lista e aplikacioneve.
+[1153] Your location
+  = Vendndodhja juaj
+[1154] Your location could not be found right now. Try again, or choose a city.
+  = Vendndodhja juaj nuk mund të gjendej tani. Provoni përsëri ose zgjidhni një qytet.
+[1155] Your purchase is pending. The extras unlock as soon as it's complete.
+  = Blerja juaj është në pritje. Shtesat zhbllokohen sapo të përfundojë.
+[1156] Your purchase is waiting for approval. The extras unlock as soon as it's approved.
+  = Blerja juaj po pret miratimin. Shtesat zhbllokohen sapo të miratohet.
+[1157] Your purchases have been restored.
+  = Blerjet tuaja u rikthyen.
+[1159] e.g. women's entrance, parking
+  = p.sh. hyrja për gra, parkimi
+[1160] from %@
+  = nga %@
+[1161] full darkness %@
+  = errësirë e plotë %@
+[1162] of %@
+  = nga %@
+[1163] of %lld
+  = nga %lld
+[1165] webcal:// or https:// link
+  = lidhje webcal:// ose https://
+[1166] ×%@
+  = ×%@
+[1167] ×%lld
+  = ×%lld
+[1168] “Leave for the masjid” reminders
+  = Kujtesat „Nisuni për në xhami”
+[1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
+  = ★ shënon xhaminë tuaj: vaktet e saj të ikametit shfaqen te „Sot” dhe përcaktojnë kujtesat „koha për t'u nisur”.

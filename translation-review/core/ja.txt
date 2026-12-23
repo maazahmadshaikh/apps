@@ -1,0 +1,563 @@
+# Japanese
+[3] %.2f× height (Asr at %.2f×)
+  = 高さの%1$.2f×（アスルは%2$.2f×）
+[5] %@ Asr
+  = %@のアスル
+[16] %lld prayers · %lld fasts
+  = 礼拝 %lld回 · 断食 %lld日
+[22] A precaution before Fajr
+  = ファジュル前の予防措置
+[25] Add missed prayers from my tracker (%lld)
+  = 記録から未礼拝を追加（%lld）
+[27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
+  = 記録で未礼拝とした昨日までの礼拝を追加します。各礼拝は一度だけ追加されます。
+[29] After Maghrib
+  = マグリブの後
+[32] Approaching Dhuhr
+  = まもなくズフル
+[34] Asr
+  = アスル
+[35] Asr (prime time)
+  = アスル（最適時間）
+[36] Asr time
+  = アスルの時刻
+[75] Daylight
+  = 昼の長さ
+[80] Dhuhr
+  = ズフル
+[81] Didn't fast
+  = 断食しなかった
+[82] Differences between schools
+  = 学派間の違い
+[86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
+  = ダイヤル上をドラッグすると、1日の時間を移動できます。点は太陽の軌道上での各礼拝の位置を示します。頂点は太陽の最高点（urooj）で、ズフルはその直後に始まります。
+[96] Excused (to make up)
+  = 免除（後日補う）
+[97] Fajr
+  = ファジュル
+[98] Fajr 15°, Isha 15°
+  = ファジュル 15°、イシャー 15°
+[99] Fajr 16°, Isha 14°, Maghrib 4°
+  = ファジュル 16°、イシャー 14°、マグリブ 4°
+[100] Fajr 17.7°, Isha 14°, Maghrib 4.5°
+  = ファジュル 17.7°、イシャー 14°、マグリブ 4.5°
+[101] Fajr 18.2°, Isha 18.2°
+  = ファジュル 18.2°、イシャー 18.2°
+[102] Fajr 18.5°, Isha 90 min after Maghrib
+  = ファジュル 18.5°、イシャーはマグリブの90分後
+[103] Fajr 18°, Isha 17.5°
+  = ファジュル 18°、イシャー 17.5°
+[104] Fajr 18°, Isha 17°
+  = ファジュル 18°、イシャー 17°
+[105] Fajr 18°, Isha 17°, Diyanet offsets
+  = ファジュル 18°、イシャー 17°、Diyanetの補正
+[106] Fajr 18°, Isha 18°
+  = ファジュル 18°、イシャー 18°
+[107] Fajr 18°, Isha 18°, seasonal adjustment
+  = ファジュル 18°、イシャー 18°、季節補正
+[108] Fajr 18°, Isha 90 min after Maghrib
+  = ファジュル 18°、イシャーはマグリブの90分後
+[109] Fajr 18°, Maghrib 4.5°
+  = ファジュル 18°、マグリブ 4.5°
+[110] Fajr 19.5°, Isha 17.5°
+  = ファジュル 19.5°、イシャー 17.5°
+[111] Fajr 20°, Isha 18°
+  = ファジュル 20°、イシャー 18°
+[112] Fajr and Isha never cross the midpoint of the night
+  = ファジュルは夜の中間点より早くならず、イシャーはそれより遅くならない
+[113] Fajr angle
+  = ファジュルの角度
+[114] Fajr ends at sunrise
+  = ファジュルは日の出で終了
+[115] Fajr no earlier than the last seventh; Isha no later than the first seventh
+  = ファジュルは夜の最後の7分の1より早くならず、イシャーは最初の7分の1より遅くならない
+[116] Fajr precaution
+  = ファジュルを念のため遅らせる
+[117] Fajr time
+  = ファジュルの時刻
+[119] Fasted
+  = 断食した
+[120] Fasts
+  = 断食
+[121] Fasts to make up
+  = 補う断食
+[123] First day of fasting
+  = 断食初日
+[126] First third of the night
+  = 夜の最初の3分の1
+[136] Hijri date changes at Maghrib
+  = ヒジュラ暦の日付はマグリブで変わる
+[140] Iftar
+  = イフタール
+[142] Imsak
+  = イムサーク
+[146] Isha
+  = イシャー
+[147] Isha angle
+  = イシャーの角度
+[148] Isha time
+  = イシャーの時刻
+[150] Islamic midnight
+  = イスラームの真夜中
+[155] Jumuʿah
+  = ジュムア
+[159] Keep count of prayers and fasts owed from the past.
+  = 過去に果たせなかった礼拝と断食の数を記録します。
+[168] Last third of the night
+  = 夜の最後の3分の1
+[170] Loading the Quran…
+  = クルアーンを読み込み中…
+[173] Maghrib
+  = マグリブ
+[174] Maghrib angle
+  = マグリブの角度
+[175] Maghrib time
+  = マグリブの時刻
+[176] Make-up prayers
+  = 補う礼拝
+[194] Midnight sun: the sun doesn't set
+  = 白夜：太陽が沈まない
+[195] Minutes after Maghrib
+  = マグリブからの分数
+[196] Minutes after sunset
+  = 日没からの分数
+[197] Missed
+  = 未礼拝
+[198] Missed, no make-up owed
+  = 未礼拝（補う義務なし）
+[203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
+  = ダイヤル上でポインタを動かすと、任意の時刻の太陽の位置がわかります。頂点は太陽の最高点（urooj）で、ズフルはその直後に始まります。
+[211] Nearest day with a sunrise and sunset
+  = 日の出と日没がある最も近い日
+[217] Night portion derived from the twilight angle (angle ÷ 60)
+  = 薄明の角度から夜の割合を算出（角度 ÷ 60）
+[218] Night · Isha time
+  = 夜 · イシャーの時間
+[219] No ads, now or ever. No account is needed, and your prayer times are worked out on your device.
+  = 広告は一切ありません。今も、これからも。アカウントは不要で、礼拝時刻はデバイス上で計算されます。
+[220] No particular school
+  = 特定の学派なし
+[221] Noon shadow
+  = 正午の影
+[226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
+  = 白い日々（al-Ayyām al-Bīḍ）の1日。断食が推奨されています
+[228] One-seventh above 48°, middle of the night below
+  = 48°を超えると夜の7分の1、48°以下は夜の中間点
+[229] One-seventh of the night
+  = 夜の7分の1
+[238] Prayed late (qadaʾ)
+  = 補い済み（カダー）
+[239] Prayed on time
+  = 時間どおりに礼拝
+[244] Prayer times
+  = 礼拝時刻
+[251] Qibla
+  = キブラ
+[252] Quran
+  = クルアーン
+[253] Quran text
+  = クルアーンの本文
+[261] Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.
+  = 朗誦は mp3quran.net のもので、同サイトは誰でも録音を共有できるようにしています。Urooj は手を加えずに再生します。
+[263] Recommended fast
+  = 推奨される断食
+[264] Recommended fast before ʿAshura
+  = アーシューラーの前の推奨される断食
+[265] Recommended fast for non-pilgrims
+  = 巡礼者以外に推奨される断食
+[275] Salafi (Ahl al-Hadith)
+  = サラフィー（アフル・アル＝ハディース）
+[277] School (madhhab)
+  = 法学派（マズハブ）
+[285] Shadow = 2× object (later Asr)
+  = 影 = 物体の長さの2倍（遅い方のアスル）
+[287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
+  = シャーフィイー派、マーリク派、ハンバル派：影 = 物体の長さの1倍
+[293] Show Asr (prime time)
+  = アスル（最適時間）を表示
+[294] Show Isha
+  = イシャーを表示
+[300] Suhoor ends
+  = スフール終了
+[301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
+  = 計算設定に基づき、スフールはファジュルで終わり、イフタールはマグリブの時刻です。ラマダーンの開始と終了はヒジュラ暦に従います。地域のコミュニティの新月確認に合わせるには「設定」で調整してください。
+[305] Sun at its zenith (zawāl)
+  = 太陽が最も高い位置に（zawāl）
+[311] Sunrise
+  = 日の出
+[312] Sunset
+  = 日没
+[317] Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.
+  = タラウィーフの録音は QuranicAudio.com (Quran Foundation) のものです。Urooj は手を加えずに再生します。
+[321] The Quran text could not be loaded.
+  = クルアーンの本文を読み込めませんでした。
+[327] The method's conventional Isha angle
+  = その方式で慣例的に用いるイシャーの角度
+[338] Tradition
+  = 宗派
+[341] Translations download from QuranEnc.com exactly as published. QuranEnc sees the request like any website visit; Urooj adds nothing about you.
+  = 翻訳は QuranEnc.com から公開された内容のままダウンロードされます。QuranEnc には通常のウェブサイトへのアクセスと同様にリクエストが届き、Urooj があなたに関する情報を加えることはありません。
+[344] Twilight angle
+  = 薄明の角度
+[347] Until shortly before Dhuhr
+  = ズフルの少し前まで
+[360] What the schools say
+  = 各学派の見解
+[361] Which school (madhhab) do you follow?
+  = どの法学派（マズハブ）に従っていますか？
+[362] Which tradition do you follow?
+  = どの宗派に従っていますか？
+[363] Witr
+  = ウィトル
+[364] Witr is listed for those who make it up; schools differ on whether it is required.
+  = ウィトルは補う人のために表示しています。義務かどうかは学派によって見解が分かれます。
+[365] Wudu and Tayammum
+  = ウドゥーとタヤンムム
+[366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
+  = ヤースィル・アッ＝ドーサリーによる1425年のタラウィーフの録音は、%@のご厚意により提供されています。Urooj は手を加えずに再生します。
+[367] You are facing the Qibla
+  = キブラの方向を向いています
+[369] Your own Fajr, Isha and Maghrib settings
+  = ファジュル、イシャー、マグリブを自分で設定
+[370] Your school
+  = あなたの学派
+[371] Zenith
+  = 最高点
+[389] %@ after sunrise
+  = 日の出の%@後
+[390] %@ before Fajr
+  = ファジュルの%@前
+[400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = %@。緯度48°を超える地域では、夏にファジュルとイシャーの薄明が消えることがあります。高緯度ルールにより、これらの時刻を妥当な範囲に保ちます。
+[402] %@: %@ (Fajr %@, sunrise %@)
+  = %@：%@（ファジュル %@、日の出 %@）
+[413] %lld min after Fajr begins
+  = ファジュル開始の%lld分後
+[414] %lld min after Maghrib
+  = マグリブの%lld分後
+[415] %lld min after sunrise
+  = 日の出の%lld分後
+[416] %lld min after sunset
+  = 日没の%lld分後
+[417] %lld min before Fajr
+  = ファジュルの%lld分前
+[418] %lld min before sunrise
+  = 日の出の%lld分前
+[422] %lld on time, %lld late, %lld missed
+  = 時間どおり%lld回、補い済み%lld回、未礼拝%lld回
+[429] (estimated: twilight lasts all night)
+  = （推定：薄明が一晩中続く）
+[443] A precaution before dawn for fasting, not a ruling.
+  = 断食に備え、念のため夜明け前に設ける余裕の時間であり、イスラーム法上の規定ではありません。
+[444] A real alarm each morning that moves with the time of Fajr.
+  = 毎朝ファジュルの時刻に合わせて動く本物のアラーム。
+[445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
+  = 毎日ファジュルに合わせて動く本物のアラーム。消音モードでも、アラームの音量で鳴ります。
+[448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = %2$@から約%1$@ km。旅行中に礼拝を短縮したりまとめて行ったりするかどうか、またその方法は学派によって異なります。ご自身のマズハブ（法学派）に従うか、イマームに尋ねてください。
+[449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = 自宅から約%@ km。旅行中に礼拝を短縮したりまとめて行ったりするかどうか、またその方法は学派によって異なります。ご自身のマズハブ（法学派）に従うか、イマームに尋ねてください。
+[451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = 緯度48°を超える地域では、夏にファジュルとイシャーの薄明が消えることがあります。高緯度ルールにより、これらの時刻が妥当な範囲に保たれます。
+[453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
+  = iPhoneとApple Watchのための正確な礼拝時刻、キブラ、礼拝記録。すべてデバイス上で計算します。
+[457] Add a Jumuʿah time
+  = ジュムアの時刻を追加
+[469] After Fajr begins
+  = ファジュル開始後
+[479] All praise is for Allah
+  = すべての称賛はアッラーのもの
+[480] Allah is greater [than what He is described as].
+  = アッラーは[形容されるいかなるものよりも]偉大なり。
+[481] Allah is sufficient for us, and He is the best Guardian
+  = アッラーは私たちにとって十分な御方であり、最も優れた守護者です
+[482] Allah is the Greatest
+  = アッラーは最も偉大なり
+[483] Allahu Akbar
+  = アッラーフ・アクバル
+[484] Allahumma salli ʿala Muhammadin wa āli Muhammad
+  = アッラーフンマ・サッリ・アラー・ムハンマディン・ワ・アーリ・ムハンマド
+[485] Allahumma salli ʿala Muhammadin wa ʿala āli Muhammad
+  = アッラーフンマ・サッリ・アラー・ムハンマディン・ワ・アラー・アーリ・ムハンマド
+[493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
+  = 回答はガイド自体の確認済みの本文で、あなたの学派の見解が最初に表示されます。質問はこのデバイスの中にとどまります。
+[499] Ask a question, e.g. Does sleeping break wudu?
+  = 質問を入力（例：眠るとウドゥーは無効になりますか？）
+[503] Asr at %.2f×
+  = アスルは%.2f×
+[504] Asr begins at %@.
+  = アスルは%@に始まります。
+[507] At sunset
+  = 日没時
+[514] Before sunrise
+  = 日の出前
+[547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
+  = 円をクリックすると礼拝済みとして記録できます。メニューを開くと、集団礼拝、補い済み、未礼拝も選べます。Macは独自の記録を保持します。iPhoneとの同期にはiCloudが必要で、これには有料のデベロッパメンバーシップが必要です。
+[553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
+  = ジャアファル派の法学では、礼拝を合わせて行うことは許されています。各礼拝をその最適時間に行うことは、より良いとされています。
+[564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
+  = 記録で未礼拝とした昨日までの礼拝を数えます。各礼拝は一度だけ追加されます。
+[581] Dhuhr and Asr
+  = ズフルとアスル
+[601] Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.
+  = 推定時刻：この日、この場所では日の出または日没がありません。これは、日の出と日没がある最も近い日である%@の礼拝時刻です。
+[603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
+  = すべてのハディースの出典はSunnah.comの該当ページと照合済みです。出典をタップすると、そこで全文と真正性の評価を読むことができます。
+[605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
+  = すべての出典は、リンク先のページと照合済みです。規定はサイイド・シースターニーによるものです。ほかのマルジャアに従っている場合は、その方の規定をご確認ください。
+[610] Export Prayer Times
+  = 礼拝時刻を書き出す
+[611] Export Prayer Times to Calendar…
+  = 礼拝時刻をカレンダーに書き出す…
+[613] Exported %lld days of prayer times
+  = %lld日分の礼拝時刻を書き出しました
+[616] FAJR ENDS
+  = ファジュル終了
+[618] Fajr 18°, Maghrib 4.5° (Sistani's office)
+  = ファジュル 18°、マグリブ 4.5°（シースターニー事務所）
+[619] Fajr adhan
+  = ファジュルのアザーン
+[620] Fajr began at %1$@. Sunrise is at %2$@.
+  = ファジュルは%1$@に始まりました。日の出は%2$@です。
+[621] Fajr begins at %@.
+  = ファジュルは%@に始まります。
+[622] Fajr ends
+  = ファジュル終了
+[623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
+  = ファジュルは日の出で終わります。ズフルはアスルの開始時、アスルはマグリブ、イシャーは夜の中間点（スンナ派）に終わります。または、ご自身の宗派の設定に従います。
+[624] Fajr sound
+  = ファジュルのサウンド
+[625] Fajr time has ended.
+  = ファジュルの時間は終了しました。
+[626] Fajr wake-up alarm
+  = ファジュルの目覚ましアラーム
+[627] Fasts to make up: %lld
+  = 補う断食：%lld日
+[641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
+  = 月経または産後の出血の期間で、礼拝を行わない日のためのものです。これらの日は未礼拝に含まれず、連続記録も途切れません。このデバイスと、バックアップがある場合はそのバックアップに保存されます。
+[648] Full-width reminder banner at prayer time
+  = 礼拝時刻に全幅のリマインダーバナーを表示
+[650] Get an alert at each prayer time, with the option to add your own adhan recording later.
+  = 各礼拝時刻にアラートを受け取ります。後から自分のアザーン録音を追加することもできます。
+[653] Glory be to Allah
+  = アッラーに栄光あれ
+[654] Glory be to Allah, and praise be to Him
+  = アッラーに栄光あれ、そしてアッラーに称賛あれ
+[655] Glory be to Allah, the Magnificent
+  = 偉大なるアッラーに栄光あれ
+[660] Hasbunallahu wa niʿmal-wakil
+  = ハスブナッラーフ・ワ・ニウマル・ワキール
+[671] I combine my prayers
+  = 礼拝を合わせて行う
+[672] I seek Allah's forgiveness
+  = アッラーに赦しを請い求めます
+[673] I testify that Muhammad is the Messenger of Allah.
+  = ムハンマドはアッラーの使徒であることを私は証言します。
+[674] I testify that there is no god but Allah.
+  = アッラーのほかに神はないことを私は証言します。
+[675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
+  = アリーは信徒たちの長であり、アッラーの代理人（ワリー）であることを私は証言します。
+[676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
+  = イブン・タイミーヤ、イブン・バーズ、イブン・ウサイミーンは、時間が過ぎるまでわざと怠った礼拝は補わず、悔い改めて任意の礼拝を増やすべきだとしました。眠っていて逃した礼拝や忘れていた礼拝は補います。従っている見解に照らして、補うべき礼拝だけを数えてください。
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = ウルドゥー語でuroojとは、太陽がその日最も高くなる点（最高点）のことです。ズフルは太陽がその最高点を過ぎるzawālに始まるため、urooj-o-zawālは礼拝時刻を定める瞬間を表します。uroojには「上昇」という意味もあり、ミウラージュ（Miʿrāj）と語根を同じくします。ミウラージュとは、1日5回の礼拝が定められた夜の旅のことです。
+[695] Isha begins after Maghrib, which today is at %@.
+  = イシャーはマグリブの後に始まります。今日のマグリブは%@です。
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = イシャーはマグリブの後に始まります。今日のマグリブは%1$@です。%2$@のイカーマは%3$@です。
+[697] Isha begins at %@.
+  = イシャーは%@に始まります。
+[698] Isha ends at
+  = イシャーの終わり
+[699] Islamic midnight is at %@.
+  = イスラームの真夜中は%@です。
+[707] Jumuʿah %@
+  = ジュムア %@
+[708] Jumuʿah %lld
+  = ジュムア %lld
+[709] Jumuʿah and Asr
+  = ジュムアとアスル
+[714] La ilaha illallah
+  = ラー・イラーハ・イッラッラー
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = ラー・イラーハ・イッラッラーフ・ワフダフ・ラー・シャリーカ・ラフ、ラフル・ムルク・ワ・ラフル・ハムド、ワ・フワ・アラー・クッリ・シャイイン・カディール
+[721] Late
+  = 補い済み
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = 現地の時計の時刻のため、夏時間の切り替え時に線が飛びます。緯度%@°では、高緯度ルールにより夏のファジュルとイシャーが無理のない時刻に保たれます。
+[733] Logs one of today's prayers as prayed on time.
+  = 今日の礼拝の1つを、時間どおりに行ったものとして記録します。
+[734] Logs the current prayer as prayed on time.
+  = 現在の礼拝を、時間どおりに行ったものとして記録します。
+[743] Maghrib and Isha
+  = マグリブとイシャー
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = 多くの礼拝アプリは、広告やデータ収集によって運営費をまかなっています。Uroojにはそのどちらもありません。無料で、アカウントも不要で、礼拝時刻と記録はデバイス上に保存されます。スンナ派とシーア派のムスリムに対応し、32の言語で利用でき、ガイドには出典が示されています。Uroojを支えているのはサポーターの皆さんです。
+[755] Marked %@ as prayed. May Allah accept it.
+  = %@を礼拝済みにしました。アッラーがお受け入れくださいますように。
+[763] May Allah reward you with good
+  = アッラーがあなたに良い報いを与えてくださいますように
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = 方式によって、ファジュルとマグリブに用いる角度が異なります。ご自身のマルジャア、または地域のイスラームセンターに従ってください。
+[781] Moved to 5 minutes before sunrise
+  = 日の出の5分前に移動しました
+[782] Moved to 5 minutes before sunrise.
+  = 日の出の5分前に移動しました。
+[783] Moved to the start of Fajr.
+  = ファジュルの開始時刻に移動しました。
+[784] Moved to when Fajr begins
+  = ファジュルの開始時刻に移動しました
+[786] My Fajr adhan recording
+  = ファジュル用の自分のアザーン録音
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = ナジャフ、レヴァ、テヘランの方式、東の空の赤みが消えた後のマグリブ、イスラームの真夜中とイムサーク
+[797] New day begins at Maghrib
+  = 新しい日はマグリブから始まります
+[805] No make-up
+  = 補う義務なし
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = 礼拝時刻を認識できませんでした。表全体が写った、より鮮明な写真でお試しください。
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = アザーンやイカーマの一部ではありません。アッラーへの接近を意図して、第二の証言の後に唱えることが推奨されています（シースターニー『Islamic Laws』規定905、『ミンハージュ・アッ＝サーリヒーン』）。
+[819] Not pronounced
+  = 発音しない文字
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = アッラーよ、ムハンマドとムハンマドの一族に祝福を与えたまえ
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = 金曜日は、最初のジュムアの時刻がズフルのイカーマの代わりになります。
+[836] On time
+  = 時間どおり
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = 極夜：太陽が昇らず、正午に薄明のみ
+[868] Pray before Maghrib (%@).
+  = マグリブ（%@）の前に礼拝してください。
+[870] Prayed together
+  = まとめて礼拝済み
+[873] Prayer Time
+  = 礼拝時刻
+[874] Prayer Time Ring
+  = 礼拝時刻リング
+[875] Prayer times by the four schools' methods
+  = 4つの学派の方式による礼拝時刻
+[876] Prayer times could not be calculated for this place and date.
+  = この場所と日付の礼拝時刻を計算できませんでした。
+[877] Prayer times provided by Masjidbox
+  = 礼拝時刻の提供：Masjidbox
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = %@年の礼拝時刻
+[879] Prayer times – %@
+  = 礼拝時刻 – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = 礼拝時刻、太陽の軌道、キブラをMac上で計算します。
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = 記録で「未礼拝（補う義務なし）」にした礼拝はここに追加されません。
+[882] Prayers on these days are not counted as missed.
+  = これらの日の礼拝は未礼拝として数えられません。
+[891] Qibla · Makkah
+  = キブラ · マッカ
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = 朗誦は mp3quran.net から、またはオフラインで聴くために保存したスーラから再生されます。mp3quran.net には通常のウェブサイトへのアクセスと同様にリクエストが届き、Urooj があなたに関する情報を加えることはありません。
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = リマインダーは、ズフルの時刻にズフルとアスルの分、マグリブの時刻にマグリブとイシャーの分が届きます。
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = カメラを通して太陽の軌道を見たり、1年のどの日でも表示したり、礼拝時刻が1年を通してどう変わるかを確認したりできます。今日の太陽ダイヤルは誰でも無料で使えます。
+[934] Shadow
+  = 影
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = 自宅から離れているときに「今日」に注意書きを表示します。Uroojは礼拝を短縮したりまとめて行ったりすることについての法的判断は示しません。
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = シースターニーの米国事務所（I.M.A.M.）は、希望する人は念のためファジュルの礼拝を約15分遅らせてもよいとしています。
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = シースターニー『Islamic Laws』規定904 (https://www.sistani.org/english/book/48/2228/)、『ミンハージュ・アッ＝サーリヒーン』第1巻 (https://www.sistani.org/arabic/book/23720/4637/)
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = 一部のモスクは、礼拝時刻を購読可能なカレンダーとして公開しています。MasjidBoxを利用しているモスクはダッシュボードから作成できます。モスクにリンクを問い合わせてください。Uroojは1日2回、新しい時刻がないか確認します。
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = 開始月
+[965] SubhanAllah
+  = スブハーナッラー
+[966] SubhanAllahi wa bihamdihi
+  = スブハーナッラーヒ・ワ・ビハムディヒ
+[967] SubhanAllahil-ʿAzim
+  = スブハーナッラーヒル・アズィーム
+[979] Sun up
+  = 日中
+[983] Sunrise is at %@.
+  = 日の出は%@です。
+[984] Sunrise · %@
+  = 日の出 · %@
+[985] Sunset is at %@.
+  = 日没は%@です。
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = サポーターは、1年のどの日でも表示したり、礼拝時刻が1年を通してどう変わるかを確認したりできます。
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = サポーターは、カメラを通して太陽の軌道を見たり、1年のどの日でも表示したり、礼拝時刻が1年を通してどう変わるかを確認したりできます。
+[997] Tahajjud and Witr
+  = タハッジュドとウィトル
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = 円をタップすると礼拝を記録できます。長押しすると、集団礼拝、補い済み、未礼拝を選べます。記録はApple Watchと同期されます。
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = タラウィーフの録音も同じように QuranicAudio.com (Quran Foundation) から再生されます。
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = IndoPak（インド・パキスタン体）の本文は Ayman Siddiqui と R. Siddiqua によるもので、Quranic Universal Library (Tarteel) から取得しています。そのフォント AlQuran IndoPak by QuranWBW は Ayman Siddiqui が Al Qalam フォントをもとに作成したものです。Urooj はどちらも手を加えず、すべての人に無料で表示しています。
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = 預言者ﷺは、親切を受けた人が、それをしてくれた人に「アッラーがあなたに良い報いを与えてくださいますように」と言えば、その人を十分に称えたことになると述べました。
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = クルアーンの本文と翻訳は、公開された内容をそのまま正確に表示しています。Uroojが変更することはありません。
+[1029] The calendar has no prayer times Urooj could recognise.
+  = カレンダーにUroojが認識できる礼拝時刻がありません。
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = 色分けは、アースィムから伝わるハフスの読み方に従っています（シャーティビーヤ経由）。通常の長母音には色を付けていません。色は読むための補助であり、先生について学ぶことの代わりにはなりません。
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = 緑の線は地球上の最短経路のため、平面の地図では曲線になります。Macにはコンパスがないので、この方位角をコンパスと合わせて使うか、iPhoneまたはApple WatchのUroojのキブラ画面を使用してください。
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = ガイドでは、まずあなたの学派の見解を、その下に他の見解を表示します。ハナフィー派を選ぶと、遅い方のアスルの時刻も設定されます。設定でいつでも変更できます。
+[1036] The last third of the night has begun.
+  = 夜の最後の3分の1が始まりました。
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = タジュウィードの色は quran-tajweed (CC BY 4.0) のものです。Urooj がいくつかの修正を加え、この本文に合わせています。
+[1048] There is no god but Allah
+  = アッラーのほかに神はありません
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = アッラーのほかに神はなく、唯一にして並ぶものはありません。主権はアッラーに属し、称賛もアッラーに属します。アッラーは万物に対して全能です。
+[1050] There is no god but Allah.
+  = アッラーのほかに神はなし。
+[1051] There is no power and no strength except through Allah
+  = アッラーによらずして、力も強さもありません
+[1070] Time for Fajr
+  = ファジュルの時間です
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = ほかのUroojユーザがこのモスクについて共有した時刻です。自分の時刻表が常に優先されます。共有された時刻を確認または報告して、正確さの維持にご協力ください。
+[1081] To make up
+  = 補う必要あり
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = 今日：%@（ファジュル %@、日の出 %@）
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = 明日：%@（ファジュル %@、日の出 %@）
+[1097] Traditional (rhumb line)
+  = 従来式（航程線）
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = 自分の言葉で質問を入力すると、Urooj がガイドの中から答えとなる項目を探し、あなたの学派の見解を最初に表示します。ガイド自体は誰でも無料で読めます。
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = 「眠るとウドゥーは無効になりますか？」のように自分の言葉で質問を入力すると、Urooj がガイドの中から答えとなる項目を探し、あなたの学派の見解を最初に表示します。
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = アラームが許可されるまで、目覚ましアラームは通知として届き、電話が消音モードのときは鳴りません。
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = Uroojは無料で、広告はこれからも一切ありません。礼拝に必要なものは、ガイドの全文やクルアーンを含め、すべての方に無料のままです。お役に立てているようでしたら、開発を応援していただけます。お礼として、いくつかの特典をお届けします。
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Uroojとは、太陽がその日最も高くなる点（最高点）のことです。ズフルは太陽がその最高点を過ぎるzawālに始まるため、urooj-o-zawālは礼拝時刻を定める瞬間を表します。uroojには「上昇」という意味もあり、ミウラージュ（Miʿrāj）と語根を同じくします。ミウラージュとは、1日5回の礼拝が定められた夜の旅のことです。
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Uroojは、このモスクの時刻表に記載されているアザーンの時刻を使い、それ以外の時刻は計算します。時刻表に記載された時刻と計算時刻の差が大きい場合は、その記載時刻を使いません。
+[1113] Urooj · zawāl %@
+  = Urooj · zawāl %@
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = ファジュルが「自分のアザーン録音」に設定されているときに、ファジュルに使用されます。読み込まない場合は、通常の録音が使用されます。
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = 最も近い場所の時刻を用いる方法は、サウジアラビアの上級学者評議会、AMJA、サイイド・シースターニーなどの見解です。高緯度ガイドに、どの方法を誰が支持しているかの一覧があります。
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = 太陽の位置から、計算方法の薄明の角度 %@° を使ってリアルタイムに算出しています。今日の時刻には高緯度ルール（%@）が適用されています。
+[1142] Written, but not pronounced when you read on.
+  = 書かれていますが、続けて読むときは発音しません。
+[1158] Zenith today %.0f°
+  = 今日の最高高度 %.0f°
+[1164] twilight never ends
+  = 薄明が終わらない

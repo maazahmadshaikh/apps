@@ -1,0 +1,1777 @@
+# Hausa
+[1] %.1f° from true north (%@)
+  = %1$.1f° daga ainihin arewa (%2$@)
+[2] %.1f° high
+  = tsawo %.1f°
+[4] %1$@ %2$@ %3$@ AH
+  = %1$@ ga %2$@ %3$@ BH
+[6] %@ km to Makkah
+  = %@ km zuwa Makka
+[7] %@ lit · %@ days old
+  = Haske %1$@ · ya yi kwana %2$@
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
+  = Lokacin %@
+[9] %@ · Ramadan
+  = %@ · Ramadan
+[10] %@ · day %lld of the lunar month
+  = %1$@ · rana ta %2$lld a watan Hijira
+[11] %d h %02d min
+  = awa %1$d minti %2$02d
+[12] %lld Ramadan
+  = %lld ga Ramadan
+[13] %lld day streak
+  = Kwana %lld a jere
+[14] %lld min
+  = minti %lld
+[15] %lld of 5 prayers logged today
+  = An rubuta salla %lld cikin 5 yau
+[17] 1 Muharram
+  = 1 ga Muharram
+[18] 1 Shawwal
+  = 1 ga Shawwal
+[19] 1/7 night rule
+  = Dokar 1/7 na dare
+[20] 10 Dhu al-Hijjah
+  = 10 ga Zul Hijja
+[21] 11–13 Dhu al-Hijjah
+  = 11–13 ga Zul Hijja
+[23] About
+  = Game da
+[24] Add bookmark
+  = Saka alama
+[26] Add one
+  = Ƙara ɗaya
+[28] Adjust times (minutes)
+  = Daidaita lokuta (mintuna)
+[30] Alert sound
+  = Sautin faɗakarwa
+[31] Altitude %.1f°  ·  Direction %.0f° %@
+  = Tsawo %1$.1f°  ·  Shiyya %2$.0f° %3$@
+[33] Arbaʿīn of Imam al-Ḥusayn
+  = Arba'in na Imam Husaini
+[37] Automatic
+  = Kai tsaye
+[38] Available to download
+  = Ana iya saukewa
+[39] Ayahs
+  = Ayoyi
+[40] Ayahs: %lld
+  = Ayoyi: %lld
+[41] Begins in %lld days, in shā’ Allāh
+  = Za a fara nan da kwana %lld, in sha Allahu
+[42] Begins tomorrow, in shā’ Allāh
+  = Za a fara gobe, in sha Allahu
+[43] Below the horizon
+  = Ƙasa da layin sararin sama
+[44] Birth of Fāṭima al-Zahrāʾ
+  = Haihuwar Fatima Zahara
+[45] Birth of Imam Muḥammad al-Bāqir
+  = Haihuwar Imam Muhammad Baƙir
+[46] Birth of Imam Muḥammad al-Jawād
+  = Haihuwar Imam Muhammad Jawad
+[47] Birth of Imam Mūsā al-Kāẓim
+  = Haihuwar Imam Musa Kazim
+[48] Birth of Imam al-Mahdī
+  = Haihuwar Imam Mahdi
+[49] Birth of Imam al-Ḥasan
+  = Haihuwar Imam Hasan
+[50] Birth of Imam al-Ḥasan al-ʿAskarī
+  = Haihuwar Imam Hasan Askari
+[51] Birth of Imam al-Ḥusayn
+  = Haihuwar Imam Husaini
+[52] Birth of Imam ʿAlī al-Hādī
+  = Haihuwar Imam Ali Hadi
+[53] Birth of Imam ʿAlī al-Riḍā
+  = Haihuwar Imam Ali Rida
+[54] Birth of Imam ʿAlī al-Sajjād
+  = Haihuwar Imam Ali Sajjad
+[55] Birth of Imam ʿAlī ibn Abī Ṭālib
+  = Haihuwar Imam Ali ɗan Abi Ɗalib
+[56] Birth of al-ʿAbbās ibn ʿAlī
+  = Haihuwar Abbas ɗan Ali
+[57] Birth of the Prophet ﷺ and of Imam Jaʿfar al-Ṣādiq
+  = Haihuwar Annabi ﷺ da ta Imam Ja'afar Sadiƙ
+[58] Bookmarked
+  = Akwai alama
+[59] Bookmarks
+  = Alamomi
+[60] By the method's angle
+  = Bisa kusurwar hanyar lissafi
+[61] Calculations: Adhan library (MIT)
+  = Lissafi: laburaren Adhan (MIT)
+[62] Calendar
+  = Kalanda
+[63] Cancel
+  = Soke
+[64] Change
+  = Canza
+[65] Choose a city
+  = Zaɓi birni
+[66] Choose a city instead
+  = Zaɓi birni maimakon haka
+[67] Close
+  = Rufe
+[68] Continue reading
+  = Ci gaba da karatu
+[69] Continue to the next surah  (note: Toggle in the Quran reader's recitation menu: when a surah's recitation ends, the next surah plays automatically.)
+  = Ci gaba zuwa sura ta gaba
+[70] Current location
+  = Wurin da kuke yanzu
+[71] Custom angles
+  = Kusurwoyi na musamman
+[72] Date adjustment
+  = Daidaita kwanan wata
+[73] Dates differ between sources
+  = Kwanakin sun bambanta tsakanin madogarai
+[74] Day of ʿArafah
+  = Ranar Arafa
+[76] Days of Tashriq
+  = Kwanakin Tashriƙ
+[77] Delete
+  = Goge
+[78] Dhu al-Hijjah
+  = Zul Hijja
+[79] Dhu al-Qaʿdah
+  = Zul Ƙida
+[83] Directions come from the compass; keep away from metal and magnets.
+  = Shiyyoyi suna fitowa daga kamfas; ku nisanci ƙarfe da maganadisu.
+[84] Diyanet (Turkey, approx.)
+  = Diyanet (Turkiyya, kimanin)
+[85] Download
+  = Sauke
+[87] Dubai (UAE)
+  = Dubai (Daular Larabawa)
+[88] Duha
+  = Walaha
+[89] E
+  = G
+[90] Egyptian General Authority
+  = Egyptian General Authority
+[91] Eid al-Adha
+  = Babbar Salla (Idil Adha)
+[92] Eid al-Fitr
+  = Ƙaramar Salla (Idil Fitr)
+[93] Eid al-Ghadīr
+  = Idil Ghadir
+[94] Estimated times
+  = Lokutan da aka kiyasta
+[95] Excused
+  = Da uzuri
+[118] Farḍ
+  = Farilla
+[122] First Night of Qadr
+  = Daren Ƙadri na Farko
+[124] First quarter
+  = Rubu'i na farko
+[125] First ten days of Dhu al-Hijjah
+  = Kwanaki goma na farkon Zul Hijja
+[127] Follows your location
+  = Yana bin wurinku
+[128] Full moon
+  = Cikakken wata
+[129] Guide unavailable
+  = Jagora ba ya samuwa
+[130] Guides
+  = Jagorori
+[131] Hanafi
+  = Hanafi
+[132] Hanbali
+  = Hanbali
+[133] High-latitude rule
+  = Dokar manyan latitud
+[134] Hijri Calendar
+  = Kalandar Hijira
+[135] Hijri date
+  = Kwanan watan Hijira
+[137] Hijri dates follow the Umm al-Qura calculation; adjust them in Settings to match local moon sighting.
+  = Kwanakin Hijira suna bin lissafin Umm al-Qura; daidaita su a Saituna don su dace da ganin wata na gida.
+[138] ISNA
+  = ISNA
+[139] ISNA (North America)
+  = ISNA (Arewacin Amurka)
+[141] Imam ʿAlī was struck
+  = An sari Imam Ali
+[143] In congregation
+  = A jam'i
+[144] Include Shia guides
+  = Haɗa da jagororin Shi'a
+[145] Include Sunni guides
+  = Haɗa da jagororin Sunni
+[149] Islamic New Year
+  = Sabuwar Shekarar Musulunci
+[151] It is time for %1$@ (%2$@).
+  = Lokacin %1$@ ya yi (%2$@).
+[152] Jaʿfari
+  = Ja'afari
+[153] Jumada al-Akhirah
+  = Jimada Akhir
+[154] Jumada al-Ula
+  = Jimada Ula
+[156] Juz
+  = Juz'i
+[157] Juz %lld
+  = Juz'i %lld
+[158] Karachi (Islamic Sciences)
+  = Karachi (Ilimin Addinin Musulunci)
+[160] Kuwait
+  = Kuwait
+[161] Language
+  = Harshe
+[162] Last 30 days
+  = Kwana 30 da suka wuce
+[163] Last 30 days by prayer
+  = Kwana 30 da suka wuce, bisa salla
+[164] Last 7 days
+  = Kwana 7 da suka wuce
+[165] Last quarter
+  = Rubu'i na ƙarshe
+[166] Last ten nights
+  = Darare goma na ƙarshe
+[167] Last third begins
+  = Farkon sulusin ƙarshe na dare
+[169] Leva Institute, Qum
+  = Cibiyar Leva, Qum
+[171] Location
+  = Wuri
+[172] Mabʿath: the beginning of the Prophet's ﷺ mission
+  = Mab'as: farkon aikin manzancin Annabi ﷺ
+[177] Maliki
+  = Maliki
+[178] Mark %@ as prayed
+  = Rubuta cewa an yi %@
+[179] Martyrdom of Fāṭima al-Zahrāʾ
+  = Shahadar Fatima Zahara
+[180] Martyrdom of Imam Jaʿfar al-Ṣādiq
+  = Shahadar Imam Ja'afar Sadiƙ
+[181] Martyrdom of Imam Muḥammad al-Bāqir
+  = Shahadar Imam Muhammad Baƙir
+[182] Martyrdom of Imam Muḥammad al-Jawād
+  = Shahadar Imam Muhammad Jawad
+[183] Martyrdom of Imam Mūsā al-Kāẓim
+  = Shahadar Imam Musa Kazim
+[184] Martyrdom of Imam al-Ḥasan
+  = Shahadar Imam Hasan
+[185] Martyrdom of Imam al-Ḥasan al-ʿAskarī
+  = Shahadar Imam Hasan Askari
+[186] Martyrdom of Imam ʿAlī
+  = Shahadar Imam Ali
+[187] Martyrdom of Imam ʿAlī al-Hādī
+  = Shahadar Imam Ali Hadi
+[188] Martyrdom of Imam ʿAlī al-Riḍā
+  = Shahadar Imam Ali Rida
+[189] Martyrdom of Imam ʿAlī al-Sajjād
+  = Shahadar Imam Ali Sajjad
+[190] Meccan
+  = Makkiya
+[191] Medinan
+  = Madaniya
+[192] Method
+  = Hanyar lissafi
+[193] Middle of the night
+  = Tsakar dare
+[199] Moonsighting Committee
+  = Moonsighting Committee
+[200] More
+  = Ƙari
+[201] Morning (ḍuḥā)
+  = Hantsi (walaha)
+[202] Most virtuous days of the year
+  = Kwanaki mafi falala a shekara
+[204] Mubāhala
+  = Mubahala
+[205] Muharram
+  = Muharram
+[206] Muslim World League
+  = Muslim World League
+[207] N
+  = A
+[208] NE
+  = AG
+[209] NW
+  = AY
+[210] Najaf (Sistani's office)
+  = Najaf (ofishin Sistani)
+[212] Nearest place with a day and a night
+  = Wuri mafi kusa da ke da yini da dare
+[213] New moon
+  = Sabon wata
+[214] Next
+  = Na gaba
+[215] Next prayer
+  = Salla ta gaba
+[216] Next surah
+  = Sura ta gaba
+[222] Not in this recitation
+  = Babu a cikin wannan karatun
+[223] Not logged
+  = Ba a rubuta ba
+[224] Notes
+  = Bayanai
+[225] On this device
+  = A wannan na'ura
+[227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
+  = Sura ɗaya ta wannan jerin, al-Mu'minun (23), ta fito ne daga Assabile kuma ana kunna ta daga kwafin Urooj a GitHub.
+[230] Passing of the Prophet ﷺ
+  = Rasuwar Annabi ﷺ
+[231] Pause
+  = Dakata
+[232] Pause recitation
+  = Dakatar da karatu na ɗan lokaci
+[233] Play
+  = Kunna
+[234] Play from this ayah
+  = Kunna daga wannan aya
+[235] Play recitation
+  = Kunna karatu
+[236] Polar night: the sun doesn't rise
+  = Dare marar ƙarewa: rana ba ta fitowa
+[237] Prayed in congregation
+  = An yi a jam'i
+[240] Prayer Tracker
+  = Bibiyar Salla
+[241] Prayer While Travelling
+  = Salla a Tafiya
+[242] Prayer alerts
+  = Faɗakarwar salla
+[243] Prayer at High Latitudes
+  = Salla a Wurare Masu Manyan Latitud
+[245] Prayers
+  = Salloli
+[246] Preview
+  = Samfuri
+[247] Previous
+  = Na baya
+[248] Previous surah
+  = Sura ta baya
+[249] Privacy Policy
+  = Manufar Sirri
+[250] Qatar
+  = Qatar
+[254] Rabiʿ al-Awwal
+  = Rabi'ul Auwal
+[255] Rabiʿ al-Thani
+  = Rabi'us Sani
+[256] Rajab
+  = Rajab
+[257] Ramadan
+  = Ramadan
+[258] Ramadan %@
+  = Ramadan %@
+[259] Ramadan begins
+  = Farkon Ramadan
+[260] Recitations
+  = Karatuttuka
+[262] Reciter
+  = Mai karatu
+[266] References
+  = Madogarai
+[267] Remove bookmark
+  = Cire alama
+[268] Remove one
+  = Rage ɗaya
+[269] Repeat %lld times
+  = Maimaita sau %lld
+[270] Report an error in the translation
+  = Kai rahoton kuskure a fassarar
+[271] S
+  = K
+[272] SE
+  = KG
+[273] SW
+  = KY
+[274] Safar
+  = Safar
+[276] Same as device
+  = Kamar na'ura
+[278] Search
+  = Nemo
+[279] Search surahs and ayahs
+  = Nemi surori da ayoyi
+[280] Second Night of Qadr
+  = Daren Ƙadri na Biyu
+[281] See the sun's path in the sky
+  = Ga hanyar rana a sararin sama
+[282] Seek Laylat al-Qadr on the odd nights
+  = Nemi Lailatul Ƙadri a darare na mara
+[283] Set location
+  = Saita wuri
+[284] Settings
+  = Saituna
+[286] Shafiʿi
+  = Shafi'i
+[288] Shawwal
+  = Shawwal
+[289] Shaʿban
+  = Sha'aban
+[290] Shia (Jaʿfari)
+  = Shi'a (Ja'afari)
+[291] Shia guides
+  = Jagororin Shi'a
+[292] Shia times
+  = Lokutan Shi'a
+[295] Show all
+  = Nuna duka
+[296] Show fewer
+  = Nuna kaɗan
+[297] Show no times
+  = Kada a nuna lokuta
+[298] Singapore (MUIS)
+  = Singapore (MUIS)
+[299] Standard
+  = Na asali
+[302] Sun
+  = Rana
+[303] Sun %.0f degrees above the horizon. %@.
+  = Rana tana digiri %1$.0f sama da layin sararin sama. %2$@.
+[304] Sun %.0f degrees below the horizon. %@.
+  = Rana tana digiri %1$.0f ƙasa da layin sararin sama. %2$@.
+[306] Sunnah after
+  = Sunna bayan
+[307] Sunnah before
+  = Sunna kafin
+[308] Sunnah of Prayer
+  = Sunnonin Salla
+[309] Sunni
+  = Sunni
+[310] Sunni guides
+  = Jagororin Sunni
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
+  = Tallafa
+[314] Surahs
+  = Surori
+[315] Tahajjud (night prayer)
+  = Tahajjudi (sallar dare)
+[316] Taraweeh
+  = Tarawihi
+[318] Tasuʿa
+  = Tasu'a
+[319] Tehran (Geophysics)
+  = Tehran (Cibiyar Geophysics)
+[320] The Prayer in Jaʿfari Practice
+  = Salla bisa Aikin Ja'afariyya
+[322] The Sun
+  = Rana
+[323] The download didn't finish. Check your connection and try again.
+  = Saukewar ba ta kammala ba. Duba haɗin intanet ɗinku sannan ku sake gwadawa.
+[324] The downloaded file didn't match the published translation, so it wasn't kept.
+  = Fayil ɗin da aka sauke bai yi daidai da fassarar da aka wallafa ba, don haka ba a ajiye shi ba.
+[325] The guide's content couldn't be loaded.
+  = Ba a iya loda abubuwan jagorar ba.
+[326] The guides don't cover this yet
+  = Jagororin ba su tattauna wannan ba tukuna
+[328] The recitation couldn't be loaded. Check your connection and try again.
+  = An kasa loda karatun. Duba haɗin intanet ɗinku sannan ku sake gwadawa.
+[329] Third Night of Qadr
+  = Daren Ƙadri na Uku
+[330] This ayah doesn't exist
+  = Babu wannan ayar
+[331] This device has no compass. Face %lld° from north.
+  = Wannan na'ura ba ta da kamfas. Fuskanci %lld° daga arewa.
+[332] Times are computed on your device from the sun's position. For congregational prayers, follow your masjid's timetable.
+  = Ana lissafa lokuta a kan na'urarku daga matsayin rana. Don sallar jam'i, ku bi jadawalin masallacinku.
+[333] Times shown
+  = Lokutan da ake nunawa
+[334] Timetable
+  = Jadawali
+[335] Today
+  = Yau
+[336] Tomorrow
+  = Gobe
+[337] Tracker
+  = Bibiya
+[339] Translation
+  = Fassara
+[340] Translations
+  = Fassarori
+[342] Try again
+  = Sake gwadawa
+[343] Turn on prayer alerts
+  = Kunna faɗakarwar salla
+[345] Type a number
+  = Rubuta lamba
+[346] Umm al-Qura (Makkah)
+  = Umm al-Qura (Makka)
+[348] Up now: %.0f° high, %@
+  = Yanzu a sama: tsawo %1$.0f°, %2$@
+[349] Upcoming
+  = Masu zuwa
+[350] Update to version %@
+  = Sabunta zuwa siga %@
+[351] Urooj
+  = Urooj
+[352] Urooj %@
+  = Urooj %@
+[353] Use my location
+  = Yi amfani da wurina
+[354] Version %@
+  = Siga %@
+[355] W
+  = Y
+[356] Waning crescent
+  = Jinjirin wata mai raguwa
+[357] Waning gibbous
+  = Wata mai raguwa (sama da rabi)
+[358] Waxing crescent
+  = Jinjirin wata mai ƙaruwa
+[359] Waxing gibbous
+  = Wata mai ƙaruwa (sama da rabi)
+[368] You can change this any time in Settings.
+  = Kuna iya canza wannan a kowane lokaci a Saituna.
+[372] at %@
+  = a %@
+[373] in %lld days
+  = nan da kwana %lld
+[374] ʿAshura
+  = Ashura
+[375] ʿĀshūrāʾ: martyrdom of Imam al-Ḥusayn
+  = Ashura: shahadar Imam Husaini
+[376] %+ld min
+  = minti %+ld
+[377] %.0f° high · %.0f° %@
+  = tsawo %1$.0f° · %2$.0f° %3$@
+[378] %.1f km away
+  = nisan %.1f km
+[379] %.1f× height
+  = %.1f× tsayi
+[380] %1$@ begin at %2$@.
+  = Lokacin %1$@ yana farawa ƙarfe %2$@.
+[381] %1$@ begins at %2$@.
+  = Lokacin %1$@ yana farawa ƙarfe %2$@.
+[382] %1$@ ends in %2$@ minutes
+  = Lokacin %1$@ zai ƙare cikin minti %2$@
+[383] %1$@ in %2$@ min
+  = %1$@ nan da minti %2$@
+[384] %1$@ · %2$@ parts
+  = %1$@ · sassa %2$@
+[385] %@ a year · just you, on all your devices
+  = %@ a shekara · ku kaɗai, a duk na'urorinku
+[386] %@ a year · up to 6 family members
+  = %@ a shekara · har zuwa 'yan iyali 6
+[387] %@ adhan
+  = Kiran sallar %@
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
+  = %@ (bayan)
+[391] %@ has no recording of this surah. Choose another reciter in Reading options.
+  = %@ ba shi da rikodin wannan sura. Zaɓi wani mai karatu a Zaɓuɓɓukan karatu.
+[392] %@ iqamah
+  = Ikamar %@
+[393] %@ iqamah %@
+  = Ikamar %1$@ %2$@
+[394] %@ is at %@, in %@.
+  = Lokacin %1$@ ƙarfe %2$@ ne, nan da %3$@.
+[395] %@ km
+  = %@ km
+[396] %@ once · extras for life
+  = %@ sau ɗaya · ƙari na har abada
+[397] %@ once · extras for life, for up to 6 family members
+  = %@ sau ɗaya · ƙari na har abada, ga 'yan iyali har zuwa 6
+[398] %@ today is at %@.
+  = Lokacin %1$@ yau ƙarfe %2$@ ne.
+[399] %@ today is at %@. Iqamah at %@ is at %@.
+  = Lokacin %1$@ yau ƙarfe %2$@ ne. Ikama a %3$@ ƙarfe %4$@ ne.
+[401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
+  = %@. An lissafa a kan Mac ɗinku; jadawalin masallacinku na iya bambanta da ƴan mintuna.
+[403] %@: %@. Click to toggle; open the menu for more.
+  = %1$@: %2$@. Danna don kunnawa ko kashewa; buɗe menu don ƙarin zaɓuɓɓuka.
+[404] %@° N
+  = %@° Arewa
+[405] %@° S
+  = %@° Kudu
+[406] %@’s timetable is running out
+  = Jadawalin %@ yana ƙarewa
+[407] %lld adjusted
+  = An daidaita %lld
+[408] %lld days
+  = Kwana %lld
+[409] %lld days · shared %@
+  = Kwana %1$lld · an raba %2$@
+[410] %lld days · shared %@ · %lld confirmed
+  = Kwana %1$lld · an raba %2$@ · an tabbatar sau %3$lld
+[411] %lld km
+  = %lld km
+[412] %lld m away
+  = nisan %lld m
+[419] %lld of %lld
+  = %lld cikin %lld
+[420] %lld of 5
+  = %lld cikin 5
+[421] %lld of these days are in the past or more than two months ahead and won't be kept.
+  = Kwana %lld daga cikin waɗannan sun wuce ko sun fi wata biyu nan gaba, don haka ba za a ajiye su ba.
+[423] %lld other events (talks, classes and the like) were left out.
+  = An bar wasu abubuwa %lld (laccoci, darussa da makamantansu).
+[424] %lld parts
+  = sassa %lld
+[425] %lld times
+  = Lokuta %lld
+[426] %lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.
+  = Ba a buga lokuta %lld ga kowace rana ba (akwatunan da aka haɗe), don haka an cike su daga kwanakin da ke kusa. Suna cikin launin toka a ƙasa.
+[427] %lldh %@m
+  = awa %1$lld minti %2$@
+[428] %lldm
+  = minti %lld
+[430] +%lld days
+  = Kwana +%lld
+[431] +%lld minutes
+  = +minti %lld
+[432] -%lld days
+  = Kwana -%lld
+[433] 0 min
+  = minti 0
+[434] 2, 4 or 6 counts when you stop at the end of the ayah.
+  = Haraka 2, 4 ko 6 idan ka tsaya a ƙarshen aya.
+[435] 30 days
+  = Kwana 30
+[436] 4 or 5 counts.
+  = Haraka 4 ko 5.
+[437] 6 counts (the letter ayn: 4 or 6).
+  = Haraka 6 (harafin ain: 4 ko 6).
+[438] 7 days
+  = Kwana 7
+[439] A constant compass bearing, as drawn on a flat map. A minority practice, shown for information.
+  = Shiyyar kamfas mara canzawa, kamar yadda ake zana ta a taswira mai faɗi. Aiki ne na ƙananan mutane, ana nuna shi don bayani.
+[440] A free trial becomes a paid subscription unless you cancel at least 24 hours before it ends.
+  = Gwajin kyauta zai zama rijista ta kuɗi sai dai idan kun soke shi aƙalla awanni 24 kafin ya ƙare.
+[441] A nasal sound held for 2 counts.
+  = Sautin hanci da ake riƙewa na haraka 2.
+[442] A note of thanks after you support, and a small Supporter mark in Settings.
+  = Saƙon godiya bayan kun tallafa, da ƙaramar alamar Mai tallafi a Saituna.
+[446] A reminder to read Sūrat al-Kahf today.
+  = Tunatarwa don karanta Suratul Kahfi yau.
+[447] A thank-you and a Supporter mark
+  = Godiya da alamar Mai tallafi
+[450] About this text
+  = Game da wannan rubutu
+[452] Accent colours for the app, the widgets and Apple Watch.
+  = Launukan ado na manhajar, widget da Apple Watch.
+[454] Actions for %@
+  = Ayyuka don %@
+[455] Add
+  = Ƙara
+[456] Add Urooj to your Home Screen or Lock Screen, and to any watch face as a complication.
+  = Ƙara Urooj a Allon Gida ko Allon Kulle, da kuma a kowace fuskar agogo a matsayin complication.
+[458] Add a masjid from the list below, then scan its monthly timetable, subscribe to its calendar link, or enter its times.
+  = Ƙara masallaci daga jerin da ke ƙasa, sannan ku yi sikan na jadawalinsa na wata-wata, ku yi rijista da mahaɗin kalandarsa, ko ku shigar da lokutansa.
+[459] Add a timetable
+  = Ƙara jadawali
+[460] Add masjid
+  = Ƙara masallaci
+[461] Add next month’s timetable to keep its iqamah times.
+  = Ƙara jadawalin wata mai zuwa don ci gaba da samun lokutan ikamarsa.
+[462] Add your mosque
+  = Ƙara masallacinku
+[463] Adhan
+  = Kiran salla
+[464] Adhan and iqamah
+  = Kiran salla da ikama
+[465] Adhan sound
+  = Sautin kiran salla
+[466] Adhan times from %@  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Lokutan kiran salla daga %@
+[467] Adjust times
+  = Daidaita lokuta
+[468] Adjustment
+  = Daidaitawa
+[470] After prayer
+  = Bayan salla
+[471] Alarm
+  = Ƙararrawa
+[472] Alarms are off for Urooj. Open Settings
+  = An kashe ƙararrawa ga Urooj. Buɗe Settings
+[473] Alerts
+  = Faɗakarwa
+[474] Alerts are scheduled through %@, %@. iOS allows 64 pending alerts per app, so Urooj tops them up whenever you open it and in the background.
+  = An tsara faɗakarwa har zuwa %1$@, %2$@. iOS tana ba kowace manhaja damar faɗakarwa 64 da ke jiran lokacinsu, don haka Urooj tana ƙara su duk lokacin da kuka buɗe ta da kuma a bayan fage.
+[475] Alerts mirror to your Apple Watch when your iPhone is locked.
+  = Faɗakarwa tana bayyana a Apple Watch ɗinku idan iPhone ɗinku a kulle yake.
+[476] Alhamdulillah
+  = Alhamdulillahi
+[477] All five
+  = Duka biyar
+[478] All of today's times. Tap a circle to log a prayer.
+  = Duk lokutan yau. Taɓa da'ira don rubuta salla.
+[486] Allow Notifications
+  = Ba da izinin sanarwa
+[487] Allow alarms
+  = Ba da izinin ƙararrawa
+[488] Allow notifications
+  = Ba da izinin sanarwa
+[489] Alternate app icons
+  = Wasu alamomin manhaja
+[490] Altitude
+  = Tsawo
+[491] An echoing bounce on the letter.
+  = Tsallen sauti mai amsa-kuwwa a kan harafin.
+[492] Angle
+  = Kusurwa
+[494] App Group not enabled: widgets can't read your location
+  = Ba a kunna App Group ba: widget ba za su iya karanta wurinku ba
+[495] App icon
+  = Alamar manhaja
+[496] App icons
+  = Alamomin manhaja
+[497] Appearance
+  = Kamanni
+[498] Applies to the Next Prayer, Today's Prayers and Hijri Date widgets.
+  = Yana shafar widget na Salla ta gaba, Sallolin Yau da Kwanan watan Hijira.
+[500] Ask the Guides
+  = Tambayi Jagorori
+[501] Ask the guides
+  = Tambayi jagorori
+[502] Ask the guides is a Supporter feature. The guides themselves stay free for everyone to read.
+  = Tambayi jagorori fasali ne na masu tallafi. Jagororin kansu za su ci gaba da kasancewa kyauta ga kowa.
+[505] Astaghfirullah
+  = Astagfirullahi
+[506] At a glance
+  = A taƙaice
+[508] Aurora
+  = Hasken Arewa
+[509] Ayah timings aren't available for %@.
+  = Babu lokutan ayoyi na %@.
+[510] Banner only
+  = Tuta kawai
+[511] Based on the Umm al-Qura calendar. Shift it by a day or two to match your community's moon sighting.
+  = An dogara da kalandar Umm al-Qura. Matsar da ita da kwana ɗaya ko biyu don ta dace da ganin watan al'ummarku.
+[512] Bearing
+  = Kusurwa
+[513] Become a Supporter
+  = Zama Mai tallafi
+[515] Before the time ends
+  = Kafin lokaci ya ƙare
+[516] Beige
+  = Ruwan madara
+[517] Best around %1$@, until %2$@
+  = Mafi kyau a kusan %1$@, har zuwa %2$@
+[518] Best around %@, until %@
+  = Mafi kyau a kusan %@, har zuwa %@
+[519] Best matches
+  = Mafi dacewa
+[520] Best streak
+  = Mafi tsawon jeri
+[521] Between %lld and %lld.
+  = Tsakanin %lld da %lld.
+[522] Between clear and merged, with a held nasal sound.
+  = Tsakanin bayyanawa da shigarwa, tare da sautin hanci da ake riƙewa.
+[523] By prayer
+  = Bisa salla
+[524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
+  = An lissafa a kan na'urarku. Jadawalin masallacinku na kusa na iya bambanta da ƴan mintuna.
+[525] Calculated time
+  = Lokacin da aka lissafa
+[526] Calculation
+  = Lissafi
+[527] Calendar events
+  = Muhimman ranakun kalanda
+[528] Calligraphic
+  = Rubutun Larabci
+[529] Calligraphy
+  = Kyakkyawan Rubutu
+[530] Camera access is off. Allow it for Urooj in Settings › Privacy & Security › Camera.
+  = An kashe damar amfani da kyamara. Ba Urooj izini a Settings › Privacy & Security › Camera.
+[531] Camera tracking isn't available
+  = Bibiya da kyamara ba ta samuwa
+[532] Certainly, the prayer has been established.
+  = Haƙiƙa, an tsayar da salla.
+[533] Change calendar link
+  = Canza mahaɗin kalanda
+[534] Check for updates to the text
+  = Duba sabuntawar rubutun
+[535] Check link
+  = Duba mahaɗi
+[536] Check the month and year; they're read from the timetable when it shows them.
+  = Duba watan da shekarar; ana karanta su daga jadawalin idan yana nuna su.
+[537] Check the times
+  = Duba lokutan
+[538] Choose a City…
+  = Zaɓi Birni…
+[539] Choose an audio file (MP3, M4A, WAV or AIFF) that you have the right to use. iOS limits notification sounds to 30 seconds, so Urooj keeps the first 29½ seconds and fades out the end. The full adhan isn't possible as a notification sound.
+  = Zaɓi fayil ɗin sauti (MP3, M4A, WAV ko AIFF) wanda kuke da haƙƙin amfani da shi. iOS tana iyakance sautin sanarwa zuwa daƙiƙa 30, don haka Urooj tana ajiye daƙiƙa 29½ na farko kuma tana rage ƙarar ƙarshensa a hankali. Ba zai yiwu a yi amfani da cikakken kiran salla a matsayin sautin sanarwa ba.
+[540] Choose file (PDF, image, CSV, .ics)
+  = Zaɓi fayil (PDF, hoto, CSV, .ics)
+[541] Choose photo or screenshot
+  = Zaɓi hoto ko hoton allo
+[542] Choose reciter
+  = Zaɓi mai karatu
+[543] City or address
+  = Birni ko adireshi
+[544] Claim this masjid
+  = Karɓi kula da bayanan wannan masallaci a Masjidbox
+[545] Classic
+  = Na gargajiya
+[546] Clear
+  = Share
+[548] Closest matches
+  = Mafi kusa
+[549] Collapsed
+  = An naɗe
+[550] Colour theme
+  = Jigon launi
+[551] Colour themes
+  = Jigogin launi
+[552] Columns
+  = Ginshiƙai
+[554] Community sharing isn't switched on in this build.
+  = Ba a kunna rabawar al'umma a wannan sigar ba.
+[555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
+  = Daidaicin kamfas ya yi ƙasa. Ku nisanci ƙarfe da na'urorin lantarki, kuma ku jujjuya iPhone ɗinku a siffar lamba takwas (8).
+[556] Connected
+  = An haɗa
+[557] Continue on your iPhone
+  = Ci gaba a iPhone ɗinku
+[558] Copied
+  = An kwafa
+[559] Copy
+  = Kwafa
+[560] Couldn't reach Masjidbox. Check your connection and try again.
+  = An kasa samun haɗi da Masjidbox. Duba haɗin intanet ɗinku sannan ku sake gwadawa.
+[561] Couldn't reach iCloud right now.
+  = Ba a iya isa ga iCloud a yanzu ba.
+[562] Couldn't share: %@
+  = Ba a iya rabawa ba: %@
+[563] Count
+  = Ƙirga
+[565] Current
+  = Na yanzu
+[566] Current streak
+  = Jerin kwanaki na yanzu
+[567] Custom
+  = Na musamman
+[568] Date
+  = Kwanan wata
+[569] Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.
+  = Kwanakin wata suna bin lissafin Umm al-Qura tare da daidaitawar kwana %+ld. Ganin wata na gida na iya bambanta; daidaita a Saituna.
+[570] Dates follow the Umm al-Qura calculation. Local moon sighting may differ; adjust in Settings.
+  = Kwanakin wata suna bin lissafin Umm al-Qura. Ganin wata na gida na iya bambanta; daidaita a Saituna.
+[571] Day
+  = Rana
+[572] Day %1$@ · night %2$@
+  = Rana %1$@ · dare %2$@
+[573] Days found
+  = Kwanakin da aka samu
+[574] Days with times
+  = Kwanaki masu lokuta
+[575] December solstice
+  = Solstis na Disamba
+[576] Default
+  = Tsoho
+[577] Delete saved surahs
+  = Goge surorin da aka ajiye
+[578] Delete these excused days?
+  = A goge waɗannan kwanakin uzuri?
+[579] Desert
+  = Hamada
+[580] Dhikr
+  = Zikiri
+[582] Direction
+  = Shiyya
+[583] Directions in Maps
+  = Kwatance a Maps
+[584] Dismiss
+  = Watsar
+[585] Distance to Makkah
+  = Nisa zuwa Makka
+[586] Don't show again
+  = Kada a sake nunawa
+[587] Done
+  = An gama
+[588] Download a translation in your language
+  = Sauke fassara a harshenku
+[589] Download again
+  = Sake sauke
+[590] Each prayer
+  = Kowace salla
+[591] Edit
+  = Gyara
+[592] Edit excused days
+  = Gyara kwanakin uzuri
+[593] Edit phrase and target
+  = Gyara kalma da manufa
+[594] Edit target
+  = Gyara manufa
+[595] Edit…
+  = Gyara…
+[596] End
+  = Ƙarshe
+[597] End excused days
+  = Ƙare kwanakin uzuri
+[598] End today
+  = Ƙare yau
+[599] Enjoying Urooj? It's free and ad-free. Support it if you can.
+  = Kuna jin daɗin Urooj? Kyauta ce kuma ba ta da talla. Ku tallafa mata idan za ku iya.
+[600] Estimated times: the sun doesn't rise or set here on this day. These are the times at latitude %@, the nearest with a day and a night.
+  = Lokutan da aka kiyasta: rana ba ta fitowa ko ba ta faɗuwa a nan a wannan rana. Waɗannan su ne lokutan salla a latitud %@, mafi kusa da ke da yini da dare.
+[602] Event notifications
+  = Sanarwar muhimman ranaku
+[604] Every phrase uses this target. Swipe left or right on the phrase to change it.
+  = Kowace kalma tana amfani da wannan manufar. Ku ja yatsa hagu ko dama a kan kalmar don canja ta.
+[606] Every reference was checked against the page it links to; tap a reference to read it in full.
+  = An duba kowace madogara da shafin da take nuni zuwa gare shi; taɓa madogara don karanta ta gaba ɗaya.
+[607] Excused days
+  = Kwanakin uzuri
+[608] Excused since %@
+  = Da uzuri tun %@
+[609] Expanded
+  = An buɗe
+[612] Export to Calendar…
+  = Fitar zuwa Kalanda…
+[614] Extra prayers
+  = Ƙarin salloli
+[615] Extra widget designs
+  = Ƙarin zane-zanen widget
+[617] Face %lld° %@
+  = Fuskanci %1$lld° %2$@
+[628] Fewer %@
+  = Rage %@
+[629] Find on Masjidbox
+  = Nemo a Masjidbox
+[630] Finding direction…
+  = Ana neman shiyya…
+[631] Finding north…
+  = Ana neman arewa…
+[632] Finding your position…
+  = Ana neman wurinku…
+[633] First day
+  = Rana ta farko
+[634] Five alternate app icons on iPhone and iPad.
+  = Wasu alamomin manhaja guda biyar a iPhone da iPad.
+[635] Five more accent colours for the app and its widgets.
+  = Ƙarin launukan ado guda biyar na manhajar da widget ɗinta.
+[636] Five more designs for Urooj's icon.
+  = Ƙarin zane-zane biyar na alamar Urooj.
+[637] Fixed time
+  = Ƙayyadadden lokaci
+[638] Following your location keeps times correct when you travel.
+  = Bin wurinku yana sa lokuta su kasance daidai idan kuna tafiya.
+[639] Follows along ayah by ayah
+  = Yana bin ayoyi aya bayan aya
+[640] Font
+  = Salon rubutu
+[642] For now, that is Yasser al-Dosari's Taraweeh 1425.
+  = A yanzu, wannan ita ce tarawihi ta 1425 ta Yasser al-Dosari.
+[643] Found
+  = An samu
+[644] Free for %lld days, then %@ a year.
+  = Kyauta na kwanaki %lld, sannan %@ a shekara.
+[645] Friday: Sūrat al-Kahf
+  = Juma'a: Suratul Kahfi
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
+  = Tsawon lokaci
+[647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
+  = An kashe ƙararrawa mai cikakken allo ga Urooj, don haka ƙararrawa tana bayyana a matsayin sanarwa kawai. Ba da izini
+[649] General
+  = Gabaɗaya
+[651] Get new months automatically
+  = Sami sababbin watanni kai tsaye
+[652] Ghunnah
+  = Ghunna
+[656] Gold
+  = Zinariya
+[657] Great circle (shortest path)
+  = Babban da'ira (hanya mafi gajarta)
+[658] Great circle: %@
+  = Babban da'ira: %@
+[659] Haptics
+  = Girgiza
+[661] Hasten to success.
+  = Ku taho zuwa ga rabauta.
+[662] Hasten to the best act.
+  = Ku taho zuwa ga mafi alherin aiki.
+[663] Hasten to the prayer.
+  = Ku taho zuwa salla.
+[664] Held for 2 counts.
+  = Ana jan sautin na haraka 2.
+[665] Hijri Date
+  = Kwanan watan Hijira
+[666] History
+  = Tarihi
+[667] Hold your iPhone flat, away from magnets and metal.
+  = Riƙe iPhone ɗinku a kwance, nesa da maganadisu da ƙarfe.
+[668] Home
+  = Gida
+[669] How high the sun is right now, and its direction.
+  = Tsawon rana a yanzu, da shiyyarta.
+[670] How much of the current prayer's time has passed.
+  = Yawan lokacin sallar yanzu da ya wuce.
+[677] Idgham with ghunnah
+  = Idgham mai ghunna
+[678] Idgham without ghunnah
+  = Idgham marar ghunna
+[679] Ikhfa
+  = Ikhfa
+[680] Import recording…
+  = Shigo da naɗi…
+[681] Imported %.0f seconds.
+  = An shigo da daƙiƙa %.0f.
+[682] Imported timetable
+  = Jadawalin da aka shigo da shi
+[683] Importing your own adhan recording is available on the iPhone.
+  = Shigo da kiran sallar da kuka naɗa da kanku yana samuwa a iPhone.
+[685] In the Arabic text
+  = A cikin rubutun Larabci
+[686] In the translation
+  = A cikin fassarar
+[687] IndoPak
+  = IndoPak
+[688] Iqamah
+  = Ikama
+[689] Iqamah %@
+  = Ikama %@
+[690] Iqamah at %1$@ is at %2$@.
+  = Ikama a %1$@ ƙarfe %2$@ ne.
+[691] Iqamah for the whole period
+  = Ikama na tsawon lokacin gaba ɗaya
+[692] Iqamah times
+  = Lokutan ikama
+[693] Iqamah times at %@
+  = Lokutan ikama a %@
+[694] Iqlab
+  = Iqlab
+[700] It is time for %@ · %@
+  = Lokacin %1$@ ya yi · %2$@
+[701] It is time for %@ · %@ · Iqamah at %@ %@
+  = Lokacin %1$@ ya yi · %2$@ · Ikama a %3$@ %4$@
+[702] It isn't time for %@ yet.
+  = Lokacin %@ bai yi ba tukuna.
+[703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
+  = Jamiʿ at-Tirmidhi 2035, darajarsa hasan (Darussalam)
+[704] Jamāʿah
+  = Jam'i
+[705] Journey time
+  = Lokacin tafiya
+[706] Journey time sets the “leave by” reminder before each iqamah.
+  = Lokacin tafiya ne ke ƙayyade tunatarwar “lokacin fita” kafin kowace ikama.
+[710] June solstice
+  = Solstis na Yuni
+[711] Keep while excused
+  = Ci gaba lokacin uzuri
+[712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
+  = Yana riƙe ƙirgar lokaci a sandar menu ɗinku kuma yana sa faɗakarwar salla ta kasance a kan lokaci.
+[713] La hawla wa la quwwata illa billah
+  = La hawla wa la quwwata illa billahi
+[716] Large
+  = Babba
+[717] Larger
+  = Babba sosai
+[718] Larger Arabic text
+  = Ƙara girman rubutun Larabci
+[719] Largest
+  = Mafi girma
+[720] Last day
+  = Rana ta ƙarshe
+[722] Leave a tip
+  = Ba da tukwici
+[723] Leave for %@
+  = Tafi sallar %@
+[724] Left %lld°
+  = Hagu %lld°
+[725] Lifetime Family
+  = Iyali na Har Abada
+[726] Lifetime Supporter
+  = Mai tallafi na Har Abada
+[727] Living Sky
+  = Sama Mai Rai
+[729] Locating…
+  = Ana gano wuri…
+[730] Location access is off. You can turn it on in Settings, or choose a city instead.
+  = An kashe damar amfani da wuri. Kuna iya kunna ta a Settings, ko ku zaɓi birni maimakon haka.
+[731] Lock Screen countdown
+  = Ƙirgar lokaci a Allon Kulle
+[732] Log prayer
+  = Rubuta salla
+[735] Logs the current prayer in Urooj.
+  = Yana rubuta sallar yanzu a Urooj.
+[736] Looking for shared times…
+  = Ana neman lokutan da aka raba…
+[737] Madani pages
+  = Shafukan mushafin Madina
+[738] Madd before a hamza
+  = Madda kafin hamza
+[739] Madd before a stop
+  = Madda kafin tsayawa
+[740] Madd with a small letter
+  = Madda mai ƙaramin harafi
+[741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
+  = Maaz Ahmad Shaikh ne ya yi ta, a Edmonton, Kanada.
+[742] Made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada.
+  = Maaz Ahmad Shaikh ne ya yi ta, mai haɓaka manhaja mai zaman kansa a Edmonton, Kanada.
+[744] Makkah
+  = Makka
+[745] Manage subscription
+  = Sarrafa rijista
+[747] Mark Current Prayer as Prayed
+  = Rubuta cewa an yi sallar yanzu
+[748] Mark Prayed
+  = Rubuta an yi
+[749] Mark Prayer as Prayed
+  = Rubuta cewa an yi salla
+[750] Mark as prayed
+  = Rubuta cewa an yi
+[751] Mark prayed
+  = Rubuta an yi
+[752] Mark your prayers in the tracker and your statistics will appear here.
+  = Ku yi wa sallolinku alama a bibiya, ƙididdigarku kuma za ta bayyana a nan.
+[753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
+  = Ku yi wa sallolinku alama a Yau ko a bibiya, ƙididdigarku kuma za ta bayyana a nan.
+[754] Marked %@ as prayed.
+  = An rubuta cewa an yi %@.
+[756] Masjid
+  = Masallaci
+[757] Masjid calendar link
+  = Mahaɗin kalandar masallaci
+[758] Masjid data provided by Masjidbox
+  = Masjidbox ne ya samar da bayanan masallaci
+[759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
+  = Wuraren masallatai suna fitowa daga Apple Maps. Ƙara lokutan kowane masallaci ta hanyar yin sikan na jadawalinsa ko yin rijista da mahaɗin kalandarsa.
+[760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
+  = Wuraren masallatai suna fitowa daga Apple Maps. Lokuta suna fitowa daga jadawalin masallacin ko mahaɗin kalandarsa, ko daga wasu masu amfani da Urooj da suka raba su.
+[761] Masjid name or city
+  = Sunan masallaci ko gari
+[762] Masjids
+  = Masallatai
+[764] Meaning given in summary; see the reference for a full translation.
+  = An ba da ma'ana a taƙaice; duba madogarar don cikakkiyar fassara.
+[765] Merged into the next letter with a nasal sound.
+  = Ana shigar da shi cikin harafi na gaba tare da sautin hanci.
+[766] Merged into the next letter with no nasal sound.
+  = Ana shigar da shi cikin harafi na gaba ba tare da sautin hanci ba.
+[768] Middle of the night in %@ minutes
+  = Tsakar dare cikin minti %@
+[769] Minimal
+  = Sauƙi
+[770] Minutes after adhan
+  = Mintuna bayan kiran salla
+[771] Minutes after start
+  = Mintuna bayan shigar lokaci
+[772] Moon
+  = Wata
+[773] Moon %lld%%
+  = Wata %lld%%
+[774] Moon Phase
+  = Yanayin wata
+[775] More %@
+  = Ƙara %@
+[776] More of the sun
+  = Ƙarin abubuwan rana
+[777] Most Muslims in North America face north-east, along the shortest path over the globe. A minority face east or south-east, following a constant compass direction (rhumb line) as on a flat map. Urooj shows the shortest path by default.
+  = Yawancin Musulmi a Arewacin Amurka suna fuskantar arewa maso gabas, bisa hanya mafi gajarta a kan duniya. Ƙananan mutane suna fuskantar gabas ko kudu maso gabas, bisa shiyyar kamfas mara canzawa (layin rumb) kamar a taswira mai faɗi. Urooj yana nuna hanya mafi gajarta a asali.
+[778] Move more slowly
+  = Matsa a hankali
+[779] Move your iPhone slowly to start
+  = Matsar da iPhone ɗinku a hankali don farawa
+[780] Move your phone in a figure-eight to calibrate the compass.
+  = Ku jujjuya wayarku a siffar lamba takwas (8) don daidaita kamfas.
+[785] Mushaf style
+  = Salon mushafi
+[787] My adhan recording
+  = Kiran sallar da na naɗa
+[788] My masjids
+  = Masallataina
+[789] NEXT
+  = NA GABA
+[790] Nafilah after
+  = Nafila bayan
+[791] Nafilah before
+  = Nafila kafin
+[792] Najaf
+  = Najaf
+[794] Name
+  = Suna
+[795] Nearby
+  = Na kusa
+[796] Necessary madd
+  = Madda lazim
+[798] Next Prayer
+  = Salla ta gaba
+[799] Next iqamah
+  = Ikama ta gaba
+[800] Next page
+  = Shafi na gaba
+[801] Next phrase
+  = Kalma ta gaba
+[802] Night Crescent
+  = Jinjirin Wata
+[803] No Supporter purchases were found for this account.
+  = Ba a sami sayayyar Mai tallafi ga wannan asusun ba.
+[804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
+  = Ba a sami lambobin kwanaki ba, don haka an ɗauki layukan a matsayin rana ta 1, ta 2, ta 3 … ta wata.
+[806] No masjids found nearby on Apple Maps.
+  = Ba a sami masallatai a kusa a Apple Maps ba.
+[807] No masjids found.
+  = Ba a sami masallatai ba.
+[808] No one has shared this masjid's times yet. Add its timetable and share it to help others.
+  = Babu wanda ya raba lokutan wannan masallaci tukuna. Ƙara jadawalinsa ku raba shi don taimaka wa wasu.
+[809] No places found. Try adding the province or country.
+  = Ba a sami wurare ba. Gwada ƙara jiha ko ƙasa.
+[811] No prayers logged yet
+  = Ba a rubuta wata salla ba tukuna
+[812] No purchases were found for this Google account.
+  = Ba a sami sayayya ga wannan asusun Google ba.
+[813] No text was found. Try a sharper, well-lit photo of the whole table.
+  = Ba a sami rubutu ba. Gwada hoto mai kaifi, da isasshen haske, na dukkan teburin.
+[814] No times entered yet
+  = Ba a shigar da lokuta ba tukuna
+[815] None
+  = Babu
+[816] Noon
+  = Tsakar rana
+[817] Not now
+  = Ba yanzu ba
+[820] Not set
+  = Ba a saita ba
+[821] Not used
+  = Ba a amfani da shi
+[822] Not yet time
+  = Lokaci bai yi ba
+[823] Notifications
+  = Sanarwa
+[824] Notifications are off for Urooj. Open Settings
+  = An kashe sanarwa ga Urooj. Buɗe Settings
+[825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
+  = An kashe sanarwa ga Urooj. Kunna su a System Settings › Notifications › Urooj.
+[826] Now
+  = Yanzu
+[827] Number
+  = Adadi
+[828] Nun or tanwin read as a mim before ba, with a nasal sound.
+  = Ana karanta nun ko tanwin kamar mim kafin harafin ba, tare da sautin hanci.
+[830] OK
+  = To
+[831] Off
+  = A kashe
+[832] On
+  = A kunne
+[834] On the day
+  = A ranar
+[835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = A wannan sigar iOS, ƙararrawar tashi sanarwa ce kawai kuma ba za ta yi ƙara ba idan waya tana kan shiru.
+[837] One set of iqamah times
+  = Rukunin lokutan ikama guda ɗaya
+[838] Ongoing
+  = Ana ci gaba
+[839] Open Urooj
+  = Buɗe Urooj
+[840] Open Urooj on your iPhone to sync your location and settings.
+  = Buɗe Urooj a iPhone ɗinku don daidaita wurinku da saitunanku.
+[841] Open Urooj to set your location
+  = Buɗe Urooj don saita wurinku
+[842] Open Urooj to set your location first.
+  = Buɗe Urooj don saita wurinku tukuna.
+[843] Open Urooj to set your location.
+  = Buɗe Urooj don saita wurinku.
+[844] Open Urooj when I log in
+  = Buɗe Urooj idan na shiga
+[845] Open in Calendar
+  = Buɗe a Kalanda
+[846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
+  = Buɗe fayil ɗin don ƙara lokutan a Kalanda. Shawara: shigo da su cikin sabuwar kalanda don ku iya ɓoye su ko goge su tare daga baya.
+[847] Opens Ask the guides, to find what Urooj's guides say about a question.
+  = Yana buɗe Tambayi jagorori don gano abin da jagororin Urooj suka ce game da tambaya.
+[848] Opens the tasbeeh counter.
+  = Yana buɗe mai ƙirga tasbihi.
+[849] Options
+  = Zaɓuɓɓuka
+[850] Other Urooj users who add %@ get these times automatically. Your name isn't shared.
+  = Sauran masu amfani da Urooj da suka ƙara %@ za su sami waɗannan lokutan kai tsaye. Ba a raba sunanku ba.
+[851] Out of date
+  = Lokacinsu ya wuce
+[852] Page %lld
+  = Shafi %lld
+[853] Page colour
+  = Launin shafi
+[854] Paste image or table
+  = Liƙa hoto ko tebur
+[855] Pause prayer alerts while excused
+  = Dakatar da faɗakarwar salla lokacin uzuri
+[856] Period
+  = Tsawon lokaci
+[857] Phrase
+  = Kalma
+[858] Phrase %lld of %lld
+  = Kalma ta %lld cikin %lld
+[859] Pick a date
+  = Zaɓi kwanan wata
+[860] Pick a date…
+  = Zaɓi kwanan wata…
+[861] Play from %@
+  = Kunna daga %@
+[862] Play from here
+  = Kunna daga nan
+[863] Play surah from the start
+  = Kunna sura daga farko
+[864] Playback position
+  = Matsayin da aka kai a karatun
+[865] Playback speed
+  = Saurin kunnawa
+[866] Point at something with more detail, then at the sky
+  = Nuna wani abu mai ƙarin cikakkun bayanai, sannan ku nuna sama
+[869] Prayed
+  = An yi
+[871] Prayer
+  = Salla
+[872] Prayer Countdown
+  = Ƙirgar Lokacin Salla
+[883] Preset
+  = Tsari
+[884] Preview Urooj chime
+  = Saurari ƙarar Urooj
+[885] Previous page
+  = Shafi na baya
+[886] Previous phrase
+  = Kalma ta baya
+[887] Prices couldn't be loaded right now. Check your connection, then try again.
+  = Ba a iya loda farashi a yanzu ba. Duba haɗinku, sannan ku sake gwadawa.
+[888] Purchases couldn't be restored. Please try again.
+  = Ba a iya dawo da sayayya ba. Don Allah a sake gwadawa.
+[889] Purchases need the Google Play Store.
+  = Sayayya na buƙatar Google Play Store.
+[890] Qalqalah
+  = Qalqala
+[892] Quit
+  = Fita
+[893] Ramadan · this month
+  = Ramadan · wannan watan
+[894] Reading options
+  = Zaɓuɓɓukan karatu
+[895] Reading timetable…
+  = Ana karanta jadawali…
+[897] Reciters and saved surahs
+  = Masu karatu da surorin da aka ajiye
+[898] Reminder before
+  = Tunatarwa kafin
+[899] Reminders
+  = Tunatarwa
+[901] Remove
+  = Cire
+[902] Remove masjid
+  = Cire masallaci
+[903] Remove timetable
+  = Cire jadawali
+[904] Replace recording…
+  = Maye gurbin naɗi…
+[905] Report a problem
+  = Ba da rahoton matsala
+[906] Report an error
+  = Ba da rahoton kuskure
+[907] Reset
+  = Sake saita
+[908] Reset all
+  = Sake saita duka
+[909] Reset the count?
+  = A sake saita ƙirgar?
+[910] Reset the counter?
+  = A sake saita mai ƙirga?
+[911] Restore purchases
+  = Dawo da sayayya
+[912] Results
+  = Sakamako
+[913] Rhumb line: %@
+  = Layin rumb: %@
+[914] Right %lld°
+  = Dama %lld°
+[915] Rings even when your phone is on silent.
+  = Tana ƙara ko da waya tana kan shiru.
+[916] Rounds: %@
+  = Zagaye: %@
+[917] Rounds: %lld
+  = Zagaye: %lld
+[918] Salat al-Layl
+  = Salatul Laili
+[919] Save
+  = Ajiye
+[920] Save for offline listening
+  = Ajiye don sauraro ba tare da intanet ba
+[921] Saved for offline listening
+  = An ajiye don sauraro ba tare da intanet ba
+[922] Saved surahs: %lld
+  = Surorin da aka ajiye: %lld
+[923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
+  = Yi sikan ko ɗauki hoton jadawalin masallacin na wata-wata, ko zaɓi PDF ɗinsa ko hoton allo. Urooj tana karanta shi a kan na'urarku kuma tana cike kiran salla da ikamar kowace rana don ku duba.
+[924] Scan with camera
+  = Yi sikan da kyamara
+[925] Scanned timetable
+  = Jadawalin da aka yi sikan
+[926] Searching Apple Maps…
+  = Ana bincike a Apple Maps…
+[927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
+  = Duba yadda kowace kalma ke haskakawa yayin da ake karanta ta, kuma taɓa kalma don kunnawa daga nan, a karatuttukan da ke da lokutan kalmomi. Dukkan karatuttuka da haskaka ayoyi za su ci gaba da kasancewa kyauta ga kowa.
+[929] Selected
+  = Zaɓaɓɓe
+[930] Separate alert for %@
+  = Faɗakarwa ta daban don %@
+[931] Set %@ as home
+  = Saita %@ a matsayin gida
+[932] Set regular times
+  = Saita lokuta na yau da kullum
+[933] Settings…
+  = Saituna…
+[935] Share with others at this masjid
+  = Raba da sauran masu salla a wannan masallaci
+[936] Shared by the community
+  = Al'umma ce ta raba
+[937] Shared times need their iCloud indexes set up (see README, Community-shared masjid times).
+  = Lokutan da aka raba suna buƙatar a saita iCloud indexes ɗinsu (duba README, Community-shared masjid times).
+[938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
+  = Matsar da kowane lokaci har zuwa minti 30, misali don ya dace da jadawalin masallacinku.
+[939] Show beyond
+  = Nuna idan nisa ya wuce
+[940] Show translation
+  = Nuna fassara
+[941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
+  = Ana nunawa a ƙarƙashin salloli biyar a bibiya. Ana adana shi a wannan na'urar da kuma a ajiyarta ta baya, idan akwai.
+[942] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island each time you open Urooj. To start it automatically, add “Start Prayer Countdown” to a Shortcuts automation.
+  = Yana nuna ƙirgar lokaci zuwa salla ta gaba a Allon Kulle da kuma a Dynamic Island duk lokacin da kuka buɗe Urooj. Don fara shi kai tsaye, ƙara “Fara Ƙirgar Lokacin Salla” a cikin wani automation na Shortcuts.
+[943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
+  = Yana nuna ƙirgar lokaci zuwa salla ta gaba a Allon Kulle da kuma a Dynamic Island.
+[945] Sign in to iCloud in Settings to share times.
+  = Shiga iCloud a Settings don raba lokuta.
+[946] Since %@
+  = Tun %@
+[949] Sky
+  = Sama
+[950] Sky, Minimal and Calligraphic designs for the widgets.
+  = Zane-zanen Sama, Sauƙi da Rubutun Larabci na widget.
+[951] Smaller Arabic text
+  = Rage girman rubutun Larabci
+[952] Snooze 5 min
+  = Jinkirta minti 5
+[953] Some
+  = Wasu
+[955] Sound
+  = Sauti
+[956] Start
+  = Farawa
+[957] Start Prayer Countdown
+  = Fara Ƙirgar Lokacin Salla
+[958] Start counting
+  = Fara ƙirga
+[959] Start excused days
+  = Fara kwanakin uzuri
+[961] Startup
+  = Kunnawa
+[962] Statistics
+  = Ƙididdiga
+[963] Stop
+  = Tsayar
+[964] Stop following the calendar link
+  = Daina bin mahaɗin kalanda
+[968] Subscribe
+  = Yi rijista
+[969] Subscribe to the masjid's calendar link
+  = Yi rijista da mahaɗin kalandar masallacin
+[970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
+  = Rijistar shekara-shekara tana sabunta kanta kowace shekara har sai an soke ta. Kuna iya soke ta a kowane lokaci a saitunan asusunku na App Store.
+[971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
+  = Rijistar shekara-shekara tana sabunta kanta kowace shekara har sai an soke ta. Kuna iya soke ta a kowane lokaci a saitunan asusunku na Google Play.
+[972] Suggest this topic
+  = Ba da shawarar wannan batu
+[973] Sun Height
+  = Tsayin Rana
+[974] Sun at noon
+  = Rana a tsakiyar yini
+[975] Sun data unavailable
+  = Bayanan rana ba sa samuwa
+[976] Sun down
+  = Rana ta faɗi
+[977] Sun now
+  = Rana yanzu
+[978] Sun path · %@
+  = Hanyar rana · %@
+[980] Sun's angle below the horizon
+  = Kusurwar rana a ƙasa da bakin sararin sama
+[981] Sun's path, hourly
+  = Hanyar rana, kowace awa
+[982] Sunnah prayers
+  = Sallolin sunna
+[986] Support Urooj
+  = Tallafa wa Urooj
+[987] Supporter
+  = Mai tallafi
+[988] Supporter Family · yearly
+  = Mai tallafi na Iyali · na shekara
+[989] Supporter extras
+  = Ƙarin abubuwan Mai tallafi
+[990] Supporter · yearly
+  = Mai tallafi · na shekara
+[993] Switch
+  = Koma
+[994] Switch to %@ defaults?
+  = Koma zuwa saitunan asali na %@?
+[995] Sync to Apple Watch now
+  = Daidaita da Apple Watch yanzu
+[996] System default
+  = Na tsarin na'ura
+[998] Tajweed colour key
+  = Bayanin launukan tajwidi
+[999] Tajweed colours
+  = Launukan tajwidi
+[1001] Tap an extra to try it for 30 seconds.
+  = Taɓa wani ƙari don gwada shi na daƙiƙa 30.
+[1002] Tap anywhere to count
+  = Taɓa ko'ina don ƙirga
+[1004] Target
+  = Manufa
+[1005] Tasbeeh
+  = Tasbihi
+[1006] Tasbeeh · %lld
+  = Tasbihi · %lld
+[1007] Tasbih al-Zahraʾ
+  = Tasbihin Zahara
+[1008] Tells you the next prayer and how long until it.
+  = Yana gaya muku salla ta gaba da sauran lokacin da ya rage kafin ta.
+[1009] Tells you today's time for a prayer.
+  = Yana gaya muku lokacin wata salla a yau.
+[1010] Terms of Use
+  = Sharuɗɗan Amfani
+[1011] Text size
+  = Girman rubutu
+[1012] Thank you for supporting Urooj.
+  = Mun gode da tallafa wa Urooj.
+[1013] Thank you. Your timetable is now shared with others at this masjid.
+  = Mun gode. Yanzu an raba jadawalinku da sauran masu salla a wannan masallaci.
+[1014] Thanks for confirming.
+  = Mun gode da tabbatarwa.
+[1015] Thanks. Times with several reports are hidden from others.
+  = Mun gode. Lokutan da aka yi rahotanni da yawa a kansu ana ɓoye su daga wasu.
+[1016] That audio file is empty.
+  = Wannan fayil ɗin sauti babu komai a cikinsa.
+[1017] That calendar isn't available over a secure (https) connection, which Apple requires.
+  = Wannan kalanda ba ta samuwa ta hanyar haɗi mai tsaro (https), wanda Apple ke buƙata.
+[1018] That doesn't look like a calendar link. It should start with webcal:// or https://.
+  = Wannan bai yi kama da mahaɗin kalanda ba. Ya kamata ya fara da webcal:// ko https://.
+[1019] That file could not be read as audio. Try an MP3, M4A, WAV or AIFF file.
+  = Ba a iya karanta wannan fayil a matsayin sauti ba. Gwada fayil na MP3, M4A, WAV ko AIFF.
+[1020] That file couldn't be opened as an image or PDF.
+  = Ba a iya buɗe wannan fayil a matsayin hoto ko PDF ba.
+[1021] That link didn't return a calendar.
+  = Wannan mahaɗi bai kawo kalanda ba.
+[1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
+  = Ba a iya isa ga App Store a yanzu ba, don haka ba za a iya nuna tsare-tsaren ba. Duk abin da ke sama shi ne abin da tallafi ya ƙunsa.
+[1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
+  = Shafukan mushafin Madina sun fito ne daga King Fahd Glorious Qur'an Printing Complex, wanda ke barin kowa ya yi amfani da su kyauta.
+[1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
+  = Saman allon Yau yana bin ainihin tsayin rana a inda kuke, minti bayan minti.
+[1028] The ayah timings couldn't be loaded.
+  = An kasa loda lokutan ayoyi.
+[1030] The camera view stopped: %@
+  = Hoton kyamara ya tsaya: %@
+[1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
+  = Shiyyar hanya mafi gajarta a saman Duniya zuwa Ka'aba.
+[1033] The evening before
+  = Maraicen jajibiri
+[1037] The middle of the night is at %@.
+  = Tsakar dare ƙarfe %@.
+[1038] The next iqamah at your masjid, from Masjidbox.
+  = Ikama ta gaba a masallacinku, daga Masjidbox.
+[1039] The next prayer with a live countdown.
+  = Salla ta gaba tare da ƙirgar lokaci kai tsaye.
+[1040] The purchase couldn't be completed. Please try again.
+  = Ba a iya kammala sayayyar ba. Don Allah a sake gwadawa.
+[1041] The purchase didn't go through. Please try again.
+  = Sayayyar ba ta yi nasara ba. Don Allah a sake gwadawa.
+[1042] The sun's path in the sky
+  = Hanyar rana a sararin sama
+[1044] The text could not be loaded.
+  = Ba a iya ɗora rubutun ba.
+[1045] The timetable has run out. Add the new month's.
+  = Jadawalin ya ƙare. Ƙara na sabon wata.
+[1046] The translation couldn't be saved on this device.
+  = An kasa ajiye fassarar a kan wannan na'ura.
+[1047] Then %@ at %@
+  = Sannan %1$@ ƙarfe %2$@
+[1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
+  = Babu hoto ko tebur a allon kwafi. Kwafi jadawali daga shafin yanar gizo ko hoton allo tukuna.
+[1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
+  = Waɗannan kwanakin sun wuce ko sun fi wata biyu nan gaba, don haka ba za a ajiye su ba. Duba watan da shekarar.
+[1054] These may not answer your question exactly; the guides may not cover it yet.
+  = Waɗannan ƙila ba su amsa tambayarku daidai ba; ƙila jagororin ba su tattauna ta ba tukuna.
+[1055] They're right
+  = Daidai suke
+[1056] Third testimony
+  = Shahada ta uku
+[1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
+  = Wannan yana canza hanyar lissafi da lokutan da ake nunawa. Ana ajiye gyare-gyaren mintunanku.
+[1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
+  = Wannan yana canza hanyar lissafi da lokutan da ake nunawa. Ana ajiye gyare-gyaren lokutanku.
+[1059] This device can't show the camera view.
+  = Wannan na'ura ba za ta iya nuna hoton kyamara ba.
+[1060] This guide doesn't record a %@ position on this.
+  = Wannan jagora bai rubuta ra'ayin mazhabar %@ a kan wannan ba.
+[1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
+  = Wannan kyauta ce ta zaɓi ga mai haɓaka manhajar saboda aikinsa. Ba sadaka ba ce, kuma ba zakka ba ce.
+[1062] This is an optional gift to the developer for his work. It is not zakat.
+  = Wannan kyauta ce ta zaɓi ga mai haɓaka manhajar saboda aikinsa. Ba zakka ba ce.
+[1063] This is my masjid
+  = Wannan ne masallacina
+[1064] This masjid is no longer on Masjidbox.
+  = Wannan masallaci ba ya kan Masjidbox yanzu.
+[1065] This month
+  = Wannan watan
+[1066] This translation couldn't be verified, so it isn't shown.
+  = An kasa tabbatar da wannan fassarar, don haka ba a nuna ta ba.
+[1067] This year
+  = Wannan shekarar
+[1068] Three more designs for the Home Screen widgets.
+  = Ƙarin zane-zane uku don widget na Allon Gida.
+[1069] Time
+  = Lokaci
+[1071] Times are wrong
+  = Lokutan ba daidai ba ne
+[1072] Times from Masjidbox
+  = Lokuta daga Masjidbox
+[1074] Times shared
+  = Lokutan da aka raba
+[1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
+  = Lokutan da sauran masu amfani da Urooj suka raba za su bayyana a nan da zarar an kunna rabawar al'umma a wannan sigar.
+[1076] Times unavailable
+  = Lokuta ba sa samuwa
+[1077] Times until
+  = Lokuta har zuwa
+[1078] Times: Masjidbox
+  = Lokuta: Masjidbox
+[1079] Timetable until %@
+  = Jadawali har zuwa %@
+[1080] Tips unlock nothing; they are simply thanks.
+  = Tukwici ba ya buɗe komai; godiya ce kawai.
+[1082] Today's Prayers
+  = Sallolin Yau
+[1083] Today's date in the Islamic calendar.
+  = Kwanan watan yau a kalandar Musulunci.
+[1084] Today's sky follows the real sun where you are, minute by minute.
+  = Saman Yau yana bin ainihin rana a inda kuke, minti bayan minti.
+[1085] Today's total is kept.
+  = Za a ajiye jimillar yau.
+[1086] Today, %@
+  = Yau, %@
+[1087] Today: %@
+  = Yau: %@
+[1089] Today: %lld
+  = Yau: %lld
+[1090] Tomorrow is an excused day, so the alarm won't ring.
+  = Gobe ranar uzuri ce, don haka ƙararrawa ba za ta yi ƙara ba.
+[1091] Tomorrow, %@
+  = Gobe, %@
+[1093] Tonight's moon and how much of it is lit.
+  = Watan daren yau da yawan hasken da ke kansa.
+[1094] Top: adhan · bottom: iqamah.
+  = Sama: kiran salla · ƙasa: ikama.
+[1095] Total
+  = Jimilla
+[1096] Tracking is limited
+  = Bibiya tana da iyaka
+[1098] Translator's notes
+  = Bayanan mai fassara
+[1099] Travel
+  = Tafiya
+[1100] Travel notice
+  = Sanarwar tafiya
+[1101] Turn left %lld°
+  = Juya hagu %lld°
+[1102] Turn right %lld°
+  = Juya dama %lld°
+[1106] Urooj chime
+  = Ƙarar Urooj
+[1107] Urooj guides: topic suggestion
+  = Jagororin Urooj: shawarar batu
+[1108] Urooj is free, with no ads, ever, and everything that helps you pray stays free. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj kyauta ce, ba talla, har abada, kuma duk abin da ke taimaka muku yin salla zai ci gaba da zama kyauta. Idan tana amfanar ku, za ku iya tallafa wa ci gabanta, ku sami wasu ƙarin abubuwa a matsayin godiya.
+[1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
+  = Urooj ta haɗa kowane ginshiƙi da salla ta hanyar kwatanta shi da lokutan da aka lissafa. Canza duk wanda ya yi kama da ba daidai ba.
+[1114] Use
+  = Yi amfani
+[1115] Use My Location
+  = Yi amfani da wurina
+[1116] Use my current location
+  = Yi amfani da wurin da nake yanzu
+[1117] Use this masjid's adhan times  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Yi amfani da lokutan kiran salla na wannan masallaci
+[1118] Use times
+  = Yi amfani da lokutan
+[1119] Use watch location
+  = Yi amfani da wurin agogo
+[1121] Used on days the timetable doesn't cover.
+  = Ana amfani da shi a kwanakin da jadawalin bai ƙunsa ba.
+[1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.
+  = Ana amfani da arewar maganadisu saboda wuri ba ya samuwa; shiyyar na iya kaucewa da ƴan digiri.
+[1124] Uthmani
+  = Uthmani
+[1125] Uthmani with tajweed
+  = Uthmani tare da launukan tajwidi
+[1126] Version
+  = Siga
+[1127] Wake me
+  = Tashe ni
+[1128] Wake-up alarm
+  = Ƙararrawar tashi
+[1129] What supporting includes
+  = Abin da tallafi ya ƙunsa
+[1130] When the sun doesn't rise or set
+  = Idan rana ba ta fitowa ko ba ta faɗuwa
+[1131] Where do you pray?
+  = A ina kuke salla?
+[1132] White
+  = Fari
+[1133] Why another prayer app?
+  = Me ya sa aka yi wata manhajar salla?
+[1134] Why “Urooj”?
+  = Me ya sa “Urooj”?
+[1135] Widget designs
+  = Zane-zanen widget
+[1136] Widget style
+  = Salon widget
+[1137] Widgets & Apple Watch
+  = Widget da Apple Watch
+[1138] Widgets & complications
+  = Widget da complications
+[1139] Word-by-word highlighting
+  = Haskaka kalma bayan kalma
+[1140] Word-by-word highlighting is a Supporter extra.
+  = Haskaka kalma bayan kalma ƙarin fasali ne na masu tallafi.
+[1143] Wrong masjid
+  = Masallacin ba daidai ba
+[1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
+  = Ana kunna rikodin tarawihi na 1425 na Yasser al-Dosari daga sabar yaldosry.com (media.altilawat.com) a irin wannan hanya.
+[1145] Year
+  = Shekara
+[1146] Year overview
+  = Taƙaitaccen shekara
+[1147] You can choose your own adhan recording in Settings › Notifications.
+  = Kuna iya zaɓar kiran sallar da kuka naɗa a Saituna › Sanarwa.
+[1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
+  = Kuna iya rubuta wannan salla bayan %@
+[1149] You can suggest it as a topic for a future update.
+  = Kuna iya ba da shawarar sa a matsayin batu don sabuntawa mai zuwa.
+[1150] You're a Supporter
+  = Kun zama Mai tallafi
+[1151] You're travelling
+  = Kuna tafiya
+[1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
+  = Launcher ɗinku na iya ɗaukar ɗan lokaci kafin ya nuna sabuwar alamar. Idan Urooj ta ɓace daga allon gidanku, ku sake ƙara ta daga jerin manhajoji.
+[1153] Your location
+  = Wurinku
+[1154] Your location could not be found right now. Try again, or choose a city.
+  = Ba a iya gano wurinku a yanzu ba. Sake gwadawa, ko zaɓi birni.
+[1155] Your purchase is pending. The extras unlock as soon as it's complete.
+  = Sayayyarku tana jira. Ƙarin abubuwan za su buɗe da zarar ta kammala.
+[1156] Your purchase is waiting for approval. The extras unlock as soon as it's approved.
+  = Sayayyarku tana jiran amincewa. Ƙarin abubuwan za su buɗe da zarar an amince da ita.
+[1157] Your purchases have been restored.
+  = An dawo da sayayyarku.
+[1159] e.g. women's entrance, parking
+  = misali, ƙofar mata, wurin ajiye mota
+[1160] from %@
+  = daga %@
+[1161] full darkness %@
+  = cikakken duhu %@
+[1162] of %@
+  = cikin %@
+[1163] of %lld
+  = cikin %lld
+[1165] webcal:// or https:// link
+  = mahaɗin webcal:// ko https://
+[1166] ×%@
+  = ×%@
+[1167] ×%lld
+  = ×%lld
+[1168] “Leave for the masjid” reminders
+  = Tunatarwar “Tafi masallaci”
+[1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
+  = ★ yana nuna masallacinku: lokutan ikamarsa suna bayyana a Yau kuma su ne ke tafiyar da tunatarwar “lokacin fita”.

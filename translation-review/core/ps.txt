@@ -1,0 +1,564 @@
+# Pashto
+[3] %.2f× height (Asr at %.2f×)
+  = ‏%1$.2f× لوړوالی (مازدیګر په %2$.2f× کې)
+[5] %@ Asr
+  = مازدیګر (%@)
+[16] %lld prayers · %lld fasts
+  = لمونځونه: %lld · روژې: %lld
+[22] A precaution before Fajr
+  = له سهار مخکې احتیاط
+[25] Add missed prayers from my tracker (%lld)
+  = زما له ثبتوونکي پاتې شوي لمونځونه ورزیات کړئ (%lld)
+[27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
+  = هغه لمونځونه چې په ثبتوونکي کې د پاتې شوو په توګه نښه شوي، تر پرون پورې ورزیاتوي. هر یو یوازې یو ځل ورزیاتېږي.
+[29] After Maghrib
+  = له ماښام وروسته
+[32] Approaching Dhuhr
+  = ماسپښین نږدې دی
+[34] Asr
+  = مازدیګر
+[35] Asr (prime time)
+  = مازدیګر (د فضیلت وخت)
+[36] Asr time
+  = د مازدیګر وخت
+[75] Daylight
+  = د ورځې اوږدوالی
+[80] Dhuhr
+  = ماسپښین
+[81] Didn't fast
+  = روژه نه ده نیول شوې
+[82] Differences between schools
+  = د مذهبونو ترمنځ توپیرونه
+[86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
+  = د ورځې د تېرولو لپاره پر ډایل کش کړئ. ټکي هر لمونځ د لمر پر لاره په خپل ځای ښيي؛ څوکه یې د لمر تر ټولو لوړه نقطه (عروج) ده، او ماسپښین سمدستي له هغې وروسته پیلېږي.
+[96] Excused (to make up)
+  = عذر (قضا راوړل پکار دي)
+[97] Fajr
+  = سهار
+[98] Fajr 15°, Isha 15°
+  = سهار ۱۵°، ماسخوتن ۱۵°
+[99] Fajr 16°, Isha 14°, Maghrib 4°
+  = سهار ۱۶°، ماسخوتن ۱۴°، ماښام ۴°
+[100] Fajr 17.7°, Isha 14°, Maghrib 4.5°
+  = سهار ۱۷٫۷°، ماسخوتن ۱۴°، ماښام ۴٫۵°
+[101] Fajr 18.2°, Isha 18.2°
+  = سهار ۱۸٫۲°، ماسخوتن ۱۸٫۲°
+[102] Fajr 18.5°, Isha 90 min after Maghrib
+  = سهار ۱۸٫۵°، ماسخوتن له ماښام ۹۰ دقیقې وروسته
+[103] Fajr 18°, Isha 17.5°
+  = سهار ۱۸°، ماسخوتن ۱۷٫۵°
+[104] Fajr 18°, Isha 17°
+  = سهار ۱۸°، ماسخوتن ۱۷°
+[105] Fajr 18°, Isha 17°, Diyanet offsets
+  = سهار ۱۸°، ماسخوتن ۱۷°، د دیانت سمونونه
+[106] Fajr 18°, Isha 18°
+  = سهار ۱۸°، ماسخوتن ۱۸°
+[107] Fajr 18°, Isha 18°, seasonal adjustment
+  = سهار ۱۸°، ماسخوتن ۱۸°، موسمي سمون
+[108] Fajr 18°, Isha 90 min after Maghrib
+  = سهار ۱۸°، ماسخوتن له ماښام ۹۰ دقیقې وروسته
+[109] Fajr 18°, Maghrib 4.5°
+  = سهار ۱۸°، ماښام ۴٫۵°
+[110] Fajr 19.5°, Isha 17.5°
+  = سهار ۱۹٫۵°، ماسخوتن ۱۷٫۵°
+[111] Fajr 20°, Isha 18°
+  = سهار ۲۰°، ماسخوتن ۱۸°
+[112] Fajr and Isha never cross the midpoint of the night
+  = سهار د شپې له نیمایي مخکې نه، ماسخوتن تر هغې وروسته نه
+[113] Fajr angle
+  = د سهار زاویه
+[114] Fajr ends at sunrise
+  = د سهار وخت په لمر ختلو پای ته رسېږي
+[115] Fajr no earlier than the last seventh; Isha no later than the first seventh
+  = سهار د شپې له وروستۍ اوومې برخې مخکې نه؛ ماسخوتن د شپې له لومړۍ اوومې برخې وروسته نه
+[116] Fajr precaution
+  = د سهار احتیاطي ځنډ
+[117] Fajr time
+  = د سهار وخت
+[119] Fasted
+  = روژه نیول شوې
+[120] Fasts
+  = روژې
+[121] Fasts to make up
+  = قضا روژې
+[123] First day of fasting
+  = د روژې لومړۍ ورځ
+[126] First third of the night
+  = د شپې لومړۍ دریمه برخه
+[136] Hijri date changes at Maghrib
+  = هجري نېټه په ماښام بدلېږي
+[140] Iftar
+  = افطار
+[142] Imsak
+  = امساک
+[146] Isha
+  = ماسخوتن
+[147] Isha angle
+  = د ماسخوتن زاویه
+[148] Isha time
+  = د ماسخوتن وخت
+[150] Islamic midnight
+  = شرعي نیمه شپه
+[155] Jumuʿah
+  = جمعه
+[159] Keep count of prayers and fasts owed from the past.
+  = د تېر وخت د پور لمونځونو او روژو شمېر وساتئ.
+[168] Last third of the night
+  = د شپې وروستۍ دریمه برخه
+[170] Loading the Quran…
+  = قرآن پورته کېږي…
+[173] Maghrib
+  = ماښام
+[174] Maghrib angle
+  = د ماښام زاویه
+[175] Maghrib time
+  = د ماښام وخت
+[176] Make-up prayers
+  = قضا لمونځونه
+[194] Midnight sun: the sun doesn't set
+  = د نیمې شپې لمر: لمر نه لوېږي
+[195] Minutes after Maghrib
+  = له ماښام وروسته دقیقې
+[196] Minutes after sunset
+  = له لمر لوېدو وروسته دقیقې
+[197] Missed
+  = پاتې شوی
+[198] Missed, no make-up owed
+  = پاتې شوی، قضا نه لري
+[203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
+  = نښه پر ډایل وخوځوئ چې وګورئ لمر په هره شېبه کې چېرته دی. څوکه یې د لمر تر ټولو لوړه نقطه (عروج) ده؛ ماسپښین سمدستي له هغې وروسته پیلېږي.
+[211] Nearest day with a sunrise and sunset
+  = تر ټولو نږدې ورځ چې لمر پکې راخېژي او لوېږي
+[217] Night portion derived from the twilight angle (angle ÷ 60)
+  = د شپې برخه د شفق له زاویې څخه (زاویه ÷ ۶۰)
+[218] Night · Isha time
+  = شپه · د ماسخوتن وخت
+[219] No ads, now or ever. No account is needed, and your prayer times are worked out on your device.
+  = هېڅ اعلان نشته، نه اوس او نه هېڅکله. اکاونټ ته اړتیا نشته، او ستاسو د لمانځه وختونه ستاسو په وسیله محاسبه کېږي.
+[220] No particular school
+  = کوم ځانګړی مذهب نه
+[221] Noon shadow
+  = د غرمې سیوری
+[226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
+  = له سپینو ورځو (الأيام البيض) څخه یوه، چې روژه نیول پکې مستحب دي
+[228] One-seventh above 48°, middle of the night below
+  = له ۴۸° پورته د شپې اوومه برخه، تر هغې لاندې د شپې نیمایي
+[229] One-seventh of the night
+  = د شپې اوومه برخه
+[238] Prayed late (qadaʾ)
+  = قضایي ادا شو
+[239] Prayed on time
+  = په خپل وخت ادا شو
+[244] Prayer times
+  = د لمانځه وختونه
+[251] Qibla
+  = قبله
+[252] Quran
+  = قرآن
+[253] Quran text
+  = د قرآن متن
+[261] Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.
+  = تلاوتونه له mp3quran.net څخه دي، چې هر چا ته اجازه ورکوي خپل ثبتونه شریک کړي. Urooj یې پرته له بدلون غږوي.
+[263] Recommended fast
+  = مستحب روژه
+[264] Recommended fast before ʿAshura
+  = له عاشورا مخکې مستحب روژه
+[265] Recommended fast for non-pilgrims
+  = د هغو لپاره مستحب روژه چې په حج کې نه دي
+[275] Salafi (Ahl al-Hadith)
+  = سلفي (اهل حديث)
+[277] School (madhhab)
+  = فقهي مذهب
+[285] Shadow = 2× object (later Asr)
+  = سیوری = ۲× د شي اوږدوالی (وروسته مازدیګر)
+[287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
+  = شافعي، مالکي، حنبلي: سیوری = ۱× د شي اوږدوالی
+[293] Show Asr (prime time)
+  = مازدیګر (د فضیلت وخت) وښایئ
+[294] Show Isha
+  = ماسخوتن وښایئ
+[300] Suhoor ends
+  = د پېشمنۍ پای
+[301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
+  = پېشمنی د سهار په وخت پای ته رسېږي او افطار د ماښام په وخت دی، ستاسو د محاسبې د تنظیماتو له مخې. د رمضان پیل او پای د هجري کلیزې تابع دي؛ په تنظیماتو کې یې د خپلې ټولنې د سپوږمۍ لیدو سره برابره کړئ.
+[305] Sun at its zenith (zawāl)
+  = لمر په خپله تر ټولو لوړه نقطه کې (زوال)
+[311] Sunrise
+  = لمر ختل
+[312] Sunset
+  = لمر لوېدل
+[317] Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.
+  = د تراویح ثبتونه له QuranicAudio.com (Quran Foundation) څخه دي. Urooj یې پرته له بدلون غږوي.
+[321] The Quran text could not be loaded.
+  = د قرآن متن پورته نه شو.
+[327] The method's conventional Isha angle
+  = د دې طریقې د ماسخوتن دودیزه زاویه
+[338] Tradition
+  = مذهب
+[341] Translations download from QuranEnc.com exactly as published. QuranEnc sees the request like any website visit; Urooj adds nothing about you.
+  = ژباړې له QuranEnc.com څخه کټ مټ هماغسې ډاونلوډ کېږي لکه څنګه چې خپرې شوې دي. QuranEnc دا غوښتنه د هرې وېبپاڼې د لیدنې په څېر ګوري؛ Urooj ستاسو په اړه هېڅ نه ورزیاتوي.
+[344] Twilight angle
+  = د شفق زاویه
+[347] Until shortly before Dhuhr
+  = د ماسپښین تر لږ مخکې پورې
+[360] What the schools say
+  = د مذهبونو نظرونه
+[361] Which school (madhhab) do you follow?
+  = تاسې د کوم فقهي مذهب پیروي کوئ؟
+[362] Which tradition do you follow?
+  = تاسو د کوم مذهب پیروي کوئ؟
+[363] Witr
+  = وتر
+[364] Witr is listed for those who make it up; schools differ on whether it is required.
+  = وتر د هغو لپاره لیکل شوی چې قضا یې راوړي؛ د هغه په واجب کېدو کې مذهبونه اختلاف لري.
+[365] Wudu and Tayammum
+  = اودس او تیمم
+[366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
+  = د یاسر الدوسري د ۱۴۲۵ کال د تراویح ثبتونه د %@ په اجازه وړاندې شوي دي. Urooj یې پرته له بدلون غږوي.
+[367] You are facing the Qibla
+  = ستاسو مخ قبلې ته دی
+[369] Your own Fajr, Isha and Maghrib settings
+  = د سهار، ماسخوتن او ماښام لپاره ستاسو خپل تنظیمات
+[370] Your school
+  = ستاسې مذهب
+[371] Zenith
+  = د لمر تر ټولو لوړه نقطه
+[389] %@ after sunrise
+  = له لمر ختلو %@ وروسته
+[390] %@ before Fajr
+  = له سهار %@ مخکې
+[400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = ‏%@. له ۴۸° عرض البلد پورته، په اوړي کې شفق ټوله شپه پاتې کېدای شي؛ د لوړ عرض البلد قاعده د سهار او ماسخوتن وختونه معقول ساتي.
+[402] %@: %@ (Fajr %@, sunrise %@)
+  = ‏%@: %@ (سهار %@، لمر ختل %@)
+[413] %lld min after Fajr begins
+  = د سهار له ننوتلو %lld دقیقې وروسته
+[414] %lld min after Maghrib
+  = له ماښام %lld دقیقې وروسته
+[415] %lld min after sunrise
+  = له لمر ختلو %lld دقیقې وروسته
+[416] %lld min after sunset
+  = له لمر لوېدو %lld دقیقې وروسته
+[417] %lld min before Fajr
+  = له سهار %lld دقیقې مخکې
+[418] %lld min before sunrise
+  = له لمر ختلو %lld دقیقې مخکې
+[422] %lld on time, %lld late, %lld missed
+  = ‏%lld په وخت، %lld قضایي، %lld پاتې شوي
+[429] (estimated: twilight lasts all night)
+  = (اټکل: شفق ټوله شپه دوام کوي)
+[443] A precaution before dawn for fasting, not a ruling.
+  = د روژې لپاره له سهار مخکې یو احتیاط، نه حکم.
+[444] A real alarm each morning that moves with the time of Fajr.
+  = هر سهار یو رښتینی الارم چې د سهار له وخت سره بدلېږي.
+[445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
+  = یو رښتینی الارم چې هره ورځ د سهار له وخت سره بدلېږي. د الارم په غږ غږېږي، حتی کله چې مو تلیفون چوپ وي.
+[448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = له %2$@ څخه نږدې %1$@ کیلومتره. دا چې په سفر کې لمونځونه لنډ یا یوځای شي او څنګه، د فقهي مذهبونو ترمنځ توپیر لري؛ د خپل مذهب پیروي وکړئ یا له خپل امام څخه وپوښتئ.
+[449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = له کوره نږدې %@ کیلومتره. دا چې په سفر کې لمونځونه لنډ یا یوځای شي او څنګه، د فقهي مذهبونو ترمنځ توپیر لري؛ د خپل مذهب پیروي وکړئ یا له خپل امام څخه وپوښتئ.
+[451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = له ۴۸° عرض البلد پورته، په اوړي کې شفق ټوله شپه پاتې کېدای شي؛ د لوړ عرض البلد قاعده د سهار او ماسخوتن وختونه معقول ساتي.
+[453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
+  = د iPhone او Apple Watch لپاره د لمانځه دقیق وختونه، قبله او د لمانځه ثبتوونکی، چې ستاسو په وسیله محاسبه کېږي.
+[457] Add a Jumuʿah time
+  = د جمعې وخت زیات کړئ
+[469] After Fajr begins
+  = د سهار له ننوتلو وروسته
+[479] All praise is for Allah
+  = ټولې ستاینې د الله لپاره دي
+[480] Allah is greater [than what He is described as].
+  = الله لوی دی [له دې چې وصف یې وشي].
+[481] Allah is sufficient for us, and He is the best Guardian
+  = الله موږ ته بس دی، او هغه غوره کارساز دی
+[482] Allah is the Greatest
+  = الله تر ټولو لوی دی
+[483] Allahu Akbar
+  = الله اکبر
+[484] Allahumma salli ʿala Muhammadin wa āli Muhammad
+  = اللهم صل علی محمد وآل محمد
+[485] Allahumma salli ʿala Muhammadin wa ʿala āli Muhammad
+  = اللهم صل علی محمد وعلی آل محمد
+[493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
+  = ځوابونه پخپله د لارښودونو کتل شوی متن دی، چې ستاسې د مذهب نظر په کې لومړی راځي. ستاسې پوښتنې په همدې وسیله کې پاتې کېږي.
+[499] Ask a question, e.g. Does sleeping break wudu?
+  = پوښتنه ولیکئ، د بېلګې په توګه: ایا خوب اودس ماتوي؟
+[503] Asr at %.2f×
+  = مازدیګر په %.2f× کې
+[504] Asr begins at %@.
+  = د مازدیګر وخت په %@ پیلېږي.
+[507] At sunset
+  = د لمر لوېدو پر مهال
+[514] Before sunrise
+  = له لمر ختلو مخکې
+[547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
+  = پر یوې کړۍ کلیک وکړئ چې لمونځ ادا شوی په نښه کړئ، یا د «په جماعت سره»، «قضایي» یا «پاتې شوی» لپاره یې مینو پرانیزئ. Mac خپل جلا ثبت ساتي؛ له iPhone سره همغږي iCloud ته اړتیا لري، چې د پراختیاکوونکي له پیسه‌ییز غړیتوب سره راځي.
+[553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
+  = په جعفري فقه کې د لمونځونو جمع کول جایز دي؛ هر لمونځ د هغه د فضیلت په وخت کې کول غوره بلل شوي دي.
+[564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
+  = هغه لمونځونه چې په ثبتوونکي کې د پاتې شوو په توګه نښه شوي، تر پرون پورې شمېري. هر یو یو ځل ورزیاتېږي.
+[581] Dhuhr and Asr
+  = ماسپښین او مازدیګر
+[601] Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.
+  = اټکلي وختونه: په دې ورځ دلته لمر نه راخېژي یا نه لوېږي. دا د %@ وختونه دي، چې تر ټولو نږدې ورځ ده چې لمر پکې راخېژي او لوېږي.
+[603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
+  = د هر حدیث حواله د Sunnah.com پر خپله پاڼه وڅېړل شوه؛ هلته د بشپړ متن او درجې د لوستلو لپاره پر حوالې ټک وکړئ.
+[605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
+  = هره حواله د هغې پاڼې سره پرتله شوې چې لینک یې ورکوي. احکام د سید سیستاني دي؛ که تاسو د بل مرجع تقلید پیروي کوئ، د هغه احکام وګورئ.
+[610] Export Prayer Times
+  = د لمانځه وختونه صادر کړئ
+[611] Export Prayer Times to Calendar…
+  = د لمانځه وختونه کلیزې ته صادر کړئ…
+[613] Exported %lld days of prayer times
+  one: د %lld ورځې د لمانځه وختونه صادر شول
+  other: د %lld ورځو د لمانځه وختونه صادر شول
+[616] FAJR ENDS
+  = د سهار پای
+[618] Fajr 18°, Maghrib 4.5° (Sistani's office)
+  = سهار ۱۸°، ماښام ۴٫۵° (د سیستاني دفتر)
+[619] Fajr adhan
+  = د سهار اذان
+[620] Fajr began at %1$@. Sunrise is at %2$@.
+  = د سهار وخت په %1$@ پیل شو. لمر په %2$@ راخېژي.
+[621] Fajr begins at %@.
+  = د سهار وخت په %@ پیلېږي.
+[622] Fajr ends
+  = د سهار پای
+[623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
+  = سهار په لمر ختلو پای ته رسېږي. ماسپښین د مازدیګر په پیل، مازدیګر په ماښام او ماسخوتن د شپې په نیمایي پای ته رسېږي (سني)، یا لکه څنګه چې ستاسو مذهب ټاکلې وي.
+[624] Fajr sound
+  = د سهار غږ
+[625] Fajr time has ended.
+  = د سهار وخت پای ته ورسېد.
+[626] Fajr wake-up alarm
+  = د سهار د راویښولو الارم
+[627] Fasts to make up: %lld
+  = قضا روژې: %lld
+[641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
+  = د حیض یا نفاس د ورځو لپاره، کله چې لمونځ نه کېږي. دا ورځې ستاسو په پاتې شویو لمونځونو کې نه شمېرل کېږي او ستاسو پرله‌پسې لړۍ نه پرې کېږي. په همدې وسیله کې او که بک‌اپ یې وي، په هغه کې هم ساتل کېږي.
+[648] Full-width reminder banner at prayer time
+  = د لمانځه په وخت د بشپړې پلنوالي یادونې بینر
+[650] Get an alert at each prayer time, with the option to add your own adhan recording later.
+  = د هر لمانځه په وخت خبرتیا ترلاسه کړئ، او وروسته کولی شئ د اذان خپل ثبت شوی غږ زیات کړئ.
+[653] Glory be to Allah
+  = الله پاک دی
+[654] Glory be to Allah, and praise be to Him
+  = الله پاک دی، او ستاینه د هغه لپاره ده
+[655] Glory be to Allah, the Magnificent
+  = لوی الله پاک دی
+[660] Hasbunallahu wa niʿmal-wakil
+  = حسبنا الله ونعم الوکیل
+[671] I combine my prayers
+  = زه لمونځونه جمع کوم
+[672] I seek Allah's forgiveness
+  = له الله څخه بښنه غواړم
+[673] I testify that Muhammad is the Messenger of Allah.
+  = زه شاهدي ورکوم چې محمد د الله رسول دی.
+[674] I testify that there is no god but Allah.
+  = زه شاهدي ورکوم چې له الله پرته بل معبود نشته.
+[675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
+  = زه شاهدي ورکوم چې علي امیرالمؤمنین او د الله ولي دی.
+[676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
+  = ابن تیمیه، ابن باز او ابن عثیمین په دې نظر وو چې هغه لمونځ چې په قصد پرېښودل شي تر څو یې وخت ووځي، قضا نه کېږي: انسان توبه باسي او لا ډېر نفلي لمونځونه کوي. هغه لمونځ چې د خوب یا هېرولو له امله پاتې شي، قضا کېږي. یوازې هغه لمونځونه وشمېرئ چې د هغه نظر له مخې یې قضا درباندې لازمه ده چې تاسو یې پیروي کوئ.
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = په اردو کې عروج د لمر تر ټولو لوړې نقطې ته وايي. ماسپښین په زوال پیلېږي، کله چې لمر له هغې لوړې نقطې تېر شي، نو «عروج و زوال» هغې شېبې ته ویل کېږي چې د لمانځه یو وخت ټاکي. دا کلمه د پورته تګ مانا هم لري، او له معراج سره یوه رېښه لري، هغه د شپې سفر چې پکې پنځه ورځني لمونځونه فرض شول.
+[695] Isha begins after Maghrib, which today is at %@.
+  = ماسخوتن له ماښام وروسته پیلېږي، او نن ماښام په %@ دی.
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = ماسخوتن له ماښام وروسته پیلېږي، او نن ماښام په %1$@ دی. په %2$@ کې اقامت په %3$@ دی.
+[697] Isha begins at %@.
+  = د ماسخوتن وخت په %@ پیلېږي.
+[698] Isha ends at
+  = د ماسخوتن پای
+[699] Islamic midnight is at %@.
+  = شرعي نیمه شپه په %@ ده.
+[707] Jumuʿah %@
+  = جمعه %@
+[708] Jumuʿah %lld
+  = جمعه %lld
+[709] Jumuʿah and Asr
+  = جمعه او مازدیګر
+[714] La ilaha illallah
+  = لا إله إلا الله
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = لا إله إلا الله وحده لا شریک له، له الملک وله الحمد وهو علی کل شیء قدیر
+[721] Late
+  = قضایي
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = د سیمې د ساعت وختونه دي، نو کرښې د ورځې د رڼا د سپما د بدلون پر مهال ټوپ وهي. په %@° عرض البلد کې، د لوړ عرض البلد قاعده د اوړي سهار او ماسخوتن د رسېدو وړ ساتي.
+[733] Logs one of today's prayers as prayed on time.
+  = د نن له لمونځونو څخه یو په خپل وخت ادا شوی ثبتوي.
+[734] Logs the current prayer as prayed on time.
+  = اوسنی لمونځ په خپل وخت ادا شوی ثبتوي.
+[743] Maghrib and Isha
+  = ماښام او ماسخوتن
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = ډېری د لمانځه اپونه خپل لګښت د اعلانونو یا د معلوماتو د راټولولو له لارې پوره کوي. په Urooj کې دا دواړه نشته: وړیا دی، اکاونټ ته اړتیا نه لري، او ستاسو د لمانځه وختونه او ثبتوونکی ستاسو په وسیله کې ساتي. سني او شیعه مسلمانانو ته خدمت کوي، په ۳۲ ژبو کې شتون لري، او لارښودونه یې خپلې سرچینې ښيي. ملاتړي یې روان ساتي.
+[755] Marked %@ as prayed. May Allah accept it.
+  = ‏%@ ادا شوی په نښه شو. الله دې یې قبول کړي.
+[763] May Allah reward you with good
+  = الله دې تاسو ته د خیر بدله درکړي
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = طریقې د سهار او ماښام په زاویو کې توپیر لري. د خپل مرجع تقلید یا سیمه‌ییز مرکز پیروي وکړئ.
+[781] Moved to 5 minutes before sunrise
+  = له لمر ختلو ۵ دقیقې مخکې ته ولېږدول شو
+[782] Moved to 5 minutes before sunrise.
+  = له لمر ختلو ۵ دقیقې مخکې ته ولېږدول شو.
+[783] Moved to the start of Fajr.
+  = د سهار پیل ته ولېږدول شو.
+[784] Moved to when Fajr begins
+  = د سهار د ننوتلو وخت ته ولېږدول شو
+[786] My Fajr adhan recording
+  = د سهار د اذان زما ثبت شوی غږ
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = د نجف، لیوا یا تهران طریقې، د ختیځ د سرخۍ له ورکېدو وروسته ماښام، د شپې نیمایي او امساک
+[797] New day begins at Maghrib
+  = نوې ورځ له ماښام څخه پیلېږي
+[805] No make-up
+  = قضا نشته
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = د لمانځه هېڅ وخت ونه پېژندل شو. یو روښانه عکس وازمویئ چې ټول جدول پکې ښکاري.
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = د اذان یا اقامت برخه نه ده؛ مستحب ده چې له دویمې شهادت وروسته د الله د قرب په نیت وویل شي (سیستاني، Islamic Laws، مسئله ۹۰۵؛ منهاج الصالحین).
+[819] Not pronounced
+  = نه لوستل کېږي
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = اې الله، پر محمد او د محمد پر کورنۍ درود واستوه
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = د جمعې په ورځ، د جمعې لومړی وخت د ماسپښین د اقامت ځای نیسي.
+[836] On time
+  = په وخت
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = قطبي شپه: لمر نه راخېژي، یوازې په غرمه کې شفق وي
+[868] Pray before Maghrib (%@).
+  = له ماښام (%@) مخکې لمونځ وکړئ.
+[870] Prayed together
+  = جمع کړل شول
+[873] Prayer Time
+  = د لمانځه وخت
+[874] Prayer Time Ring
+  = د لمانځه د وخت کړۍ
+[875] Prayer times by the four schools' methods
+  = د څلورو مذهبونو د طریقو له مخې د لمانځه وختونه
+[876] Prayer times could not be calculated for this place and date.
+  = د دې ځای او نېټې لپاره د لمانځه وختونه محاسبه نه شول.
+[877] Prayer times provided by Masjidbox
+  = د لمانځه وختونه د Masjidbox لخوا
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = د %@ کال د لمانځه وختونه
+[879] Prayer times – %@
+  = د لمانځه وختونه – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = د لمانځه وختونه، د لمر لاره او قبله، ستاسو په Mac کې محاسبه شوي.
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = هغه لمونځونه چې په ثبتوونکي کې د «پاتې شوی، قضا نه لري» په توګه نښه شوي، دلته نه ورزیاتېږي.
+[882] Prayers on these days are not counted as missed.
+  = په دې ورځو کې لمونځونه پاتې شوي نه شمېرل کېږي.
+[891] Qibla · Makkah
+  = قبله · مکه
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = تلاوتونه له mp3quran.net څخه غږېږي، یا له هغو سورتونو چې تاسو یې له انټرنېټ پرته د اورېدو لپاره ساتئ. mp3quran.net دا غوښتنه د هرې وېبپاڼې د لیدنې په څېر ګوري؛ Urooj ستاسو په اړه هېڅ نه ورزیاتوي.
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = د ماسپښین پر وخت د ماسپښین او مازدیګر، او د ماښام پر وخت د ماښام او ماسخوتن یادونه راځي.
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = د خپلې کمرې له لارې د لمر لاره وګورئ، د کال هره ورځ وګورئ، او وګورئ چې د لمانځه وختونه د کال په اوږدو کې څنګه بدلېږي. د نن ورځې د لمر ډایل د ټولو لپاره وړیا دی.
+[934] Shadow
+  = سیوری
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = کله چې له کوره لرې یاست، په «نن» برخه کې یوه یادښت ښيي. Urooj د لمونځونو د لنډولو یا یوځای کولو په اړه حکم نه ورکوي.
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = د سیستاني امریکايي دفتر (I.M.A.M.) وايي چې څوک وغواړي، کولی شي د احتیاط په توګه د سهار لمونځ شاوخوا ۱۵ دقیقې وځنډوي.
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = سیستاني، Islamic Laws، مسئله ۹۰۴ (https://www.sistani.org/english/book/48/2228/) او منهاج الصالحین، لومړی ټوک (https://www.sistani.org/arabic/book/23720/4637/)
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = ځینې جوماتونه خپل د لمانځه وختونه د داسې کلیزې په توګه خپروي چې ګډون پکې کولی شئ؛ هغه جوماتونه چې MasjidBox کاروي، کولی شي له خپل ډشبورډ څخه یې جوړ کړي. له خپل جومات څخه لینک وغواړئ. Urooj یې د نويو وختونو لپاره په ورځ کې دوه ځله ګوري.
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = د پیل میاشت
+[965] SubhanAllah
+  = سبحان الله
+[966] SubhanAllahi wa bihamdihi
+  = سبحان الله وبحمده
+[967] SubhanAllahil-ʿAzim
+  = سبحان الله العظیم
+[979] Sun up
+  = لمر ختلی
+[983] Sunrise is at %@.
+  = لمر په %@ راخېژي.
+[984] Sunrise · %@
+  = لمر ختل · %@
+[985] Sunset is at %@.
+  = لمر په %@ لوېږي.
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = ملاتړي کولی شي د کال هره ورځ وګوري او وګوري چې د لمانځه وختونه د کال په اوږدو کې څنګه بدلېږي.
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = ملاتړي کولی شي د کمرې له لارې د لمر لاره وګوري، د کال هره ورځ وګوري، او وګوري چې د لمانځه وختونه د کال په اوږدو کې څنګه بدلېږي.
+[997] Tahajjud and Witr
+  = تهجد او وتر
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = د لمانځه د په نښه کولو لپاره پر یوې کړۍ ټک وکړئ؛ د «په جماعت سره»، «قضایي» یا «پاتې شوی» لپاره یې کېکاږئ او ونیسئ. ثبتوونکی ستاسو له Apple Watch سره همغږي کېږي.
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = د تراویح ثبتونه په همدې ډول له QuranicAudio.com (Quran Foundation) څخه غږېږي.
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = د اندو پاک متن د Ayman Siddiqui او R. Siddiqua کار دی، چې له Quranic Universal Library (Tarteel) څخه اخیستل شوی. د هغه فونټ، AlQuran IndoPak by QuranWBW، Ayman Siddiqui د Al Qalam فونټونو پر بنسټ جوړ کړی. Urooj دواړه پرته له بدلون او د ټولو لپاره وړيا ښيي.
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = نبي کریم ﷺ فرمایلي دي چې چا ته نېکي وشي او هغه نېکي کوونکي ته ووايي «الله دې تاسو ته د خیر بدله درکړي»، نو هغه یې پوره ستاینه کړې ده.
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = د قرآن متن او ژباړه کټ مټ هماغسې ښودل کېږي لکه څنګه چې خپاره شوي دي. Urooj پکې هېڅ بدلون نه راولي.
+[1029] The calendar has no prayer times Urooj could recognise.
+  = په کلیزه کې د لمانځه داسې وختونه نشته چې Urooj یې وپېژني.
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = رنګونه له عاصم څخه د حفص د روایت له مخې دي، د شاطبیه له طریقه. د مد عادي توري نه دي رنګ شوي. دا رنګونه د لوستلو د مرستې لپاره دي، له ښوونکي څخه د زده کړې ځای نه نیسي.
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = شنه کرښه د ځمکې پر کره تر ټولو لنډه لاره ده، له همدې امله پر هواره نقشه کږه ښکاري. ستاسو Mac قطب نما نه لري، نو دا سمت له قطب نما سره یا په خپل iPhone یا ساعت کې د Urooj د قبلې له پردې سره وکاروئ.
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = لارښودونه لومړی ستاسې د مذهب نظر ښيي او نور نظرونه یې لاندې راځي. د حنفي مذهب په ټاکلو سره د مازدیګر وروسته وخت هم ټاکل کېږي. تاسې کولی شئ دا هر وخت په تنظیماتو کې بدل کړئ.
+[1036] The last third of the night has begun.
+  = د شپې وروستۍ دریمه برخه پیل شوه.
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = د تجوید رنګونه له quran-tajweed (CC BY 4.0) څخه دي، چې Urooj د څو سمونونو سره له دې متن سره برابر کړي دي.
+[1048] There is no god but Allah
+  = له الله پرته بل معبود نشته
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = له یوازې الله پرته بل معبود نشته، هېڅ شریک نه لري. واکمني د هغه ده او ستاینه د هغه ده، او هغه پر هر شي قادر دی.
+[1050] There is no god but Allah.
+  = له الله پرته بل معبود نشته.
+[1051] There is no power and no strength except through Allah
+  = هېڅ ځواک او قوت نشته مګر د الله په وسیله
+[1070] Time for Fajr
+  = د سهار وخت دی
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = هغه وختونه چې د Urooj نورو کاروونکو د دې جومات لپاره شریک کړي دي. ستاسو خپل مهالوېشونه تل لومړیتوب لري. د سمو ساتلو لپاره شریک شوي وختونه تایید کړئ یا یې راپور ورکړئ.
+[1081] To make up
+  = قضا راوړل پکار دي
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = نن: %@ (سهار %@، لمر ختل %@)
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = سبا: %@ (سهار %@، لمر ختل %@)
+[1097] Traditional (rhumb line)
+  = دودیز (د ثابت لوري کرښه)
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = خپله پوښتنه په خپلو ټکو ولیکئ، او Urooj به د لارښودونو هغه برخې ومومي چې ځواب یې ورکوي، او ستاسې د مذهب نظر به لومړی ښيي. لارښودونه پخپله د ټولو لپاره وړیا پاتې کېږي.
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = خپله پوښتنه په خپلو ټکو ولیکئ، لکه «ایا خوب اودس ماتوي؟»، او Urooj به د لارښودونو هغه برخې ومومي چې ځواب یې ورکوي، او ستاسې د مذهب نظر به لومړی ښيي.
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = تر هغه چې الارمونو ته اجازه ورکړل شي، د راویښولو الارم یوه خبرتیا ده او کله چې مو تلیفون چوپ وي، نه غږېږي.
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = ‏Urooj وړیا دی او هېڅکله اعلانونه نه لري. د لمانځه لپاره هر هغه څه چې تاسې ته اړین دي، د بشپړو لارښودونو او قرآن په ګډون، د ټولو لپاره وړیا پاتې کېږي. که درته ګټور وي، کولای شئ د هغه له پراختیا ملاتړ وکړئ او د مننې په توګه یو څو اضافي شیان ترلاسه کړئ.
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = عروج د لمر تر ټولو لوړه نقطه ده. ماسپښین په زوال پیلېږي، کله چې لمر له هغې لوړې نقطې تېر شي، نو «عروج و زوال» هغې شېبې ته ویل کېږي چې د لمانځه یو وخت ټاکي. دا کلمه د پورته تګ مانا هم لري، او له معراج سره یوه رېښه لري، هغه د شپې سفر چې پکې پنځه ورځني لمونځونه فرض شول.
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = ‏Urooj د دې جومات په مهالوېش کې ورکړل شوي د اذان وختونه کاروي او پاتې وختونه محاسبه کوي. که په مهالوېش کې ورکړل شوی وخت له محاسبه شوي وخت سره ډېر توپیر ولري، نه کارول کېږي.
+[1113] Urooj · zawāl %@
+  = ‏Urooj · زوال %@
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = د سهار لپاره کارېږي کله چې سهار پر «د اذان زما ثبت شوی غږ» ټاکل شوی وي. که تاسو یو نه وي راوړی، عمومي ثبت شوی غږ کارېږي.
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = د تر ټولو نږدې ځای د لمانځه د وختونو کارول د سعودي عربستان د لویو علماوو شورا، AMJA، سید سیستاني او نورو نظر دی. د لوړو عرض البلدونو لارښود ښيي چې څوک د کومې طریقې ملاتړ کوي.
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = د لمر له موقعیت څخه ستاسو د طریقې د شفق د %@° زاویې پر بنسټ سم دستي محاسبه شوی. د نن وختونه ستاسو د لوړ عرض البلد قاعده (%@) کاروي.
+[1142] Written, but not pronounced when you read on.
+  = لیکل شوی، خو د وصل پر مهال نه لوستل کېږي.
+[1158] Zenith today %.0f°
+  = نن د لمر تر ټولو لوړه نقطه %.0f°
+[1164] twilight never ends
+  = شفق هېڅکله نه ختمېږي

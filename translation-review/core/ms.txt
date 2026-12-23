@@ -1,0 +1,563 @@
+# Malay
+[3] %.2f× height (Asr at %.2f×)
+  = %1$.2f× tinggi objek (Asar pada %2$.2f×)
+[5] %@ Asr
+  = Asar %@
+[16] %lld prayers · %lld fasts
+  = Solat: %lld · Puasa: %lld
+[22] A precaution before Fajr
+  = Langkah berhati-hati sebelum Subuh
+[25] Add missed prayers from my tracker (%lld)
+  = Tambah solat tertinggal daripada penjejak saya (%lld)
+[27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
+  = Menambah solat yang ditanda tertinggal dalam penjejak anda, sehingga semalam. Setiap satu hanya ditambah sekali.
+[29] After Maghrib
+  = Selepas Maghrib
+[32] Approaching Dhuhr
+  = Menjelang Zohor
+[34] Asr
+  = Asar
+[35] Asr (prime time)
+  = Asar (waktu afdal)
+[36] Asr time
+  = Waktu Asar
+[75] Daylight
+  = Tempoh siang
+[80] Dhuhr
+  = Zohor
+[81] Didn't fast
+  = Tidak berpuasa
+[82] Differences between schools
+  = Perbezaan antara mazhab
+[86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
+  = Seret merentasi dail untuk bergerak sepanjang hari. Titik menandakan kedudukan setiap solat pada laluan matahari; puncaknya ialah titik tertinggi matahari (urooj), dan Zohor bermula sejurus selepasnya.
+[96] Excused (to make up)
+  = Uzur (perlu diqada)
+[97] Fajr
+  = Subuh
+[98] Fajr 15°, Isha 15°
+  = Subuh 15°, Isyak 15°
+[99] Fajr 16°, Isha 14°, Maghrib 4°
+  = Subuh 16°, Isyak 14°, Maghrib 4°
+[100] Fajr 17.7°, Isha 14°, Maghrib 4.5°
+  = Subuh 17.7°, Isyak 14°, Maghrib 4.5°
+[101] Fajr 18.2°, Isha 18.2°
+  = Subuh 18.2°, Isyak 18.2°
+[102] Fajr 18.5°, Isha 90 min after Maghrib
+  = Subuh 18.5°, Isyak 90 min selepas Maghrib
+[103] Fajr 18°, Isha 17.5°
+  = Subuh 18°, Isyak 17.5°
+[104] Fajr 18°, Isha 17°
+  = Subuh 18°, Isyak 17°
+[105] Fajr 18°, Isha 17°, Diyanet offsets
+  = Subuh 18°, Isyak 17°, pelarasan Diyanet
+[106] Fajr 18°, Isha 18°
+  = Subuh 18°, Isyak 18°
+[107] Fajr 18°, Isha 18°, seasonal adjustment
+  = Subuh 18°, Isyak 18°, pelarasan bermusim
+[108] Fajr 18°, Isha 90 min after Maghrib
+  = Subuh 18°, Isyak 90 min selepas Maghrib
+[109] Fajr 18°, Maghrib 4.5°
+  = Subuh 18°, Maghrib 4.5°
+[110] Fajr 19.5°, Isha 17.5°
+  = Subuh 19.5°, Isyak 17.5°
+[111] Fajr 20°, Isha 18°
+  = Subuh 20°, Isyak 18°
+[112] Fajr and Isha never cross the midpoint of the night
+  = Subuh tidak sebelum pertengahan malam, Isyak tidak selepasnya
+[113] Fajr angle
+  = Sudut Subuh
+[114] Fajr ends at sunrise
+  = Waktu Subuh tamat ketika syuruk
+[115] Fajr no earlier than the last seventh; Isha no later than the first seventh
+  = Subuh tidak lebih awal daripada satu pertujuh malam terakhir; Isyak tidak lebih lewat daripada satu pertujuh malam pertama
+[116] Fajr precaution
+  = Langkah berhati-hati Subuh
+[117] Fajr time
+  = Waktu Subuh
+[119] Fasted
+  = Berpuasa
+[120] Fasts
+  = Puasa
+[121] Fasts to make up
+  = Puasa yang perlu diqada
+[123] First day of fasting
+  = Hari pertama berpuasa
+[126] First third of the night
+  = Sepertiga malam pertama
+[136] Hijri date changes at Maghrib
+  = Tarikh Hijrah bertukar pada waktu Maghrib
+[140] Iftar
+  = Berbuka
+[142] Imsak
+  = Imsak
+[146] Isha
+  = Isyak
+[147] Isha angle
+  = Sudut Isyak
+[148] Isha time
+  = Waktu Isyak
+[150] Islamic midnight
+  = Tengah malam syarie
+[155] Jumuʿah
+  = Jumaat
+[159] Keep count of prayers and fasts owed from the past.
+  = Simpan kiraan solat dan puasa yang tertunggak dari masa lalu.
+[168] Last third of the night
+  = Sepertiga malam terakhir
+[170] Loading the Quran…
+  = Memuatkan Al-Quran…
+[173] Maghrib
+  = Maghrib
+[174] Maghrib angle
+  = Sudut Maghrib
+[175] Maghrib time
+  = Waktu Maghrib
+[176] Make-up prayers
+  = Solat qada
+[194] Midnight sun: the sun doesn't set
+  = Matahari tengah malam: matahari tidak terbenam
+[195] Minutes after Maghrib
+  = Minit selepas Maghrib
+[196] Minutes after sunset
+  = Minit selepas matahari terbenam
+[197] Missed
+  = Tertinggal
+[198] Missed, no make-up owed
+  = Tertinggal, tidak perlu diqada
+[203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
+  = Gerakkan penuding merentasi dail untuk melihat kedudukan matahari pada bila-bila masa. Puncaknya ialah titik tertinggi matahari (urooj); Zohor bermula sejurus selepasnya.
+[211] Nearest day with a sunrise and sunset
+  = Hari terdekat apabila matahari terbit dan terbenam
+[217] Night portion derived from the twilight angle (angle ÷ 60)
+  = Bahagian malam diperoleh daripada sudut senja (sudut ÷ 60)
+[218] Night · Isha time
+  = Malam · waktu Isyak
+[219] No ads, now or ever. No account is needed, and your prayer times are worked out on your device.
+  = Tiada iklan, sekarang mahupun selama-lamanya. Tiada akaun diperlukan, dan waktu solat anda dikira pada peranti anda.
+[220] No particular school
+  = Tiada mazhab tertentu
+[221] Noon shadow
+  = Bayang tengah hari
+[226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
+  = Salah satu hari putih (Ayyamul Bidh), digalakkan berpuasa
+[228] One-seventh above 48°, middle of the night below
+  = Satu pertujuh malam di atas 48°, pertengahan malam di bawahnya
+[229] One-seventh of the night
+  = Satu pertujuh malam
+[238] Prayed late (qadaʾ)
+  = Solat diqada
+[239] Prayed on time
+  = Solat tepat pada waktunya
+[244] Prayer times
+  = Waktu solat
+[251] Qibla
+  = Kiblat
+[252] Quran
+  = Al-Quran
+[253] Quran text
+  = Teks Al-Quran
+[261] Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.
+  = Bacaan diperoleh daripada mp3quran.net, yang membenarkan sesiapa sahaja berkongsi rakamannya. Urooj memainkannya tanpa sebarang perubahan.
+[263] Recommended fast
+  = Puasa yang digalakkan
+[264] Recommended fast before ʿAshura
+  = Puasa yang digalakkan sebelum Asyura
+[265] Recommended fast for non-pilgrims
+  = Puasa yang digalakkan bagi yang tidak menunaikan haji
+[275] Salafi (Ahl al-Hadith)
+  = Salafi (Ahli Hadis)
+[277] School (madhhab)
+  = Mazhab
+[285] Shadow = 2× object (later Asr)
+  = Bayang = 2× objek (Asar lebih lewat)
+[287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
+  = Syafie, Maliki, Hanbali: bayang = 1× objek
+[293] Show Asr (prime time)
+  = Tunjukkan Asar (waktu afdal)
+[294] Show Isha
+  = Tunjukkan Isyak
+[300] Suhoor ends
+  = Sahur tamat
+[301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
+  = Sahur tamat pada waktu Subuh dan berbuka pada waktu Maghrib, berdasarkan tetapan pengiraan anda. Permulaan dan akhir Ramadan mengikut kalendar Hijrah; laraskannya dalam Seting untuk menyamai rukyah komuniti anda.
+[305] Sun at its zenith (zawāl)
+  = Matahari di puncaknya (zawal)
+[311] Sunrise
+  = Syuruk
+[312] Sunset
+  = Matahari terbenam
+[317] Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.
+  = Rakaman tarawih diperoleh daripada QuranicAudio.com (Quran Foundation). Urooj memainkannya tanpa sebarang perubahan.
+[321] The Quran text could not be loaded.
+  = Teks Al-Quran tidak dapat dimuatkan.
+[327] The method's conventional Isha angle
+  = Sudut Isyak yang lazim bagi kaedah ini
+[338] Tradition
+  = Tradisi
+[341] Translations download from QuranEnc.com exactly as published. QuranEnc sees the request like any website visit; Urooj adds nothing about you.
+  = Terjemahan dimuat turun daripada QuranEnc.com tepat seperti yang diterbitkan. QuranEnc melihat permintaan ini seperti lawatan ke mana-mana laman web; Urooj tidak menambah apa-apa tentang anda.
+[344] Twilight angle
+  = Sudut senja
+[347] Until shortly before Dhuhr
+  = Hingga sejurus sebelum Zohor
+[360] What the schools say
+  = Pandangan mazhab
+[361] Which school (madhhab) do you follow?
+  = Mazhab manakah yang anda ikuti?
+[362] Which tradition do you follow?
+  = Tradisi mana yang anda ikuti?
+[363] Witr
+  = Witir
+[364] Witr is listed for those who make it up; schools differ on whether it is required.
+  = Witir disenaraikan bagi mereka yang mengqadanya; mazhab berbeza pendapat sama ada ia wajib atau tidak.
+[365] Wudu and Tayammum
+  = Wuduk dan Tayamum
+[366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
+  = Rakaman tarawih 1425 Yasser al-Dosari disediakan dengan izin %@. Urooj memainkannya tanpa sebarang perubahan.
+[367] You are facing the Qibla
+  = Anda menghadap kiblat
+[369] Your own Fajr, Isha and Maghrib settings
+  = Tetapan Subuh, Isyak dan Maghrib anda sendiri
+[370] Your school
+  = Mazhab anda
+[371] Zenith
+  = Titik tertinggi
+[389] %@ after sunrise
+  = %@ selepas Syuruk
+[390] %@ before Fajr
+  = %@ sebelum Subuh
+[400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = %@. Di atas latitud 48°, cahaya fajar dan senja yang menandakan Subuh dan Isyak boleh hilang pada musim panas; peraturan latitud tinggi memastikan waktu-waktu itu kekal munasabah.
+[402] %@: %@ (Fajr %@, sunrise %@)
+  = %@: %@ (Subuh %@, Syuruk %@)
+[413] %lld min after Fajr begins
+  = %lld min selepas masuk Subuh
+[414] %lld min after Maghrib
+  = %lld min selepas Maghrib
+[415] %lld min after sunrise
+  = %lld min selepas Syuruk
+[416] %lld min after sunset
+  = %lld min selepas matahari terbenam
+[417] %lld min before Fajr
+  = %lld min sebelum Subuh
+[418] %lld min before sunrise
+  = %lld min sebelum Syuruk
+[422] %lld on time, %lld late, %lld missed
+  = %lld tepat pada waktunya, %lld diqada, %lld tertinggal
+[429] (estimated: twilight lasts all night)
+  = (anggaran: senja berterusan sepanjang malam)
+[443] A precaution before dawn for fasting, not a ruling.
+  = Langkah berhati-hati sebelum fajar untuk berpuasa, bukan suatu hukum.
+[444] A real alarm each morning that moves with the time of Fajr.
+  = Penggera sebenar setiap pagi yang mengikut waktu Subuh.
+[445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
+  = Penggera sebenar yang mengikut waktu Subuh setiap hari. Ia berbunyi pada kelantangan penggera, walaupun telefon anda dalam mod senyap.
+[448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Kira-kira %1$@ km dari %2$@. Hukum dan cara mengqasar atau menjamak solat semasa bermusafir berbeza antara mazhab; ikut mazhab anda sendiri atau tanya imam anda.
+[449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Kira-kira %@ km dari rumah. Hukum dan cara mengqasar atau menjamak solat semasa bermusafir berbeza antara mazhab; ikut mazhab anda sendiri atau tanya imam anda.
+[451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = Di atas latitud 48°, cahaya fajar dan senja yang menandakan Subuh dan Isyak boleh hilang pada musim panas; peraturan latitud tinggi memastikan waktu-waktu itu kekal munasabah.
+[453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
+  = Waktu solat yang tepat, kiblat dan penjejak solat untuk iPhone dan Apple Watch, dikira pada peranti anda.
+[457] Add a Jumuʿah time
+  = Tambah waktu Jumaat
+[469] After Fajr begins
+  = Selepas masuk Subuh
+[479] All praise is for Allah
+  = Segala puji bagi Allah
+[480] Allah is greater [than what He is described as].
+  = Allah Maha Besar [daripada apa yang disifatkan tentang-Nya].
+[481] Allah is sufficient for us, and He is the best Guardian
+  = Cukuplah Allah bagi kami, dan Dialah sebaik-baik Pelindung
+[482] Allah is the Greatest
+  = Allah Maha Besar
+[483] Allahu Akbar
+  = Allahuakbar
+[484] Allahumma salli ʿala Muhammadin wa āli Muhammad
+  = Allahumma solli 'ala Muhammadin wa ali Muhammad
+[485] Allahumma salli ʿala Muhammadin wa ʿala āli Muhammad
+  = Allahumma solli 'ala Muhammadin wa 'ala ali Muhammad
+[493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
+  = Jawapan ialah teks panduan itu sendiri yang telah disemak, dengan pandangan mazhab anda dahulu. Soalan anda kekal dalam peranti ini.
+[499] Ask a question, e.g. Does sleeping break wudu?
+  = Tulis soalan, cth. Adakah tidur membatalkan wuduk?
+[503] Asr at %.2f×
+  = Asar pada %.2f×
+[504] Asr begins at %@.
+  = Asar bermula pada %@.
+[507] At sunset
+  = Ketika matahari terbenam
+[514] Before sunrise
+  = Sebelum Syuruk
+[547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
+  = Klik bulatan untuk menanda solat sebagai sudah ditunaikan, atau buka menunya untuk berjemaah, diqada atau tertinggal. Mac menyimpan rekodnya sendiri; penyegerakan dengan iPhone anda memerlukan iCloud, yang disediakan bersama keahlian pembangun berbayar.
+[553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
+  = Menjamakkan solat dibenarkan dalam fiqah Ja'fari; menunaikan setiap solat pada waktu afdalnya disebut sebagai lebih baik.
+[564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
+  = Mengira solat yang ditanda tertinggal dalam penjejak anda, sehingga semalam. Setiap satu ditambah sekali.
+[581] Dhuhr and Asr
+  = Zohor dan Asar
+[601] Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.
+  = Anggaran waktu solat: matahari tidak terbit atau tidak terbenam di lokasi ini pada tarikh ini. Waktu yang dipaparkan ialah waktu solat pada tarikh %@, iaitu hari terdekat apabila matahari terbit dan terbenam.
+[603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
+  = Setiap rujukan hadis telah disemak dengan halamannya di Sunnah.com; ketik rujukan untuk membaca teks penuh dan darjatnya di sana.
+[605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
+  = Setiap rujukan telah disemak dengan halaman yang dipautkannya. Hukum-hukumnya ialah menurut Sayyid al-Sistani; jika anda mengikuti marja' taklid yang lain, semaklah hukum-hukum menurut beliau.
+[610] Export Prayer Times
+  = Eksport Waktu Solat
+[611] Export Prayer Times to Calendar…
+  = Eksport Waktu Solat ke Kalendar…
+[613] Exported %lld days of prayer times
+  = Waktu solat untuk %lld hari telah dieksport
+[616] FAJR ENDS
+  = SUBUH TAMAT
+[618] Fajr 18°, Maghrib 4.5° (Sistani's office)
+  = Subuh 18°, Maghrib 4.5° (pejabat Sistani)
+[619] Fajr adhan
+  = Azan Subuh
+[620] Fajr began at %1$@. Sunrise is at %2$@.
+  = Subuh masuk pada %1$@. Syuruk pada %2$@.
+[621] Fajr begins at %@.
+  = Subuh bermula pada %@.
+[622] Fajr ends
+  = Subuh tamat
+[623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
+  = Subuh tamat ketika Syuruk. Zohor tamat apabila masuk Asar, Asar ketika Maghrib dan Isyak pada pertengahan malam (Sunni), atau seperti yang ditetapkan oleh tradisi anda.
+[624] Fajr sound
+  = Bunyi Subuh
+[625] Fajr time has ended.
+  = Waktu Subuh telah tamat.
+[626] Fajr wake-up alarm
+  = Penggera bangun Subuh
+[627] Fasts to make up: %lld
+  = Puasa yang perlu diqada: %lld
+[641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
+  = Untuk hari haid atau nifas, apabila solat tidak didirikan. Hari-hari ini tidak dikira dalam solat tertinggal anda dan rentetan anda diteruskan. Disimpan pada peranti ini dan dalam sandarannya, jika ada.
+[648] Full-width reminder banner at prayer time
+  = Sepanduk peringatan selebar skrin pada waktu solat
+[650] Get an alert at each prayer time, with the option to add your own adhan recording later.
+  = Terima makluman pada setiap waktu solat, dengan pilihan untuk menambah rakaman azan anda sendiri kemudian.
+[653] Glory be to Allah
+  = Maha Suci Allah
+[654] Glory be to Allah, and praise be to Him
+  = Maha Suci Allah dan segala puji bagi-Nya
+[655] Glory be to Allah, the Magnificent
+  = Maha Suci Allah Yang Maha Agung
+[660] Hasbunallahu wa niʿmal-wakil
+  = Hasbunallah wa ni'mal wakil
+[671] I combine my prayers
+  = Saya menjamakkan solat
+[672] I seek Allah's forgiveness
+  = Aku memohon ampun kepada Allah
+[673] I testify that Muhammad is the Messenger of Allah.
+  = Aku bersaksi bahawa Muhammad ialah pesuruh Allah.
+[674] I testify that there is no god but Allah.
+  = Aku bersaksi bahawa tiada Tuhan melainkan Allah.
+[675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
+  = Aku bersaksi bahawa Ali ialah Amirul Mukminin dan wali Allah.
+[676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
+  = Ibnu Taimiyah, Ibnu Baz dan Ibnu Uthaimin berpandangan bahawa solat yang ditinggalkan dengan sengaja sehingga habis waktunya tidak diqada: seseorang bertaubat dan memperbanyakkan solat sunat. Solat yang tertinggal kerana tertidur atau terlupa diqada. Ambil kira hanya solat yang wajib anda qada menurut pandangan yang anda ikuti.
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Dalam bahasa Urdu, urooj bermaksud titik tertinggi matahari pada hari itu. Zohor bermula pada zawal, ketika matahari melepasi puncak itu, maka urooj-o-zawāl menamakan saat yang menentukan sesuatu waktu solat. Perkataan urooj juga bermaksud naik, berkongsi akar kata dengan Mikraj, perjalanan malam ketika solat lima waktu difardukan.
+[695] Isha begins after Maghrib, which today is at %@.
+  = Isyak bermula selepas Maghrib, yang hari ini pada pukul %@.
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = Isyak bermula selepas Maghrib, yang hari ini pada pukul %1$@. Iqamah di %2$@ pada pukul %3$@.
+[697] Isha begins at %@.
+  = Isyak bermula pada %@.
+[698] Isha ends at
+  = Isyak tamat pada
+[699] Islamic midnight is at %@.
+  = Tengah malam syarie pada %@.
+[707] Jumuʿah %@
+  = Jumaat %@
+[708] Jumuʿah %lld
+  = Jumaat %lld
+[709] Jumuʿah and Asr
+  = Jumaat dan Asar
+[714] La ilaha illallah
+  = La ilaha illallah
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = La ilaha illallahu wahdahu la syarika lah, lahul mulku wa lahul hamdu, wa huwa 'ala kulli syai'in qadir
+[721] Late
+  = Diqada
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = Waktu jam tempatan, jadi garisan melompat apabila waktu jimat siang bertukar. Pada latitud %@°, peraturan latitud tinggi memastikan Subuh dan Isyak pada musim panas kekal munasabah.
+[733] Logs one of today's prayers as prayed on time.
+  = Merekodkan salah satu solat hari ini sebagai ditunaikan tepat pada waktunya.
+[734] Logs the current prayer as prayed on time.
+  = Merekodkan solat semasa sebagai ditunaikan tepat pada waktunya.
+[743] Maghrib and Isha
+  = Maghrib dan Isyak
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = Banyak aplikasi solat menampung kosnya dengan iklan atau dengan mengumpul data. Urooj tidak melakukan kedua-duanya: ia percuma, tidak memerlukan akaun, dan menyimpan waktu solat serta penjejak anda pada peranti anda. Ia melayani umat Islam Sunni dan Syiah, tersedia dalam 32 bahasa, dan panduannya menyatakan sumbernya. Para Penyokong memastikan ia terus berjalan.
+[755] Marked %@ as prayed. May Allah accept it.
+  = %@ ditanda sudah ditunaikan. Semoga Allah menerimanya.
+[763] May Allah reward you with good
+  = Semoga Allah membalas anda dengan kebaikan
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = Kaedah berbeza pada sudut yang digunakan untuk Subuh dan Maghrib. Ikutlah marja' taklid anda atau pusat Islam tempatan anda.
+[781] Moved to 5 minutes before sunrise
+  = Dialihkan ke 5 minit sebelum Syuruk
+[782] Moved to 5 minutes before sunrise.
+  = Dialihkan ke 5 minit sebelum Syuruk.
+[783] Moved to the start of Fajr.
+  = Dialihkan ke awal waktu Subuh.
+[784] Moved to when Fajr begins
+  = Dialihkan ke waktu masuk Subuh
+[786] My Fajr adhan recording
+  = Rakaman azan Subuh saya
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = Kaedah Najaf, Leva atau Tehran, Maghrib selepas kemerahan di ufuk timur hilang, tengah malam syarie dan Imsak
+[797] New day begins at Maghrib
+  = Hari baharu bermula pada waktu Maghrib
+[805] No make-up
+  = Tidak perlu diqada
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = Tiada waktu solat dikenal pasti. Cuba foto yang lebih jelas dengan seluruh jadual kelihatan.
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = Bukan sebahagian daripada azan atau iqamah; digalakkan untuk diucapkan selepas syahadah kedua, dengan niat mendekatkan diri kepada Allah (Sistani, Islamic Laws, Masalah 905; Minhaj al-Salihin).
+[819] Not pronounced
+  = Tidak dibaca
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = Ya Allah, limpahkanlah selawat ke atas Muhammad dan keluarga Muhammad
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = Pada hari Jumaat, waktu Jumaat yang pertama menggantikan iqamah Zohor.
+[836] On time
+  = Tepat pada waktunya
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = Malam kutub: matahari tidak terbit, hanya senja pada tengah hari
+[868] Pray before Maghrib (%@).
+  = Solatlah sebelum Maghrib (%@).
+[870] Prayed together
+  = Ditunaikan secara jamak
+[873] Prayer Time
+  = Waktu Solat
+[874] Prayer Time Ring
+  = Gelang Waktu Solat
+[875] Prayer times by the four schools' methods
+  = Waktu solat mengikut kaedah empat mazhab
+[876] Prayer times could not be calculated for this place and date.
+  = Waktu solat tidak dapat dikira untuk tempat dan tarikh ini.
+[877] Prayer times provided by Masjidbox
+  = Waktu solat disediakan oleh Masjidbox
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = Waktu solat sepanjang %@
+[879] Prayer times – %@
+  = Waktu solat – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = Waktu solat, laluan matahari dan kiblat, dikira pada Mac anda.
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = Solat yang ditanda “Tertinggal, tidak perlu diqada” dalam penjejak anda tidak ditambah di sini.
+[882] Prayers on these days are not counted as missed.
+  = Solat pada hari-hari ini tidak dikira tertinggal.
+[891] Qibla · Makkah
+  = Kiblat · Makkah
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = Bacaan dimainkan dari mp3quran.net, atau daripada surah yang anda simpan untuk didengar di luar talian. mp3quran.net melihat permintaan ini seperti lawatan ke mana-mana laman web; Urooj tidak menambah apa-apa tentang anda.
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = Peringatan datang pada waktu Zohor untuk Zohor dan Asar, dan pada waktu Maghrib untuk Maghrib dan Isyak.
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = Lihat laluan matahari melalui kamera anda, lihat mana-mana hari dalam setahun, dan lihat bagaimana waktu solat berubah sepanjang tahun. Dail matahari hari ini percuma untuk semua.
+[934] Shadow
+  = Bayang
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = Memaparkan nota pada Hari Ini apabila anda jauh dari rumah. Urooj tidak memberikan hukum tentang qasar atau jamak solat.
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = Pejabat Sistani di AS (I.M.A.M.) menyatakan bahawa sesiapa yang mahu boleh melewatkan Subuh kira-kira 15 minit sebagai langkah berhati-hati.
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = Sistani, Islamic Laws, Masalah 904 (https://www.sistani.org/english/book/48/2228/) dan Minhaj al-Salihin jilid 1 (https://www.sistani.org/arabic/book/23720/4637/)
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = Sesetengah masjid menerbitkan waktu solat mereka sebagai kalendar yang boleh anda langgan; masjid yang menggunakan MasjidBox boleh menciptanya daripada papan pemuka mereka. Minta pautan daripada masjid anda. Urooj menyemaknya dua kali sehari untuk waktu baharu.
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Bulan mula
+[965] SubhanAllah
+  = Subhanallah
+[966] SubhanAllahi wa bihamdihi
+  = Subhanallahi wa bihamdihi
+[967] SubhanAllahil-ʿAzim
+  = Subhanallahil 'azim
+[979] Sun up
+  = Matahari sudah terbit
+[983] Sunrise is at %@.
+  = Syuruk pada %@.
+[984] Sunrise · %@
+  = Syuruk · %@
+[985] Sunset is at %@.
+  = Matahari terbenam pada %@.
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = Penyokong boleh melihat mana-mana hari dalam setahun dan melihat bagaimana waktu solat berubah sepanjang tahun.
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = Penyokong boleh melihat laluan matahari melalui kamera, melihat mana-mana hari dalam setahun, dan melihat bagaimana waktu solat berubah sepanjang tahun.
+[997] Tahajjud and Witr
+  = Tahajud dan Witir
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = Ketik bulatan untuk menanda solat; tekan dan tahan untuk berjemaah, diqada atau tertinggal. Penjejak disegerakkan dengan Apple Watch anda.
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = Rakaman tarawih dimainkan dari QuranicAudio.com (Quran Foundation) dengan cara yang sama.
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = Teks IndoPak disediakan oleh Ayman Siddiqui dan R. Siddiqua, daripada Quranic Universal Library (Tarteel). Fonnya, AlQuran IndoPak by QuranWBW, dihasilkan oleh Ayman Siddiqui berdasarkan fon Al Qalam. Urooj memaparkan kedua-duanya tanpa perubahan dan percuma untuk semua.
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = Nabi ﷺ bersabda bahawa sesiapa yang diberikan kebaikan lalu berkata kepada orang yang melakukannya, “Semoga Allah membalas anda dengan kebaikan,” maka dia telah memujinya dengan sempurna.
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = Teks Al-Quran dan terjemahannya dipaparkan tepat seperti yang diterbitkan. Urooj tidak mengubahnya.
+[1029] The calendar has no prayer times Urooj could recognise.
+  = Kalendar itu tiada waktu solat yang dapat dikenal pasti oleh Urooj.
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = Warna mengikut riwayat Hafs daripada Asim melalui tariq asy-Syatibiyyah. Vokal panjang biasa tidak diwarnakan. Warna ini alat bantu membaca, bukan pengganti belajar dengan guru.
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = Garisan hijau ialah laluan terpendek di atas permukaan bumi, sebab itulah ia melengkung pada peta rata. Mac anda tiada kompas, jadi gunakan azimut ini dengan kompas atau skrin Kiblat Urooj pada iPhone atau jam anda.
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = Panduan memaparkan pandangan mazhab anda dahulu, diikuti pandangan lain di bawahnya. Memilih Hanafi juga menetapkan waktu Asar yang lebih lewat. Anda boleh menukarnya bila-bila masa dalam Seting.
+[1036] The last third of the night has begun.
+  = Sepertiga malam terakhir telah bermula.
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = Warna tajwid diperoleh daripada quran-tajweed (CC BY 4.0), disesuaikan dengan teks ini oleh Urooj dengan beberapa pembetulan.
+[1048] There is no god but Allah
+  = Tiada tuhan melainkan Allah
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = Tiada tuhan melainkan Allah semata-mata, tiada sekutu bagi-Nya. Bagi-Nya kerajaan dan bagi-Nya segala puji, dan Dia Maha Berkuasa atas segala sesuatu.
+[1050] There is no god but Allah.
+  = Tiada Tuhan melainkan Allah.
+[1051] There is no power and no strength except through Allah
+  = Tiada daya dan tiada kekuatan melainkan dengan pertolongan Allah
+[1070] Time for Fajr
+  = Sudah masuk waktu Subuh
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = Waktu yang dikongsi oleh pengguna Urooj lain untuk masjid ini. Jadual anda sendiri sentiasa diutamakan. Sahkan atau laporkan waktu yang dikongsi untuk membantu memastikannya tepat.
+[1081] To make up
+  = Perlu diqada
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = Hari ini: %@ (Subuh %@, Syuruk %@)
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = Esok: %@ (Subuh %@, Syuruk %@)
+[1097] Traditional (rhumb line)
+  = Tradisional (garis rumb)
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = Tulis soalan dengan kata-kata anda sendiri dan Urooj akan mencari bahagian panduan yang menjawabnya, dengan pandangan mazhab anda dahulu. Panduan itu sendiri kekal percuma untuk semua.
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = Tulis soalan dengan kata-kata anda sendiri, seperti "Adakah tidur membatalkan wuduk?", dan Urooj akan mencari bahagian panduan yang menjawabnya, dengan pandangan mazhab anda dahulu.
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Sehingga penggera dibenarkan, penggera bangun ialah pemberitahuan dan tidak akan berbunyi apabila telefon anda dalam mod senyap.
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj percuma dan tanpa iklan, selama-lamanya. Semua yang anda perlukan untuk bersolat, termasuk panduan penuh dan Al-Quran, kekal percuma untuk semua. Jika aplikasi ini bermanfaat kepada anda, anda boleh menyokong pembangunannya dan mendapat beberapa ciri tambahan sebagai tanda terima kasih.
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Urooj ialah titik tertinggi matahari pada hari itu. Zohor bermula pada zawal, ketika matahari melepasi puncak itu, maka urooj-o-zawāl menamakan saat yang menentukan sesuatu waktu solat. Perkataan urooj juga bermaksud naik, berkongsi akar kata dengan Mikraj, perjalanan malam ketika solat lima waktu difardukan.
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Urooj menggunakan waktu azan masjid ini jika jadualnya menyenaraikannya, dan mengira selebihnya. Waktu tersenarai yang jauh daripada waktu kiraan tidak digunakan.
+[1113] Urooj · zawāl %@
+  = Urooj · zawal %@
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = Digunakan untuk Subuh apabila Subuh ditetapkan kepada “Rakaman azan saya”. Jika anda tidak mengimport satu, rakaman umum akan digunakan.
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = Kaedah menggunakan tempat terdekat merupakan pandangan yang dipegang antara lain oleh Majlis Ulama Kanan Arab Saudi, AMJA dan Sayyid al-Sistani. Panduan latitud tinggi menyatakan pihak yang berpegang pada setiap kaedah.
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = Dikira secara langsung daripada kedudukan matahari dengan sudut senja kaedah anda, iaitu %@°. Waktu hari ini menggunakan peraturan latitud tinggi anda (%@).
+[1142] Written, but not pronounced when you read on.
+  = Ditulis, tetapi tidak dibaca apabila bacaan diteruskan.
+[1158] Zenith today %.0f°
+  = Titik tertinggi hari ini %.0f°
+[1164] twilight never ends
+  = senja tidak pernah berakhir

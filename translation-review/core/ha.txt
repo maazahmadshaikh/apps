@@ -1,0 +1,563 @@
+# Hausa
+[3] %.2f× height (Asr at %.2f×)
+  = %1$.2f× tsayi (La'asar a %2$.2f×)
+[5] %@ Asr
+  = La'asar (%@)
+[16] %lld prayers · %lld fasts
+  = Salloli: %lld · Azumai: %lld
+[22] A precaution before Fajr
+  = Taka-tsantsan kafin Asuba
+[25] Add missed prayers from my tracker (%lld)
+  = Ƙara sallolin da aka rasa daga bibiyata (%lld)
+[27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
+  = Yana ƙara sallolin da aka yi wa alamar an rasa a cikin bibiya, har zuwa jiya. Ana ƙara kowace sau ɗaya kawai.
+[29] After Maghrib
+  = Bayan Magariba
+[32] Approaching Dhuhr
+  = Azahar ta kusa
+[34] Asr
+  = La'asar
+[35] Asr (prime time)
+  = La'asar (lokacin falala)
+[36] Asr time
+  = Lokacin La'asar
+[75] Daylight
+  = Tsawon yini
+[80] Dhuhr
+  = Azahar
+[81] Didn't fast
+  = Ba a yi azumi ba
+[82] Differences between schools
+  = Bambance-bambance tsakanin mazhabobi
+[86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
+  = Ja yatsa a kan da'irar don tafiya cikin yini. Ɗigo-ɗigo suna nuna kowace salla a inda take a kan hanyar rana; ƙololuwar ita ce tsakiyar sama (urooj), kuma Azahar tana farawa jim kaɗan bayanta.
+[96] Excused (to make up)
+  = Da uzuri (za a rama)
+[97] Fajr
+  = Asuba
+[98] Fajr 15°, Isha 15°
+  = Asuba 15°, Lisha 15°
+[99] Fajr 16°, Isha 14°, Maghrib 4°
+  = Asuba 16°, Lisha 14°, Magariba 4°
+[100] Fajr 17.7°, Isha 14°, Maghrib 4.5°
+  = Asuba 17.7°, Lisha 14°, Magariba 4.5°
+[101] Fajr 18.2°, Isha 18.2°
+  = Asuba 18.2°, Lisha 18.2°
+[102] Fajr 18.5°, Isha 90 min after Maghrib
+  = Asuba 18.5°, Lisha minti 90 bayan Magariba
+[103] Fajr 18°, Isha 17.5°
+  = Asuba 18°, Lisha 17.5°
+[104] Fajr 18°, Isha 17°
+  = Asuba 18°, Lisha 17°
+[105] Fajr 18°, Isha 17°, Diyanet offsets
+  = Asuba 18°, Lisha 17°, gyare-gyaren Diyanet
+[106] Fajr 18°, Isha 18°
+  = Asuba 18°, Lisha 18°
+[107] Fajr 18°, Isha 18°, seasonal adjustment
+  = Asuba 18°, Lisha 18°, daidaitawa bisa yanayi
+[108] Fajr 18°, Isha 90 min after Maghrib
+  = Asuba 18°, Lisha minti 90 bayan Magariba
+[109] Fajr 18°, Maghrib 4.5°
+  = Asuba 18°, Magariba 4.5°
+[110] Fajr 19.5°, Isha 17.5°
+  = Asuba 19.5°, Lisha 17.5°
+[111] Fajr 20°, Isha 18°
+  = Asuba 20°, Lisha 18°
+[112] Fajr and Isha never cross the midpoint of the night
+  = Asuba ba kafin tsakiyar dare ba, Lisha ba bayanta ba
+[113] Fajr angle
+  = Kusurwar Asuba
+[114] Fajr ends at sunrise
+  = Lokacin Asuba yana ƙarewa a fitowar rana
+[115] Fajr no earlier than the last seventh; Isha no later than the first seventh
+  = Asuba ba ta shiga kafin kashi ɗaya cikin bakwai na ƙarshen dare; Lisha ba ta wuce kashi ɗaya cikin bakwai na farkon dare
+[116] Fajr precaution
+  = Taka-tsantsan na Asuba
+[117] Fajr time
+  = Lokacin Asuba
+[119] Fasted
+  = An yi azumi
+[120] Fasts
+  = Azumai
+[121] Fasts to make up
+  = Azumin ramuwa
+[123] First day of fasting
+  = Ranar farko ta azumi
+[126] First third of the night
+  = Sulusin farko na dare
+[136] Hijri date changes at Maghrib
+  = Kwanan watan Hijira yana canzawa a Magariba
+[140] Iftar
+  = Buɗa baki
+[142] Imsak
+  = Imsak
+[146] Isha
+  = Lisha
+[147] Isha angle
+  = Kusurwar Lisha
+[148] Isha time
+  = Lokacin Lisha
+[150] Islamic midnight
+  = Tsakar dare ta shari'a
+[155] Jumuʿah
+  = Juma'a
+[159] Keep count of prayers and fasts owed from the past.
+  = Ajiye ƙidayar salloli da azumai da ake bi daga baya.
+[168] Last third of the night
+  = Sulusin ƙarshe na dare
+[170] Loading the Quran…
+  = Ana loda Alƙur'ani…
+[173] Maghrib
+  = Magariba
+[174] Maghrib angle
+  = Kusurwar Magariba
+[175] Maghrib time
+  = Lokacin Magariba
+[176] Make-up prayers
+  = Sallolin ramuwa
+[194] Midnight sun: the sun doesn't set
+  = Rana da tsakar dare: rana ba ta faɗuwa
+[195] Minutes after Maghrib
+  = Mintuna bayan Magariba
+[196] Minutes after sunset
+  = Mintuna bayan faɗuwar rana
+[197] Missed
+  = An rasa
+[198] Missed, no make-up owed
+  = An rasa, ba dole ba ne a rama
+[203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
+  = Matsar da kibiyar linzami a kan da'irar don ganin inda rana take a kowane lokaci. Ƙololuwar ita ce tsakiyar sama (urooj); Azahar tana farawa jim kaɗan bayanta.
+[211] Nearest day with a sunrise and sunset
+  = Rana mafi kusa da ke da fitowar rana da faɗuwarta
+[217] Night portion derived from the twilight angle (angle ÷ 60)
+  = Kason dare da aka samo daga kusurwar haske (kusurwa ÷ 60)
+[218] Night · Isha time
+  = Dare · Lokacin Lisha
+[219] No ads, now or ever. No account is needed, and your prayer times are worked out on your device.
+  = Babu talla, yanzu ko har abada. Ba a buƙatar asusu, kuma ana lissafa lokutan sallarku a kan na'urarku.
+[220] No particular school
+  = Babu takamaiman mazhaba
+[221] Noon shadow
+  = Inuwar tsakar rana
+[226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
+  = Ɗaya daga cikin farin kwanaki (al-Ayyām al-Bīḍ), waɗanda aka so a yi azumi a cikinsu
+[228] One-seventh above 48°, middle of the night below
+  = Kashi ɗaya cikin bakwai na dare sama da 48°, tsakar dare a ƙasa da haka
+[229] One-seventh of the night
+  = Kashi ɗaya cikin bakwai na dare
+[238] Prayed late (qadaʾ)
+  = An rama bayan lokacinta ya wuce
+[239] Prayed on time
+  = An yi a kan lokaci
+[244] Prayer times
+  = Lokutan salla
+[251] Qibla
+  = Alƙibla
+[252] Quran
+  = Alƙur'ani
+[253] Quran text
+  = Rubutun Alƙur'ani
+[261] Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.
+  = Karatuttukan sun fito ne daga mp3quran.net, wanda ke barin kowa ya raba rikodinsa. Urooj yana kunna su ba tare da canji ba.
+[263] Recommended fast
+  = Azumin da aka so
+[264] Recommended fast before ʿAshura
+  = Azumin da aka so kafin Ashura
+[265] Recommended fast for non-pilgrims
+  = Azumin da aka so ga waɗanda ba sa aikin Hajji
+[275] Salafi (Ahl al-Hadith)
+  = Salafi (Ahlul Hadisi)
+[277] School (madhhab)
+  = Mazhaba
+[285] Shadow = 2× object (later Asr)
+  = Inuwa = 2× abu (La'asar mafi jinkiri)
+[287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
+  = Shafi'i, Maliki, Hanbali: inuwa = 1× abu
+[293] Show Asr (prime time)
+  = Nuna La'asar (lokacin falala)
+[294] Show Isha
+  = Nuna Lisha
+[300] Suhoor ends
+  = Ƙarshen sahur
+[301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
+  = Sahur yana ƙarewa a Asuba, buɗa baki kuma a Magariba, bisa saitunan lissafinku. Farkon Ramadan da ƙarshensa suna bin kalandar Hijira; daidaita ta a Saituna don ta dace da ganin watan al'ummarku.
+[305] Sun at its zenith (zawāl)
+  = Rana a tsakiyar sama (zawāl)
+[311] Sunrise
+  = Fitowar rana
+[312] Sunset
+  = Faɗuwar rana
+[317] Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.
+  = Rikodin tarawihi sun fito ne daga QuranicAudio.com (Quran Foundation). Urooj yana kunna su ba tare da canji ba.
+[321] The Quran text could not be loaded.
+  = An kasa loda rubutun Alƙur'ani.
+[327] The method's conventional Isha angle
+  = Kusurwar Lisha da aka saba a wannan hanyar lissafi
+[338] Tradition
+  = Mazhaba
+[341] Translations download from QuranEnc.com exactly as published. QuranEnc sees the request like any website visit; Urooj adds nothing about you.
+  = Ana sauke fassarori daga QuranEnc.com daidai yadda aka wallafa su. QuranEnc na ganin buƙatar kamar kowace ziyara zuwa shafin yanar gizo; Urooj ba ya ƙara komai game da ku.
+[344] Twilight angle
+  = Kusurwar haske
+[347] Until shortly before Dhuhr
+  = Har zuwa ɗan lokaci kafin Azahar
+[360] What the schools say
+  = Abin da mazhabobi suka ce
+[361] Which school (madhhab) do you follow?
+  = Wace mazhaba kuke bi?
+[362] Which tradition do you follow?
+  = Wace mazhaba kuke bi?
+[363] Witr
+  = Wutiri
+[364] Witr is listed for those who make it up; schools differ on whether it is required.
+  = An sanya Wutiri ga masu rama shi; mazhabobi sun saɓa kan ko wajibi ne.
+[365] Wudu and Tayammum
+  = Alwala da Taimama
+[366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
+  = Rikodin tarawihi na 1425 na Yasser al-Dosari sun zo ne da izinin %@. Urooj tana kunna su ba tare da canji ba.
+[367] You are facing the Qibla
+  = Kuna fuskantar Alƙibla
+[369] Your own Fajr, Isha and Maghrib settings
+  = Saitunanku na Asuba, Lisha da Magariba
+[370] Your school
+  = Mazhabarku
+[371] Zenith
+  = Tsakiyar sama
+[389] %@ after sunrise
+  = %@ bayan fitowar rana
+[390] %@ before Fajr
+  = %@ kafin Asuba
+[400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = %@. A wuraren da suka wuce latitud 48°, hasken Asuba da na Lisha na iya ɓacewa a lokacin zafi; dokar manyan latitud tana sa waɗannan lokutan su kasance masu ma'ana.
+[402] %@: %@ (Fajr %@, sunrise %@)
+  = %@: %@ (Asuba %@, fitowar rana %@)
+[413] %lld min after Fajr begins
+  = Minti %lld bayan shigar Asuba
+[414] %lld min after Maghrib
+  = Minti %lld bayan Magariba
+[415] %lld min after sunrise
+  = Minti %lld bayan fitowar rana
+[416] %lld min after sunset
+  = Minti %lld bayan faɗuwar rana
+[417] %lld min before Fajr
+  = Minti %lld kafin Asuba
+[418] %lld min before sunrise
+  = Minti %lld kafin fitowar rana
+[422] %lld on time, %lld late, %lld missed
+  = %lld a kan lokaci, %lld an rama, %lld an rasa
+[429] (estimated: twilight lasts all night)
+  = (ƙiyasi: haske yana ci gaba duk dare)
+[443] A precaution before dawn for fasting, not a ruling.
+  = Taka-tsantsan ne kafin alfijir don azumi, ba hukunci ba.
+[444] A real alarm each morning that moves with the time of Fajr.
+  = Ƙararrawa ta gaske kowace safiya da ke bin lokacin Asuba.
+[445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
+  = Ƙararrawa ta gaske da ke bin Asuba kowace rana. Tana ƙara da ƙarar ƙararrawa, ko da waya tana kan shiru.
+[448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Kusan %1$@ km daga %2$@. Ko za a taƙaita ko a haɗa salloli a lokacin tafiya, da kuma yadda za a yi, ya bambanta tsakanin mazhabobi; ku bi mazhabarku ko ku tambayi limaminku.
+[449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Kusan %@ km daga gida. Ko za a taƙaita ko a haɗa salloli a lokacin tafiya, da kuma yadda za a yi, ya bambanta tsakanin mazhabobi; ku bi mazhabarku ko ku tambayi limaminku.
+[451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = A wuraren da suka wuce latitud 48°, hasken Asuba da na Lisha na iya ɓacewa a lokacin zafi; dokar manyan latitud tana sa waɗannan lokutan su kasance masu ma'ana.
+[453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
+  = Ingantattun lokutan salla, Alƙibla da bibiyar salla don iPhone da Apple Watch, waɗanda ake lissafawa a kan na'urarku.
+[457] Add a Jumuʿah time
+  = Ƙara lokacin Juma'a
+[469] After Fajr begins
+  = Bayan shigar Asuba
+[479] All praise is for Allah
+  = Godiya ta tabbata ga Allah
+[480] Allah is greater [than what He is described as].
+  = Allah ne mafi girma [daga yadda ake siffanta Shi].
+[481] Allah is sufficient for us, and He is the best Guardian
+  = Allah ya isar mana, kuma Shi ne mafi kyawun majiɓinci
+[482] Allah is the Greatest
+  = Allah ne Mafi girma
+[483] Allahu Akbar
+  = Allahu Akbar
+[484] Allahumma salli ʿala Muhammadin wa āli Muhammad
+  = Allahumma salli ala Muhammadin wa ali Muhammad
+[485] Allahumma salli ʿala Muhammadin wa ʿala āli Muhammad
+  = Allahumma salli ala Muhammadin wa ala ali Muhammad
+[493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
+  = Amsoshin rubutun jagororin ne da aka bincika, tare da ra'ayin mazhabarku da farko. Tambayoyinku suna zama a wannan na'urar.
+[499] Ask a question, e.g. Does sleeping break wudu?
+  = Rubuta tambaya, misali: Shin barci yana karya alwala?
+[503] Asr at %.2f×
+  = La'asar a %.2f×
+[504] Asr begins at %@.
+  = La'asar tana farawa ƙarfe %@.
+[507] At sunset
+  = A faɗuwar rana
+[514] Before sunrise
+  = Kafin fitowar rana
+[547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
+  = Danna da'ira don rubuta cewa an yi salla, ko buɗe menu ɗinta don zaɓar jam'i, an rama ko an rasa. Mac yana ajiye nasa bayanan; daidaitawa da iPhone ɗinku na buƙatar iCloud, wanda ke zuwa tare da rijistar masu haɓaka manhaja ta kuɗi.
+[553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
+  = Haɗa salloli ya halatta a fiƙihun Ja'afariyya; yin kowace salla a lokacin falalarta an siffanta shi a matsayin mafi kyau.
+[564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
+  = Yana ƙidaya sallolin da aka yi wa alamar an rasa a cikin bibiya, har zuwa jiya. Ana ƙara kowace sau ɗaya.
+[581] Dhuhr and Asr
+  = Azahar da La'asar
+[601] Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.
+  = Lokutan da aka kiyasta: rana ba ta fitowa ko ba ta faɗuwa a nan a wannan rana. Waɗannan su ne lokutan salla na %@, rana mafi kusa da ke da fitowar rana da faɗuwarta.
+[603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
+  = An duba kowace madogarar hadisi da shafinta a Sunnah.com; taɓa madogara don karanta cikakken matani da darajar ingancinsa a can.
+[605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
+  = An duba kowace madogara da shafin da take haɗawa da shi. Hukunce-hukuncen na Sayyid al-Sistani ne; idan kuna bin wani marji'i, ku duba hukunce-hukuncensa.
+[610] Export Prayer Times
+  = Fitar da Lokutan Salla
+[611] Export Prayer Times to Calendar…
+  = Fitar da Lokutan Salla zuwa Kalanda…
+[613] Exported %lld days of prayer times
+  = An fitar da lokutan salla na kwana %lld
+[616] FAJR ENDS
+  = ƘARSHEN ASUBA
+[618] Fajr 18°, Maghrib 4.5° (Sistani's office)
+  = Asuba 18°, Magariba 4.5° (ofishin Sistani)
+[619] Fajr adhan
+  = Kiran sallar Asuba
+[620] Fajr began at %1$@. Sunrise is at %2$@.
+  = Asuba ta shiga da ƙarfe %1$@. Rana za ta fito da ƙarfe %2$@.
+[621] Fajr begins at %@.
+  = Asuba tana farawa ƙarfe %@.
+[622] Fajr ends
+  = Ƙarshen Asuba
+[623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
+  = Asuba tana ƙarewa a fitowar rana. Azahar tana ƙarewa idan La'asar ta shiga, La'asar a Magariba, Lisha kuma a tsakar dare (Sunni), ko kamar yadda mazhabarku ta tsara.
+[624] Fajr sound
+  = Sautin Asuba
+[625] Fajr time has ended.
+  = Lokacin Asuba ya ƙare.
+[626] Fajr wake-up alarm
+  = Ƙararrawar tashi don Asuba
+[627] Fasts to make up: %lld
+  = Azumin ramuwa: %lld
+[641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
+  = Don kwanakin haila ko jinin biki (nifasi), lokacin da ba a yin salla. Ba a ƙidaya su cikin sallolin da aka rasa, kuma jerin kwanaki a jere ba ya katsewa. Ana adana shi a wannan na'urar da kuma a ajiyarta ta baya, idan akwai.
+[648] Full-width reminder banner at prayer time
+  = Tutar tunatarwa mai faɗin allo a lokacin salla
+[650] Get an alert at each prayer time, with the option to add your own adhan recording later.
+  = Sami faɗakarwa a kowane lokacin salla, tare da zaɓin ƙara kiran sallar da kuka naɗa daga baya.
+[653] Glory be to Allah
+  = Tsarki ya tabbata ga Allah
+[654] Glory be to Allah, and praise be to Him
+  = Tsarki ya tabbata ga Allah, da godiya a gare Shi
+[655] Glory be to Allah, the Magnificent
+  = Tsarki ya tabbata ga Allah Mai girma
+[660] Hasbunallahu wa niʿmal-wakil
+  = Hasbunallahu wa ni'imal wakil
+[671] I combine my prayers
+  = Ina haɗa sallolina
+[672] I seek Allah's forgiveness
+  = Ina neman gafarar Allah
+[673] I testify that Muhammad is the Messenger of Allah.
+  = Na shaida cewa Muhammadu Manzon Allah ne.
+[674] I testify that there is no god but Allah.
+  = Na shaida cewa babu abin bauta sai Allah.
+[675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
+  = Na shaida cewa Ali shi ne Amirul Muminin kuma waliyyin Allah (halifansa).
+[676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
+  = Ibn Taimiyya, Ibn Baz da Ibn Uthaimin suna da ra'ayin cewa sallar da aka bari da gangan har lokacinta ya fita ba a ramawa: mutum ya tuba ya ƙara yawan sallolin nafila. Sallar da aka rasa saboda barci ko mantuwa ana ramawa. Ka ƙirga sallolin da ya wajaba ka rama kawai, bisa ga ra'ayin da kake bi.
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = A harshen Urdu, urooj na nufin tsakiyar sama, wuri mafi tsawo da rana ke kaiwa. Azahar tana farawa a zawāl, lokacin da rana ta wuce wannan ƙololuwa, don haka urooj-o-zawāl yana nufin lokacin da ke ƙayyade lokacin salla. Kalmar kuma tana nufin hawa sama, kuma tana da tushe ɗaya da Miʿrāj, tafiyar dare da aka wajabta salloli biyar na yau da kullum a cikinta.
+[695] Isha begins after Maghrib, which today is at %@.
+  = Lokacin Lisha yana farawa bayan Magariba. Lokacin Magariba yau ƙarfe %@ ne.
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = Lokacin Lisha yana farawa bayan Magariba. Lokacin Magariba yau ƙarfe %1$@ ne. Ikama a %2$@ ƙarfe %3$@ ne.
+[697] Isha begins at %@.
+  = Lisha tana farawa ƙarfe %@.
+[698] Isha ends at
+  = Lisha tana ƙarewa a
+[699] Islamic midnight is at %@.
+  = Tsakar dare ta shari'a ƙarfe %@.
+[707] Jumuʿah %@
+  = Juma'a %@
+[708] Jumuʿah %lld
+  = Juma'a %lld
+[709] Jumuʿah and Asr
+  = Juma'a da La'asar
+[714] La ilaha illallah
+  = La ilaha illallahu
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = La ilaha illallahu wahdahu la sharika lahu, lahul mulku wa lahul hamdu, wa huwa ala kulli shai'in kadir
+[721] Late
+  = An rama
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = Lokutan agogon yankinku ne, don haka layukan suna tsallakawa a lokacin sauyin agogo na daylight saving. A latitud %@°, dokar manyan latitud tana sa Asuba da Lisha na lokacin zafi su kasance masu yiwuwa.
+[733] Logs one of today's prayers as prayed on time.
+  = Yana rubuta ɗaya daga cikin sallolin yau a matsayin an yi ta a kan lokaci.
+[734] Logs the current prayer as prayed on time.
+  = Yana rubuta sallar yanzu a matsayin an yi ta a kan lokaci.
+[743] Maghrib and Isha
+  = Magariba da Lisha
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = Manhajojin salla da yawa suna samun kuɗin gudanarwa ta talla ko ta tattara bayanai. Urooj ba ta yin ko ɗaya: kyauta ce, ba ta buƙatar asusu, kuma tana ajiye lokutan sallarku da bibiyarku a kan na'urarku. Tana hidima ga Musulmi 'yan Sunna da 'yan Shi'a, tana samuwa a harsuna 32, kuma jagororinta suna ambaton madogararsu. Masu tallafi ne ke sa ta ci gaba.
+[755] Marked %@ as prayed. May Allah accept it.
+  = An rubuta cewa an yi %@. Allah Ya karɓa.
+[763] May Allah reward you with good
+  = Allah Ya saka da alheri
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = Hanyoyi sun bambanta a kusurwoyin da ake amfani da su don Asuba da Magariba. Ku bi marji'inku ko cibiyar Musulunci ta yankinku.
+[781] Moved to 5 minutes before sunrise
+  = An mayar da ita minti 5 kafin fitowar rana
+[782] Moved to 5 minutes before sunrise.
+  = An mayar da ita minti 5 kafin fitowar rana.
+[783] Moved to the start of Fajr.
+  = An mayar da ita farkon Asuba.
+[784] Moved to when Fajr begins
+  = An mayar da ita lokacin shigar Asuba
+[786] My Fajr adhan recording
+  = Kiran sallar Asuba da na naɗa
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = Hanyoyin Najaf, Leva ko Tehran, Magariba bayan jan sararin gabas ya ɓace, tsakar dare da Imsak
+[797] New day begins at Maghrib
+  = Sabuwar rana tana farawa a Magariba
+[805] No make-up
+  = Ba dole ba ne a rama
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = Ba a gane lokutan salla ba. Gwada hoto mai kaifi wanda ke nuna dukkan teburin.
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = Ba ya cikin kiran salla ko ikama; an so a faɗe shi bayan shahada ta biyu, da niyyar neman kusanci ga Allah (Sistani, Islamic Laws, Mas'ala ta 905; Minhaj al-Salihin).
+[819] Not pronounced
+  = Ba a furta shi
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = Ya Allah, ka yi salati ga Muhammadu da iyalan Muhammadu
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = A ranakun Juma'a, lokacin Juma'a na farko yana maye gurbin ikamar Azahar.
+[836] On time
+  = A kan lokaci
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = Dare marar ƙarewa: rana ba ta fitowa, sai ɗan haske da tsakar rana
+[868] Pray before Maghrib (%@).
+  = Ku yi salla kafin Magariba (%@).
+[870] Prayed together
+  = An haɗa su
+[873] Prayer Time
+  = Lokacin Salla
+[874] Prayer Time Ring
+  = Zoben Lokacin Salla
+[875] Prayer times by the four schools' methods
+  = Lokutan salla bisa hanyoyin mazhabobi huɗu
+[876] Prayer times could not be calculated for this place and date.
+  = Ba a iya lissafa lokutan salla na wannan wuri da kwanan wata ba.
+[877] Prayer times provided by Masjidbox
+  = Masjidbox ne ya samar da lokutan salla
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = Lokutan salla a shekarar %@
+[879] Prayer times – %@
+  = Lokutan salla – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = Lokutan salla, hanyar rana da Alƙibla, waɗanda ake lissafawa a kan Mac ɗinku.
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = Sallolin da ka yi wa alamar “An rasa, ba dole ba ne a rama” a bibiyarka ba a ƙara su a nan.
+[882] Prayers on these days are not counted as missed.
+  = Ba a ƙidaya sallolin waɗannan kwanaki a matsayin waɗanda aka rasa.
+[891] Qibla · Makkah
+  = Alƙibla · Makka
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = Ana kunna karatuttuka daga mp3quran.net, ko daga surorin da kuka ajiye don sauraro ba tare da intanet ba. mp3quran.net na ganin buƙatar kamar kowace ziyara zuwa shafin yanar gizo; Urooj ba ya ƙara komai game da ku.
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = Tunatarwar Azahar ta Azahar da La'asar ce, ta Magariba kuma ta Magariba da Lisha ce.
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = Ku ga hanyar rana ta kyamararku, ku duba kowace rana a shekara, kuma ku ga yadda lokutan salla ke canjawa a cikin shekara. Da'irar rana ta yau kyauta ce ga kowa.
+[934] Shadow
+  = Inuwa
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = Yana nuna sanarwa a shafin Yau idan kuna nesa da gida. Urooj ba ta ba da hukunci game da taƙaitawa ko haɗa salloli ba.
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = Ofishin Sistani na Amurka (I.M.A.M.) ya ce masu so na iya jinkirta Asuba da kimanin minti 15 don taka-tsantsan.
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = Sistani, Islamic Laws, Mas'ala ta 904 (https://www.sistani.org/english/book/48/2228/) da Minhaj al-Salihin juzu'i na 1 (https://www.sistani.org/arabic/book/23720/4637/)
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = Wasu masallatai suna wallafa lokutan sallarsu a matsayin kalanda da za ku iya yin rijista da ita; masallatan da ke amfani da MasjidBox za su iya ƙirƙirar ɗaya daga dashboard ɗinsu. Ku tambayi masallacinku mahaɗin. Urooj tana duba shi sau biyu a rana don sababbin lokuta.
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Watan farawa
+[965] SubhanAllah
+  = Subhanallahi
+[966] SubhanAllahi wa bihamdihi
+  = Subhanallahi wa bihamdihi
+[967] SubhanAllahil-ʿAzim
+  = Subhanallahil Azim
+[979] Sun up
+  = Rana ta fito
+[983] Sunrise is at %@.
+  = Fitowar rana ƙarfe %@.
+[984] Sunrise · %@
+  = Fitowar rana · %@
+[985] Sunset is at %@.
+  = Faɗuwar rana ƙarfe %@.
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = Masu tallafi za su iya duba kowace rana a shekara kuma su ga yadda lokutan salla ke canjawa a cikin shekara.
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = Masu tallafi za su iya ganin hanyar rana ta kyamara, su duba kowace rana a shekara, kuma su ga yadda lokutan salla ke canjawa a cikin shekara.
+[997] Tahajjud and Witr
+  = Tahajjudi da Wutiri
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = Taɓa da'ira don rubuta salla; danna kuma riƙe don zaɓar jam'i, an rama ko an rasa. Bibiyar salla tana daidaita da Apple Watch ɗinku.
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = Ana kunna rikodin tarawihi daga QuranicAudio.com (Quran Foundation) a irin wannan hanya.
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = Rubutun IndoPak na Ayman Siddiqui da R. Siddiqua ne, daga Quranic Universal Library (Tarteel). Salon rubutunsa, AlQuran IndoPak by QuranWBW, na Ayman Siddiqui ne, an gina shi bisa salon rubutun Al Qalam. Urooj na nuna su duka ba tare da canji ba, kyauta ga kowa.
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = Annabi ﷺ ya ce duk wanda aka yi masa alheri, sai ya ce wa wanda ya yi masa, “Allah Ya saka maka da alheri,” to ya yabe shi matuƙa.
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = Ana nuna rubutun Alƙur'ani da fassarar daidai yadda aka wallafa su. Urooj ba ya canza su.
+[1029] The calendar has no prayer times Urooj could recognise.
+  = Kalandar ba ta da lokutan salla da Urooj za ta iya ganewa.
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = Launukan suna bin karatun Hafs daga Asim, ta hanyar ash-Shatibiyyah. Ba a sa wa dogayen wasula na yau da kullum launi. Launukan taimako ne ga karatu, ba madadin koyo a wurin malami ba.
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = Koren layin shi ne hanya mafi gajarta a kan duniya, shi ya sa yake lanƙwasa a kan taswira mai lebur. Mac ɗinku ba shi da kamfas, don haka ku yi amfani da wannan kusurwa tare da kamfas ko allon Alƙibla na Urooj a iPhone ko agogonku.
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = Jagororin suna nuna ra'ayin mazhabarku da farko, sauran kuma a ƙasansa. Zaɓin Hanafi kuma yana saita lokacin La'asar mafi jinkiri. Kuna iya canza wannan a kowane lokaci a Saituna.
+[1036] The last third of the night has begun.
+  = Sulusin ƙarshe na dare ya shigo.
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = Launukan tajwidi sun fito ne daga quran-tajweed (CC BY 4.0), kuma Urooj ya daidaita su da wannan rubutu tare da 'yan gyare-gyare.
+[1048] There is no god but Allah
+  = Babu abin bauta sai Allah
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = Babu abin bauta sai Allah Shi kaɗai, ba shi da abokin tarayya. Mulki nasa ne, godiya kuma tasa ce, kuma Shi Mai iko ne a kan komai.
+[1050] There is no god but Allah.
+  = Babu abin bauta sai Allah.
+[1051] There is no power and no strength except through Allah
+  = Babu dabara kuma babu ƙarfi sai ga Allah
+[1070] Time for Fajr
+  = Lokacin Asuba ya yi
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = Lokutan da sauran masu amfani da Urooj suka raba na wannan masallaci. Jadawalanku koyaushe su ne ke da fifiko. Tabbatar ko ba da rahoton lokutan da aka raba don taimakawa a kiyaye su daidai.
+[1081] To make up
+  = Za a rama
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = Yau: %@ (Asuba %@, fitowar rana %@)
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = Gobe: %@ (Asuba %@, fitowar rana %@)
+[1097] Traditional (rhumb line)
+  = Na gargajiya (layin rumb)
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = Rubuta tambaya da kalmominku, Urooj kuma zai nemo sassan jagororin da suka amsa ta, tare da ra'ayin mazhabarku da farko. Jagororin kansu kyauta ne ga kowa.
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = Rubuta tambaya da kalmominku, kamar "Shin barci yana karya alwala?", Urooj kuma zai nemo sassan jagororin da suka amsa ta, tare da ra'ayin mazhabarku da farko.
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Har sai an ba da izinin ƙararrawa, ƙararrawar tashi sanarwa ce kawai kuma ba za ta yi ƙara ba idan waya tana kan shiru.
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj kyauta ce, ba talla, har abada. Duk abin da kuke buƙata don yin salla, har da cikakkun jagorori da Alƙur'ani, zai ci gaba da zama kyauta ga kowa. Idan tana amfanar ku, za ku iya tallafa wa ci gabanta, ku sami wasu ƙarin abubuwa a matsayin godiya.
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Urooj ita ce tsakiyar sama, wuri mafi tsawo da rana ke kaiwa. Azahar tana farawa a zawāl, lokacin da rana ta wuce wannan ƙololuwa, don haka urooj-o-zawāl yana nufin lokacin da ke ƙayyade lokacin salla. Kalmar kuma tana nufin hawa sama, kuma tana da tushe ɗaya da Miʿrāj, tafiyar dare da aka wajabta salloli biyar na yau da kullum a cikinta.
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Urooj na amfani da lokutan kiran salla da aka nuna a jadawalin wannan masallaci, sannan ya lissafa sauran lokutan. Ba a amfani da lokacin da aka nuna a jadawalin idan ya bambanta sosai da lokacin da aka lissafa.
+[1113] Urooj · zawāl %@
+  = Urooj · zawāl %@
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = Ana amfani da shi don Asuba idan an saita Asuba zuwa "Kiran sallar da na naɗa". Idan ba ku shigo da ɗaya ba, ana amfani da naɗin gabaɗaya.
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = Amfani da lokutan salla na wuri mafi kusa shi ne ra'ayin Majalisar Manyan Malamai ta Saudiyya, AMJA, Sayyid al-Sistani da sauransu. Jagoran latitud masu tsawo ya bayyana masu goyon bayan kowace hanya.
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = An lissafa kai tsaye daga matsayin rana da kusurwar haske ta hanyarku, %@°. Lokutan yau suna amfani da dokar manyan latitud ɗinku (%@).
+[1142] Written, but not pronounced when you read on.
+  = An rubuta shi, amma ba a furta shi idan ka ci gaba da karatu.
+[1158] Zenith today %.0f°
+  = Tsakiyar sama yau: %.0f°
+[1164] twilight never ends
+  = haske ba ya ƙarewa

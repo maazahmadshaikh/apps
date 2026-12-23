@@ -1,0 +1,563 @@
+# Swahili
+[3] %.2f× height (Asr at %.2f×)
+  = %1$.2f× ya urefu wa kitu (Alasiri kwenye %2$.2f×)
+[5] %@ Asr
+  = Alasiri ya %@
+[16] %lld prayers · %lld fasts
+  = Swala: %lld · Saumu: %lld
+[22] A precaution before Fajr
+  = Tahadhari kabla ya Alfajiri
+[25] Add missed prayers from my tracker (%lld)
+  = Ongeza swala zilizopitwa kutoka kifuatiliaji changu (%lld)
+[27] Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.
+  = Huongeza swala zilizowekwa alama ya kupitwa kwenye kifuatiliaji chako, hadi jana. Kila moja huongezwa mara moja tu.
+[29] After Maghrib
+  = Baada ya Magharibi
+[32] Approaching Dhuhr
+  = Adhuhuri inakaribia
+[34] Asr
+  = Alasiri
+[35] Asr (prime time)
+  = Alasiri (wakati bora)
+[36] Asr time
+  = Wakati wa Alasiri
+[75] Daylight
+  = Muda wa mchana
+[80] Dhuhr
+  = Adhuhuri
+[81] Didn't fast
+  = Sikufunga
+[82] Differences between schools
+  = Tofauti kati ya madhehebu
+[86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
+  = Buruta kwenye piga ili kupitia siku nzima. Vitone vinaonyesha kila swala mahali inapoangukia kwenye njia ya jua; kilele ni sehemu ya juu kabisa ambayo jua hufikia siku hiyo (urooj), na Adhuhuri huanza mara tu baada yake.
+[96] Excused (to make up)
+  = Udhuru (ya kulipa)
+[97] Fajr
+  = Alfajiri
+[98] Fajr 15°, Isha 15°
+  = Alfajiri 15°, Isha 15°
+[99] Fajr 16°, Isha 14°, Maghrib 4°
+  = Alfajiri 16°, Isha 14°, Magharibi 4°
+[100] Fajr 17.7°, Isha 14°, Maghrib 4.5°
+  = Alfajiri 17.7°, Isha 14°, Magharibi 4.5°
+[101] Fajr 18.2°, Isha 18.2°
+  = Alfajiri 18.2°, Isha 18.2°
+[102] Fajr 18.5°, Isha 90 min after Maghrib
+  = Alfajiri 18.5°, Isha dk 90 baada ya Magharibi
+[103] Fajr 18°, Isha 17.5°
+  = Alfajiri 18°, Isha 17.5°
+[104] Fajr 18°, Isha 17°
+  = Alfajiri 18°, Isha 17°
+[105] Fajr 18°, Isha 17°, Diyanet offsets
+  = Alfajiri 18°, Isha 17°, marekebisho ya Diyanet
+[106] Fajr 18°, Isha 18°
+  = Alfajiri 18°, Isha 18°
+[107] Fajr 18°, Isha 18°, seasonal adjustment
+  = Alfajiri 18°, Isha 18°, marekebisho ya msimu
+[108] Fajr 18°, Isha 90 min after Maghrib
+  = Alfajiri 18°, Isha dk 90 baada ya Magharibi
+[109] Fajr 18°, Maghrib 4.5°
+  = Alfajiri 18°, Magharibi 4.5°
+[110] Fajr 19.5°, Isha 17.5°
+  = Alfajiri 19.5°, Isha 17.5°
+[111] Fajr 20°, Isha 18°
+  = Alfajiri 20°, Isha 18°
+[112] Fajr and Isha never cross the midpoint of the night
+  = Alfajiri si kabla ya katikati ya usiku, Isha si baada yake
+[113] Fajr angle
+  = Pembe ya Alfajiri
+[114] Fajr ends at sunrise
+  = Wakati wa Alfajiri unaisha jua linapochomoza
+[115] Fajr no earlier than the last seventh; Isha no later than the first seventh
+  = Alfajiri isiwe mapema kuliko sehemu ya saba ya mwisho; Isha isiwe baadaye kuliko sehemu ya saba ya kwanza
+[116] Fajr precaution
+  = Tahadhari ya Alfajiri
+[117] Fajr time
+  = Wakati wa Alfajiri
+[119] Fasted
+  = Nilifunga
+[120] Fasts
+  = Saumu
+[121] Fasts to make up
+  = Saumu za kulipa
+[123] First day of fasting
+  = Siku ya kwanza ya kufunga
+[126] First third of the night
+  = Theluthi ya kwanza ya usiku
+[136] Hijri date changes at Maghrib
+  = Tarehe ya Hijria hubadilika Magharibi
+[140] Iftar
+  = Futari
+[142] Imsak
+  = Imsak
+[146] Isha
+  = Isha
+[147] Isha angle
+  = Pembe ya Isha
+[148] Isha time
+  = Wakati wa Isha
+[150] Islamic midnight
+  = Katikati ya usiku kisharia
+[155] Jumuʿah
+  = Ijumaa
+[159] Keep count of prayers and fasts owed from the past.
+  = Hesabu swala na saumu unazodaiwa kutoka zamani.
+[168] Last third of the night
+  = Theluthi ya mwisho ya usiku
+[170] Loading the Quran…
+  = Inapakia Qur'ani…
+[173] Maghrib
+  = Magharibi
+[174] Maghrib angle
+  = Pembe ya Magharibi
+[175] Maghrib time
+  = Wakati wa Magharibi
+[176] Make-up prayers
+  = Swala za kulipa
+[194] Midnight sun: the sun doesn't set
+  = Jua la usiku wa manane: jua halitui
+[195] Minutes after Maghrib
+  = Dakika baada ya Magharibi
+[196] Minutes after sunset
+  = Dakika baada ya machweo
+[197] Missed
+  = Imepitwa
+[198] Missed, no make-up owed
+  = Imepitwa, si wajibu kuilipa
+[203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
+  = Sogeza kielekezi kwenye piga ili kuona jua liko wapi wakati wowote. Kilele ni sehemu ya juu kabisa ambayo jua hufikia siku hiyo (urooj); Adhuhuri huanza mara tu baada yake.
+[211] Nearest day with a sunrise and sunset
+  = Siku iliyo karibu zaidi yenye macheo na machweo
+[217] Night portion derived from the twilight angle (angle ÷ 60)
+  = Sehemu ya usiku inayotokana na pembe ya mwanga wa jioni (pembe ÷ 60)
+[218] Night · Isha time
+  = Usiku · wakati wa Isha
+[219] No ads, now or ever. No account is needed, and your prayer times are worked out on your device.
+  = Hakuna matangazo, si sasa wala kamwe. Huhitaji akaunti, na nyakati zako za swala huhesabiwa kwenye kifaa chako.
+[220] No particular school
+  = Hakuna madhehebu mahususi
+[221] Noon shadow
+  = Kivuli cha mchana
+[226] One of the white days (al-Ayyām al-Bīḍ), recommended for fasting
+  = Mojawapo ya siku nyeupe (al-Ayyām al-Bīḍ), zinazopendekezwa kufunga
+[228] One-seventh above 48°, middle of the night below
+  = Sehemu ya saba juu ya 48°, katikati ya usiku chini yake
+[229] One-seventh of the night
+  = Sehemu ya saba ya usiku
+[238] Prayed late (qadaʾ)
+  = Imelipwa baada ya wakati wake (qadhaa)
+[239] Prayed on time
+  = Imeswaliwa kwa wakati
+[244] Prayer times
+  = Nyakati za swala
+[251] Qibla
+  = Kibla
+[252] Quran
+  = Qur'ani
+[253] Quran text
+  = Maandishi ya Qur'ani
+[261] Recitations come from mp3quran.net, which lets anyone share its recordings. Urooj plays them unchanged.
+  = Visomo vinatoka mp3quran.net, ambayo inamruhusu mtu yeyote kushiriki rekodi zake. Urooj huvicheza bila mabadiliko.
+[263] Recommended fast
+  = Funga inayopendekezwa
+[264] Recommended fast before ʿAshura
+  = Funga inayopendekezwa kabla ya Ashura
+[265] Recommended fast for non-pilgrims
+  = Funga inayopendekezwa kwa wasiokuwa mahujaji
+[275] Salafi (Ahl al-Hadith)
+  = Salafi (Ahlul Hadith)
+[277] School (madhhab)
+  = Madhehebu
+[285] Shadow = 2× object (later Asr)
+  = Kivuli = 2× ya kitu (Alasiri ya baadaye)
+[287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
+  = Shafii, Maliki, Hanbali: kivuli = 1× ya kitu
+[293] Show Asr (prime time)
+  = Onyesha Alasiri (wakati bora)
+[294] Show Isha
+  = Onyesha Isha
+[300] Suhoor ends
+  = Daku inaisha
+[301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
+  = Daku inaisha Alfajiri na futari ni Magharibi, kulingana na mipangilio yako ya hesabu. Mwanzo na mwisho wa Ramadhani hufuata kalenda ya Hijria; irekebishe katika Mipangilio ili ilingane na kuandama kwa mwezi katika jamii yako.
+[305] Sun at its zenith (zawāl)
+  = Jua katika kilele chake (zawāl)
+[311] Sunrise
+  = Macheo
+[312] Sunset
+  = Machweo
+[317] Taraweeh recordings come from QuranicAudio.com (Quran Foundation). Urooj plays them unchanged.
+  = Rekodi za tarawehe zinatoka QuranicAudio.com (Quran Foundation). Urooj huzicheza bila mabadiliko.
+[321] The Quran text could not be loaded.
+  = Maandishi ya Qur'ani hayakuweza kupakiwa.
+[327] The method's conventional Isha angle
+  = Pembe ya kawaida ya Isha ya mbinu hii
+[338] Tradition
+  = Madhehebu
+[341] Translations download from QuranEnc.com exactly as published. QuranEnc sees the request like any website visit; Urooj adds nothing about you.
+  = Tafsiri hupakuliwa kutoka QuranEnc.com kama zilivyochapishwa, bila mabadiliko. QuranEnc huona ombi hili kama ziara yoyote ya tovuti; Urooj haiongezi chochote kukuhusu.
+[344] Twilight angle
+  = Pembe ya mwanga wa jioni
+[347] Until shortly before Dhuhr
+  = Hadi muda mfupi kabla ya Adhuhuri
+[360] What the schools say
+  = Rai za madhehebu
+[361] Which school (madhhab) do you follow?
+  = Unafuata madhehebu gani?
+[362] Which tradition do you follow?
+  = Unafuata madhehebu gani?
+[363] Witr
+  = Witiri
+[364] Witr is listed for those who make it up; schools differ on whether it is required.
+  = Witiri imeorodheshwa kwa wanaoilipa; madhehebu yanatofautiana kuhusu kama ni wajibu.
+[365] Wudu and Tayammum
+  = Udhu na Tayamamu
+[366] Yasser al-Dosari's Taraweeh 1425 recordings are courtesy of %@. Urooj plays them unchanged.
+  = Rekodi za tarawehe za 1425 za Yasser al-Dosari zimetolewa kwa idhini ya %@. Urooj huzicheza bila mabadiliko.
+[367] You are facing the Qibla
+  = Umeelekea kibla
+[369] Your own Fajr, Isha and Maghrib settings
+  = Mipangilio yako mwenyewe ya Alfajiri, Isha na Magharibi
+[370] Your school
+  = Madhehebu yako
+[371] Zenith
+  = Kilele cha jua
+[389] %@ after sunrise
+  = %@ baada ya macheo
+[390] %@ before Fajr
+  = %@ kabla ya Alfajiri
+[400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = %@. Juu ya latitudo 48°, mwanga wa machweo na wa alfajiri unaoashiria Isha na Alfajiri unaweza kutoweka wakati wa majira ya joto; kanuni ya latitudo za juu huweka nyakati hizo katika hali ya kuridhisha.
+[402] %@: %@ (Fajr %@, sunrise %@)
+  = %@: %@ (Alfajiri %@, macheo %@)
+[413] %lld min after Fajr begins
+  = dk %lld baada ya Alfajiri kuingia
+[414] %lld min after Maghrib
+  = dk %lld baada ya Magharibi
+[415] %lld min after sunrise
+  = dk %lld baada ya macheo
+[416] %lld min after sunset
+  = dk %lld baada ya machweo
+[417] %lld min before Fajr
+  = dk %lld kabla ya Alfajiri
+[418] %lld min before sunrise
+  = dk %lld kabla ya macheo
+[422] %lld on time, %lld late, %lld missed
+  = %lld kwa wakati, %lld zimelipwa, %lld zimepitwa
+[429] (estimated: twilight lasts all night)
+  = (makadirio: mwanga wa jioni unadumu usiku kucha)
+[443] A precaution before dawn for fasting, not a ruling.
+  = Tahadhari kabla ya alfajiri kwa ajili ya funga, si hukumu.
+[444] A real alarm each morning that moves with the time of Fajr.
+  = Kengele halisi kila asubuhi inayosogea pamoja na wakati wa Alfajiri.
+[445] A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.
+  = Kengele halisi inayosogea pamoja na Alfajiri kila siku. Hulia kwa sauti ya kengele, hata simu yako ikiwa kimya.
+[448] About %@ km from %@. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Takriban km %1$@ kutoka %2$@. Iwapo na jinsi ya kupunguza au kuunganisha swala ukiwa safarini hutofautiana kati ya madhehebu; fuata madhehebu yako au muulize imamu wako.
+[449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
+  = Takriban km %@ kutoka nyumbani. Iwapo na jinsi ya kupunguza au kuunganisha swala ukiwa safarini hutofautiana kati ya madhehebu; fuata madhehebu yako au muulize imamu wako.
+[451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
+  = Juu ya latitudo 48°, mwanga wa machweo na wa alfajiri unaoashiria Isha na Alfajiri unaweza kutoweka wakati wa majira ya joto; kanuni ya latitudo za juu huweka nyakati hizo katika hali ya kuridhisha.
+[453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
+  = Nyakati sahihi za swala, kibla na kifuatiliaji cha swala kwa iPhone na Apple Watch, zinazohesabiwa kwenye kifaa chako.
+[457] Add a Jumuʿah time
+  = Ongeza wakati wa Ijumaa
+[469] After Fajr begins
+  = Baada ya Alfajiri kuingia
+[479] All praise is for Allah
+  = Sifa zote njema ni za Allah
+[480] Allah is greater [than what He is described as].
+  = Allah ni Mkubwa zaidi [kuliko vile anavyosifiwa].
+[481] Allah is sufficient for us, and He is the best Guardian
+  = Allah anatutosha, naye ndiye Mlinzi bora
+[482] Allah is the Greatest
+  = Allah ni Mkubwa zaidi
+[483] Allahu Akbar
+  = Allahu Akbar
+[484] Allahumma salli ʿala Muhammadin wa āli Muhammad
+  = Allahumma salli 'ala Muhammadin wa ali Muhammad
+[485] Allahumma salli ʿala Muhammadin wa ʿala āli Muhammad
+  = Allahumma salli 'ala Muhammadin wa 'ala ali Muhammad
+[493] Answers are the guides' own reviewed text, with your school's view first. Your questions stay on this device.
+  = Majibu ni maandishi halisi ya miongozo yaliyokaguliwa, huku rai ya madhehebu yako ikionyeshwa kwanza. Maswali yako yanabaki kwenye kifaa hiki.
+[499] Ask a question, e.g. Does sleeping break wudu?
+  = Andika swali, k.m. Je, usingizi unavunja udhu?
+[503] Asr at %.2f×
+  = Alasiri kwenye %.2f×
+[504] Asr begins at %@.
+  = Alasiri inaanza saa %@.
+[507] At sunset
+  = Wakati wa machweo
+[514] Before sunrise
+  = Kabla ya macheo
+[547] Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.
+  = Bofya duara ili kuweka alama kwamba swala imeswaliwa, au fungua menyu yake ili kuchagua kwa jamaa, imelipwa au imepitwa. Mac huhifadhi kumbukumbu zake yenyewe; kusawazisha na iPhone yako kunahitaji iCloud, inayokuja na uanachama wa msanidi programu unaolipiwa.
+[553] Combining is permitted in Jaʿfari fiqh; praying each prayer in its prime time is described as better.
+  = Kuunganisha swala kunaruhusiwa katika fiqhi ya Ja'fari; kuswali kila swala katika wakati wake bora kunaelezwa kuwa bora zaidi.
+[564] Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.
+  = Huhesabu swala zilizowekwa alama ya kupitwa kwenye kifuatiliaji chako, hadi jana. Kila moja huongezwa mara moja.
+[581] Dhuhr and Asr
+  = Adhuhuri na Alasiri
+[601] Estimated times: the sun doesn't rise or set here on this day. These are the times of %@, the nearest day with a sunrise and sunset.
+  = Nyakati za makadirio: siku hii jua halichomozi au halizami hapa. Hizi ni nyakati za %@, siku iliyo karibu zaidi yenye macheo na machweo.
+[603] Every hadith reference was checked against its page on Sunnah.com; tap a reference to read the full text and grading there.
+  = Kila rejea ya hadithi imehakikiwa dhidi ya ukurasa wake kwenye Sunnah.com; gusa rejea ili kusoma maandishi kamili na daraja lake huko.
+[605] Every reference was checked against the page it links to. The rulings are those of Sayyid al-Sistani; if you follow another marjaʿ, check his rulings.
+  = Kila rejea imehakikiwa dhidi ya ukurasa inaouunganisha. Hukumu ni za Sayyid al-Sistani; ukimfuata marjaa mwingine, angalia hukumu zake.
+[610] Export Prayer Times
+  = Hamisha Nyakati za Swala
+[611] Export Prayer Times to Calendar…
+  = Hamisha Nyakati za Swala kwenda Kalenda…
+[613] Exported %lld days of prayer times
+  = Nyakati za swala za siku %lld zimehamishwa
+[616] FAJR ENDS
+  = ALFAJIRI INAISHA
+[618] Fajr 18°, Maghrib 4.5° (Sistani's office)
+  = Alfajiri 18°, Magharibi 4.5° (ofisi ya Sistani)
+[619] Fajr adhan
+  = Adhana ya Alfajiri
+[620] Fajr began at %1$@. Sunrise is at %2$@.
+  = Alfajiri imeingia saa %1$@. Macheo ni saa %2$@.
+[621] Fajr begins at %@.
+  = Alfajiri inaanza saa %@.
+[622] Fajr ends
+  = Alfajiri inaisha
+[623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
+  = Alfajiri inaisha jua linapochomoza. Adhuhuri inaisha Alasiri inapoingia, Alasiri inaisha Magharibi na Isha katikati ya usiku (Sunni), au kama ilivyowekwa na madhehebu yako.
+[624] Fajr sound
+  = Sauti ya Alfajiri
+[625] Fajr time has ended.
+  = Wakati wa Alfajiri umekwisha.
+[626] Fajr wake-up alarm
+  = Kengele ya kuamka Alfajiri
+[627] Fasts to make up: %lld
+  = Saumu za kulipa: %lld
+[641] For days of menstruation or post-natal bleeding, when prayers are not prayed. They are kept out of your missed prayers and your streak continues. Stored on this device and in its backup, if it has one.
+  = Kwa siku za hedhi au nifasi, ambapo swala haziswaliwi. Siku hizi haziingizwi kwenye swala zilizopitwa na mfululizo wako unaendelea. Huhifadhiwa kwenye kifaa hiki na kwenye nakala rudufu yake, ikiwa ipo.
+[648] Full-width reminder banner at prayer time
+  = Bango la ukumbusho la upana kamili wakati wa swala
+[650] Get an alert at each prayer time, with the option to add your own adhan recording later.
+  = Pata arifa kila wakati wa swala, pamoja na chaguo la kuongeza rekodi yako ya adhana baadaye.
+[653] Glory be to Allah
+  = Ametakasika Allah
+[654] Glory be to Allah, and praise be to Him
+  = Ametakasika Allah, na sifa njema ni Zake
+[655] Glory be to Allah, the Magnificent
+  = Ametakasika Allah Aliye Mtukufu
+[660] Hasbunallahu wa niʿmal-wakil
+  = Hasbunallahu wa ni'mal-wakil
+[671] I combine my prayers
+  = Ninaunganisha swala zangu
+[672] I seek Allah's forgiveness
+  = Naomba msamaha kwa Allah
+[673] I testify that Muhammad is the Messenger of Allah.
+  = Nashuhudia kwamba Muhammad ni Mtume wa Allah.
+[674] I testify that there is no god but Allah.
+  = Nashuhudia kwamba hapana mungu ila Allah.
+[675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
+  = Nashuhudia kwamba Ali ni Amiri wa Waumini na walii (khalifa) wa Allah.
+[676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
+  = Ibn Taymiyya, Ibn Baz na Ibn Uthaymin walikuwa na rai kwamba swala iliyoachwa kwa makusudi hadi wakati wake ukaisha hailipwi: mtu hutubu na huswali swala nyingi zaidi za nafila. Swala iliyompita mtu kwa sababu ya usingizi au kusahau hulipwa. Hesabu tu swala ambazo una wajibu wa kuzilipa kwa mujibu wa rai unayoifuata.
+[684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Kwa Kiurdu, urooj ina maana ya kilele cha jua, sehemu ya juu kabisa ambayo jua hufikia. Adhuhuri huanza wakati wa zawāl, jua linapopita kilele hicho, hivyo urooj-o-zawāl ni jina la wakati unaobainisha wakati wa swala. Neno hili pia lina maana ya kupanda, likishiriki mzizi mmoja na Miʿrāj, safari ya usiku ambayo ndani yake swala tano za kila siku ziliwajibishwa.
+[695] Isha begins after Maghrib, which today is at %@.
+  = Isha huanza baada ya Magharibi, ambayo leo ni saa %@.
+[696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
+  = Isha huanza baada ya Magharibi, ambayo leo ni saa %1$@. Iqama katika %2$@ ni saa %3$@.
+[697] Isha begins at %@.
+  = Isha inaanza saa %@.
+[698] Isha ends at
+  = Isha inaisha
+[699] Islamic midnight is at %@.
+  = Katikati ya usiku kisharia ni saa %@.
+[707] Jumuʿah %@
+  = Ijumaa %@
+[708] Jumuʿah %lld
+  = Ijumaa %lld
+[709] Jumuʿah and Asr
+  = Ijumaa na Alasiri
+[714] La ilaha illallah
+  = La ilaha illallah
+[715] La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shayʾin qadir
+  = La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa 'ala kulli shay'in qadir
+[721] Late
+  = Imelipwa
+[728] Local clock times, so the lines jump at the daylight-saving changes. At %@° latitude, the high-latitude rule keeps summer Fajr and Isha within reach.
+  = Nyakati za saa za eneo lako, hivyo mistari huruka saa zinapobadilishwa kwa ajili ya majira. Katika latitudo %@°, kanuni ya latitudo za juu huweka Alfajiri na Isha za majira ya joto katika nyakati zinazowezekana.
+[733] Logs one of today's prayers as prayed on time.
+  = Hurekodi mojawapo ya swala za leo kuwa imeswaliwa kwa wakati.
+[734] Logs the current prayer as prayed on time.
+  = Hurekodi swala ya sasa kuwa imeswaliwa kwa wakati.
+[743] Maghrib and Isha
+  = Magharibi na Isha
+[746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
+  = Programu nyingi za swala hujigharamia kwa matangazo au kwa kukusanya data. Urooj haina chochote kati ya hivyo: ni bure, haihitaji akaunti, na huhifadhi nyakati zako za swala na kifuatiliaji chako kwenye kifaa chako. Inawahudumia Waislamu wa Sunni na Shia, inapatikana kwa lugha 32, na miongozo yake inataja vyanzo vyake. Wafadhili ndio wanaoiendeleza.
+[755] Marked %@ as prayed. May Allah accept it.
+  = %@ imewekwa alama kuwa imeswaliwa. Allah aikubali.
+[763] May Allah reward you with good
+  = Allah akulipe kheri
+[767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
+  = Mbinu zinatofautiana katika pembe zinazotumika kwa Alfajiri na Magharibi. Mfuate marjaa wako au kituo cha Kiislamu cha eneo lako.
+[781] Moved to 5 minutes before sunrise
+  = Imesogezwa hadi dakika 5 kabla ya macheo
+[782] Moved to 5 minutes before sunrise.
+  = Imesogezwa hadi dakika 5 kabla ya macheo.
+[783] Moved to the start of Fajr.
+  = Imesogezwa hadi mwanzo wa Alfajiri.
+[784] Moved to when Fajr begins
+  = Imesogezwa hadi Alfajiri inapoingia
+[786] My Fajr adhan recording
+  = Rekodi yangu ya adhana ya Alfajiri
+[793] Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak
+  = Mbinu za Najaf, Leva au Tehran, Magharibi baada ya wekundu wa mashariki kuondoka, katikati ya usiku na Imsak
+[797] New day begins at Maghrib
+  = Siku mpya huanza Magharibi
+[805] No make-up
+  = Si wajibu kulipa
+[810] No prayer times were recognised. Try a sharper photo with the whole table in view.
+  = Hakuna nyakati za swala zilizotambuliwa. Jaribu picha iliyo wazi zaidi inayoonyesha jedwali zima.
+[818] Not part of the adhan or iqamah; recommended to say after the second testimony, with the intention of attaining proximity to Allah (Sistani, Islamic Laws, Ruling 905; Minhaj al-Salihin).
+  = Si sehemu ya adhana wala iqama; inapendekezwa kuitamka baada ya shahada ya pili, kwa nia ya kujikurubisha kwa Allah (Sistani, Islamic Laws, Mas'ala 905; Minhaj al-Salihin).
+[819] Not pronounced
+  = Haitamkwi
+[829] O Allah, send blessings upon Muhammad and the family of Muhammad
+  = Ee Allah, mswalie Muhammad na aali ya Muhammad
+[833] On Fridays the first Jumuʿah time replaces Dhuhr's iqamah.
+  = Siku ya Ijumaa, wakati wa kwanza wa Ijumaa huchukua nafasi ya iqama ya Adhuhuri.
+[836] On time
+  = Kwa wakati
+[867] Polar night: the sun doesn't rise, only twilight at midday
+  = Usiku wa ncha ya dunia: jua halichomozi, kuna mwanga hafifu tu saa sita mchana
+[868] Pray before Maghrib (%@).
+  = Swali kabla ya Magharibi (%@).
+[870] Prayed together
+  = Zimeunganishwa
+[873] Prayer Time
+  = Wakati wa Swala
+[874] Prayer Time Ring
+  = Duara la Wakati wa Swala
+[875] Prayer times by the four schools' methods
+  = Nyakati za swala kwa mbinu za madhehebu manne
+[876] Prayer times could not be calculated for this place and date.
+  = Nyakati za swala hazikuweza kuhesabiwa kwa mahali na tarehe hii.
+[877] Prayer times provided by Masjidbox
+  = Nyakati za swala zimetolewa na Masjidbox
+[878] Prayer times through %@  (where it is used: title of a chart of the whole year %@, e.g. 2026: throughout the year)
+  = Nyakati za swala mwaka %@
+[879] Prayer times – %@
+  = Nyakati za swala – %@
+[880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
+  = Nyakati za swala, njia ya jua na kibla, zinazohesabiwa kwenye Mac yako.
+[881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
+  = Swala zilizowekwa alama “Imepitwa, si wajibu kuilipa” kwenye kifuatiliaji chako hazijumuishwi hapa.
+[882] Prayers on these days are not counted as missed.
+  = Swala za siku hizi hazihesabiwi kama zilizopitwa.
+[891] Qibla · Makkah
+  = Kibla · Makka
+[896] Recitations play from mp3quran.net, or from surahs you save for offline listening. mp3quran.net sees the request like any website visit; Urooj adds nothing about you.
+  = Visomo huchezwa kutoka mp3quran.net, au kutoka sura unazohifadhi ili kusikiliza nje ya mtandao. mp3quran.net huona ombi hili kama ziara yoyote ya tovuti; Urooj haiongezi chochote kukuhusu.
+[900] Reminders come at Dhuhr and Maghrib for both prayers.
+  = Kikumbusho cha Adhuhuri ni cha Adhuhuri na Alasiri; cha Magharibi ni cha Magharibi na Isha.
+[928] See the sun's path through your camera, look at any day of the year, and see how prayer times change through the year. Today's sun dial is free for everyone.
+  = Ona njia ya jua kupitia kamera yako, tazama siku yoyote ya mwaka, na uone jinsi nyakati za swala zinavyobadilika mwaka mzima. Piga ya jua ya leo ni bure kwa kila mtu.
+[934] Shadow
+  = Kivuli
+[944] Shows a note on Today when you're far from home. Urooj doesn't give rulings on shortening or combining prayers.
+  = Huonyesha ujumbe kwenye Leo ukiwa mbali na nyumbani. Urooj haitoi hukumu kuhusu kupunguza au kuunganisha swala.
+[947] Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.
+  = Ofisi ya Sistani nchini Marekani (I.M.A.M.) inasema wanaotaka wanaweza kuchelewesha Alfajiri kwa takriban dakika 15 kama tahadhari.
+[948] Sistani, Islamic Laws, Ruling 904 (https://www.sistani.org/english/book/48/2228/) and Minhaj al-Salihin vol. 1 (https://www.sistani.org/arabic/book/23720/4637/)
+  = Sistani, Islamic Laws, Mas'ala 904 (https://www.sistani.org/english/book/48/2228/) na Minhaj al-Salihin juzuu ya 1 (https://www.sistani.org/arabic/book/23720/4637/)
+[954] Some masjids publish their prayer times as a calendar you can subscribe to; masjids using MasjidBox can create one from their dashboard. Ask your masjid for the link. Urooj checks it twice a day for new times.
+  = Baadhi ya misikiti huchapisha nyakati zao za swala kama kalenda unayoweza kujisajili; misikiti inayotumia MasjidBox inaweza kuiunda kutoka kwenye dashibodi yao. Omba kiungo kutoka kwa msikiti wako. Urooj hukikagua mara mbili kwa siku kutafuta nyakati mpya.
+[960] Starts in  (where it is used: a picker for the month in which the year chart starts; not a countdown)
+  = Mwezi wa kuanza
+[965] SubhanAllah
+  = Subhanallah
+[966] SubhanAllahi wa bihamdihi
+  = Subhanallahi wa bihamdihi
+[967] SubhanAllahil-ʿAzim
+  = Subhanallahil-'Adhim
+[979] Sun up
+  = Jua limechomoza
+[983] Sunrise is at %@.
+  = Macheo ni saa %@.
+[984] Sunrise · %@
+  = Macheo · %@
+[985] Sunset is at %@.
+  = Machweo ni saa %@.
+[991] Supporters can look at any day of the year and see how prayer times change through the year.
+  = Wafadhili wanaweza kutazama siku yoyote ya mwaka na kuona jinsi nyakati za swala zinavyobadilika mwaka mzima.
+[992] Supporters can see the sun's path through the camera, look at any day of the year, and see how prayer times change through the year.
+  = Wafadhili wanaweza kuona njia ya jua kupitia kamera, kutazama siku yoyote ya mwaka, na kuona jinsi nyakati za swala zinavyobadilika mwaka mzima.
+[997] Tahajjud and Witr
+  = Tahajjud na Witiri
+[1000] Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.
+  = Gusa duara ili kuweka alama kwa swala; bonyeza na ushikilie ili kuchagua kwa jamaa, imelipwa au imepitwa. Kifuatiliaji husawazishwa na Apple Watch yako.
+[1003] Taraweeh recordings play from QuranicAudio.com (Quran Foundation) in the same way.
+  = Rekodi za tarawehe huchezwa kutoka QuranicAudio.com (Quran Foundation) kwa njia hiyo hiyo.
+[1023] The IndoPak text is by Ayman Siddiqui and R. Siddiqua, from the Quranic Universal Library (Tarteel). Its font, AlQuran IndoPak by QuranWBW, is by Ayman Siddiqui, based on the Al Qalam fonts. Urooj shows both unchanged and free for everyone.
+  = Maandishi ya IndoPak ni ya Ayman Siddiqui na R. Siddiqua, kutoka Quranic Universal Library (Tarteel). Fonti yake, AlQuran IndoPak by QuranWBW, imetengenezwa na Ayman Siddiqui kwa msingi wa fonti za Al Qalam. Urooj inaonyesha vyote viwili bila mabadiliko na bure kwa kila mtu.
+[1025] The Prophet ﷺ said that whoever is done a kindness and says to the one who did it, “May Allah reward you with good,” has praised him fully.
+  = Mtume ﷺ alisema kwamba yeyote anayefanyiwa wema kisha akamwambia aliyemfanyia, “Allah akulipe kheri,” amemsifu kikamilifu.
+[1026] The Quran text and translation are shown exactly as published. Urooj does not change them.
+  = Maandishi ya Qur'ani na tafsiri yanaonyeshwa hasa kama yalivyochapishwa. Urooj haiyabadilishi.
+[1029] The calendar has no prayer times Urooj could recognise.
+  = Kalenda hiyo haina nyakati za swala ambazo Urooj inaweza kuzitambua.
+[1031] The colours follow the reading of Hafs from Asim, by way of ash-Shatibiyyah. Ordinary long vowels are not coloured. They are a reading aid, not a replacement for learning with a teacher.
+  = Rangi zinafuata kisomo cha Hafs kutoka kwa Asim, kwa njia ya ash-Shatibiyyah. Irabu ndefu za kawaida hazipakwi rangi. Rangi hizi ni msaada wa kusoma, si mbadala wa kujifunza kwa mwalimu.
+[1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
+  = Mstari wa kijani ndio njia fupi zaidi juu ya uso wa dunia, ndiyo sababu unapinda kwenye ramani bapa. Mac yako haina dira, kwa hivyo tumia pembe hii ya mwelekeo pamoja na dira au skrini ya Kibla ya Urooj kwenye iPhone au saa yako.
+[1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
+  = Miongozo huonyesha kwanza rai ya madhehebu yako, na nyingine chini yake. Kuchagua Hanafi pia huweka wakati wa baadaye wa Alasiri. Unaweza kubadilisha hili wakati wowote katika Mipangilio.
+[1036] The last third of the night has begun.
+  = Theluthi ya mwisho ya usiku imeanza.
+[1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
+  = Rangi za tajwidi zinatoka quran-tajweed (CC BY 4.0), na Urooj imezilinganisha na maandishi haya kwa masahihisho machache.
+[1048] There is no god but Allah
+  = Hakuna mungu ila Allah
+[1049] There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.
+  = Hakuna mungu ila Allah peke Yake, hana mshirika. Ufalme ni Wake na sifa njema ni Zake, naye ni Muweza wa kila kitu.
+[1050] There is no god but Allah.
+  = Hapana mungu ila Allah.
+[1051] There is no power and no strength except through Allah
+  = Hakuna uwezo wala nguvu isipokuwa kwa Allah
+[1070] Time for Fajr
+  = Wakati wa Alfajiri
+[1073] Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.
+  = Nyakati ambazo watumiaji wengine wa Urooj wameshiriki kwa msikiti huu. Ratiba zako mwenyewe hupewa kipaumbele kila wakati. Thibitisha au ripoti nyakati zilizoshirikiwa ili kusaidia ziwe sahihi.
+[1081] To make up
+  = Za kulipa
+[1088] Today: %@ (Fajr %@, sunrise %@)
+  = Leo: %@ (Alfajiri %@, macheo %@)
+[1092] Tomorrow: %@ (Fajr %@, sunrise %@)
+  = Kesho: %@ (Alfajiri %@, macheo %@)
+[1097] Traditional (rhumb line)
+  = Ya jadi (mstari wa rumb)
+[1103] Type a question in your own words and Urooj finds the guide entries that answer it, with your school's view first. The guides themselves stay free for everyone.
+  = Andika swali kwa maneno yako mwenyewe na Urooj itapata sehemu za miongozo zinazolijibu, huku rai ya madhehebu yako ikionyeshwa kwanza. Miongozo yenyewe itaendelea kuwa bure kwa kila mtu.
+[1104] Type a question in your own words, such as "Does sleeping break wudu?", and Urooj finds the guide entries that answer it, with your school's view first.
+  = Andika swali kwa maneno yako mwenyewe, kama “Je, usingizi unavunja udhu?”, na Urooj itapata sehemu za miongozo zinazolijibu, huku rai ya madhehebu yako ikionyeshwa kwanza.
+[1105] Until alarms are allowed, the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = Hadi kengele ziruhusiwe, kengele ya kuamka ni arifa na haitalia simu yako ikiwa kimya.
+[1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
+  = Urooj ni bure, bila matangazo kamwe. Kila unachohitaji kuswali, pamoja na miongozo kamili na Qur'ani, kitabaki bure kwa kila mtu. Ikiwa inakufaa, unaweza kusaidia uundaji wake na kupata ziada chache kama shukrani.
+[1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
+  = Urooj ni kilele cha jua, sehemu ya juu kabisa ambayo jua hufikia. Adhuhuri huanza wakati wa zawāl, jua linapopita kilele hicho, hivyo urooj-o-zawāl ni jina la wakati unaobainisha wakati wa swala. Neno hili pia lina maana ya kupanda, likishiriki mzizi mmoja na Miʿrāj, safari ya usiku ambayo ndani yake swala tano za kila siku ziliwajibishwa.
+[1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = Urooj hutumia nyakati za adhana zilizo kwenye ratiba ya msikiti huu na huhesabu nyakati zilizobaki. Wakati ulio kwenye ratiba hautumiwi ikiwa unatofautiana sana na wakati uliohesabiwa.
+[1113] Urooj · zawāl %@
+  = Urooj · zawāl %@
+[1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
+  = Hutumika kwa Alfajiri wakati Alfajiri imewekwa kuwa “Rekodi yangu ya adhana”. Usipoleta rekodi, rekodi ya jumla hutumika.
+[1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
+  = Mbinu ya kutumia nyakati za swala za mahali palipo karibu zaidi inaungwa mkono na Baraza la Wanazuoni Wakuu la Saudi Arabia, AMJA, Sayyid al-Sistani na wengine. Mwongozo wa latitudo za juu unaeleza ni nani anayeunga mkono kila mbinu.
+[1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
+  = Imehesabiwa moja kwa moja kutoka nafasi ya jua kwa pembe ya mwanga wa jioni ya njia yako, %@°. Nyakati za leo zinatumia kanuni yako ya latitudo za juu (%@).
+[1142] Written, but not pronounced when you read on.
+  = Imeandikwa, lakini haitamkwi unapoendelea kusoma.
+[1158] Zenith today %.0f°
+  = Kilele cha jua leo %.0f°
+[1164] twilight never ends
+  = mwanga wa jioni haukomi

@@ -1,0 +1,1779 @@
+# Punjabi (Shahmukhi)
+[1] %.1f° from true north (%@)
+  = اصل شمال توں %1$.1f° (%2$@)
+[2] %.1f° high
+  = ‏%.1f° اُچا
+[4] %1$@ %2$@ %3$@ AH
+  = ‏%1$@ %2$@ %3$@ ھ
+[6] %@ km to Makkah
+  = مکہ تک %@ کلومیٹر
+[7] %@ lit · %@ days old
+  = ‏%1$@ روشن · %2$@ دناں دا
+[8] %@ time  (where it is used: %@ is Adhan or Iqamah)
+  = ‏%@ دا ویلا
+[9] %@ · Ramadan
+  = ‏%@ · رمضان
+[10] %@ · day %lld of the lunar month
+  = ‏%1$@ · قمری مہینے دا دن: %2$lld
+[11] %d h %02d min
+  = ‏%1$d گھنٹے %2$02d منٹ
+[12] %lld Ramadan
+  = ‏%lld رمضان
+[13] %lld day streak
+  = لگاتار %lld دن
+[14] %lld min
+  = ‏%lld منٹ
+[15] %lld of 5 prayers logged today
+  = اج ۵ نمازاں وچوں %lld درج ہوئیاں
+[17] 1 Muharram
+  = ۱ محرم
+[18] 1 Shawwal
+  = ۱ شوال
+[19] 1/7 night rule
+  = رات دے ۱/۷ دا اصول
+[20] 10 Dhu al-Hijjah
+  = ۱۰ ذوالحجہ
+[21] 11–13 Dhu al-Hijjah
+  = ۱۱–۱۳ ذوالحجہ
+[23] About
+  = بارے
+[24] Add bookmark
+  = بُک مارک لگاؤ
+[26] Add one
+  = اک ودھاؤ
+[28] Adjust times (minutes)
+  = ویلے ٹھیک کرو (منٹ)
+[30] Alert sound
+  = الرٹ دی آواز
+[31] Altitude %.1f°  ·  Direction %.0f° %@
+  = اُچائی %1$.1f°  ·  رُخ %2$.0f° %3$@
+[33] Arbaʿīn of Imam al-Ḥusayn
+  = امام حسین دا اربعین
+[37] Automatic
+  = آٹومیٹک
+[38] Available to download
+  = ڈاؤن لوڈ لئی موجود
+[39] Ayahs
+  = آیتاں
+[40] Ayahs: %lld
+  = آیتاں: %lld
+[41] Begins in %lld days, in shā’ Allāh
+  one: ان شاء اللہ %lld دن وچ شروع ہووے گا
+  other: ان شاء اللہ %lld دناں وچ شروع ہووے گا
+[42] Begins tomorrow, in shā’ Allāh
+  = ان شاء اللہ کل شروع ہووے گا
+[43] Below the horizon
+  = اُفق توں تھلے
+[44] Birth of Fāṭima al-Zahrāʾ
+  = حضرت فاطمہ زہرا دی ولادت
+[45] Birth of Imam Muḥammad al-Bāqir
+  = امام محمد باقر دی ولادت
+[46] Birth of Imam Muḥammad al-Jawād
+  = امام محمد تقی الجواد دی ولادت
+[47] Birth of Imam Mūsā al-Kāẓim
+  = امام موسیٰ کاظم دی ولادت
+[48] Birth of Imam al-Mahdī
+  = امام مہدی دی ولادت
+[49] Birth of Imam al-Ḥasan
+  = امام حسن دی ولادت
+[50] Birth of Imam al-Ḥasan al-ʿAskarī
+  = امام حسن عسکری دی ولادت
+[51] Birth of Imam al-Ḥusayn
+  = امام حسین دی ولادت
+[52] Birth of Imam ʿAlī al-Hādī
+  = امام علی نقی الہادی دی ولادت
+[53] Birth of Imam ʿAlī al-Riḍā
+  = امام علی رضا دی ولادت
+[54] Birth of Imam ʿAlī al-Sajjād
+  = امام سجاد دی ولادت
+[55] Birth of Imam ʿAlī ibn Abī Ṭālib
+  = امام علی ابن ابی طالب دی ولادت
+[56] Birth of al-ʿAbbās ibn ʿAlī
+  = حضرت عباس ابن علی دی ولادت
+[57] Birth of the Prophet ﷺ and of Imam Jaʿfar al-Ṣādiq
+  = نبی پاک ﷺ تے امام جعفر صادق دی ولادت
+[58] Bookmarked
+  = بُک مارک کیتا ہویا
+[59] Bookmarks
+  = بُک مارک
+[60] By the method's angle
+  = طریقے دے زاویے مطابق
+[61] Calculations: Adhan library (MIT)
+  = حساب: Adhan لائبریری (MIT)
+[62] Calendar
+  = کیلنڈر
+[63] Cancel
+  = منسوخ
+[64] Change
+  = بدلو
+[65] Choose a city
+  = شہر چنو
+[66] Choose a city instead
+  = ایہدی تھاں شہر چنو
+[67] Close
+  = بند کرو
+[68] Continue reading
+  = پڑھنا جاری رکھو
+[69] Continue to the next surah  (note: Toggle in the Quran reader's recitation menu: when a surah's recitation ends, the next surah plays automatically.)
+  = اگلی سورت آپے چلاؤ
+[70] Current location
+  = موجودہ لوکیشن
+[71] Custom angles
+  = اپنی مرضی دے زاویے
+[72] Date adjustment
+  = تاریخ دا ردوبدل
+[73] Dates differ between sources
+  = ماخذاں وچ تاریخاں دا فرق اے
+[74] Day of ʿArafah
+  = عرفہ دا دن
+[76] Days of Tashriq
+  = ایامِ تشریق
+[77] Delete
+  = مٹاؤ
+[78] Dhu al-Hijjah
+  = ذوالحجہ
+[79] Dhu al-Qaʿdah
+  = ذوالقعدہ
+[83] Directions come from the compass; keep away from metal and magnets.
+  = رُخ قطب نما توں آندا اے؛ دھات تے مقناطیس توں دور رہو۔
+[84] Diyanet (Turkey, approx.)
+  = دیانت (ترکی، اندازاً)
+[85] Download
+  = ڈاؤن لوڈ کرو
+[87] Dubai (UAE)
+  = دبئی (متحدہ عرب امارات)
+[88] Duha
+  = چاشت
+[89] E
+  = ق
+[90] Egyptian General Authority
+  = الهيئة المصرية العامة للمساحة
+[91] Eid al-Adha
+  = عید الاضحیٰ
+[92] Eid al-Fitr
+  = عید الفطر
+[93] Eid al-Ghadīr
+  = عیدِ غدیر
+[94] Estimated times
+  = اندازے دے ویلے
+[95] Excused
+  = عذر
+[118] Farḍ
+  = فرض
+[122] First Night of Qadr
+  = پہلی شبِ قدر
+[124] First quarter
+  = پہلی چوتھائی
+[125] First ten days of Dhu al-Hijjah
+  = ذوالحجہ دے پہلے دس دن
+[127] Follows your location
+  = تہاڈی لوکیشن دے نال چلدا اے
+[128] Full moon
+  = پورا چن
+[129] Guide unavailable
+  = گائیڈ موجود نئیں
+[130] Guides
+  = گائیڈاں
+[131] Hanafi
+  = حنفی
+[132] Hanbali
+  = حنبلی
+[133] High-latitude rule
+  = اُچے عرض بلد دا اصول
+[134] Hijri Calendar
+  = ہجری کیلنڈر
+[135] Hijri date
+  = ہجری تاریخ
+[137] Hijri dates follow the Umm al-Qura calculation; adjust them in Settings to match local moon sighting.
+  = ہجری تاریخاں اُم القریٰ حساب دے مطابق نیں؛ مقامی رویتِ ہلال نال رلان لئی سیٹنگاں وچ ٹھیک کرو۔
+[138] ISNA
+  = ‏ISNA
+[139] ISNA (North America)
+  = ‏ISNA (شمالی امریکہ)
+[141] Imam ʿAlī was struck
+  = امام علی تے ضربت
+[143] In congregation
+  = جماعت نال
+[144] Include Shia guides
+  = شیعہ گائیڈاں وی شامل کرو
+[145] Include Sunni guides
+  = سنی گائیڈاں وی شامل کرو
+[149] Islamic New Year
+  = اسلامی نواں ورھا
+[151] It is time for %1$@ (%2$@).
+  = ‏%1$@ دا ویلا ہو گیا اے (%2$@)۔
+[152] Jaʿfari
+  = جعفری
+[153] Jumada al-Akhirah
+  = جمادی الثانی
+[154] Jumada al-Ula
+  = جمادی الاول
+[156] Juz
+  = پارے
+[157] Juz %lld
+  = پارہ %lld
+[158] Karachi (Islamic Sciences)
+  = کراچی (اسلامی علوم)
+[160] Kuwait
+  = کویت
+[161] Language
+  = بولی
+[162] Last 30 days
+  = پچھلے ۳۰ دن
+[163] Last 30 days by prayer
+  = پچھلے ۳۰ دن، ہر نماز دے حساب نال
+[164] Last 7 days
+  = پچھلے ۷ دن
+[165] Last quarter
+  = اخیرلی چوتھائی
+[166] Last ten nights
+  = اخیرلیاں دس راتاں
+[167] Last third begins
+  = رات دا اخیرلا تیجا حصہ شروع
+[169] Leva Institute, Qum
+  = لیوا انسٹی ٹیوٹ، قم
+[171] Location
+  = لوکیشن
+[172] Mabʿath: the beginning of the Prophet's ﷺ mission
+  = مبعث: نبی پاک ﷺ دی بعثت دا آغاز
+[177] Maliki
+  = مالکی
+[178] Mark %@ as prayed
+  = ‏%@ پڑھی ہوئی نشان لاؤ
+[179] Martyrdom of Fāṭima al-Zahrāʾ
+  = حضرت فاطمہ زہرا دی شہادت
+[180] Martyrdom of Imam Jaʿfar al-Ṣādiq
+  = امام جعفر صادق دی شہادت
+[181] Martyrdom of Imam Muḥammad al-Bāqir
+  = امام محمد باقر دی شہادت
+[182] Martyrdom of Imam Muḥammad al-Jawād
+  = امام محمد تقی الجواد دی شہادت
+[183] Martyrdom of Imam Mūsā al-Kāẓim
+  = امام موسیٰ کاظم دی شہادت
+[184] Martyrdom of Imam al-Ḥasan
+  = امام حسن دی شہادت
+[185] Martyrdom of Imam al-Ḥasan al-ʿAskarī
+  = امام حسن عسکری دی شہادت
+[186] Martyrdom of Imam ʿAlī
+  = امام علی دی شہادت
+[187] Martyrdom of Imam ʿAlī al-Hādī
+  = امام علی نقی الہادی دی شہادت
+[188] Martyrdom of Imam ʿAlī al-Riḍā
+  = امام علی رضا دی شہادت
+[189] Martyrdom of Imam ʿAlī al-Sajjād
+  = امام سجاد دی شہادت
+[190] Meccan
+  = مکی
+[191] Medinan
+  = مدنی
+[192] Method
+  = طریقہ
+[193] Middle of the night
+  = ادھی رات
+[199] Moonsighting Committee
+  = ‏Moonsighting Committee
+[200] More
+  = ہور
+[201] Morning (ḍuḥā)
+  = چاشت (ضحیٰ)
+[202] Most virtuous days of the year
+  = ورھے دے سب توں فضیلت والے دن
+[204] Mubāhala
+  = مباہلہ
+[205] Muharram
+  = محرم
+[206] Muslim World League
+  = رابطہ عالم اسلامی
+[207] N
+  = ش
+[208] NE
+  = شق
+[209] NW
+  = شغ
+[210] Najaf (Sistani's office)
+  = نجف (سیستانی دا دفتر)
+[212] Nearest place with a day and a night
+  = دن تے رات والی سب توں نیڑے دی تھاں
+[213] New moon
+  = نواں چن
+[214] Next
+  = اگلی
+[215] Next prayer
+  = اگلی نماز
+[216] Next surah
+  = اگلی سورت
+[222] Not in this recitation
+  = ایس تلاوت وچ نئیں
+[223] Not logged
+  = درج نئیں
+[224] Notes
+  = نوٹ
+[225] On this device
+  = ایس ڈیوائس اُتے
+[227] One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.
+  = ایس سیٹ دی اک سورت، المؤمنون (۲۳)، Assabile توں اے تے GitHub اُتے Urooj دی کاپی توں چلدی اے۔
+[230] Passing of the Prophet ﷺ
+  = نبی پاک ﷺ دی وفات
+[231] Pause
+  = ٹھہراؤ
+[232] Pause recitation
+  = تلاوت ٹھہراؤ
+[233] Play
+  = چلاؤ
+[234] Play from this ayah
+  = ایس آیت توں چلاؤ
+[235] Play recitation
+  = تلاوت چلاؤ
+[236] Polar night: the sun doesn't rise
+  = قطبی رات: سورج نئیں چڑھدا
+[237] Prayed in congregation
+  = جماعت نال پڑھی
+[240] Prayer Tracker
+  = نماز ٹریکر
+[241] Prayer While Travelling
+  = سفر وچ نماز
+[242] Prayer alerts
+  = نماز دے الرٹ
+[243] Prayer at High Latitudes
+  = اُچے عرض بلد تے نماز
+[245] Prayers
+  = نمازاں
+[246] Preview
+  = پیش منظر
+[247] Previous
+  = پچھلا
+[248] Previous surah
+  = پچھلی سورت
+[249] Privacy Policy
+  = پرائیویسی پالیسی
+[250] Qatar
+  = قطر
+[254] Rabiʿ al-Awwal
+  = ربیع الاول
+[255] Rabiʿ al-Thani
+  = ربیع الثانی
+[256] Rajab
+  = رجب
+[257] Ramadan
+  = رمضان
+[258] Ramadan %@
+  = رمضان %@
+[259] Ramadan begins
+  = رمضان شروع
+[260] Recitations
+  = تلاوتاں
+[262] Reciter
+  = قاری
+[266] References
+  = حوالے
+[267] Remove bookmark
+  = بُک مارک ہٹاؤ
+[268] Remove one
+  = اک گھٹاؤ
+[269] Repeat %lld times
+  = ‏%lld واری دہراؤ
+[270] Report an error in the translation
+  = ترجمے وچ غلطی دی خبر دیو
+[271] S
+  = ج
+[272] SE
+  = جق
+[273] SW
+  = جغ
+[274] Safar
+  = صفر
+[276] Same as device
+  = ڈیوائس والی
+[278] Search
+  = لبھو
+[279] Search surahs and ayahs
+  = سورتاں تے آیتاں لبھو
+[280] Second Night of Qadr
+  = دوجی شبِ قدر
+[281] See the sun's path in the sky
+  = اسمان وچ سورج دا راہ ویکھو
+[282] Seek Laylat al-Qadr on the odd nights
+  = لیلۃ القدر نوں طاق راتاں وچ لبھو
+[283] Set location
+  = لوکیشن مقرر کرو
+[284] Settings
+  = سیٹنگاں
+[286] Shafiʿi
+  = شافعی
+[288] Shawwal
+  = شوال
+[289] Shaʿban
+  = شعبان
+[290] Shia (Jaʿfari)
+  = شیعہ (جعفری)
+[291] Shia guides
+  = شیعہ گائیڈاں
+[292] Shia times
+  = شیعہ ویلے
+[295] Show all
+  = سارے وکھاؤ
+[296] Show fewer
+  = گھٹ وکھاؤ
+[297] Show no times
+  = کوئی ویلا نہ وکھاؤ
+[298] Singapore (MUIS)
+  = سنگاپور (MUIS)
+[299] Standard
+  = عام
+[302] Sun
+  = سورج
+[303] Sun %.0f degrees above the horizon. %@.
+  = سورج اُفق توں %1$.0f درجے اُتے۔ %2$@۔
+[304] Sun %.0f degrees below the horizon. %@.
+  = سورج اُفق توں %1$.0f درجے تھلے۔ %2$@۔
+[306] Sunnah after
+  = بعد دیاں سنتاں
+[307] Sunnah before
+  = پہلاں دیاں سنتاں
+[308] Sunnah of Prayer
+  = نماز دیاں سنتاں
+[309] Sunni
+  = سنی
+[310] Sunni guides
+  = سنی گائیڈاں
+[313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
+  = ساتھ دیو
+[314] Surahs
+  = سورتاں
+[315] Tahajjud (night prayer)
+  = تہجد (رات دی نماز)
+[316] Taraweeh
+  = تراویح
+[318] Tasuʿa
+  = تاسوعا
+[319] Tehran (Geophysics)
+  = تہران (جیو فزکس)
+[320] The Prayer in Jaʿfari Practice
+  = جعفری فقہ وچ نماز
+[322] The Sun
+  = سورج
+[323] The download didn't finish. Check your connection and try again.
+  = ڈاؤن لوڈ پورا نئیں ہویا۔ اپنا کنکشن چیک کرو تے فیر کوشش کرو۔
+[324] The downloaded file didn't match the published translation, so it wasn't kept.
+  = ڈاؤن لوڈ کیتی فائل چھپے ہوئے ترجمے نال نئیں ملدی سی، ایس لئی اوہنوں رکھیا نئیں گیا۔
+[325] The guide's content couldn't be loaded.
+  = گائیڈ دا مواد لوڈ نئیں ہو سکیا۔
+[326] The guides don't cover this yet
+  = گائیڈاں وچ ہلے ایہہ موضوع شامل نئیں
+[328] The recitation couldn't be loaded. Check your connection and try again.
+  = تلاوت لوڈ نئیں ہو سکی۔ اپنا کنکشن چیک کرو تے فیر کوشش کرو۔
+[329] Third Night of Qadr
+  = تیجی شبِ قدر
+[330] This ayah doesn't exist
+  = ایہ آیت موجود نئیں
+[331] This device has no compass. Face %lld° from north.
+  = ایس ڈیوائس وچ قطب نما نئیں۔ شمال توں %lld° ول منہ کرو۔
+[332] Times are computed on your device from the sun's position. For congregational prayers, follow your masjid's timetable.
+  = ویلے تہاڈی ڈیوائس تے سورج دی تھاں توں حساب لا کے کڈھے جاندے نیں۔ جماعت والیاں نمازاں لئی اپنی مسیت دے ٹائم ٹیبل دی پیروی کرو۔
+[333] Times shown
+  = وکھائے جان والے ویلے
+[334] Timetable
+  = ٹائم ٹیبل
+[335] Today
+  = اج
+[336] Tomorrow
+  = کل
+[337] Tracker
+  = ٹریکر
+[339] Translation
+  = ترجمہ
+[340] Translations
+  = ترجمے
+[342] Try again
+  = فیر کوشش کرو
+[343] Turn on prayer alerts
+  = نماز دے الرٹ چالو کرو
+[345] Type a number
+  = گنتی لکھو
+[346] Umm al-Qura (Makkah)
+  = اُم القریٰ (مکہ)
+[348] Up now: %.0f° high, %@
+  = ہُن اُتے: %1$.0f° اُچا، %2$@
+[349] Upcoming
+  = آن والے
+[350] Update to version %@
+  = ورژن %@ اُتے اپ ڈیٹ کرو
+[351] Urooj
+  = ‏Urooj
+[352] Urooj %@
+  = ‏Urooj %@
+[353] Use my location
+  = میری لوکیشن ورتو
+[354] Version %@
+  = ورژن %@
+[355] W
+  = غ
+[356] Waning crescent
+  = گھٹدا ہلال
+[357] Waning gibbous
+  = گھٹدا چن
+[358] Waxing crescent
+  = ودھدا ہلال
+[359] Waxing gibbous
+  = ودھدا چن
+[368] You can change this any time in Settings.
+  = تسی ایہنوں کسے ویلے وی سیٹنگاں وچ بدل سکدے او۔
+[372] at %@
+  = ‏%@ تے
+[373] in %lld days
+  one: ‏%lld دن وچ
+  other: ‏%lld دناں وچ
+[374] ʿAshura
+  = عاشورہ
+[375] ʿĀshūrāʾ: martyrdom of Imam al-Ḥusayn
+  = عاشورہ: امام حسین دی شہادت
+[376] %+ld min
+  = ‏%+ld منٹ
+[377] %.0f° high · %.0f° %@
+  = ‏%1$.0f° اُچا · %2$.0f° %3$@
+[378] %.1f km away
+  = ‏%.1f کلومیٹر دور
+[379] %.1f× height
+  = ‏%.1f× اُچائی
+[380] %1$@ begin at %2$@.
+  = ‏%1$@ دا ویلا %2$@ تے شروع ہوندا اے۔
+[381] %1$@ begins at %2$@.
+  = ‏%1$@ %2$@ تے شروع ہوندی اے۔
+[382] %1$@ ends in %2$@ minutes
+  = ‏%1$@ دا ویلا %2$@ منٹ وچ مُک جاوے گا
+[383] %1$@ in %2$@ min
+  = ‏%1$@ %2$@ منٹ وچ
+[384] %1$@ · %2$@ parts
+  = ‏%1$@ · %2$@ حصے
+[385] %@ a year · just you, on all your devices
+  = ‏%@ سالانہ · صرف تُسیں، اپنیاں ساریاں ڈیوائساں تے
+[386] %@ a year · up to 6 family members
+  = ‏%@ سالانہ · ٹبر دے ۶ جیاں تک
+[387] %@ adhan
+  = ‏%@ دی اذان
+[388] %@ after  (where it is used: %@ is Adhan or Iqamah and minutes follow, e.g. "Iqamah after: 10 min", so how long after)
+  = ‏%@ کنی دیر بعد
+[391] %@ has no recording of this surah. Choose another reciter in Reading options.
+  = ‏%@ دی ایس سورت دی ریکارڈنگ نئیں۔ پڑھن دے اختیار وچوں کوئی ہور قاری چنو۔
+[392] %@ iqamah
+  = ‏%@ دی اقامت
+[393] %@ iqamah %@
+  = ‏%1$@ دی اقامت %2$@
+[394] %@ is at %@, in %@.
+  = ‏%1$@ %2$@ تے اے، %3$@ بعد۔
+[395] %@ km
+  = ‏%@ کلومیٹر
+[396] %@ once · extras for life
+  = ‏%@ اک وار · ایکسٹرا ساری عمر لئی
+[397] %@ once · extras for life, for up to 6 family members
+  = ‏%@ اک وار · ایکسٹرا ساری عمر لئی، ٹبر دے ۶ جیاں تک
+[398] %@ today is at %@.
+  = اج %1$@ %2$@ تے اے۔
+[399] %@ today is at %@. Iqamah at %@ is at %@.
+  = اج %1$@ %2$@ تے اے۔ %3$@ وچ اقامت %4$@ تے اے۔
+[401] %@. Calculated on your Mac; your masjid's timetable may differ by a few minutes.
+  = ‏%@۔ تہاڈے Mac تے حساب لایا گیا اے؛ تہاڈی مسیت دے ٹائم ٹیبل وچ کجھ منٹاں دا فرق ہو سکدا اے۔
+[403] %@: %@. Click to toggle; open the menu for more.
+  = ‏%1$@: %2$@۔ بدلن لئی کلک کرو؛ ہور لئی مینیو کھولو۔
+[404] %@° N
+  = ‏%@° شمالی
+[405] %@° S
+  = ‏%@° جنوبی
+[406] %@’s timetable is running out
+  = ‏%@ دا ٹائم ٹیبل مُکن والا اے
+[407] %lld adjusted
+  = ‏%lld ٹھیک کیتے گئے
+[408] %lld days
+  = ‏%lld دن
+[409] %lld days · shared %@
+  = دن: %1$lld · شیئر کیتا: %2$@
+[410] %lld days · shared %@ · %lld confirmed
+  = دن: %1$lld · شیئر کیتا: %2$@ · تصدیق: %3$lld
+[411] %lld km
+  = ‏%lld کلومیٹر
+[412] %lld m away
+  = ‏%lld میٹر دور
+[419] %lld of %lld
+  = ‏%2$lld وچوں %1$lld
+[420] %lld of 5
+  = ۵ وچوں %lld
+[421] %lld of these days are in the past or more than two months ahead and won't be kept.
+  = ایہناں دناں وچوں %lld لنگھ چکے نیں یاں دو مہینیاں توں ودھ اگے نیں، ایس لئی ایہہ نئیں رکھے جان گے۔
+[423] %lld other events (talks, classes and the like) were left out.
+  = ‏%lld ہور پروگرام (بیان، کلاساں تے ایہو جہے) چھڈ دتے گئے۔
+[424] %lld parts
+  = ‏%lld حصے
+[425] %lld times
+  = ‏%lld ویلے
+[426] %lld times weren't printed for every day (merged cells), so they were filled in from neighbouring days. They're shown in grey below.
+  = ‏%lld ویلے ہر دن لئی چھپے ہوئے نئیں سن (جُڑے ہوئے خانے)، ایس لئی گوانڈھی دناں توں بھرے گئے۔ ایہہ تھلے سلیٹی رنگ وچ وکھائے گئے نیں۔
+[427] %lldh %@m
+  = ‏%1$lld گھنٹے %2$@ منٹ
+[428] %lldm
+  = ‏%lld منٹ
+[430] +%lld days
+  = ‏+%lld دن
+[431] +%lld minutes
+  = ‏+%lld منٹ
+[432] -%lld days
+  = ‏-%lld دن
+[433] 0 min
+  = ۰ منٹ
+[434] 2, 4 or 6 counts when you stop at the end of the ayah.
+  = آیت دے اخیر تے رکن ویلے ۲، ۴ یاں ۶ حرکتاں۔
+[435] 30 days
+  = ۳۰ دن
+[436] 4 or 5 counts.
+  = ۴ یاں ۵ حرکتاں۔
+[437] 6 counts (the letter ayn: 4 or 6).
+  = ۶ حرکتاں (حرف عین: ۴ یاں ۶)۔
+[438] 7 days
+  = ۷ دن
+[439] A constant compass bearing, as drawn on a flat map. A minority practice, shown for information.
+  = قطب نما دا اِکو رُخ، جیویں پدھرے نقشے تے واہیا جاندا اے۔ تھوڑے لوکاں دا طریقہ، صرف معلومات لئی وکھایا گیا اے۔
+[440] A free trial becomes a paid subscription unless you cancel at least 24 hours before it ends.
+  = مفت ٹرائل پیسیاں والی سبسکرپشن بن جاندا اے، جے تُسیں ایہدے مکن توں گھٹو گھٹ ۲۴ گھنٹے پہلاں ایہنوں منسوخ نہ کرو۔
+[441] A nasal sound held for 2 counts.
+  = نک وچوں نکلن والی آواز، ۲ حرکتاں تک۔
+[442] A note of thanks after you support, and a small Supporter mark in Settings.
+  = ساتھ دین مگروں شکریے دا اک سنیہا، تے سیٹنگاں وچ سپورٹر دا اک نکا جیہا نشان۔
+[446] A reminder to read Sūrat al-Kahf today.
+  = اج سورۃ الکہف پڑھن دی یاد دہانی۔
+[447] A thank-you and a Supporter mark
+  = شکریہ تے سپورٹر دا نشان
+[450] About this text
+  = ایس لکھت بارے
+[452] Accent colours for the app, the widgets and Apple Watch.
+  = ایپ، وجیٹاں تے Apple Watch لئی خاص رنگ۔
+[454] Actions for %@
+  = ‏%@ لئی اختیار
+[455] Add
+  = جوڑو
+[456] Add Urooj to your Home Screen or Lock Screen, and to any watch face as a complication.
+  = ‏Urooj نوں اپنی ہوم سکرین یاں لاک سکرین تے جوڑو، تے کسے وی واچ فیس تے کمپلیکیشن دے طور تے۔
+[458] Add a masjid from the list below, then scan its monthly timetable, subscribe to its calendar link, or enter its times.
+  = تھلے دتی لسٹ وچوں اک مسیت جوڑو، فیر اوہدا مہینے دا ٹائم ٹیبل سکین کرو، اوہدے کیلنڈر لنک نوں سبسکرائب کرو، یاں اوہدے ویلے آپ لکھو۔
+[459] Add a timetable
+  = ٹائم ٹیبل جوڑو
+[460] Add masjid
+  = مسیت جوڑو
+[461] Add next month’s timetable to keep its iqamah times.
+  = اقامت دے ویلے رکھن لئی اگلے مہینے دا ٹائم ٹیبل جوڑو۔
+[462] Add your mosque
+  = اپنی مسیت جوڑو
+[463] Adhan
+  = اذان
+[464] Adhan and iqamah
+  = اذان تے اقامت
+[465] Adhan sound
+  = اذان دی آواز
+[466] Adhan times from %@  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = اذان دے ویلے: %@
+[467] Adjust times
+  = ویلے ٹھیک کرو
+[468] Adjustment
+  = ردوبدل
+[470] After prayer
+  = نماز توں بعد
+[471] Alarm
+  = الارم
+[472] Alarms are off for Urooj. Open Settings
+  = ‏Urooj لئی الارم بند نیں۔ Settings کھولو
+[473] Alerts
+  = الرٹ
+[474] Alerts are scheduled through %@, %@. iOS allows 64 pending alerts per app, so Urooj tops them up whenever you open it and in the background.
+  = الرٹ %1$@، %2$@ تک لگے ہوئے نیں۔ iOS ہر ایپ نوں ۶۴ باقی الرٹاں دی اجازت دیندا اے، ایس لئی Urooj جدوں وی تُسیں ایہنوں کھولدے او، تے بیک گراؤنڈ وچ وی، ایہناں نوں فیر پورا کر دیندا اے۔
+[475] Alerts mirror to your Apple Watch when your iPhone is locked.
+  = جدوں تہاڈا iPhone لاک ہووے، الرٹ تہاڈی Apple Watch تے وی آندے نیں۔
+[476] Alhamdulillah
+  = الحمد للہ
+[477] All five
+  = پنجے
+[478] All of today's times. Tap a circle to log a prayer.
+  = اج دے سارے ویلے۔ نماز درج کرن لئی کسے دائرے تے ٹیپ کرو۔
+[486] Allow Notifications
+  = اطلاعاں دی اجازت دیو
+[487] Allow alarms
+  = الارماں دی اجازت دیو
+[488] Allow notifications
+  = اطلاعاں دی اجازت دیو
+[489] Alternate app icons
+  = ہور ایپ آئیکن
+[490] Altitude
+  = اُچائی
+[491] An echoing bounce on the letter.
+  = حرف دی آواز دا گونج نال اچھلنا۔
+[492] Angle
+  = زاویہ
+[494] App Group not enabled: widgets can't read your location
+  = ‏App Group چالو نئیں: وجیٹ تہاڈی لوکیشن نئیں پڑھ سکدے
+[495] App icon
+  = ایپ آئیکن
+[496] App icons
+  = ایپ آئیکن
+[497] Appearance
+  = دِکھ
+[498] Applies to the Next Prayer, Today's Prayers and Hijri Date widgets.
+  = اگلی نماز، اج دیاں نمازاں تے ہجری تاریخ وجیٹاں تے لاگو ہوندا اے۔
+[500] Ask the Guides
+  = گائیڈاں توں پچھو
+[501] Ask the guides
+  = گائیڈاں توں پچھو
+[502] Ask the guides is a Supporter feature. The guides themselves stay free for everyone to read.
+  = ”گائیڈاں توں پچھو“ سپورٹراں لئی اے۔ گائیڈاں آپ سبھناں لئی مفت رہندیاں نیں۔
+[505] Astaghfirullah
+  = استغفر اللہ
+[506] At a glance
+  = اک نظر وچ
+[508] Aurora
+  = اورورا
+[509] Ayah timings aren't available for %@.
+  = آیتاں دے ویلیاں دی جانکاری %@ لئی موجود نئیں۔
+[510] Banner only
+  = صرف بینر
+[511] Based on the Umm al-Qura calendar. Shift it by a day or two to match your community's moon sighting.
+  = اُم القریٰ کیلنڈر دے مطابق۔ اپنے علاقے دی رویتِ ہلال نال رلان لئی ایہنوں اک یاں دو دن اگے پچھے کرو۔
+[512] Bearing
+  = سمت
+[513] Become a Supporter
+  = سپورٹر بنو
+[515] Before the time ends
+  = ویلا مُکن توں پہلاں
+[516] Beige
+  = بادامی
+[517] Best around %1$@, until %2$@
+  = بہتر ویلا لگ بھگ %1$@، %2$@ تک
+[518] Best around %@, until %@
+  = بہتر ویلا لگ بھگ %@، %@ تک
+[519] Best matches
+  = سب توں چنگے نتیجے
+[520] Best streak
+  = سب توں لمی لڑی
+[521] Between %lld and %lld.
+  = ‏%lld تے %lld دے وچکار۔
+[522] Between clear and merged, with a held nasal sound.
+  = اظہار تے ادغام دے وچکار، غنہ نوں کھچ کے۔
+[523] By prayer
+  = نماز دے حساب نال
+[524] Calculated on your device. Your local masjid's timetable may differ by a few minutes.
+  = تہاڈی ڈیوائس تے حساب لایا گیا اے۔ تہاڈی مقامی مسیت دے ٹائم ٹیبل وچ کجھ منٹاں دا فرق ہو سکدا اے۔
+[525] Calculated time
+  = حساب نال کڈھیا ویلا
+[526] Calculation
+  = حساب
+[527] Calendar events
+  = کیلنڈر دے موقعے
+[528] Calligraphic
+  = خوش خط
+[529] Calligraphy
+  = خطاطی
+[530] Camera access is off. Allow it for Urooj in Settings › Privacy & Security › Camera.
+  = کیمرے دی اجازت بند اے۔ Settings › Privacy & Security › Camera وچ جا کے Urooj نوں اجازت دیو۔
+[531] Camera tracking isn't available
+  = کیمرے نال ٹریکنگ موجود نئیں
+[532] Certainly, the prayer has been established.
+  = بے شک نماز قائم ہو گئی۔
+[533] Change calendar link
+  = کیلنڈر لنک بدلو
+[534] Check for updates to the text
+  = لکھت دیاں اپڈیٹاں ویکھو
+[535] Check link
+  = لنک چیک کرو
+[536] Check the month and year; they're read from the timetable when it shows them.
+  = مہینہ تے ورھا چیک کرو؛ جے ٹائم ٹیبل وچ لکھے ہون تے اوتھوں پڑھے جاندے نیں۔
+[537] Check the times
+  = ویلے چیک کرو
+[538] Choose a City…
+  = شہر چنو…
+[539] Choose an audio file (MP3, M4A, WAV or AIFF) that you have the right to use. iOS limits notification sounds to 30 seconds, so Urooj keeps the first 29½ seconds and fades out the end. The full adhan isn't possible as a notification sound.
+  = کوئی آڈیو فائل (MP3، M4A، WAV یاں AIFF) چنو جیہنوں ورتن دا تہانوں حق ہووے۔ iOS اطلاع دیاں آوازاں نوں ۳۰ سیکنڈ تک محدود رکھدا اے، ایس لئی Urooj پہلے ۲۹½ سیکنڈ رکھدا اے تے اخیر نوں ہولی ہولی مدھم کر دیندا اے۔ پوری اذان اطلاع دی آواز دے طور تے نئیں لائی جا سکدی۔
+[540] Choose file (PDF, image, CSV, .ics)
+  = فائل چنو (PDF، تصویر، CSV، .ics)
+[541] Choose photo or screenshot
+  = فوٹو یاں سکرین شاٹ چنو
+[542] Choose reciter
+  = قاری چنو
+[543] City or address
+  = شہر یاں پتہ
+[544] Claim this masjid
+  = ایس مسیت دی پروفائل دا انتظام سنبھالو
+[545] Classic
+  = کلاسک
+[546] Clear
+  = صاف کرو
+[548] Closest matches
+  = سب توں نیڑے دے نتیجے
+[549] Collapsed
+  = بند
+[550] Colour theme
+  = رنگ تھیم
+[551] Colour themes
+  = رنگاں دیاں تھیماں
+[552] Columns
+  = کالم
+[554] Community sharing isn't switched on in this build.
+  = ایس بلڈ وچ کمیونٹی شیئرنگ چالو نئیں۔
+[555] Compass accuracy is low. Move away from metal and electronics, and wave your iPhone in a figure-eight.
+  = قطب نما دی درستی گھٹ اے۔ دھات تے بجلی دیاں چیزاں توں دور ہو جاؤ، تے اپنے iPhone نوں ۸ دی شکل وچ ہلاؤ۔
+[556] Connected
+  = جُڑیا ہویا
+[557] Continue on your iPhone
+  = اپنے iPhone تے جاری رکھو
+[558] Copied
+  = کاپی ہو گیا
+[559] Copy
+  = کاپی کرو
+[560] Couldn't reach Masjidbox. Check your connection and try again.
+  = ‏Masjidbox نال رابطہ نئیں ہو سکیا۔ اپنا کنکشن ویکھو تے فیر کوشش کرو۔
+[561] Couldn't reach iCloud right now.
+  = ایس ویلے iCloud نال رابطہ نئیں ہو سکیا۔
+[562] Couldn't share: %@
+  = شیئر نئیں ہو سکیا: %@
+[563] Count
+  = گِنو
+[565] Current
+  = موجودہ
+[566] Current streak
+  = موجودہ لڑی
+[567] Custom
+  = اپنی مرضی دا
+[568] Date
+  = تاریخ
+[569] Dates follow the Umm al-Qura calculation with a %+ld day adjustment. Local moon sighting may differ; adjust in Settings.
+  = تاریخاں اُم القریٰ حساب دے مطابق نیں، %+ld دن دے ردوبدل نال۔ مقامی رویتِ ہلال وکھری ہو سکدی اے؛ سیٹنگاں وچ ٹھیک کرو۔
+[570] Dates follow the Umm al-Qura calculation. Local moon sighting may differ; adjust in Settings.
+  = تاریخاں اُم القریٰ حساب دے مطابق نیں۔ مقامی رویتِ ہلال وکھری ہو سکدی اے؛ سیٹنگاں وچ ٹھیک کرو۔
+[571] Day
+  = دن
+[572] Day %1$@ · night %2$@
+  = دن %1$@ · رات %2$@
+[573] Days found
+  = لبھے ہوئے دن
+[574] Days with times
+  = ویلیاں والے دن
+[575] December solstice
+  = دسمبر دا انقلابِ شمسی
+[576] Default
+  = ڈیفالٹ
+[577] Delete saved surahs
+  = محفوظ سورتاں مٹاؤ
+[578] Delete these excused days?
+  = عذر دے ایہ دن مٹا دیو؟
+[579] Desert
+  = صحرا
+[580] Dhikr
+  = ذکر
+[582] Direction
+  = رُخ
+[583] Directions in Maps
+  = ‏Maps وچ راہ
+[584] Dismiss
+  = ہٹاؤ
+[585] Distance to Makkah
+  = مکہ تک فاصلہ
+[586] Don't show again
+  = مُڑ نہ وکھاؤ
+[587] Done
+  = ہو گیا
+[588] Download a translation in your language
+  = اپنی زبان وچ ترجمہ ڈاؤن لوڈ کرو
+[589] Download again
+  = فیر ڈاؤن لوڈ کرو
+[590] Each prayer
+  = ہر نماز
+[591] Edit
+  = بدلو
+[592] Edit excused days
+  = عذر دے دن بدلو
+[593] Edit phrase and target
+  = لفظ تے ہدف بدلو
+[594] Edit target
+  = ہدف بدلو
+[595] Edit…
+  = بدلو…
+[596] End
+  = اخیر
+[597] End excused days
+  = عذر دے دن مکاؤ
+[598] End today
+  = اج مکاؤ
+[599] Enjoying Urooj? It's free and ad-free. Support it if you can.
+  = ‏Urooj چنگا لگ رہیا اے؟ ایہہ مفت اے تے ایہدے وچ کوئی اشتہار نئیں۔ جے ہو سکے تے ایہدا ساتھ دیو۔
+[600] Estimated times: the sun doesn't rise or set here on this day. These are the times at latitude %@, the nearest with a day and a night.
+  = اندازے دے ویلے: اس دن ایتھے سورج نئیں چڑھدا یا نئیں ڈبدا۔ ایہہ نماز دے ویلے عرضِ بلد %@ دے نیں، جیہڑا دن تے رات والا سب توں نیڑے دا عرضِ بلد اے۔
+[602] Event notifications
+  = موقعیاں دیاں اطلاعاں
+[604] Every phrase uses this target. Swipe left or right on the phrase to change it.
+  = ہر لفظ لئی ایہو ہدف اے۔ لفظ بدلن لئی اوہدے اُتے کھبے یاں سجے سوائپ کرو۔
+[606] Every reference was checked against the page it links to; tap a reference to read it in full.
+  = ہر حوالہ اوس صفحے نال ملا کے چیک کیتا گیا اے جیہدا لنک دتا گیا اے؛ پورا پڑھن لئی کسے حوالے تے ٹیپ کرو۔
+[607] Excused days
+  = عذر دے دن
+[608] Excused since %@
+  = ‏%@ توں عذر
+[609] Expanded
+  = کھلیا ہویا
+[612] Export to Calendar…
+  = کیلنڈر وچ ایکسپورٹ کرو…
+[614] Extra prayers
+  = ہور نمازاں
+[615] Extra widget designs
+  = وجیٹاں دے ہور ڈیزائن
+[617] Face %lld° %@
+  = ‏%1$lld° %2$@ ول منہ کرو
+[628] Fewer %@
+  = ‏%@ گھٹاؤ
+[629] Find on Masjidbox
+  = ‏Masjidbox تے لبھو
+[630] Finding direction…
+  = رُخ لبھ رہے آں…
+[631] Finding north…
+  = شمال لبھ رہے آں…
+[632] Finding your position…
+  = تہاڈی تھاں لبھ رہے آں…
+[633] First day
+  = پہلا دن
+[634] Five alternate app icons on iPhone and iPad.
+  = ‏iPhone تے iPad تے پنج ہور ایپ آئیکن۔
+[635] Five more accent colours for the app and its widgets.
+  = ایپ تے اوہدے وجیٹاں لئی پنج ہور رنگ۔
+[636] Five more designs for Urooj's icon.
+  = ‏Urooj دے آئیکن لئی پنج ہور ڈیزائن۔
+[637] Fixed time
+  = مقررہ ویلا
+[638] Following your location keeps times correct when you travel.
+  = اپنی لوکیشن دے نال چلن نال سفر وچ ویلے ٹھیک رہندے نیں۔
+[639] Follows along ayah by ayah
+  = اک اک آیت نال چلدا اے
+[640] Font
+  = فونٹ
+[642] For now, that is Yasser al-Dosari's Taraweeh 1425.
+  = ہالے ایہہ یاسر الدوسری دیاں ۱۴۲۵ دیاں تراویح نیں۔
+[643] Found
+  = لبھ گیا
+[644] Free for %lld days, then %@ a year.
+  = ‏%lld دن مفت، فیر %@ سالانہ۔
+[645] Friday: Sūrat al-Kahf
+  = جمعہ: سورۃ الکہف
+[646] From  (where it is used: names a date range in a list row, e.g. "From: 1 Dec – 31 Dec"; not a start point)
+  = مدت
+[647] Full-screen alarms are off for Urooj, so the alarm only shows as a notification. Allow them
+  = ‏Urooj لئی فل سکرین الارم بند نیں، ایس لئی الارم صرف اطلاع وانگوں دسدا اے۔ اجازت دیو
+[649] General
+  = عام
+[651] Get new months automatically
+  = نویں مہینے آپے لؤ
+[652] Ghunnah
+  = غنہ
+[656] Gold
+  = سنہری
+[657] Great circle (shortest path)
+  = دائرۂ عظیمہ (سب توں چھوٹا رستہ)
+[658] Great circle: %@
+  = دائرۂ عظیمہ: %@
+[659] Haptics
+  = وائبریشن
+[661] Hasten to success.
+  = کامیابی ول چھیتی آؤ۔
+[662] Hasten to the best act.
+  = سب توں چنگے عمل ول چھیتی آؤ۔
+[663] Hasten to the prayer.
+  = نماز ول چھیتی آؤ۔
+[664] Held for 2 counts.
+  = ۲ حرکتاں تک کھچیا جاندا اے۔
+[665] Hijri Date
+  = ہجری تاریخ
+[666] History
+  = پچھلا ریکارڈ
+[667] Hold your iPhone flat, away from magnets and metal.
+  = اپنا iPhone سدھا لیٹواں پھڑو، مقناطیس تے دھات توں دور۔
+[668] Home
+  = گھر
+[669] How high the sun is right now, and its direction.
+  = سورج ایس ویلے کنا اُچا اے، تے اوہدا رُخ۔
+[670] How much of the current prayer's time has passed.
+  = موجودہ نماز دے ویلے وچوں کنا لنگھ گیا اے۔
+[677] Idgham with ghunnah
+  = ادغام مع الغنہ
+[678] Idgham without ghunnah
+  = ادغام بلا غنہ
+[679] Ikhfa
+  = اخفاء
+[680] Import recording…
+  = ریکارڈنگ امپورٹ کرو…
+[681] Imported %.0f seconds.
+  = ‏%.0f سیکنڈ امپورٹ ہو گئے۔
+[682] Imported timetable
+  = امپورٹ کیتا ٹائم ٹیبل
+[683] Importing your own adhan recording is available on the iPhone.
+  = اپنی اذان دی ریکارڈنگ امپورٹ کرن دی سہولت iPhone تے اے۔
+[685] In the Arabic text
+  = عربی لکھت وچ
+[686] In the translation
+  = ترجمے وچ
+[687] IndoPak
+  = انڈو پاک
+[688] Iqamah
+  = اقامت
+[689] Iqamah %@
+  = اقامت %@
+[690] Iqamah at %1$@ is at %2$@.
+  = ‏%1$@ وچ اقامت %2$@ تے اے۔
+[691] Iqamah for the whole period
+  = پورے عرصے لئی اقامت
+[692] Iqamah times
+  = اقامت دے ویلے
+[693] Iqamah times at %@
+  = ‏%@ وچ اقامت دے ویلے
+[694] Iqlab
+  = اقلاب
+[700] It is time for %@ · %@
+  = ‏%1$@ دا ویلا ہو گیا اے · %2$@
+[701] It is time for %@ · %@ · Iqamah at %@ %@
+  = ‏%1$@ دا ویلا ہو گیا اے · %2$@ · %3$@ وچ اقامت %4$@
+[702] It isn't time for %@ yet.
+  = حالے %@ دا ویلا نئیں ہویا۔
+[703] Jamiʿ at-Tirmidhi 2035, graded hasan (Darussalam)
+  = جامع ترمذی ۲۰۳۵، درجہ: حسن (دار السلام)
+[704] Jamāʿah
+  = جماعت
+[705] Journey time
+  = سفر دا ویلا
+[706] Journey time sets the “leave by” reminder before each iqamah.
+  = سفر دے ویلے نال ہر اقامت توں پہلاں “نکلن دا ویلا” یاد دہانی لگدی اے۔
+[710] June solstice
+  = جون دا انقلابِ شمسی
+[711] Keep while excused
+  = عذر دے دناں وچ وی چالو رکھو
+[712] Keeps the countdown in your menu bar and your prayer alerts on schedule.
+  = مینیو بار وچ الٹی گنتی تے تہاڈے نماز دے الرٹ ویلے سر رکھدا اے۔
+[713] La hawla wa la quwwata illa billah
+  = لا حول ولا قوۃ الا باللہ
+[716] Large
+  = وڈا
+[717] Larger
+  = ہور وڈا
+[718] Larger Arabic text
+  = عربی لکھت وڈی کرو
+[719] Largest
+  = سب توں وڈا
+[720] Last day
+  = اخیرلا دن
+[722] Leave a tip
+  = ٹپ دیو
+[723] Leave for %@
+  = ‏%@ لئی نکلو
+[724] Left %lld°
+  = کھبے %lld°
+[725] Lifetime Family
+  = لائف ٹائم فیملی
+[726] Lifetime Supporter
+  = لائف ٹائم سپورٹر
+[727] Living Sky
+  = جیوندا اسمان
+[729] Locating…
+  = لوکیشن لبھ رہے آں…
+[730] Location access is off. You can turn it on in Settings, or choose a city instead.
+  = لوکیشن دی اجازت بند اے۔ تُسیں ایہنوں Settings وچ چالو کر سکدے او، یاں ایہدی تھاں شہر چن لؤ۔
+[731] Lock Screen countdown
+  = لاک سکرین تے الٹی گنتی
+[732] Log prayer
+  = نماز درج کرو
+[735] Logs the current prayer in Urooj.
+  = موجودہ نماز Urooj وچ درج کردا اے۔
+[736] Looking for shared times…
+  = شیئر کیتے ویلے لبھ رہے آں…
+[737] Madani pages
+  = مدینے دے مصحف دے صفحے
+[738] Madd before a hamza
+  = ہمزہ توں پہلاں مد
+[739] Madd before a stop
+  = مدِ عارض وقفی
+[740] Madd with a small letter
+  = چھوٹے حرف والا مد
+[741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
+  = بناون والا: معاذ احمد شیخ، ایڈمنٹن، کینیڈا۔
+[742] Made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada.
+  = بناون والا: معاذ احمد شیخ، ایڈمنٹن، کینیڈا دا اک آزاد ڈویلپر۔
+[744] Makkah
+  = مکہ
+[745] Manage subscription
+  = سبسکرپشن سنبھالو
+[747] Mark Current Prayer as Prayed
+  = موجودہ نماز پڑھی ہوئی نشان لاؤ
+[748] Mark Prayed
+  = پڑھی ہوئی نشان لاؤ
+[749] Mark Prayer as Prayed
+  = نماز پڑھی ہوئی نشان لاؤ
+[750] Mark as prayed
+  = پڑھی ہوئی نشان لاؤ
+[751] Mark prayed
+  = پڑھی ہوئی نشان لاؤ
+[752] Mark your prayers in the tracker and your statistics will appear here.
+  = ٹریکر وچ اپنیاں نمازاں تے نشان لاؤ، تہاڈے انکڑے ایتھے دسن گے۔
+[753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
+  = “اج” تے یا ٹریکر وچ اپنیاں نمازاں تے نشان لاؤ، تہاڈے انکڑے ایتھے دسن گے۔
+[754] Marked %@ as prayed.
+  = ‏%@ پڑھی ہوئی نشان لگ گئی۔
+[756] Masjid
+  = مسیت
+[757] Masjid calendar link
+  = مسیت دا کیلنڈر لنک
+[758] Masjid data provided by Masjidbox
+  = مسیت دی جانکاری Masjidbox ولوں
+[759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
+  = مسیتاں دیاں تھاواں Apple Maps توں آندیاں نیں۔ ہر مسیت دے ویلے اوہدا ٹائم ٹیبل سکین کر کے یاں اوہدا کیلنڈر لنک سبسکرائب کر کے جوڑو۔
+[760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
+  = مسیتاں دیاں تھاواں Apple Maps توں آندیاں نیں۔ ویلے مسیت دے ٹائم ٹیبل یاں کیلنڈر لنک توں آندے نیں، یاں Urooj دے اوہناں دوجے ورتن والیاں توں جنہاں نے ایہہ شیئر کیتے۔
+[761] Masjid name or city
+  = مسیت دا ناں یاں شہر
+[762] Masjids
+  = مسیتاں
+[764] Meaning given in summary; see the reference for a full translation.
+  = مطلب خلاصے وچ دتا گیا اے؛ پورے ترجمے لئی حوالہ ویکھو۔
+[765] Merged into the next letter with a nasal sound.
+  = غنہ نال اگلے حرف وچ رلا کے پڑھیا جاندا اے۔
+[766] Merged into the next letter with no nasal sound.
+  = غنہ توں بغیر اگلے حرف وچ رلا کے پڑھیا جاندا اے۔
+[768] Middle of the night in %@ minutes
+  = ادھی رات %@ منٹ وچ
+[769] Minimal
+  = سادہ
+[770] Minutes after adhan
+  = اذان توں بعد منٹ
+[771] Minutes after start
+  = شروع توں بعد منٹ
+[772] Moon
+  = چن
+[773] Moon %lld%%
+  = چن %lld%%
+[774] Moon Phase
+  = چن دی حالت
+[775] More %@
+  = ‏%@ ودھاؤ
+[776] More of the sun
+  = سورج بارے ہور
+[777] Most Muslims in North America face north-east, along the shortest path over the globe. A minority face east or south-east, following a constant compass direction (rhumb line) as on a flat map. Urooj shows the shortest path by default.
+  = شمالی امریکہ وچ بہتے مسلمان شمال مشرق ول منہ کردے نیں، دھرتی دے گولے اُتے سب توں چھوٹے رستے دے نال۔ تھوڑے لوک مشرق یا جنوب مشرق ول منہ کردے نیں، تے پدھرے نقشے وانگوں قطب نما دے اِکو رُخ (اِکو رُخ دی لکیر) تے چلدے نیں۔ Urooj ڈیفالٹ طور تے سب توں چھوٹا رستہ وکھاندا اے۔
+[778] Move more slowly
+  = ہور ہولی ہلاؤ
+[779] Move your iPhone slowly to start
+  = شروع کرن لئی اپنا iPhone ہولی ہولی ہلاؤ
+[780] Move your phone in a figure-eight to calibrate the compass.
+  = قطب نما ٹھیک کرن لئی اپنے فون نوں ۸ دی شکل وچ ہلاؤ۔
+[785] Mushaf style
+  = مصحف دا انداز
+[787] My adhan recording
+  = اذان دی میری ریکارڈنگ
+[788] My masjids
+  = میریاں مسیتاں
+[789] NEXT
+  = اگلی
+[790] Nafilah after
+  = بعد دی نافلہ
+[791] Nafilah before
+  = پہلاں دی نافلہ
+[792] Najaf
+  = نجف
+[794] Name
+  = ناں
+[795] Nearby
+  = نیڑے
+[796] Necessary madd
+  = مدِ لازم
+[798] Next Prayer
+  = اگلی نماز
+[799] Next iqamah
+  = اگلی اقامت
+[800] Next page
+  = اگلا صفحہ
+[801] Next phrase
+  = اگلا لفظ
+[802] Night Crescent
+  = رات دا ہلال
+[803] No Supporter purchases were found for this account.
+  = ایس اکاؤنٹ لئی سپورٹر دی کوئی خریداری نئیں لبھی۔
+[804] No day numbers were found, so the rows are taken as the 1st, 2nd, 3rd … of the month.
+  = دناں دے نمبر نئیں لبھے، ایس لئی قطاراں نوں مہینے دی پہلی، دوجی، تیجی … تاریخ منیا گیا اے۔
+[806] No masjids found nearby on Apple Maps.
+  = ‏Apple Maps تے نیڑے کوئی مسیت نئیں لبھی۔
+[807] No masjids found.
+  = کوئی مسیت نئیں لبھی۔
+[808] No one has shared this masjid's times yet. Add its timetable and share it to help others.
+  = حالے کسے نے ایس مسیت دے ویلے شیئر نئیں کیتے۔ دوجیاں دی مدد لئی ایہدا ٹائم ٹیبل جوڑو تے شیئر کرو۔
+[809] No places found. Try adding the province or country.
+  = کوئی تھاں نئیں لبھی۔ صوبہ یاں ملک وی لکھ کے ویکھو۔
+[811] No prayers logged yet
+  = ہلے کوئی نماز درج نئیں
+[812] No purchases were found for this Google account.
+  = ایس Google اکاؤنٹ لئی کوئی خریداری نئیں لبھی۔
+[813] No text was found. Try a sharper, well-lit photo of the whole table.
+  = کوئی لکھت نئیں لبھی۔ پورے ٹیبل دی ہور صاف، چنگی روشنی والی فوٹو لے کے ویکھو۔
+[814] No times entered yet
+  = حالے کوئی ویلا نئیں لکھیا گیا
+[815] None
+  = کوئی نئیں
+[816] Noon
+  = دوپہر
+[817] Not now
+  = حالے نئیں
+[820] Not set
+  = مقرر نئیں
+[821] Not used
+  = ورتیا نئیں جاندا
+[822] Not yet time
+  = حالے ویلا نئیں ہویا
+[823] Notifications
+  = اطلاعاں
+[824] Notifications are off for Urooj. Open Settings
+  = ‏Urooj لئی اطلاعاں بند نیں۔ Settings کھولو
+[825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
+  = ‏Urooj لئی اطلاعاں بند نیں۔ ایہناں نوں System Settings › Notifications › Urooj وچ چالو کرو۔
+[826] Now
+  = ہُن
+[827] Number
+  = گنتی
+[828] Nun or tanwin read as a mim before ba, with a nasal sound.
+  = با توں پہلاں نون ساکن یاں تنوین نوں میم پڑھیا جاندا اے، غنہ نال۔
+[830] OK
+  = ٹھیک اے
+[831] Off
+  = بند
+[832] On
+  = چالو
+[834] On the day
+  = اوسے دن
+[835] On this iOS version the wake-up alarm is a notification and won't ring when your phone is on silent.
+  = ‏iOS دے ایس ورژن تے جگاؤن والا الارم اک اطلاع اے تے فون سائلنٹ تے ہووے تاں نئیں وجے گا۔
+[837] One set of iqamah times
+  = اقامت دے ویلیاں دا اک سیٹ
+[838] Ongoing
+  = جاری
+[839] Open Urooj
+  = ‏Urooj کھولو
+[840] Open Urooj on your iPhone to sync your location and settings.
+  = اپنی لوکیشن تے سیٹنگاں سنک کرن لئی اپنے iPhone تے Urooj کھولو۔
+[841] Open Urooj to set your location
+  = لوکیشن مقرر کرن لئی Urooj کھولو
+[842] Open Urooj to set your location first.
+  = پہلاں لوکیشن مقرر کرن لئی Urooj کھولو۔
+[843] Open Urooj to set your location.
+  = لوکیشن مقرر کرن لئی Urooj کھولو۔
+[844] Open Urooj when I log in
+  = لاگ اِن ہون تے Urooj کھولو
+[845] Open in Calendar
+  = کیلنڈر وچ کھولو
+[846] Open the file to add the times to Calendar. Tip: import them into a new calendar so you can hide or delete them together later.
+  = ویلے کیلنڈر وچ جوڑن لئی فائل کھولو۔ صلاح: ایہناں نوں نویں کیلنڈر وچ امپورٹ کرو تاں جے بعد وچ سارے اکٹھے لُکا یاں مٹا سکو۔
+[847] Opens Ask the guides, to find what Urooj's guides say about a question.
+  = ”گائیڈاں توں پچھو“ کھولدا اے، تاں جو پتہ لگے کہ Urooj دیاں گائیڈاں کسے سوال بارے کیہ کہندیاں نیں۔
+[848] Opens the tasbeeh counter.
+  = تسبیح کاؤنٹر کھولدا اے۔
+[849] Options
+  = آپشن
+[850] Other Urooj users who add %@ get these times automatically. Your name isn't shared.
+  = ‏Urooj دے دوجے ورتن والے جیہڑے %@ جوڑن، اوہناں نوں ایہہ ویلے آپے مل جاندے نیں۔ تہاڈا ناں شیئر نئیں ہوندا۔
+[851] Out of date
+  = پرانا ہو گیا
+[852] Page %lld
+  = صفحہ %lld
+[853] Page colour
+  = صفحے دا رنگ
+[854] Paste image or table
+  = تصویر یاں ٹیبل پیسٹ کرو
+[855] Pause prayer alerts while excused
+  = عذر دے دناں وچ نماز دے الرٹ روکو
+[856] Period
+  = عرصہ
+[857] Phrase
+  = لفظ
+[858] Phrase %lld of %lld
+  = لفظ: %2$lld وچوں %1$lld
+[859] Pick a date
+  = تاریخ چنو
+[860] Pick a date…
+  = تاریخ چنو…
+[861] Play from %@
+  = ‏%@ توں چلاؤ
+[862] Play from here
+  = ایتھوں چلاؤ
+[863] Play surah from the start
+  = سورت شروع توں چلاؤ
+[864] Playback position
+  = چلاؤن دی تھاں
+[865] Playback speed
+  = چلاؤن دی رفتار
+[866] Point at something with more detail, then at the sky
+  = پہلاں کسے ودھ تفصیل والی چیز ول، فیر اسمان ول کرو
+[869] Prayed
+  = پڑھی
+[871] Prayer
+  = نماز
+[872] Prayer Countdown
+  = نماز دی الٹی گنتی
+[883] Preset
+  = طرز
+[884] Preview Urooj chime
+  = ‏Urooj دی گھنٹی سنو
+[885] Previous page
+  = پچھلا صفحہ
+[886] Previous phrase
+  = پچھلا لفظ
+[887] Prices couldn't be loaded right now. Check your connection, then try again.
+  = ایس ویلے قیمتاں لوڈ نئیں ہو سکیاں۔ اپنا کنکشن ویکھو، فیر دوبارہ کوشش کرو۔
+[888] Purchases couldn't be restored. Please try again.
+  = خریداری بحال نئیں ہو سکی۔ مہربانی کر کے فیر کوشش کرو۔
+[889] Purchases need the Google Play Store.
+  = خریداری لئی Google Play Store ضروری اے۔
+[890] Qalqalah
+  = قلقلہ
+[892] Quit
+  = بند کرو
+[893] Ramadan · this month
+  = رمضان · ایہہ مہینہ
+[894] Reading options
+  = پڑھن دے اختیار
+[895] Reading timetable…
+  = ٹائم ٹیبل پڑھ رہے آں…
+[897] Reciters and saved surahs
+  = قاری تے محفوظ سورتاں
+[898] Reminder before
+  = پہلاں یاد دہانی
+[899] Reminders
+  = یاد دہانیاں
+[901] Remove
+  = ہٹاؤ
+[902] Remove masjid
+  = مسیت ہٹاؤ
+[903] Remove timetable
+  = ٹائم ٹیبل ہٹاؤ
+[904] Replace recording…
+  = ریکارڈنگ بدلو…
+[905] Report a problem
+  = مسئلہ دسو
+[906] Report an error
+  = غلطی دی اطلاع دیو
+[907] Reset
+  = ری سیٹ کرو
+[908] Reset all
+  = سب ری سیٹ کرو
+[909] Reset the count?
+  = گنتی ری سیٹ کرو؟
+[910] Reset the counter?
+  = کاؤنٹر ری سیٹ کرو؟
+[911] Restore purchases
+  = خریداری بحال کرو
+[912] Results
+  = نتیجے
+[913] Rhumb line: %@
+  = اِکو رُخ دی لکیر: %@
+[914] Right %lld°
+  = سجے %lld°
+[915] Rings even when your phone is on silent.
+  = فون سائلنٹ تے ہووے تاں وی وجدا اے۔
+[916] Rounds: %@
+  = چکر: %@
+[917] Rounds: %lld
+  = چکر: %lld
+[918] Salat al-Layl
+  = نمازِ شب
+[919] Save
+  = سانبھو
+[920] Save for offline listening
+  = آف لائن سنن لئی محفوظ کرو
+[921] Saved for offline listening
+  = آف لائن سنن لئی محفوظ اے
+[922] Saved surahs: %lld
+  = محفوظ سورتاں: %lld
+[923] Scan or photograph the masjid's monthly timetable, or choose its PDF or a screenshot. Urooj reads it on your device and fills in each day's adhan and iqamah for you to check.
+  = مسیت دا مہینے دا ٹائم ٹیبل سکین کرو یاں اوہدی فوٹو لؤ، یاں اوہدی PDF یاں سکرین شاٹ چنو۔ Urooj ایہنوں تہاڈی ڈیوائس تے پڑھدا اے تے ہر دن دی اذان تے اقامت بھر دیندا اے تاں جے تُسیں چیک کر سکو۔
+[924] Scan with camera
+  = کیمرے نال سکین کرو
+[925] Scanned timetable
+  = سکین کیتا ٹائم ٹیبل
+[926] Searching Apple Maps…
+  = ‏Apple Maps وچ لبھ رہے آں…
+[927] See each word light up as it is recited, and tap a word to play from it, in recitations that have word timings. Every recitation and ayah highlighting stay free for everyone.
+  = جنہاں تلاوتاں وچ لفظاں دے ویلے موجود نیں، اوہناں وچ ہر لفظ نوں پڑھدیاں ویلے نمایاں ہوندا ویکھو، تے کسے لفظ تے ٹیپ کر کے اوتھوں چلاؤ۔ ہر تلاوت تے آیت نوں نمایاں کرنا سبھناں لئی مفت رہندا اے۔
+[929] Selected
+  = چنیا ہویا
+[930] Separate alert for %@
+  = ‏%@ لئی وکھرا الرٹ
+[931] Set %@ as home
+  = ‏%@ نوں گھر بناؤ
+[932] Set regular times
+  = پکے ویلے مقرر کرو
+[933] Settings…
+  = سیٹنگاں…
+[935] Share with others at this masjid
+  = ایس مسیت دے دوجے نمازیاں نال شیئر کرو
+[936] Shared by the community
+  = کمیونٹی ولوں شیئر کیتے
+[937] Shared times need their iCloud indexes set up (see README, Community-shared masjid times).
+  = شیئر کیتے ویلیاں لئی iCloud انڈیکس سیٹ کرنے ضروری نیں (README ویکھو، Community-shared masjid times)۔
+[938] Shift any time by up to 30 minutes, for example to match your masjid's timetable.
+  = کسے وی ویلے نوں ۳۰ منٹ تک اگے پچھے کرو، مثال دے طور تے اپنی مسیت دے ٹائم ٹیبل نال رلان لئی۔
+[939] Show beyond
+  = ایس فاصلے توں اگے وکھاؤ
+[940] Show translation
+  = ترجمہ وکھاؤ
+[941] Shown under the five prayers in the tracker. Stored on this device and in its backup, if it has one.
+  = ٹریکر وچ پنج نمازاں دے تھلے دسدیاں نیں۔ ایسے ڈیوائس تے، تے جے بیک اپ ہووے تے اوہدے وچ وی، محفوظ رہندیاں نیں۔
+[942] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island each time you open Urooj. To start it automatically, add “Start Prayer Countdown” to a Shortcuts automation.
+  = جدوں وی تُسیں Urooj کھولدے او، ایہہ لاک سکرین تے Dynamic Island وچ اگلی نماز تک الٹی گنتی وکھاندا اے۔ ایہنوں آپے شروع کرن لئی، “نماز دی الٹی گنتی شروع کرو” نوں Shortcuts دی کسے آٹومیشن وچ جوڑو۔
+[943] Shows a countdown to the next prayer on the Lock Screen and in the Dynamic Island.
+  = لاک سکرین تے Dynamic Island وچ اگلی نماز تک الٹی گنتی وکھاندا اے۔
+[945] Sign in to iCloud in Settings to share times.
+  = ویلے شیئر کرن لئی Settings وچ iCloud تے سائن اِن کرو۔
+[946] Since %@
+  = ‏%@ توں
+[949] Sky
+  = اسمان
+[950] Sky, Minimal and Calligraphic designs for the widgets.
+  = وجیٹاں لئی اسمان، سادہ تے خوش خط ڈیزائن۔
+[951] Smaller Arabic text
+  = عربی لکھت نکی کرو
+[952] Snooze 5 min
+  = ۵ منٹ سنوز
+[953] Some
+  = کجھ
+[955] Sound
+  = آواز
+[956] Start
+  = شروع
+[957] Start Prayer Countdown
+  = نماز دی الٹی گنتی شروع کرو
+[958] Start counting
+  = گنتی شروع کرو
+[959] Start excused days
+  = عذر دے دن شروع کرو
+[961] Startup
+  = سٹارٹ اپ
+[962] Statistics
+  = انکڑے
+[963] Stop
+  = بند کرو
+[964] Stop following the calendar link
+  = کیلنڈر لنک دے نال چلنا بند کرو
+[968] Subscribe
+  = سبسکرائب کرو
+[969] Subscribe to the masjid's calendar link
+  = مسیت دا کیلنڈر لنک سبسکرائب کرو
+[970] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your App Store account settings.
+  = سبسکرپشن منسوخ ہون تک ہر سال آپے رینیو ہوندی اے۔ تُسیں اپنی App Store اکاؤنٹ سیٹنگاں وچ کدی وی منسوخ کر سکدے او۔
+[971] Subscriptions renew automatically each year until cancelled. You can cancel at any time in your Google Play account settings.
+  = سبسکرپشن منسوخ ہون تک ہر سال آپے رینیو ہوندی اے۔ تُسیں اپنی Google Play اکاؤنٹ سیٹنگاں وچ کدی وی منسوخ کر سکدے او۔
+[972] Suggest this topic
+  = ایہہ موضوع تجویز کرو
+[973] Sun Height
+  = سورج دی اُچائی
+[974] Sun at noon
+  = دوپہر ویلے سورج
+[975] Sun data unavailable
+  = سورج دا ڈیٹا موجود نئیں
+[976] Sun down
+  = سورج ڈُبا ہویا
+[977] Sun now
+  = سورج ہُن
+[978] Sun path · %@
+  = سورج دا راہ · %@
+[980] Sun's angle below the horizon
+  = اُفق توں تھلے سورج دا زاویہ
+[981] Sun's path, hourly
+  = سورج دا راہ، گھنٹہ وار
+[982] Sunnah prayers
+  = سنتاں
+[986] Support Urooj
+  = ‏Urooj دا ساتھ دیو
+[987] Supporter
+  = سپورٹر
+[988] Supporter Family · yearly
+  = سپورٹر فیملی · سالانہ
+[989] Supporter extras
+  = سپورٹر ایکسٹرا
+[990] Supporter · yearly
+  = سپورٹر · سالانہ
+[993] Switch
+  = بدلو
+[994] Switch to %@ defaults?
+  = ‏%@ دیاں ڈیفالٹ سیٹنگاں لاؤ؟
+[995] Sync to Apple Watch now
+  = ہُنے Apple Watch نال سنک کرو
+[996] System default
+  = سسٹم ڈیفالٹ
+[998] Tajweed colour key
+  = تجوید دے رنگاں دی کنجی
+[999] Tajweed colours
+  = تجوید دے رنگ
+[1001] Tap an extra to try it for 30 seconds.
+  = کسے ایکسٹرا نوں ۳۰ سیکنڈ ازمان لئی اوہدے تے ٹیپ کرو۔
+[1002] Tap anywhere to count
+  = گنن لئی کتے وی ٹیپ کرو
+[1004] Target
+  = ہدف
+[1005] Tasbeeh
+  = تسبیح
+[1006] Tasbeeh · %lld
+  = تسبیح · %lld
+[1007] Tasbih al-Zahraʾ
+  = تسبیحِ زہرا
+[1008] Tells you the next prayer and how long until it.
+  = اگلی نماز تے اوہدے تک کنا ویلا رہندا اے، دسدا اے۔
+[1009] Tells you today's time for a prayer.
+  = کسے نماز دا اج دا ویلا دسدا اے۔
+[1010] Terms of Use
+  = ورتن دیاں شرطاں
+[1011] Text size
+  = لکھت دا سائز
+[1012] Thank you for supporting Urooj.
+  = ‏Urooj دا ساتھ دین دا شکریہ۔
+[1013] Thank you. Your timetable is now shared with others at this masjid.
+  = شکریہ۔ تہاڈا ٹائم ٹیبل ہُن ایس مسیت دے دوجے نمازیاں نال شیئر ہو گیا اے۔
+[1014] Thanks for confirming.
+  = تصدیق کرن دا شکریہ۔
+[1015] Thanks. Times with several reports are hidden from others.
+  = شکریہ۔ جنہاں ویلیاں بارے کئی رپورٹاں آن، اوہ دوجیاں توں لُکا دتے جاندے نیں۔
+[1016] That audio file is empty.
+  = ایہہ آڈیو فائل خالی اے۔
+[1017] That calendar isn't available over a secure (https) connection, which Apple requires.
+  = ایہہ کیلنڈر محفوظ (https) کنکشن تے موجود نئیں، جیہڑا Apple لئی ضروری اے۔
+[1018] That doesn't look like a calendar link. It should start with webcal:// or https://.
+  = ایہہ کیلنڈر لنک نئیں لگدا۔ ایہہ webcal:// یاں https:// نال شروع ہونا چاہیدا اے۔
+[1019] That file could not be read as audio. Try an MP3, M4A, WAV or AIFF file.
+  = ایہہ فائل آڈیو دے طور تے نئیں پڑھی جا سکی۔ MP3، M4A، WAV یاں AIFF فائل ورت کے ویکھو۔
+[1020] That file couldn't be opened as an image or PDF.
+  = ایہہ فائل تصویر یاں PDF دے طور تے نئیں کھل سکی۔
+[1021] That link didn't return a calendar.
+  = ایس لنک توں کوئی کیلنڈر نئیں ملیا۔
+[1022] The App Store can't be reached right now, so the plans can't be shown. Everything above is what supporting includes.
+  = ایس ویلے App Store نال رابطہ نئیں ہو رہیا، ایس لئی پلان نئیں وکھائے جا سکدے۔ ساتھ دین نال جو کجھ ملدا اے، اوہ سارا اُتے دتا ہویا اے۔
+[1024] The Madinah mushaf pages are from the King Fahd Glorious Qur'an Printing Complex, which lets anyone use them free of charge.
+  = مدینے دے مصحف دے صفحے مجمع الملک فہد (شاہ فہد قرآن پرنٹنگ کمپلیکس) دے نیں، جیہڑا ہر کسے نوں ایہناں نوں مفت ورتن دی اجازت دیندا اے۔
+[1027] The Today screen's sky follows the sun's real height where you are, minute by minute.
+  = اج والی سکرین دا اسمان تہاڈی تھاں تے سورج دی اصل اُچائی نال، منٹ منٹ بدلدا اے۔
+[1028] The ayah timings couldn't be loaded.
+  = آیتاں دے ویلیاں دی جانکاری لوڈ نئیں ہو سکی۔
+[1030] The camera view stopped: %@
+  = کیمرے دا منظر رُک گیا: %@
+[1032] The direction of the shortest path over the Earth's surface to the Kaʿbah.
+  = دھرتی دی سطح اُتے کعبہ تک سب توں چھوٹے رستے دا رُخ۔
+[1033] The evening before
+  = اک شام پہلاں
+[1037] The middle of the night is at %@.
+  = ادھی رات %@ تے اے۔
+[1038] The next iqamah at your masjid, from Masjidbox.
+  = تہاڈی مسیت وچ اگلی اقامت، Masjidbox توں۔
+[1039] The next prayer with a live countdown.
+  = اگلی نماز، لائیو الٹی گنتی نال۔
+[1040] The purchase couldn't be completed. Please try again.
+  = خریداری پوری نئیں ہو سکی۔ مہربانی کر کے فیر کوشش کرو۔
+[1041] The purchase didn't go through. Please try again.
+  = خریداری نئیں ہو سکی۔ مہربانی کر کے فیر کوشش کرو۔
+[1042] The sun's path in the sky
+  = اسمان وچ سورج دا راہ
+[1044] The text could not be loaded.
+  = متن لوڈ نئیں ہو سکیا۔
+[1045] The timetable has run out. Add the new month's.
+  = ٹائم ٹیبل مُک گیا اے۔ نویں مہینے دا جوڑو۔
+[1046] The translation couldn't be saved on this device.
+  = ترجمہ ایس ڈیوائس تے محفوظ نئیں ہو سکیا۔
+[1047] Then %@ at %@
+  = فیر %1$@ %2$@ تے
+[1052] There's no image or table on the clipboard. Copy a timetable from a web page or a screenshot first.
+  = کلپ بورڈ تے کوئی تصویر یاں ٹیبل نئیں۔ پہلاں کسے ویب پیج یاں سکرین شاٹ توں ٹائم ٹیبل کاپی کرو۔
+[1053] These dates are in the past or more than two months ahead, so they won't be kept. Check the month and year.
+  = ایہہ تاریخاں لنگھ چکیاں نیں یاں دو مہینیاں توں ودھ اگے نیں، ایس لئی نئیں رکھیاں جان گیاں۔ مہینہ تے ورھا چیک کرو۔
+[1054] These may not answer your question exactly; the guides may not cover it yet.
+  = ہو سکدا اے ایہہ نتیجے تہاڈے سوال دا ٹھیک جواب نہ ہون؛ شاید گائیڈاں وچ ایہہ موضوع ہلے شامل نئیں۔
+[1055] They're right
+  = ٹھیک نیں
+[1056] Third testimony
+  = تیجی شہادت
+[1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
+  = ایہہ حساب دا طریقہ تے وکھائے جان والے ویلے بدل دیندا اے۔ منٹاں وچ تہاڈیاں تبدیلیاں رہن گیاں۔
+[1058] This changes the calculation method and which times are shown. Your time adjustments are kept.
+  = ایہہ حساب دا طریقہ تے وکھائے جان والے ویلے بدل دیندا اے۔ ویلیاں وچ تہاڈیاں تبدیلیاں رہن گیاں۔
+[1059] This device can't show the camera view.
+  = ایہہ ڈیوائس کیمرے دا منظر نئیں وکھا سکدی۔
+[1060] This guide doesn't record a %@ position on this.
+  = ایس گائیڈ وچ ایس مسئلے تے %@ مسلک دی رائے درج نئیں۔
+[1061] This is an optional gift to the developer for his work. It is not charity and not zakat.
+  = ایہہ ڈویلپر دے کم لئی اپنی مرضی دا اک تحفہ اے۔ ایہہ نہ صدقہ اے، نہ زکوٰۃ۔
+[1062] This is an optional gift to the developer for his work. It is not zakat.
+  = ایہہ ڈویلپر دے کم لئی اپنی مرضی دا اک تحفہ اے۔ ایہہ زکوٰۃ نئیں۔
+[1063] This is my masjid
+  = ایہہ میری مسیت اے
+[1064] This masjid is no longer on Masjidbox.
+  = ایہہ مسیت ہُن Masjidbox تے نئیں۔
+[1065] This month
+  = ایہہ مہینہ
+[1066] This translation couldn't be verified, so it isn't shown.
+  = ایس ترجمے دی جانچ نئیں ہو سکی، ایس لئی ایہ وکھایا نئیں جا رہیا۔
+[1067] This year
+  = ایہہ ورھا
+[1068] Three more designs for the Home Screen widgets.
+  = ہوم سکرین دے وجیٹاں لئی تن ہور ڈیزائن۔
+[1069] Time
+  = ویلا
+[1071] Times are wrong
+  = ویلے غلط نیں
+[1072] Times from Masjidbox
+  = ویلے Masjidbox توں
+[1074] Times shared
+  = شیئر کیتے ویلے
+[1075] Times shared by other Urooj users will appear here once community sharing is switched on in this build.
+  = جدوں ایس بلڈ وچ کمیونٹی شیئرنگ چالو ہووے گی، Urooj دے دوجے ورتن والیاں دے شیئر کیتے ویلے ایتھے دسن گے۔
+[1076] Times unavailable
+  = ویلے موجود نئیں
+[1077] Times until
+  = ویلے تک
+[1078] Times: Masjidbox
+  = ویلے: Masjidbox
+[1079] Timetable until %@
+  = ‏%@ تک ٹائم ٹیبل
+[1080] Tips unlock nothing; they are simply thanks.
+  = ٹپ نال کجھ وی ان لاک نئیں ہوندا؛ ایہہ بس شکریہ اے۔
+[1082] Today's Prayers
+  = اج دیاں نمازاں
+[1083] Today's date in the Islamic calendar.
+  = اسلامی کیلنڈر وچ اج دی تاریخ۔
+[1084] Today's sky follows the real sun where you are, minute by minute.
+  = اج دا اسمان تہاڈی تھاں تے اصل سورج نال، منٹ منٹ بدلدا اے۔
+[1085] Today's total is kept.
+  = اج دا کُل جوڑ رہوے گا۔
+[1086] Today, %@
+  = اج، %@
+[1087] Today: %@
+  = اج: %@
+[1089] Today: %lld
+  = اج: %lld
+[1090] Tomorrow is an excused day, so the alarm won't ring.
+  = کل عذر دا دن اے، ایس لئی الارم نئیں وجے گا۔
+[1091] Tomorrow, %@
+  = کل، %@
+[1093] Tonight's moon and how much of it is lit.
+  = اج رات دا چن تے اوہدا کنا حصہ روشن اے۔
+[1094] Top: adhan · bottom: iqamah.
+  = اُتے: اذان · تھلے: اقامت۔
+[1095] Total
+  = کُل
+[1096] Tracking is limited
+  = ٹریکنگ محدود اے
+[1098] Translator's notes
+  = مترجم دے نوٹ
+[1099] Travel
+  = سفر
+[1100] Travel notice
+  = سفر دا نوٹس
+[1101] Turn left %lld°
+  = ‏%lld° کھبے مڑو
+[1102] Turn right %lld°
+  = ‏%lld° سجے مڑو
+[1106] Urooj chime
+  = ‏Urooj دی گھنٹی
+[1107] Urooj guides: topic suggestion
+  = ‏Urooj گائیڈاں: موضوع دی تجویز
+[1108] Urooj is free, with no ads, ever, and everything that helps you pray stays free. If it helps you, you can support its development and get a few extras as thanks.
+  = ‏Urooj مفت اے، ایہدے وچ کدی کوئی اشتہار نئیں ہووے گا، تے نماز وچ مدد کرن والی ہر شے مفت ای رہوے گی۔ جے ایہہ تہاڈے کم آؤندا اے تے تُسیں ایہنوں اگے ودھان وچ ساتھ دے سکدے او، تے شکریے دے طور تے کجھ ایکسٹرا لے سکدے او۔
+[1111] Urooj matched each column to a prayer by comparing it with the calculated times. Change any that look wrong.
+  = ‏Urooj نے ہر کالم نوں حساب والے ویلیاں نال ملا کے کسے نماز نال جوڑیا اے۔ جیہڑا غلط لگے، اوہنوں بدلو۔
+[1114] Use
+  = ورتو
+[1115] Use My Location
+  = میری لوکیشن ورتو
+[1116] Use my current location
+  = میری موجودہ لوکیشن ورتو
+[1117] Use this masjid's adhan times  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
+  = ایس مسیت دی اذان دے ویلے ورتو
+[1118] Use times
+  = ویلے ورتو
+[1119] Use watch location
+  = گھڑی دی لوکیشن ورتو
+[1121] Used on days the timetable doesn't cover.
+  = اوہناں دناں وچ ورتیا جاندا اے جیہڑے ٹائم ٹیبل وچ نئیں۔
+[1122] Using magnetic north because location is unavailable; the direction may be off by a few degrees.
+  = لوکیشن موجود نہ ہون کر کے مقناطیسی شمال ورتیا جا رہیا اے؛ رُخ وچ کجھ درجیاں دا فرق ہو سکدا اے۔
+[1124] Uthmani
+  = عثمانی
+[1125] Uthmani with tajweed
+  = عثمانی، تجوید دے رنگاں نال
+[1126] Version
+  = ورژن
+[1127] Wake me
+  = مینوں جگاؤ
+[1128] Wake-up alarm
+  = جگاؤن والا الارم
+[1129] What supporting includes
+  = ساتھ دین نال کیہ ملدا اے
+[1130] When the sun doesn't rise or set
+  = جدوں سورج نہ چڑھے یا نہ ڈبے
+[1131] Where do you pray?
+  = تُسیں کتھے نماز پڑھدے او؟
+[1132] White
+  = چٹا
+[1133] Why another prayer app?
+  = نماز دی اک ہور ایپ کیوں؟
+[1134] Why “Urooj”?
+  = ‏“Urooj” کیوں؟
+[1135] Widget designs
+  = وجیٹ ڈیزائن
+[1136] Widget style
+  = وجیٹ سٹائل
+[1137] Widgets & Apple Watch
+  = وجیٹ تے Apple Watch
+[1138] Widgets & complications
+  = وجیٹ تے کمپلیکیشن
+[1139] Word-by-word highlighting
+  = لفظ لفظ نمایاں کرنا
+[1140] Word-by-word highlighting is a Supporter extra.
+  = لفظ لفظ نمایاں کرنا سپورٹراں لئی اے۔
+[1143] Wrong masjid
+  = غلط مسیت
+[1144] Yasser al-Dosari's Taraweeh 1425 recordings play from yaldosry.com's server (media.altilawat.com) in the same way.
+  = یاسر الدوسری دیاں ۱۴۲۵ دیاں تراویح دیاں ریکارڈنگاں وی ایسے طرح yaldosry.com دے سرور (media.altilawat.com) توں چلدیاں نیں۔
+[1145] Year
+  = ورھا
+[1146] Year overview
+  = ورھے دا جائزہ
+[1147] You can choose your own adhan recording in Settings › Notifications.
+  = تسی سیٹنگاں › اطلاعاں وچ اذان دی اپنی ریکارڈنگ چُن سکدے او۔
+[1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
+  = تسی ایس نماز تے %@ توں بعد نشان لا سکدے او
+[1149] You can suggest it as a topic for a future update.
+  = تسیں ایہنوں اگلی کسے اپڈیٹ لئی موضوع دے طور تے تجویز کر سکدے او۔
+[1150] You're a Supporter
+  = تُسیں سپورٹر او
+[1151] You're travelling
+  = تُسیں سفر وچ او
+[1152] Your launcher may take a moment to show the new icon. If Urooj disappears from your home screen, add it again from the app list.
+  = نواں آئیکن وکھان وچ تہاڈے لانچر نوں تھوڑا ویلا لگ سکدا اے۔ جے Urooj تہاڈی ہوم سکرین توں غائب ہو جاوے تے اوہنوں ایپاں دی لسٹ وچوں فیر جوڑو۔
+[1153] Your location
+  = تہاڈی لوکیشن
+[1154] Your location could not be found right now. Try again, or choose a city.
+  = ایس ویلے تہاڈی لوکیشن نئیں لبھ سکی۔ فیر کوشش کرو، یاں کوئی شہر چنو۔
+[1155] Your purchase is pending. The extras unlock as soon as it's complete.
+  = تہاڈی خریداری حالے باقی اے۔ ایہدے پورا ہوندیاں ای ایکسٹرا ان لاک ہو جان گے۔
+[1156] Your purchase is waiting for approval. The extras unlock as soon as it's approved.
+  = تہاڈی خریداری منظوری دی اُڈیک وچ اے۔ منظوری ملدیاں ای ایکسٹرا ان لاک ہو جان گے۔
+[1157] Your purchases have been restored.
+  = تہاڈی خریداری بحال ہو گئی اے۔
+[1159] e.g. women's entrance, parking
+  = جیویں زنانیاں دا دروازہ، پارکنگ
+[1160] from %@
+  = ‏%@ توں
+[1161] full darkness %@
+  = پورا ہنیرا %@
+[1162] of %@
+  = ‏%@ وچوں
+[1163] of %lld
+  = ‏%lld وچوں
+[1165] webcal:// or https:// link
+  = ‏webcal:// یاں https:// لنک
+[1166] ×%@
+  = ‏×%@
+[1167] ×%lld
+  = ‏×%lld
+[1168] “Leave for the masjid” reminders
+  = “مسیت لئی نکلو” یاد دہانیاں
+[1169] ★ marks your masjid: its iqamah times show on Today and drive the “leave by” reminders.
+  = ★ تہاڈی مسیت دا نشان اے: ایہدے اقامت دے ویلے “اج” وچ دسدے نیں تے “نکلن دا ویلا” یاد دہانیاں ایہناں توں چلدیاں نیں۔
