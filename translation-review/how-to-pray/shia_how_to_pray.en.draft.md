@@ -8,7 +8,7 @@ You don’t have to know everything before your first prayer.
 
 ### Until you know Sūrat al-Ḥamd
 
-You must learn it, and meanwhile you can pray behind an imam, who recites it for you in the first two rakʿahs. If time is short, recite as much of it as you can, and your prayer is valid. If you can say only an insignificant part correctly, then by obligatory precaution add other verses you can recite, or say ‘subḥānal lāh’. If you can’t recite the second surah, nothing needs to replace it.
+You must learn it. Meanwhile you can pray behind an imam, who recites it for you in the first two rakʿahs. If you could have learnt it and put it off, you must do so if possible, although your own prayer is still valid. If you can’t say all of it correctly, recite it as well as you can. If you can say only an insignificant part correctly, then by obligatory precaution add other verses you can recite correctly, or, if you can’t, say ‘subḥānal lāh’. If you can’t recite the second surah, nothing needs to replace it.
 
 Sources: [Sayyid al-Sistani, Islamic Laws Rulings 983, 984](https://www.sistani.org/english/book/48/2233/); [Sayyid al-Sistani, Islamic Laws Ruling 1441](https://www.sistani.org/english/book/48/2270/)
 
@@ -36,19 +36,19 @@ Sources: [Sayyid al-Sistani, Minhāj al-Ṣāliḥīn vol. 1, opening paragraph 
 
 With the intention of performing wudu for Allah, wash the face, then the right arm from the elbow to the fingertips, then the left arm in the same way. With the moisture left on the hands, wipe the front of the head, then the top of the right foot from the toes to the ankle, then the left foot. The intention need not be spoken or felt in the heart; it is enough to do the acts in obedience to Allah's command.
 
-*Differences:* The water must be pure, unmixed and lawful to use, the parts of wudu must be pure when washed or wiped, there must be time for wudu and the prayer, the water must not be harmful, and nothing may stop water reaching the skin.
+*Differences:* Wash the arms downwards only, and by obligatory precaution the face too. Do one act straight after another. If you need a ghusl, for example after a period, do that first. The Wudu guide lists the other conditions.
 
-Sources: [Sistani.org (Islamic Laws) Ablution (wuḍūʾ), Rulings 235–259](https://www.sistani.org/english/book/48/2154/); [Sistani.org (Islamic Laws) Conditions for the validity of wuḍūʾ, Rulings 264–297](https://www.sistani.org/english/book/48/8295/); [Sistani.org (Summary of the Rules of Worship) Wuḍū (Ablution), Issues 11–25](https://www.sistani.org/english/book/26890/8479/)
+Sources: [Sistani.org (Islamic Laws) Ablution (wuḍūʾ), Rulings 235–259](https://www.sistani.org/english/book/48/2154/); [Sistani.org (Islamic Laws) Conditions for the validity of wuḍūʾ, Rulings 264–297](https://www.sistani.org/english/book/48/8295/); [Sistani.org (Summary of the Rules of Worship) Wuḍū (Ablution), Issues 11–25](https://www.sistani.org/english/book/26890/8479/); [Sayyid al-Sistani, Islamic Laws Rulings 281, 282](https://www.sistani.org/english/book/48/8295/); [Sayyid al-Sistani, Islamic Laws Ruling 462](https://www.sistani.org/english/book/48/2172/)
 
 ### Your body and clothes are pure
 
-Remove any impurity, such as urine or blood, from your body and clothes. If you realise in the prayer that your clothes are impure, that can break it.
+Remove any impurity, such as urine or blood, from your body and clothes. If you realise in the prayer that your clothes are impure, that can break it. A few cases are excused, such as blood from a wound that hasn’t healed, small items like socks and a cap, and a spot of your own blood smaller than the upper joint of the thumb. Menstrual blood isn’t excused, however little.
 
-Sources: [Sayyid al-Sistani, Islamic Laws Invalidators, first](https://www.sistani.org/english/book/48/2247/)
+Sources: [Sayyid al-Sistani, Islamic Laws Rulings 834–841](https://www.sistani.org/english/book/48/2221/); [Sayyid al-Sistani, Islamic Laws Invalidators, first](https://www.sistani.org/english/book/48/2247/)
 
 ### You are covered
 
-Men must cover the private parts, and covering from the navel to the knees is better. Women must cover the whole body, including the hair. The face, the hands up to the wrists and the feet up to the ankles needn’t be covered.
+Men must cover the private parts, and covering from the navel to the knees is better. Women must cover the whole body, including the hair. The face, the hands up to the wrists and the feet up to the ankles needn’t be covered, but cover a little beyond their edges to be sure. This applies even when you are alone.
 
 Sources: [Sayyid al-Sistani, Islamic Laws Rulings 775, 776](https://www.sistani.org/english/book/48/2219/)
 
@@ -56,15 +56,15 @@ Sources: [Sayyid al-Sistani, Islamic Laws Rulings 775, 776](https://www.sistani.
 
 The qibla is the direction of the Kaʿbah in Makkah. Open Urooj’s Qibla page and turn until the arrow lines up.
 
-Sources: [Qur'an 2:144](https://quran.com/2/144)
+Sources: [Qur'an 2:144](https://quran.com/2/144); [Sayyid al-Sistani, Islamic Laws Rulings 763, 764](https://www.sistani.org/english/book/48/2218/)
 
 ### You have something to prostrate on
 
 The forehead is placed on earth, or on what grows from the earth and is neither eaten nor worn, such as wood and leaves; not on food, cotton, gold or silver. Limestone, gypsum, brick and baked clay are permitted, as is paper made from wood, grass, cotton or flax.
 
-*Differences:* Imam al-Bāqir (ʿa) was asked about prostrating on tar and said not on it, nor on cotton, wool, anything from animals, food, the fruits of the earth or clothing. Sayyid al-Sistani allows tar and asphalt only when nothing permitted is available (see below).
+*Differences:* If you have nothing permitted, use tar or asphalt, and if that isn’t possible, your clothing. Tissue is allowed only if you know that it is made from something permitted.
 
-Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1062, 1067, 1068](https://www.sistani.org/english/book/48/2236/); [Al-Kāfī vol. 3, book 4, ch. 27, hadith 2](https://thaqalayn.net/hadith/3/4/27/2)
+Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1062, 1067, 1068, 1070](https://www.sistani.org/english/book/48/2236/)
 
 ### A turbah
 
@@ -80,9 +80,9 @@ Every prayer is made of the same unit, called a rakʿah, repeated two, three or 
 
 ### How many rakʿahs
 
-Ṣubḥ (Fajr) has two, Dhuhr four, Asr four, Maghrib three and Isha four. These are the obligatory prayers. The nāfilah prayers around them are extra, and you can add them later.
+Ṣubḥ (Fajr) has two, Dhuhr four, Asr four, Maghrib three and Isha four. These are the obligatory prayers. The nāfilah prayers around them are extra, and you can add them later. On a journey the prayers of four can become two, so ask before you travel.
 
-Sources: [Al-Kāfī vol. 3, book 4, ch. 84, hadith 2](https://thaqalayn.net/hadith/3/4/84/2); [Al-Kāfī vol. 3, book 4, ch. 84, hadith 16](https://thaqalayn.net/hadith/3/4/84/16); [Al-Kāfī vol. 3, book 4, ch. 84, hadith 3](https://thaqalayn.net/hadith/3/4/84/3); [Sayyid al-Sistani, Islamic Laws Ruling 751](https://www.sistani.org/english/book/48/2215/)
+Sources: [Al-Kāfī vol. 3, book 4, ch. 84, hadith 2](https://thaqalayn.net/hadith/3/4/84/2); [Al-Kāfī vol. 3, book 4, ch. 84, hadith 16](https://thaqalayn.net/hadith/3/4/84/16); [Al-Kāfī vol. 3, book 4, ch. 84, hadith 3](https://thaqalayn.net/hadith/3/4/84/3); [Sayyid al-Sistani, Islamic Laws Ruling 751](https://www.sistani.org/english/book/48/2215/); [Sayyid al-Sistani, Islamic Laws Rulings 461, 1151](https://www.sistani.org/english/book/48/2172/)
 
 ### The pattern to remember
 
@@ -152,7 +152,7 @@ Sources: [Qur'an 112:1](https://quran.com/112/1); [Sayyid al-Sistani, Islamic La
 
 In the first two rakʿahs, Sūrat al-Ḥamd is recited, then a complete second surah (obligatory precaution). By obligatory precaution, men recite aloud in Ṣubḥ, Maghrib and Isha, and everyone recites quietly in Dhuhr and Asr; a woman may recite aloud or quietly in Ṣubḥ, Maghrib and Isha, but recites quietly if a non-maḥram man can hear her and it would be unlawful for her to let him hear her voice. It is recommended to seek refuge from Satan before al-Ḥamd in the first rakʿah, and to recite Sūrat al-Qadr in the first rakʿah and al-Ikhlāṣ in the second.
 
-*Differences:* Saying ‘āmīn’ after al-Ḥamd as a prescribed part of the prayer is unlawful, and for someone who is not following an imam in congregation it invalidates the prayer by obligatory precaution; saying it by mistake or in taqiyyah is no problem. Sūrat al-Ḍuḥā with al-Sharḥ, and al-Fīl with Quraysh, count as one surah (obligatory precaution).
+*Differences:* Saying ‘āmīn’ after al-Ḥamd as a prescribed part of the prayer is unlawful, and for someone who is not following an imam in congregation it invalidates the prayer by obligatory precaution; saying it by mistake or in taqiyyah is no problem. Sūrat al-Ḍuḥā with al-Sharḥ, and al-Fīl with Quraysh, count as one surah (obligatory precaution). In Dhuhr and Asr it is recommended to say only the bismillah aloud in the first two rakʿahs.
 
 Sources: [Sayyid al-Sistani, Islamic Laws Rulings 964, 978, 980, 1003, 1004](https://www.sistani.org/english/book/48/2233/); [Sayyid al-Sistani, Islamic Laws Invalidators, fourth](https://www.sistani.org/english/book/48/2247/)
 
@@ -172,7 +172,7 @@ Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1008, 1014, 1015, 1026, 1029](
 
 ### 6. Prostrate twice (sujūd)
 
-Each rakʿah has two sajdahs, which together are a rukn (an essential part). The forehead, both palms, both knees and both big toes are placed on the ground, and the forehead may be no more than four closed fingers higher or lower than the knees and toes. One sits still between the two sajdahs.
+Each rakʿah has two sajdahs, which together are a rukn (an essential part). The forehead, both palms, both knees and both big toes are placed on the ground, and the forehead may be no more than four closed fingers higher or lower than the knees and toes. One sits still between the two sajdahs. After the second sajdah of the first and third rakʿahs, sit still for a moment before you stand (obligatory precaution).
 
 سُبْحَانَ رَبِّيَ الْأَعْلَىٰ وَبِحَمْدِهِ
 
@@ -182,7 +182,7 @@ I declare emphatically that my most high Lord is free from imperfections, and I 
 
 *Differences:* Any dhikr suffices, but by obligatory precaution it must be as long as this one; repeating it three, five, seven or more times is recommended.
 
-Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1031, 1032, 1035, 1042, 1043](https://www.sistani.org/english/book/48/2235/); [Sayyid al-Sistani, Islamic Laws Translation of prayers, part 3](https://www.sistani.org/english/book/48/2244/)
+Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1031, 1032, 1035, 1042, 1043](https://www.sistani.org/english/book/48/2235/); [Sayyid al-Sistani, Islamic Laws Translation of prayers, part 3](https://www.sistani.org/english/book/48/2244/); [Sayyid al-Sistani, Islamic Laws Ruling 1061](https://www.sistani.org/english/book/48/2235/)
 
 ### In the second rakʿah: qunūt (recommended)
 
@@ -248,13 +248,13 @@ Praying with others is one of the easiest ways to learn.
 
 ### What you say yourself
 
-The imam recites al-Ḥamd and the surah for you in the first two rakʿahs. You say everything else in the prayer yourself.
+The imam recites al-Ḥamd and the surah for you in the first two rakʿahs. You say everything else in the prayer yourself. Don’t recite them in Dhuhr and Asr (obligatory precaution), or in the other prayers when you hear the imam. If you can’t hear him in those, reciting in a whisper is recommended. Don’t say the opening takbīr before he does.
 
-Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1441–1446](https://www.sistani.org/english/book/48/2270/)
+Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1441, 1442, 1446, 1447](https://www.sistani.org/english/book/48/2270/)
 
 ### If you arrive late
 
-Say the opening takbīr while you are still standing. If you then reach the imam while he is bowing, that counts as your first rakʿah. If you join while he stands in his third or fourth rakʿah, recite al-Ḥamd and the surah yourself, or al-Ḥamd alone if there is no time for the surah. After his salām, stand and complete what you missed.
+Say the opening takbīr while you are still standing. If you then reach the imam while he is bowing, that counts as your first rakʿah. If he has already risen, finish alone, or stop and join the next rakʿah. If you join while he stands in his third or fourth rakʿah, recite al-Ḥamd and the surah yourself. If you know there won’t be time to recite, wait until he bows and join then (obligatory precaution). After his salām, stand and complete what you missed.
 
 Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1407, 1411, 1419–1422](https://www.sistani.org/english/book/48/2268/); [Sayyid al-Sistani, Islamic Laws Ruling 928](https://www.sistani.org/english/book/48/2229/)
 
@@ -264,19 +264,19 @@ You don’t have to start again for every slip.
 
 ### Two prostrations for a slip (sajdatā al-sahw)
 
-After the salām, intend them, prostrate twice, then sit, say the tashahhud and ‘assalāmu ʿalaykum’. They are obligatory if you forgot the whole tashahhud. By obligatory precaution they are also made for talking or saying the salām by mistake.
+After the salām, intend them, prostrate twice, then sit, say the tashahhud and ‘assalāmu ʿalaykum’. They are obligatory if you forgot the whole tashahhud. If you remember it before the next bowing, sit down, say it, and go on from there. By obligatory precaution they are also made for talking or saying the salām by mistake.
 
-Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1222, 1231, 1232](https://www.sistani.org/english/book/48/2260/); [Sayyid al-Sistani, Islamic Laws Ruling 1236](https://www.sistani.org/english/book/48/2261/)
+Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1222, 1231, 1232](https://www.sistani.org/english/book/48/2260/); [Sayyid al-Sistani, Islamic Laws Ruling 1236](https://www.sistani.org/english/book/48/2261/); [Sayyid al-Sistani, Islamic Laws Ruling 1088](https://www.sistani.org/english/book/48/2239/)
 
 ### If you lose count
 
-Don’t break the prayer at once. Think, and if you become sure or lean to one number, go by it. If the doubt remains in Ṣubḥ, in Maghrib or in the first two rakʿahs of a longer prayer, the prayer is invalid and you begin again. If you doubt between three and four, take it as four, finish, and then pray one rakʿah standing or two sitting. The other cases have their own rules.
+It is better not to break the prayer at once. Think, and if you become sure or lean to one number, go by it. If the doubt remains in Ṣubḥ, in Maghrib or in the first two rakʿahs of a longer prayer, the prayer is invalid and you begin again. If you doubt between two and three after beginning the second sajdah, take it as three, pray one more and finish, and then pray one extra rakʿah standing. If you doubt between three and four, take it as four, finish, and then pray one rakʿah standing or two sitting. The other cases have their own rules.
 
 Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1151, 1152](https://www.sistani.org/english/book/48/2251/); [Sayyid al-Sistani, Islamic Laws Ruling 1185](https://www.sistani.org/english/book/48/2258/)
 
 ### What breaks the prayer
 
-Among them are losing your wudu, turning away from the qibla without an excuse, talking on purpose, laughing aloud on purpose, and leaving out an obligatory part on purpose. By obligatory precaution, so do eating or drinking on purpose, folding one hand over the other in humility, and saying ‘āmīn’ after al-Ḥamd when you aren’t praying behind an imam.
+Among them are losing your wudu, turning away from the qibla without an excuse, talking on purpose, laughing aloud on purpose, and leaving out an obligatory part on purpose. Leaving out a rukn (an essential part, such as bowing) breaks it even by mistake. So does eating or drinking in a way that no longer looks like prayer. By obligatory precaution, so do other eating or drinking on purpose, folding one hand over the other in humility, and saying ‘āmīn’ after al-Ḥamd when you aren’t praying behind an imam.
 
 Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1112–1141](https://www.sistani.org/english/book/48/2247/)
 
@@ -292,9 +292,9 @@ Sources: [Sayyid al-Sistani, Islamic Laws Rulings 944, 955–957, 961, 962](http
 
 ### During a period
 
-A woman doesn’t pray during her period, and she doesn’t make up those prayers afterwards. The Jaʿfari prayer guide explains the prayer in which it starts or ends.
+A woman doesn’t pray during her period, and she doesn’t make up those prayers afterwards. There is one exception: if a prayer’s time had begun and she could have prayed before the period started, she makes that prayer up. When the period ends, she does ghusl and prays if there is still time for one rakʿah.
 
-Sources: [Sayyid al-Sistani, Islamic Laws Rules of hayd; Rulings 459, 461–464](https://www.sistani.org/english/book/48/2172/); [Sayyid al-Sistani, Islamic Laws Qada prayers; Ruling 1355](https://www.sistani.org/english/book/48/2266/)
+Sources: [Sayyid al-Sistani, Islamic Laws Rules of hayd; Rulings 459, 461–464](https://www.sistani.org/english/book/48/2172/); [Sayyid al-Sistani, Islamic Laws Qada prayers; Ruling 1355](https://www.sistani.org/english/book/48/2266/); [Sayyid al-Sistani, Islamic Laws Rulings 461, 462](https://www.sistani.org/english/book/48/2172/)
 
 ### If you slept through a prayer
 
