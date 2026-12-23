@@ -1,0 +1,1139 @@
+CODE REVIEW of Urooj on the web (part 2 of 3), commit 83742c6 of github.com/maazahmadshaikh/apps, folder urooj-web/
+
+Urooj is a free prayer-time app. This web version (Preact, TypeScript, no server, everything stays on the device) is a port of the Swift app. People plan their prayers and fasts by it, so a wrong time or a lost record matters most.
+
+Review the code below as a strict senior reviewer. Look for:
+1. Wrong results: prayer times, the night's thirds and midpoint, high latitudes, days without sunrise or sunset, the date line, both hemispheres, daylight-saving changes, midnight, time zones that differ from the device's, Hijri dates and their change at sunset, rounding
+2. Prayer rules applied wrongly for a school (Hanafi, Maliki, Shafi'i, Hanbali, Salafi, Twelver Shia after Sistani)
+3. Lost or corrupted saved data, and crashes on empty, old or damaged storage
+4. Interface states that show a wrong or stale time, and accessibility faults
+
+Do not report style, naming, missing comments or missing tests. Report only what you can show from the code.
+For each finding give: severity (critical, high, medium, low), file and line number, a concrete example (place, date, settings, what the app shows, what it should show), the reason, and the smallest fix. Say how sure you are (sure, probably). If a doubt can only be settled by code you were not given, say so. End with the areas you checked and found correct.
+
+
+===== src/core/hijri.ts =====
+1  // Hijri (Umm al-Qura) date of a local day, as PrayerCore's `HijriCalendar.date` (Hijri.swift).
+2  
+3  import { addingDays, startOfDay } from './tz'
+4  
+5  export interface HijriDate {
+6    day: number
+7    month: number
+8    year: number
+9  }
+10  
+11  export const HIJRI_MONTHS = [
+12    'Muharram', 'Safar', 'Rabiʿ al-Awwal', 'Rabiʿ al-Thani',
+13    'Jumada al-Ula', 'Jumada al-Akhirah', 'Rajab', 'Shaʿban',
+14    'Ramadan', 'Shawwal', 'Dhu al-Qaʿdah', 'Dhu al-Hijjah',
+15  ]
+16  
+17  export const HIJRI_MONTHS_AR = [
+18    'محرم', 'صفر', 'ربيع الأول', 'ربيع الآخر',
+19    'جمادى الأولى', 'جمادى الآخرة', 'رجب', 'شعبان',
+20    'رمضان', 'شوال', 'ذو القعدة', 'ذو الحجة',
+21  ]
+22  
+23  const formatters = new Map<string, Intl.DateTimeFormat>()
+24  
+25  function ummAlQura(t: number, timeZone: string): HijriDate {
+26    let f = formatters.get(timeZone)
+27    if (!f) {
+28      f = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn', { timeZone, day: 'numeric', month: 'numeric', year: 'numeric' })
+29      formatters.set(timeZone, f)
+30    }
+31    const parts = f.formatToParts(new Date(t * 1000))
+32    const get = (type: string) => parseInt(parts.find((p) => p.type === type)?.value ?? '1', 10)
+33    return { day: get('day'), month: get('month'), year: get('year') }
+34  }
+35  
+36  /**
+37   * Hijri date for the local civil day containing `t`. `offset` adds days (local sighting); with `maghrib`, the date
+38   * advances from that instant.
+39   */
+40  export function hijriDate(t: number, timeZone: string, offset = 0, maghrib: number | null = null): HijriDate {
+41    let shift = offset
+42    if (maghrib !== null && t >= maghrib) shift += 1
+43    const noon = startOfDay(t, timeZone) + 12 * 3600
+44    return ummAlQura(addingDays(noon, shift, timeZone), timeZone)
+45  }
+46  
+47  const AR_DIGITS = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩']
+48  export const arabicDigits = (n: number) => String(n).replace(/\d/g, (d) => AR_DIGITS[Number(d)]!)
+
+
+===== src/core/ramadan.ts =====
+1  // The Ramadan timetable, as PrayerCore's `Ramadan` and `Countdown.fastingLabel` (Community.swift, Countdown.swift).
+2  
+3  import { schedule, timeOf, zoneOf } from './calculator'
+4  import { hijriDate } from './hijri'
+5  import type { PrayerKind, PrayerSettings, SavedLocation } from './settings'
+6  import { addingDays, dayKey, startOfDay } from './tz'
+7  
+8  export interface RamadanDay {
+9    dayKey: string
+10    /** Local noon of the Gregorian day. */
+11    date: number
+12    hijriDay: number
+13    suhoorEnds: number
+14    iftar: number
+15  }
+16  
+17  /** Noon of each Gregorian day of the current Ramadan, or the next one if none is under way. */
+18  export function ramadanDays(t: number, timeZone: string, offset: number): number[] {
+19    const start = startOfDay(t, timeZone)
+20    // Look back a month (in case Ramadan is under way) and ahead just over a year.
+21    let result: number[] = []
+22    for (let i = -31; i <= 400; i++) {
+23      const noon = addingDays(start, i, timeZone) + 12 * 3600
+24      if (hijriDate(noon, timeZone, offset).month === 9) {
+25        result.push(noon)
+26      } else if (result.length) {
+27        // Finished a Ramadan; keep it only if it isn't already over.
+28        if (startOfDay(result[result.length - 1]!, timeZone) >= start) break
+29        result = []
+30      }
+31    }
+32    return result
+33  }
+34  
+35  /**
+36   * Suhoor ends at Fajr and iftar is at Maghrib: the calculated starts (the same starts the prayer list shows). The
+37   * Ramadan days themselves follow the Hijri calendar.
+38   */
+39  export function timetable(t: number, location: SavedLocation, settings: PrayerSettings): RamadanDay[] {
+40    const tz = zoneOf(location)
+41    const out: RamadanDay[] = []
+42    for (const noon of ramadanDays(t, tz, settings.hijriOffset)) {
+43      const s = schedule(noon, location, settings)
+44      const fajr = s && timeOf(s, 'fajr')
+45      const maghrib = s && timeOf(s, 'maghrib')
+46      if (!s || fajr == null || maghrib == null) continue
+47      out.push({ dayKey: s.dayKey, date: noon, hijriDay: hijriDate(noon, tz, settings.hijriOffset).day, suhoorEnds: fajr, iftar: maghrib })
+48    }
+49    return out
+50  }
+51  
+52  export const isRamadan = (t: number, timeZone: string, offset: number) => hijriDate(t, timeZone, offset).month === 9
+53  
+54  /** During Ramadan, Maghrib is iftar and Fajr marks the end of suhoor (an English key for `t`). */
+55  export function fastingLabel(kind: PrayerKind, t: number, timeZone: string, offset: number): string | null {
+56    if (!isRamadan(t, timeZone, offset)) return null
+57    return kind === 'maghrib' ? 'Iftar' : kind === 'fajr' ? 'Suhoor ends' : null
+58  }
+59  
+60  /** Whole days from the local day containing `from` to the one containing `to` (as Calendar's day difference). */
+61  export function daysBetween(from: number, to: number, timeZone: string): number {
+62    const ordinal = (key: string) => {
+63      const [y, m, d] = key.split('-').map(Number)
+64      return Date.UTC(y!, m! - 1, d!) / 86_400_000
+65    }
+66    return ordinal(dayKey(to, timeZone)) - ordinal(dayKey(from, timeZone))
+67  }
+
+
+===== src/core/events.ts =====
+1  // Hijri calendar events, as PrayerCore's `IslamicEvents` (IslamicEvents.swift): the same entries and English keys, so
+2  // the apps' translations apply. The Shia list was fact-checked for the apps (I.M.A.M. monthly announcements,
+3  // al-islam.org); where Shia sources give different dates, the event is listed on each date with "Dates differ between
+4  // sources".
+5  
+6  import { addingDays, startOfDay } from './tz'
+7  import { hijriDate, type HijriDate } from './hijri'
+8  import type { Tradition } from './settings'
+9  
+10  export type EventKind = 'eid' | 'fasting' | 'sacred' | 'night' | 'birth' | 'martyrdom' | 'passing' | 'commemoration'
+11  
+12  export interface IslamicEvent {
+13    month: number
+14    day: number
+15    /** English key, translated when shown. */
+16    title: string
+17    note: string | null
+18    tradition: Tradition | 'both'
+19    kind: EventKind
+20    /** Falls on the last day of the month (29th or 30th, whichever ends it); `day` is then 30. */
+21    lastDayOfMonth?: boolean
+22  }
+23  
+24  export const SUNNI_EVENTS: IslamicEvent[] = [
+25    { month: 1, day: 1, title: "Islamic New Year", note: "1 Muharram", tradition: 'sunni', kind: 'sacred' },
+26    { month: 1, day: 9, title: "Tasuʿa", note: "Recommended fast before ʿAshura", tradition: 'sunni', kind: 'fasting' },
+27    { month: 1, day: 10, title: "ʿAshura", note: "Recommended fast", tradition: 'sunni', kind: 'fasting' },
+28    { month: 9, day: 1, title: "Ramadan begins", note: "First day of fasting", tradition: 'sunni', kind: 'fasting' },
+29    { month: 9, day: 21, title: "Last ten nights", note: "Seek Laylat al-Qadr on the odd nights", tradition: 'sunni', kind: 'night' },
+30    { month: 10, day: 1, title: "Eid al-Fitr", note: "1 Shawwal", tradition: 'sunni', kind: 'eid' },
+31    { month: 12, day: 1, title: "First ten days of Dhu al-Hijjah", note: "Most virtuous days of the year", tradition: 'sunni', kind: 'sacred' },
+32    { month: 12, day: 9, title: "Day of ʿArafah", note: "Recommended fast for non-pilgrims", tradition: 'sunni', kind: 'fasting' },
+33    { month: 12, day: 10, title: "Eid al-Adha", note: "10 Dhu al-Hijjah", tradition: 'sunni', kind: 'eid' },
+34    { month: 12, day: 11, title: "Days of Tashriq", note: "11–13 Dhu al-Hijjah", tradition: 'sunni', kind: 'eid' },
+35  ]
+36  
+37  export const SHIA_EVENTS: IslamicEvent[] = [
+38    { month: 1, day: 10, title: "ʿĀshūrāʾ: martyrdom of Imam al-Ḥusayn", note: null, tradition: 'shia', kind: 'martyrdom' },
+39    { month: 1, day: 25, title: "Martyrdom of Imam ʿAlī al-Sajjād", note: null, tradition: 'shia', kind: 'martyrdom' },
+40    { month: 2, day: 7, title: "Birth of Imam Mūsā al-Kāẓim", note: null, tradition: 'shia', kind: 'birth' },
+41    { month: 2, day: 7, title: "Martyrdom of Imam al-Ḥasan", note: "Dates differ between sources", tradition: 'shia', kind: 'martyrdom' },
+42    { month: 2, day: 17, title: "Martyrdom of Imam ʿAlī al-Riḍā", note: "Dates differ between sources", tradition: 'shia', kind: 'martyrdom' },
+43    { month: 2, day: 20, title: "Arbaʿīn of Imam al-Ḥusayn", note: null, tradition: 'shia', kind: 'commemoration' },
+44    { month: 2, day: 28, title: "Martyrdom of Imam al-Ḥasan", note: "Dates differ between sources", tradition: 'shia', kind: 'martyrdom' },
+45    { month: 2, day: 28, title: "Passing of the Prophet ﷺ", note: null, tradition: 'shia', kind: 'passing' },
+46    { month: 2, day: 30, title: "Martyrdom of Imam ʿAlī al-Riḍā", note: "Dates differ between sources", tradition: 'shia', kind: 'martyrdom', lastDayOfMonth: true },
+47    { month: 3, day: 8, title: "Martyrdom of Imam al-Ḥasan al-ʿAskarī", note: null, tradition: 'shia', kind: 'martyrdom' },
+48    { month: 3, day: 17, title: "Birth of the Prophet ﷺ and of Imam Jaʿfar al-Ṣādiq", note: null, tradition: 'shia', kind: 'birth' },
+49    { month: 4, day: 8, title: "Birth of Imam al-Ḥasan al-ʿAskarī", note: null, tradition: 'shia', kind: 'birth' },
+50    { month: 5, day: 13, title: "Martyrdom of Fāṭima al-Zahrāʾ", note: "Dates differ between sources", tradition: 'shia', kind: 'martyrdom' },
+51    { month: 5, day: 14, title: "Martyrdom of Fāṭima al-Zahrāʾ", note: "Dates differ between sources", tradition: 'shia', kind: 'martyrdom' },
+52    { month: 5, day: 15, title: "Birth of Imam ʿAlī al-Sajjād", note: "Dates differ between sources", tradition: 'shia', kind: 'birth' },
+53    { month: 6, day: 3, title: "Martyrdom of Fāṭima al-Zahrāʾ", note: "Dates differ between sources", tradition: 'shia', kind: 'martyrdom' },
+54    { month: 6, day: 20, title: "Birth of Fāṭima al-Zahrāʾ", note: null, tradition: 'shia', kind: 'birth' },
+55    { month: 6, day: 26, title: "Martyrdom of Imam ʿAlī al-Hādī", note: "Dates differ between sources", tradition: 'shia', kind: 'martyrdom' },
+56    { month: 7, day: 1, title: "Birth of Imam Muḥammad al-Bāqir", note: null, tradition: 'shia', kind: 'birth' },
+57    { month: 7, day: 2, title: "Birth of Imam ʿAlī al-Hādī", note: null, tradition: 'shia', kind: 'birth' },
+58    { month: 7, day: 3, title: "Martyrdom of Imam ʿAlī al-Hādī", note: "Dates differ between sources", tradition: 'shia', kind: 'martyrdom' },
+59    { month: 7, day: 10, title: "Birth of Imam Muḥammad al-Jawād", note: null, tradition: 'shia', kind: 'birth' },
+60    { month: 7, day: 13, title: "Birth of Imam ʿAlī ibn Abī Ṭālib", note: null, tradition: 'shia', kind: 'birth' },
+61    { month: 7, day: 25, title: "Martyrdom of Imam Mūsā al-Kāẓim", note: null, tradition: 'shia', kind: 'martyrdom' },
+62    { month: 7, day: 27, title: "Mabʿath: the beginning of the Prophet's ﷺ mission", note: null, tradition: 'shia', kind: 'commemoration' },
+63    { month: 8, day: 3, title: "Birth of Imam al-Ḥusayn", note: null, tradition: 'shia', kind: 'birth' },
+64    { month: 8, day: 4, title: "Birth of al-ʿAbbās ibn ʿAlī", note: null, tradition: 'shia', kind: 'birth' },
+65    { month: 8, day: 5, title: "Birth of Imam ʿAlī al-Sajjād", note: "Dates differ between sources", tradition: 'shia', kind: 'birth' },
+66    { month: 8, day: 15, title: "Birth of Imam al-Mahdī", note: null, tradition: 'shia', kind: 'birth' },
+67    { month: 9, day: 1, title: "Ramadan begins", note: "First day of fasting", tradition: 'shia', kind: 'fasting' },
+68    { month: 9, day: 15, title: "Birth of Imam al-Ḥasan", note: null, tradition: 'shia', kind: 'birth' },
+69    { month: 9, day: 19, title: "First Night of Qadr", note: "Imam ʿAlī was struck", tradition: 'shia', kind: 'night' },
+70    { month: 9, day: 21, title: "Second Night of Qadr", note: "Martyrdom of Imam ʿAlī", tradition: 'shia', kind: 'night' },
+71    { month: 9, day: 23, title: "Third Night of Qadr", note: null, tradition: 'shia', kind: 'night' },
+72    { month: 10, day: 1, title: "Eid al-Fitr", note: "1 Shawwal", tradition: 'shia', kind: 'eid' },
+73    { month: 10, day: 25, title: "Martyrdom of Imam Jaʿfar al-Ṣādiq", note: null, tradition: 'shia', kind: 'martyrdom' },
+74    { month: 11, day: 11, title: "Birth of Imam ʿAlī al-Riḍā", note: null, tradition: 'shia', kind: 'birth' },
+75    { month: 11, day: 30, title: "Martyrdom of Imam Muḥammad al-Jawād", note: null, tradition: 'shia', kind: 'martyrdom', lastDayOfMonth: true },
+76    { month: 12, day: 7, title: "Martyrdom of Imam Muḥammad al-Bāqir", note: null, tradition: 'shia', kind: 'martyrdom' },
+77    { month: 12, day: 9, title: "Day of ʿArafah", note: null, tradition: 'shia', kind: 'sacred' },
+78    { month: 12, day: 10, title: "Eid al-Adha", note: "10 Dhu al-Hijjah", tradition: 'shia', kind: 'eid' },
+79    { month: 12, day: 15, title: "Birth of Imam ʿAlī al-Hādī", note: "Dates differ between sources", tradition: 'shia', kind: 'birth' },
+80    { month: 12, day: 18, title: "Eid al-Ghadīr", note: null, tradition: 'shia', kind: 'eid' },
+81    { month: 12, day: 24, title: "Mubāhala", note: null, tradition: 'shia', kind: 'commemoration' },
+82  ]
+83  
+84  /** The events shown for a tradition's calendar (its own and the shared ones). */
+85  export const eventsFor = (tradition: Tradition) =>
+86    [...SUNNI_EVENTS, ...SHIA_EVENTS].filter((e) => e.tradition === 'both' || e.tradition === tradition)
+87  
+88  /** Whether the event falls on `hijri`; `isLastDayOfMonth` says whether `hijri` is the month's last day. */
+89  export function falls(e: IslamicEvent, hijri: HijriDate, isLastDayOfMonth: boolean): boolean {
+90    if (hijri.month !== e.month) return false
+91    return e.lastDayOfMonth ? isLastDayOfMonth : hijri.day === e.day
+92  }
+93  
+94  /** Days 13–15 of each month (al-Ayyām al-Bīḍ), recommended for fasting; 13 Dhu al-Hijjah is a day of Tashriq. */
+95  export const isWhiteDay = (h: HijriDate) => h.day >= 13 && h.day <= 15 && !(h.month === 12 && h.day === 13)
+96  
+97  /** The Hijri date of the local day containing `t`, and whether it is the last day of its month. */
+98  export function hijriDay(t: number, timeZone: string, offset: number): { hijri: HijriDate; isLast: boolean } {
+99    const noon = startOfDay(t, timeZone) + 12 * 3600
+100    const hijri = hijriDate(noon, timeZone, offset)
+101    const next = hijriDate(addingDays(noon, 1, timeZone), timeZone, offset)
+102    return { hijri, isLast: next.month !== hijri.month }
+103  }
+104  
+105  /** The events of a tradition's calendar on the local day containing `t` (handles last-day-of-month events). */
+106  export function eventsOn(t: number, timeZone: string, offset: number, tradition: Tradition): IslamicEvent[] {
+107    const { hijri, isLast } = hijriDay(t, timeZone, offset)
+108    return eventsFor(tradition).filter((e) => falls(e, hijri, isLast))
+109  }
+110  
+111  export interface UpcomingEvent {
+112    event: IslamicEvent
+113    /** Local noon of the Gregorian day the event falls on. */
+114    date: number
+115    hijri: HijriDate
+116    daysAway: number
+117  }
+118  
+119  /** Events within `horizonDays` from the day containing `start`, nearest first. */
+120  export function upcoming(start: number, timeZone: string, offset: number, tradition: Tradition, horizonDays = 400): UpcomingEvent[] {
+121    const today = startOfDay(start, timeZone)
+122    const list = eventsFor(tradition)
+123    const out: UpcomingEvent[] = []
+124    for (let i = 0; i < horizonDays; i++) {
+125      const noon = addingDays(today, i, timeZone) + 12 * 3600
+126      const { hijri, isLast } = hijriDay(noon, timeZone, offset)
+127      for (const event of list) if (falls(event, hijri, isLast)) out.push({ event, date: noon, hijri, daysAway: i })
+128    }
+129    return out
+130  }
+
+
+===== src/core/findSchool.ts =====
+1  // "Help me find my school": a few questions about how the people someone learnt from pray, and which school's usual
+2  // practice that is closest to. A suggestion only: many practices are shared, so an unclear picture gives two schools
+3  // or none. The weights and their sources are in findSchool.md.
+4  import type { School } from './settings'
+5  
+6  export type FoundSchool = Extract<School, 'hanafi' | 'maliki' | 'shafii' | 'hanbali'>
+7  type Weights = Partial<Record<FoundSchool, number>>
+8  
+9  export interface FinderAnswer { id: string; title: string; weights: Weights }
+10  export interface FinderQuestion { id: string; title: string; answers: FinderAnswer[] }
+11  
+12  const NOT_SURE: FinderAnswer = { id: 'unsure', title: 'Not sure', weights: {} }
+13  
+14  export const FINDER_QUESTIONS: FinderQuestion[] = [
+15    {
+16      id: 'raising',
+17      title: 'Do they raise both hands when they bow and when they stand up from bowing?',
+18      answers: [
+19        { id: 'yes', title: 'Yes', weights: { shafii: 2, hanbali: 2 } },
+20        { id: 'startOnly', title: 'No, only at the start of the prayer', weights: { hanafi: 2, maliki: 2 } },
+21        NOT_SURE,
+22      ],
+23    },
+24    {
+25      id: 'hands',
+26      title: 'Where are their hands while they stand and recite?',
+27      answers: [
+28        { id: 'sides', title: 'Hanging by their sides', weights: { maliki: 3 } },
+29        { id: 'belowNavel', title: 'Folded below the navel', weights: { hanafi: 1, hanbali: 1 } },
+30        { id: 'aboveNavel', title: 'Folded between the navel and the chest', weights: { shafii: 1 } },
+31        { id: 'chest', title: 'Folded on the chest', weights: {} },
+32        NOT_SURE,
+33      ],
+34    },
+35    {
+36      id: 'qunut',
+37      title: 'In the second rakʿah of Fajr, do they usually make an extra supplication (qunut)?',
+38      answers: [
+39        { id: 'beforeBowing', title: 'Yes, before bowing', weights: { maliki: 3 } },
+40        { id: 'afterBowing', title: 'Yes, after standing up from bowing', weights: { shafii: 3 } },
+41        // The Maliki qunut is silent, so it may go unnoticed; the Shafiʿi one is aloud in congregation.
+42        { id: 'none', title: 'Not that I have noticed', weights: { shafii: -1 } },
+43        NOT_SURE,
+44      ],
+45    },
+46    {
+47      id: 'basmala',
+48      title: 'When the imam recites aloud, do you usually hear “Bismillah” before “Alhamdu lillah”?',
+49      answers: [
+50        { id: 'yes', title: 'Yes', weights: { shafii: 2 } },
+51        { id: 'no', title: 'No', weights: { shafii: -1 } },
+52        NOT_SURE,
+53      ],
+54    },
+55    {
+56      id: 'witr',
+57      title: 'How do they pray Witr, the prayer after Isha with an odd number of rakʿahs?',
+58      answers: [
+59        { id: 'three', title: 'Three rakʿahs together, sitting after the second as in Maghrib', weights: { hanafi: 3 } },
+60        { id: 'twoAndOne', title: 'Two rakʿahs ending with salam, then one separately', weights: { maliki: 1, shafii: 1, hanbali: 1 } },
+61        { id: 'other', title: 'Another way', weights: {} },
+62        NOT_SURE,
+63      ],
+64    },
+65  ]
+66  
+67  /** Question id → answer id. */
+68  export type FinderAnswers = Record<string, string>
+69  
+70  /**
+71   * One school when it has at least 4 points from two or more answers and leads by 2; two when they are within a point of
+72   * each other and both have something to show for it; otherwise none.
+73   */
+74  export function suggestSchools(answers: FinderAnswers): FoundSchool[] {
+75    const totals = (['hanafi', 'maliki', 'shafii', 'hanbali'] as FoundSchool[]).map((school) => {
+76      const given = FINDER_QUESTIONS.map((q) => q.answers.find((a) => a.id === answers[q.id])?.weights[school] ?? 0)
+77      return { school, points: given.reduce((a, b) => a + b, 0), support: given.filter((w) => w > 0).length }
+78    }).sort((a, b) => b.points - a.points)
+79    const [first, second, third] = totals as [typeof totals[0], typeof totals[0], typeof totals[0], typeof totals[0]]
+80    if (first.points >= 4 && first.support >= 2 && first.points - second.points >= 2) return [first.school]
+81    if (first.support >= 2 && second.points >= 2 && first.points - second.points <= 1 && second.points > third.points) return [first.school, second.school]
+82    return []
+83  }
+
+
+===== src/fasting.ts =====
+1  // The fasting log, as PrayerCore's `FastingLog` (Community.swift): one status per Ramadan day, kept in this browser
+2  // only (localStorage). Nothing is sent anywhere.
+3  import { useEffect, useState } from 'preact/hooks'
+4  
+5  export type FastStatus = 'none' | 'fasted' | 'notFasted' | 'excused'
+6  
+7  export const FAST_STATUSES: FastStatus[] = ['none', 'fasted', 'notFasted', 'excused']
+8  
+9  export const FAST_TITLES: Record<FastStatus, string> = {
+10    none: 'Not logged',
+11    fasted: 'Fasted',
+12    notFasted: "Didn't fast",
+13    excused: 'Excused (to make up)',
+14  }
+15  
+16  interface Entry {
+17    status: FastStatus
+18    /** Seconds since 1970, for merging later (as the apps' `updatedAt`). */
+19    updatedAt: number
+20  }
+21  
+22  /** dayKey ("yyyy-MM-dd") → entry */
+23  export type FastingLog = Record<string, Entry>
+24  
+25  const KEY = 'urooj.web.fasting'
+26  
+27  function load(): FastingLog {
+28    try {
+29      const saved = JSON.parse(localStorage.getItem(KEY) ?? '{}')
+30      const out: FastingLog = {}
+31      // Unknown values (from a newer version) read as not logged, as in the apps.
+32      for (const [day, e] of Object.entries(saved ?? {})) {
+33        const entry = e as Partial<Entry>
+34        if (/^\d{4}-\d{2}-\d{2}$/.test(day) && FAST_STATUSES.includes(entry?.status as FastStatus)) {
+35          out[day] = { status: entry.status as FastStatus, updatedAt: Number(entry.updatedAt) || 0 }
+36        }
+37      }
+38      return out
+39    } catch {
+40      return {}
+41    }
+42  }
+43  
+44  let log = load()
+45  const listeners = new Set<() => void>()
+46  
+47  export const fastStatus = (day: string, l: FastingLog = log): FastStatus => l[day]?.status ?? 'none'
+48  
+49  export function setFast(status: FastStatus, day: string) {
+50    log = { ...log, [day]: { status, updatedAt: Date.now() / 1000 } }
+51    try {
+52      localStorage.setItem(KEY, JSON.stringify(log))
+53    } catch {
+54      // Private windows can refuse storage; the change still shows for this visit.
+55    }
+56    listeners.forEach((f) => f())
+57  }
+58  
+59  /**
+60   * The stored status if one is logged; otherwise `excused` on an excused day (a fast to make up); otherwise `none`.
+61   * `excused` tells whether a day is an excused day (none are kept on the web yet).
+62   */
+63  export function effectiveFast(day: string, l: FastingLog = log, excused: (day: string) => boolean = () => false): FastStatus {
+64    const stored = fastStatus(day, l)
+65    if (stored !== 'none') return stored
+66    return excused(day) ? 'excused' : 'none'
+67  }
+68  
+69  /** Number of the given days with this (effective) status. */
+70  export const countFasts = (status: FastStatus, days: string[], l: FastingLog = log, excused?: (day: string) => boolean) =>
+71    days.filter((d) => effectiveFast(d, l, excused) === status).length
+72  
+73  /** Fasts to make up among the given Ramadan days: effective "didn't fast" plus "excused". */
+74  export const owedFasts = (days: string[], l: FastingLog = log, excused?: (day: string) => boolean) =>
+75    days.filter((d) => {
+76      const s = effectiveFast(d, l, excused)
+77      return s === 'notFasted' || s === 'excused'
+78    }).length
+79  
+80  export function useFasting(): FastingLog {
+81    const [, setTick] = useState(0)
+82    useEffect(() => {
+83      const f = () => setTick((n) => n + 1)
+84      listeners.add(f)
+85      // Another Urooj tab changed the log.
+86      const onStorage = (e: StorageEvent) => {
+87        if (e.key === KEY) {
+88          log = load()
+89          f()
+90        }
+91      }
+92      addEventListener('storage', onStorage)
+93      return () => {
+94        listeners.delete(f)
+95        removeEventListener('storage', onStorage)
+96      }
+97    }, [])
+98    return log
+99  }
+
+
+===== src/tracker.ts =====
+1  // The prayer tracker and make-up counts, as PrayerCore's `PrayerLog` (PrayerLog.swift) and `MakeUpLog` (MakeUp.swift),
+2  // kept in this browser only (localStorage). Nothing is sent anywhere.
+3  import { useEffect, useState } from 'preact/hooks'
+4  import type { PrayerKind, School } from './core/settings'
+5  
+6  export type PrayerStatus = 'none' | 'onTime' | 'congregation' | 'late' | 'missed' | 'excused' | 'missedNotOwed'
+7  export type Obligatory = Exclude<PrayerKind, 'sunrise'>
+8  export const OBLIGATORY: Obligatory[] = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha']
+9  const STATUSES: PrayerStatus[] = ['none', 'onTime', 'congregation', 'late', 'missed', 'excused', 'missedNotOwed']
+10  
+11  export const STATUS_TITLES: Record<PrayerStatus, string> = {
+12    none: 'Not logged',
+13    onTime: 'Prayed on time',
+14    congregation: 'Prayed in congregation',
+15    late: 'Prayed late (qadaʾ)',
+16    missed: 'Missed',
+17    excused: 'Excused',
+18    missedNotOwed: 'Missed, no make-up owed',
+19  }
+20  
+21  /**
+22   * The statuses a user picks from (not `excused`). The four schools and the Jaʿfari school make up every missed
+23   * prayer, so only the Salafi school also offers "Missed, no make-up owed".
+24   */
+25  export const selectableStatuses = (school: School): PrayerStatus[] =>
+26    school === 'salafi' ? ['none', 'onTime', 'congregation', 'late', 'missed', 'missedNotOwed'] : ['none', 'onTime', 'congregation', 'late', 'missed']
+27  
+28  export const countsAsPrayed = (s: PrayerStatus) => s === 'onTime' || s === 'congregation' || s === 'late'
+29  export const isMissed = (s: PrayerStatus) => s === 'missed' || s === 'missedNotOwed'
+30  
+31  interface Entry {
+32    status: PrayerStatus
+33    /** Seconds since 1970 (the apps' `updatedAt`, for merging later). */
+34    updatedAt: number
+35  }
+36  
+37  /** dayKey ("yyyy-MM-dd") → prayer → entry */
+38  export type PrayerLog = Record<string, Partial<Record<Obligatory, Entry>>>
+39  
+40  export const MAKE_UP_PRAYERS = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha', 'witr'] as const
+41  export type MakeUpPrayer = (typeof MAKE_UP_PRAYERS)[number]
+42  
+43  export interface MakeUpLog {
+44    prayers: Partial<Record<MakeUpPrayer, number>>
+45    fasts: number
+46    /** Missed prayers from the tracker have been added up to and including this day. */
+47    importedMissedThrough: string | null
+48    updatedAt: number
+49  }
+50  
+51  /** The most a count can hold: far beyond a lifetime of prayers. */
+52  export const MAX_COUNT = 1_000_000
+53  const clampCount = (n: number) => Math.min(Math.max(0, Math.floor(Number(n) || 0)), MAX_COUNT)
+54  
+55  const LOG_KEY = 'urooj.web.prayers'
+56  const MAKE_UP_KEY = 'urooj.web.makeup'
+57  const DAY = /^\d{4}-\d{2}-\d{2}$/
+58  
+59  function loadLog(): PrayerLog {
+60    try {
+61      const saved = JSON.parse(localStorage.getItem(LOG_KEY) ?? '{}') ?? {}
+62      const out: PrayerLog = {}
+63      for (const [day, entries] of Object.entries(saved)) {
+64        if (!DAY.test(day) || typeof entries !== 'object' || !entries) continue
+65        for (const kind of OBLIGATORY) {
+66          const e = (entries as Record<string, Partial<Entry>>)[kind]
+67          // Unknown values (from a newer version) read as not logged, as in the apps.
+68          if (e && STATUSES.includes(e.status as PrayerStatus)) (out[day] ??= {})[kind] = { status: e.status as PrayerStatus, updatedAt: Number(e.updatedAt) || 0 }
+69        }
+70      }
+71      return out
+72    } catch {
+73      return {}
+74    }
+75  }
+76  
+77  function loadMakeUp(): MakeUpLog {
+78    try {
+79      const s = JSON.parse(localStorage.getItem(MAKE_UP_KEY) ?? '{}') ?? {}
+80      const prayers: MakeUpLog['prayers'] = {}
+81      for (const p of MAKE_UP_PRAYERS) {
+82        const n = clampCount(s.prayers?.[p])
+83        if (n > 0) prayers[p] = n
+84      }
+85      return { prayers, fasts: clampCount(s.fasts), importedMissedThrough: DAY.test(s.importedMissedThrough) ? s.importedMissedThrough : null, updatedAt: Number(s.updatedAt) || 0 }
+86    } catch {
+87      return { prayers: {}, fasts: 0, importedMissedThrough: null, updatedAt: 0 }
+88    }
+89  }
+90  
+91  let log = loadLog()
+92  let makeUp = loadMakeUp()
+93  const listeners = new Set<() => void>()
+94  
+95  function save(key: string, value: unknown) {
+96    try {
+97      localStorage.setItem(key, JSON.stringify(value))
+98    } catch {
+99      // Private windows can refuse storage; the change still shows for this visit.
+100    }
+101    listeners.forEach((f) => f())
+102  }
+103  
+104  export const status = (day: string, kind: Obligatory, l: PrayerLog = log): PrayerStatus => l[day]?.[kind]?.status ?? 'none'
+105  
+106  /** The stored status if one is logged; otherwise `excused` on an excused day (none are kept on the web yet). */
+107  export function effectiveStatus(day: string, kind: Obligatory, l: PrayerLog = log, excused: (day: string) => boolean = () => false): PrayerStatus {
+108    const stored = status(day, kind, l)
+109    if (stored !== 'none') return stored
+110    return excused(day) ? 'excused' : 'none'
+111  }
+112  
+113  export function setStatus(s: PrayerStatus, day: string, kind: Obligatory) {
+114    log = { ...log, [day]: { ...log[day], [kind]: { status: s, updatedAt: Date.now() / 1000 } } }
+115    save(LOG_KEY, log)
+116  }
+117  
+118  /** True when every obligatory prayer of the day is prayed or excused. */
+119  export const isComplete = (day: string, l: PrayerLog = log) =>
+120    OBLIGATORY.every((k) => {
+121      const s = effectiveStatus(day, k, l)
+122      return countsAsPrayed(s) || s === 'excused'
+123    })
+124  
+125  /** The key `days` days after (or before, if negative) a "yyyy-MM-dd" key (DayKey.adding). */
+126  export function addDays(key: string, days: number): string {
+127    const [y, m, d] = key.split('-').map(Number)
+128    return new Date(Date.UTC(y!, m! - 1, d! + days)).toISOString().slice(0, 10)
+129  }
+130  
+131  /** Day keys for the `count` days ending with `today`, oldest first (PrayerLog.dayKeys). */
+132  export const dayKeys = (today: string, count: number) => Array.from({ length: count }, (_, i) => addDays(today, i - count + 1))
+133  
+134  /**
+135   * Consecutive complete days ending today (or yesterday, if today is not complete yet). Excused days count as
+136   * complete, so the streak carries on through them.
+137   */
+138  export function streak(today: string, l: PrayerLog = log): number {
+139    let day = isComplete(today, l) ? today : addDays(today, -1)
+140    let count = 0
+141    while (isComplete(day, l)) {
+142      count++
+143      day = addDays(day, -1)
+144    }
+145    return count
+146  }
+147  
+148  /** Share of prayers logged as prayed over the given days, 0…1, leaving out excused ones; 0 when nothing is left. */
+149  export function completionRate(days: string[], l: PrayerLog = log, kinds: Obligatory[] = OBLIGATORY): number {
+150    let prayed = 0
+151    let counted = 0
+152    for (const day of days) {
+153      for (const k of kinds) {
+154        const s = effectiveStatus(day, k, l)
+155        if (s === 'excused') continue
+156        counted++
+157        if (countsAsPrayed(s)) prayed++
+158      }
+159    }
+160    return counted ? prayed / counted : 0
+161  }
+162  
+163  /** Number of obligatory prayers with this (effective) status over the given days. */
+164  export const countStatus = (s: PrayerStatus, days: string[], l: PrayerLog = log) =>
+165    days.reduce((n, day) => n + OBLIGATORY.filter((k) => effectiveStatus(day, k, l) === s).length, 0)
+166  
+167  // MARK: Make-up prayers
+168  
+169  export const makeUpCount = (p: MakeUpPrayer, m: MakeUpLog = makeUp) => m.prayers[p] ?? 0
+170  export const totalMakeUpPrayers = (m: MakeUpLog = makeUp) => MAKE_UP_PRAYERS.reduce((n, p) => n + makeUpCount(p, m), 0)
+171  
+172  export function setMakeUp(target: MakeUpPrayer | 'fasts', value: number) {
+173    const n = clampCount(value)
+174    makeUp = target === 'fasts'
+175      ? { ...makeUp, fasts: n, updatedAt: Date.now() / 1000 }
+176      : { ...makeUp, prayers: { ...makeUp.prayers, [target]: n || undefined }, updatedAt: Date.now() / 1000 }
+177    save(MAKE_UP_KEY, makeUp)
+178  }
+179  
+180  /** Prayers marked missed (not "no make-up owed") after the last import, up to and including `through`. */
+181  export function missedToImport(through: string, l: PrayerLog = log, m: MakeUpLog = makeUp): Partial<Record<MakeUpPrayer, number>> {
+182    const out: Partial<Record<MakeUpPrayer, number>> = {}
+183    for (const day of Object.keys(l)) {
+184      if (day > through || (m.importedMissedThrough !== null && day <= m.importedMissedThrough)) continue
+185      for (const k of OBLIGATORY) if (effectiveStatus(day, k, l) === 'missed') out[k] = (out[k] ?? 0) + 1
+186    }
+187    return out
+188  }
+189  
+190  export const missedToImportCount = (through: string, l: PrayerLog = log, m: MakeUpLog = makeUp) =>
+191    Object.values(missedToImport(through, l, m)).reduce((a, b) => a + (b ?? 0), 0)
+192  
+193  /**
+194   * Adds the tracker's missed prayers after the last import up to `through` and moves the marker there, so nothing is
+195   * counted twice. Pass yesterday's key so today's prayers can still change.
+196   */
+197  export function importMissed(through: string): number {
+198    if (makeUp.importedMissedThrough !== null && through <= makeUp.importedMissedThrough) return 0
+199    const found = missedToImport(through)
+200    const prayers = { ...makeUp.prayers }
+201    let added = 0
+202    for (const [p, n] of Object.entries(found) as [MakeUpPrayer, number][]) {
+203      prayers[p] = clampCount((prayers[p] ?? 0) + n)
+204      added += n
+205    }
+206    makeUp = { ...makeUp, prayers, importedMissedThrough: through, updatedAt: Date.now() / 1000 }
+207    save(MAKE_UP_KEY, makeUp)
+208    return added
+209  }
+210  
+211  /** Re-renders on any change to the log or the make-up counts (also from another Urooj tab). */
+212  export function useTracker(): { log: PrayerLog; makeUp: MakeUpLog } {
+213    const [, setTick] = useState(0)
+214    useEffect(() => {
+215      const f = () => setTick((n) => n + 1)
+216      listeners.add(f)
+217      const onStorage = (e: StorageEvent) => {
+218        if (e.key === LOG_KEY) log = loadLog()
+219        else if (e.key === MAKE_UP_KEY) makeUp = loadMakeUp()
+220        else return
+221        f()
+222      }
+223      addEventListener('storage', onStorage)
+224      return () => {
+225        listeners.delete(f)
+226        removeEventListener('storage', onStorage)
+227      }
+228    }, [])
+229    return { log, makeUp }
+230  }
+
+
+===== src/alerts.ts =====
+1  // Prayer alerts while Urooj is open in a tab or installed window. The web has no way to schedule a notification for
+2  // later (the Notification Triggers API was abandoned), and Urooj has no server to push one, so the page itself
+3  // watches the clock: when a prayer time arrives it shows a notification and plays a chime made in the browser.
+4  // Wording follows the apps' NotificationPlanner: "Fajr · الفجر", "It is time for Fajr (5:12 AM)."
+5  import { schedules, zoneOf, type PrayerTime } from './core/calculator'
+6  import { OBLIGATORY, type PrayerKind, type PrayerSettings } from './core/settings'
+7  import { addingDays, weekdayOfDayKey } from './core/tz'
+8  import { time } from './format'
+9  import { language, t, tf, isRightToLeft } from './i18n'
+10  import type { Place } from './store'
+11  
+12  export const ARABIC: Record<PrayerKind, string> = {
+13    fajr: 'الفجر', sunrise: 'الشروق', dhuhr: 'الظهر', asr: 'العصر', maghrib: 'المغرب', isha: 'العشاء',
+14  }
+15  
+16  /** An alert is still worth showing this long after its time (a laptop waking from sleep shouldn't ring for Fajr at noon). */
+17  export const LATE_LIMIT = 10 * 60
+18  
+19  /** The prayer times that arrived in (after, now], at most LATE_LIMIT ago. */
+20  export function dueTimes(after: number, now: number, place: Place, settings: PrayerSettings): PrayerTime[] {
+21    const tz = zoneOf(place)
+22    const from = Math.max(after, now - LATE_LIMIT)
+23    return schedules(addingDays(now, -1, tz), 2, place, settings)
+24      .flatMap((s) => s.times)
+25      .filter((e) => OBLIGATORY.includes(e.kind) && e.date > from && e.date <= now)
+26      .sort((a, b) => a.date - b.date)
+27  }
+28  
+29  /** The name the apps use: Jumuʿah on Fridays, "Asr (prime time)" in the Shia tradition. */
+30  export function alertName(p: PrayerTime, settings: PrayerSettings): string {
+31    if (p.kind === 'dhuhr' && weekdayOfDayKey(p.dayKey) === 6) return t('Jumuʿah')
+32    if (p.kind === 'asr' && settings.tradition === 'shia') return t('Asr (prime time)')
+33    return t({ fajr: 'Fajr', sunrise: 'Sunrise', dhuhr: 'Dhuhr', asr: 'Asr', maghrib: 'Maghrib', isha: 'Isha' }[p.kind])
+34  }
+35  
+36  export function alertText(p: PrayerTime, place: Place, settings: PrayerSettings): { title: string; body: string } {
+37    const name = alertName(p, settings)
+38    return { title: `${name} · ${ARABIC[p.kind]}`, body: tf('It is time for %1$@ (%2$@).', name, time(p.date, zoneOf(place))) }
+39  }
+40  
+41  export const notificationsSupported = () => typeof Notification !== 'undefined'
+42  
+43  /** One tab rings for a prayer: the first to claim it in localStorage. */
+44  function claim(p: PrayerTime): boolean {
+45    const key = `urooj.web.alerted.${p.dayKey}.${p.kind}`
+46    try {
+47      if (localStorage.getItem(key)) return false
+48      localStorage.setItem(key, '1')
+49      // Forget claims more than three days old.
+50      const prefix = 'urooj.web.alerted.'
+51      for (let i = localStorage.length - 1; i >= 0; i--) {
+52        const k = localStorage.key(i)
+53        if (k?.startsWith(prefix) && Date.parse(p.dayKey) - Date.parse(k.slice(prefix.length, prefix.length + 10)) > 3 * 86400_000) {
+54          localStorage.removeItem(k)
+55        }
+56      }
+57    } catch {
+58      // No storage: ring anyway.
+59    }
+60    return true
+61  }
+62  
+63  export async function ring(p: PrayerTime, place: Place, settings: PrayerSettings, sound: boolean): Promise<void> {
+64    if (!claim(p)) return
+65    const { title, body } = alertText(p, place, settings)
+66    if (sound) chime()
+67    if (!notificationsSupported() || Notification.permission !== 'granted') return
+68    const options: NotificationOptions = {
+69      body, tag: `urooj-${p.dayKey}-${p.kind}`, icon: './icons/icon-192.png', badge: './icons/icon-192.png',
+70      lang: language(), dir: isRightToLeft(language()) ? 'rtl' : 'ltr', silent: sound,
+71    }
+72    try {
+73      const reg = await navigator.serviceWorker?.getRegistration()
+74      if (reg) return void (await reg.showNotification(title, options))
+75    } catch {
+76      // Fall through to a page notification.
+77    }
+78    new Notification(title, options)
+79  }
+80  
+81  let audio: AudioContext | null = null
+82  
+83  /** Browsers only let a page make sound after the person has used it; call this from a click. */
+84  export function unlockSound() {
+85    try {
+86      audio ??= new AudioContext()
+87      if (audio.state === 'suspended') void audio.resume()
+88    } catch {
+89      audio = null
+90    }
+91  }
+92  
+93  /** A soft three-note bell, synthesised (no recording, nothing to license). */
+94  export function chime() {
+95    try {
+96      audio ??= new AudioContext()
+97      const ctx = audio
+98      if (ctx.state === 'suspended') void ctx.resume()
+99      const master = ctx.createGain()
+100      master.gain.value = 0.25
+101      master.connect(ctx.destination)
+102      const notes = [659.25, 783.99, 987.77] // E5, G5, B5
+103      notes.forEach((f, i) => {
+104        const start = ctx.currentTime + 0.05 + i * 0.45
+105        for (const [mult, level] of [[1, 1], [2.76, 0.25], [5.4, 0.08]] as const) {
+106          const osc = ctx.createOscillator()
+107          const gain = ctx.createGain()
+108          osc.type = 'sine'
+109          osc.frequency.value = f * mult
+110          gain.gain.setValueAtTime(0, start)
+111          gain.gain.linearRampToValueAtTime(level, start + 0.01)
+112          gain.gain.exponentialRampToValueAtTime(0.0001, start + 2.4 / mult)
+113          osc.connect(gain).connect(master)
+114          osc.start(start)
+115          osc.stop(start + 2.5)
+116        }
+117      })
+118    } catch {
+119      // No audio here: the notification still shows.
+120    }
+121  }
+
+
+===== src/store.ts =====
+1  // Everything Urooj remembers, kept in this browser only (localStorage). Nothing is sent anywhere.
+2  import { useEffect, useState } from 'preact/hooks'
+3  import { defaultSettings, type PrayerSettings, type SavedLocation } from './core/settings'
+4  
+5  export interface Place extends SavedLocation {
+6    /** Times follow the device's location and time zone (set from "Use my location"). */
+7    followsDevice: boolean
+8  }
+9  
+10  export interface State {
+11    settings: PrayerSettings
+12    place: Place | null
+13    /** Interface language, or null to follow the browser. */
+14    language: string | null
+15    /** The first-run questions (tradition, school, place) have been answered. */
+16    onboarded: boolean
+17    /** Sound the adhan chime and show a notification at prayer times while Urooj is open. */
+18    alerts: boolean
+19    /** Play the chime with each alert. */
+20    alertSound: boolean
+21    /** The guides also list the other tradition's guides (the apps' "Include Shia/Sunni guides"). */
+22    guidesOther: boolean
+23  }
+24  
+25  const KEY = 'urooj.web.v1'
+26  
+27  function load(): State {
+28    const base: State = { settings: defaultSettings(), place: null, language: null, onboarded: false, alerts: false, alertSound: true, guidesOther: false }
+29    try {
+30      const raw = localStorage.getItem(KEY)
+31      if (!raw) return base
+32      const saved = JSON.parse(raw)
+33      // Tolerant, like the apps: unknown or missing fields fall back to defaults.
+34      return {
+35        ...base,
+36        ...saved,
+37        settings: { ...base.settings, ...saved.settings, customMethod: { ...base.settings.customMethod, ...saved.settings?.customMethod } },
+38      }
+39    } catch {
+40      return base
+41    }
+42  }
+43  
+44  let state = load()
+45  const listeners = new Set<() => void>()
+46  
+47  export const getState = () => state
+48  
+49  export function update(change: Partial<State> | ((s: State) => Partial<State>)) {
+50    const patch = typeof change === 'function' ? change(state) : change
+51    state = { ...state, ...patch }
+52    try {
+53      localStorage.setItem(KEY, JSON.stringify(state))
+54    } catch {
+55      // Private windows can refuse storage; the app still works for this visit.
+56    }
+57    listeners.forEach((l) => l())
+58  }
+59  
+60  export function updateSettings(change: Partial<PrayerSettings> | ((s: PrayerSettings) => PrayerSettings)) {
+61    update((s) => ({ settings: typeof change === 'function' ? change(s.settings) : { ...s.settings, ...change } }))
+62  }
+63  
+64  export function useStore(): State {
+65    const [, setTick] = useState(0)
+66    useEffect(() => {
+67      const l = () => setTick((n) => n + 1)
+68      listeners.add(l)
+69      return () => void listeners.delete(l)
+70    }, [])
+71    return state
+72  }
+73  
+74  /** Re-renders every `ms` milliseconds (the clock, countdowns). */
+75  export function useNow(ms = 1000): number {
+76    const [now, setNow] = useState(Date.now() / 1000)
+77    useEffect(() => {
+78      const id = setInterval(() => setNow(Date.now() / 1000), ms)
+79      return () => clearInterval(id)
+80    }, [ms])
+81    return now
+82  }
+
+
+===== src/format.ts =====
+1  import { HIJRI_MONTHS, hijriDate } from './core/hijri'
+2  import { locale, t, tf, formatNumber } from './i18n'
+3  
+4  const cache = new Map<string, Intl.DateTimeFormat>()
+5  function fmt(timeZone: string, options: Intl.DateTimeFormatOptions): Intl.DateTimeFormat {
+6    const key = `${locale()}|${timeZone}|${JSON.stringify(options)}`
+7    let f = cache.get(key)
+8    if (!f) {
+9      f = new Intl.DateTimeFormat(locale(), { timeZone, ...options })
+10      cache.set(key, f)
+11    }
+12    return f
+13  }
+14  
+15  /** Clock time in the place's time zone, in the interface language's style. */
+16  export const time = (t: number, timeZone: string) => fmt(timeZone, { hour: 'numeric', minute: '2-digit' }).format(t * 1000)
+17  
+18  export const longDate = (t: number, timeZone: string) =>
+19    fmt(timeZone, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(t * 1000)
+20  
+21  export function hijriText(t: number, timeZone: string, offset: number, maghrib: number | null): string {
+22    const h = hijriDate(t, timeZone, offset, maghrib)
+23    return tf('%1$@ %2$@ %3$@ AH', formatNumber(h.day), t_(HIJRI_MONTHS[h.month - 1] ?? ''), new Intl.NumberFormat(locale(), { useGrouping: false }).format(h.year))
+24  }
+25  const t_ = t
+26  
+27  /** Countdown as h:mm:ss (or m:ss), in the interface language's digits. */
+28  export function countdown(seconds: number): string {
+29    const s = Math.max(0, Math.floor(seconds))
+30    const h = Math.floor(s / 3600)
+31    const m = Math.floor((s % 3600) / 60)
+32    const sec = s % 60
+33    const two = (n: number) => new Intl.NumberFormat(locale(), { minimumIntegerDigits: 2 }).format(n)
+34    return h > 0 ? `${formatNumber(h)}:${two(m)}:${two(sec)}` : `${formatNumber(m)}:${two(sec)}`
+35  }
+
+
+===== src/i18n.ts =====
+1  // Interface language: the apps' own translations (public/i18n/<code>.json, built from Localizable.xcstrings), chosen
+2  // inside Urooj whatever the browser is set to, as in the apps.
+3  
+4  export const LANGUAGES = ['en', 'ar', 'ur', 'hi', 'fa', 'tr', 'id', 'ms', 'fr', 'es', 'pt-BR', 'de', 'it', 'nl', 'ru',
+5    'zh-Hans', 'zh-Hant', 'ja', 'ko', 'bn', 'pa-Arab', 'ta', 'ml', 'gu', 'sw', 'so', 'ha', 'uz', 'kk', 'az', 'bs', 'sq', 'ps'] as const
+6  
+7  const RTL = new Set(['ar', 'ur', 'fa', 'ps', 'pa-Arab'])
+8  
+9  type Entry = string | Record<string, string>
+10  let table: Record<string, Entry> = {}
+11  let current = 'en'
+12  
+13  export const isRightToLeft = (code: string) => RTL.has(code) || RTL.has(code.slice(0, 2))
+14  
+15  /** Best match for the browser's languages among the app's. */
+16  export function deviceLanguage(): string {
+17    for (const pref of navigator.languages ?? [navigator.language]) {
+18      const exact = LANGUAGES.find((l) => l.toLowerCase() === pref.toLowerCase())
+19      if (exact) return exact
+20      const base = pref.split('-')[0]!.toLowerCase()
+21      if (base === 'pa' && /arab|pk/i.test(pref)) return 'pa-Arab'
+22      // Traditional characters in Taiwan, Hong Kong and Macau.
+23      if (base === 'zh') return /^zh-(hant|tw|hk|mo)/i.test(pref) ? 'zh-Hant' : 'zh-Hans'
+24      if (base === 'pt') return 'pt-BR'
+25      const match = LANGUAGES.find((l) => l === base)
+26      if (match) return match
+27    }
+28    return 'en'
+29  }
+30  
+31  let request = 0
+32  export async function loadLanguage(code: string): Promise<void> {
+33    const n = ++request
+34    const res = await fetch(`./i18n/${code}.json`).catch(() => null)
+35    const strings = res?.ok ? await res.json() : {}
+36    if (n !== request) return // a later choice won
+37    table = strings
+38    current = res?.ok ? code : 'en'
+39    document.documentElement.lang = locale()
+40    document.documentElement.dir = isRightToLeft(current) ? 'rtl' : 'ltr'
+41  }
+42  
+43  export const language = () => current
+44  
+45  /** BCP 47 locale for dates and numbers. Traditional Chinese is written for Taiwan. */
+46  export function locale(): string {
+47    return current === 'pa-Arab' ? 'pa-Arab-PK' : current === 'zh-Hant' ? 'zh-Hant-TW' : current
+48  }
+49  
+50  /** The interface string for an English key (the key itself when untranslated). */
+51  export function t(key: string): string {
+52    const v = table[key]
+53    return typeof v === 'string' ? v : key
+54  }
+55  
+56  /** Native name of a language, for the picker ("العربية", "Türkçe"). */
+57  export function nativeName(code: string): string {
+58    try {
+59      const name = new Intl.DisplayNames([code], { type: 'language' }).of(code) ?? code
+60      return name.charAt(0).toLocaleUpperCase(code) + name.slice(1)
+61    } catch {
+62      return code
+63    }
+64  }
+65  
+66  export const formatNumber = (n: number, digits = 0) =>
+67    new Intl.NumberFormat(locale(), { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(n)
+68  
+69  /**
+70   * A translated template with its arguments, as Foundation's String(format:): %@, %1$@, %lld, %d, %.1f. Numbers are
+71   * written in the interface language's digits; plural templates pick their form by the first number.
+72   */
+73  export function tf(key: string, ...args: (string | number)[]): string {
+74    let template = table[key] ?? key
+75    if (typeof template !== 'string') {
+76      const n = args.find((a) => typeof a === 'number') as number | undefined
+77      const rule = new Intl.PluralRules(locale()).select(n ?? 0)
+78      template = template[rule] ?? template.other ?? key
+79    }
+80    let next = 0
+81    // %02d pads with zeros to the width given ("%d h %02d min").
+82    return (template as string).replace(/%(?:(\d+)\$)?(?:0(\d))?(@|lld|ld|d|\.(\d)f|f|%)/g, (_m, pos: string | undefined, pad: string | undefined, spec: string, prec: string | undefined) => {
+83      if (spec === '%') return '%'
+84      const arg = args[pos ? Number(pos) - 1 : next++]
+85      if (arg === undefined) return ''
+86      if (typeof arg === 'string') return arg
+87      if (spec === '@') return formatNumber(arg)
+88      if (spec.endsWith('f')) return formatNumber(arg, prec === undefined ? 6 : Number(prec))
+89      if (pad) return new Intl.NumberFormat(locale(), { minimumIntegerDigits: Number(pad), useGrouping: false }).format(Math.trunc(arg))
+90      return formatNumber(Math.trunc(arg))
+91    })
+92  }
+
+
+===== src/places.ts =====
+1  // Finding the place: the browser's location, or a search of an offline city list (GeoNames, CC BY 4.0). The list is
+2  // fetched from this site only when someone searches; no location ever leaves the device.
+3  import type { Place } from './store'
+4  
+5  export interface City {
+6    name: string
+7    latitude: number
+8    longitude: number
+9    countryCode: string
+10    country: string
+11    region: string
+12    population: number
+13    timeZone: string
+14  }
+15  
+16  interface CityData {
+17    countries: Record<string, string>
+18    regions: string[]
+19    cities: [string, number, number, string, number, number, string][]
+20  }
+21  
+22  let cities: Promise<{ list: City[]; keys: string[] }> | null = null
+23  
+24  export const fold = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+25  
+26  export function loadCities() {
+27    cities ??= fetch('./data/cities.json')
+28      .then((r) => {
+29        if (!r.ok) throw new Error(String(r.status))
+30        return r.json() as Promise<CityData>
+31      })
+32      .then((data) => {
+33        const list = data.cities.map(([name, latitude, longitude, countryCode, region, population, timeZone]) => ({
+34          name, latitude, longitude, countryCode, population, timeZone,
+35          country: data.countries[countryCode] ?? countryCode,
+36          region: data.regions[region] ?? '',
+37        }))
+38        // Each key starts with a space and has one between words, so a typed word matches the start of a word only.
+39        const words = (s: string) => ' ' + fold(s).replace(/[\s\-'’()/.,]+/g, ' ').trim()
+40        return { list, keys: list.map((c) => `${words(c.name)}\n${words(c.region)}\n${words(c.country)}`) }
+41      })
+42    cities.catch(() => (cities = null))
+43    return cities
+44  }
+45  
+46  /** Cities where every word typed starts a word of the name, region or country; exact and starting names first, larger first. */
+47  export async function searchCities(query: string, limit = 20): Promise<City[]> {
+48    const words = fold(query).split(/[\s\-'’()/.,]+/).filter(Boolean)
+49    if (!words.length) return []
+50    const { list, keys } = await loadCities()
+51    const q = ' ' + words.join(' ')
+52    const starts = words.map((w) => ' ' + w)
+53    const hits: { city: City; rank: number }[] = []
+54    for (let i = 0; i < list.length; i++) {
+55      const key = keys[i]!
+56      if (!starts.every((w) => key.includes(w))) continue
+57      const name = key.slice(0, key.indexOf('\n'))
+58      const rank = name === q ? 0 : name.startsWith(q) ? 1 : 2
+59      hits.push({ city: list[i]!, rank })
+60    }
+61    // The list is sorted by population, so a stable sort keeps the larger city first within each rank.
+62    return hits.sort((a, b) => a.rank - b.rank).slice(0, limit).map((h) => h.city)
+63  }
+64  
+65  /** The nearest listed city, to name a place found by the browser's location. */
+66  export async function nearestCity(latitude: number, longitude: number): Promise<City | null> {
+67    const { list } = await loadCities()
+68    let best: City | null = null
+69    let bestD = Infinity
+70    const r = Math.PI / 180
+71    for (const c of list) {
+72      const dLat = (c.latitude - latitude) * r
+73      const dLon = (c.longitude - longitude) * r * Math.cos(latitude * r)
+74      const d = dLat * dLat + dLon * dLon
+75      if (d < bestD) { bestD = d; best = c }
+76    }
+77    return best
+78  }
+79  
+80  export const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone
+81  
+82  export function placeFromCity(c: City): Place {
+83    return { name: c.name, latitude: c.latitude, longitude: c.longitude, timeZoneID: c.timeZone, followsDevice: false }
+84  }
+85  
+86  /** The browser's location, in the device's time zone. */
+87  export function locate(): Promise<Place> {
+88    return new Promise((resolve, reject) => {
+89      if (!('geolocation' in navigator)) return reject(new Error('unavailable'))
+90      navigator.geolocation.getCurrentPosition(
+91        async (pos) => {
+92          const { latitude, longitude } = pos.coords
+93          let name = ''
+94          try {
+95            const near = await nearestCity(latitude, longitude)
+96            if (near) name = near.name
+97          } catch {
+98            // Name it later; the times don't need it.
+99          }
+100          resolve({ name, latitude, longitude, timeZoneID: deviceTimeZone(), followsDevice: true })
+101        },
+102        (err) => reject(err),
+103        { enableHighAccuracy: false, maximumAge: 10 * 60_000, timeout: 20_000 },
+104      )
+105    })
+106  }
+

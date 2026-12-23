@@ -1,0 +1,1307 @@
+CODE REVIEW of Urooj on the web (part 3 of 3), commit 83742c6 of github.com/maazahmadshaikh/apps, folder urooj-web/
+
+Urooj is a free prayer-time app. This web version (Preact, TypeScript, no server, everything stays on the device) is a port of the Swift app. People plan their prayers and fasts by it, so a wrong time or a lost record matters most.
+
+Review the code below as a strict senior reviewer. Look for:
+1. Wrong results: prayer times, the night's thirds and midpoint, high latitudes, days without sunrise or sunset, the date line, both hemispheres, daylight-saving changes, midnight, time zones that differ from the device's, Hijri dates and their change at sunset, rounding
+2. Prayer rules applied wrongly for a school (Hanafi, Maliki, Shafi'i, Hanbali, Salafi, Twelver Shia after Sistani)
+3. Lost or corrupted saved data, and crashes on empty, old or damaged storage
+4. Interface states that show a wrong or stale time, and accessibility faults
+
+Do not report style, naming, missing comments or missing tests. Report only what you can show from the code.
+For each finding give: severity (critical, high, medium, low), file and line number, a concrete example (place, date, settings, what the app shows, what it should show), the reason, and the smallest fix. Say how sure you are (sure, probably). If a doubt can only be settled by code you were not given, say so. End with the areas you checked and found correct.
+
+
+===== src/app/App.tsx =====
+1  import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks'
+2  import { moment } from '../core/calculator'
+3  import type { PrayerKind } from '../core/settings'
+4  import { deviceLanguage, loadLanguage, t, tf } from '../i18n'
+5  import { ASR_TITLES, HIGH_LATITUDE_TITLES, METHOD_TITLES } from '../labels'
+6  import { AlertWatcher } from './AlertWatcher'
+7  import { type State, useNow, useStore } from '../store'
+8  import { Onboarding } from './Onboarding'
+9  import { Qibla } from './Qibla'
+10  import { Calendar } from './Calendar'
+11  import { BackLink, Guides } from './Guides'
+12  import { More } from './More'
+13  import { PlayerBar, Quran } from './Quran'
+14  import { Ramadan } from './Ramadan'
+15  import { Settings } from './Settings'
+16  import { Sun } from './Sun'
+17  import { Today } from './Today'
+18  import { Tracker } from './Tracker'
+19  
+20  type Tab = 'today' | 'sun' | 'qibla' | 'tracker' | 'calendar' | 'ramadan' | 'quran' | 'guides' | 'settings' | 'more'
+21  // Icons drawn after the apps' SF Symbols (sun.horizon, sun.max, location.north.line, moon.haze, checkmark.seal, text.book.closed, book,
+22  // gearshape, square.grid.2x2, moon.stars).
+23  const ICONS: Record<Tab, string> = {
+24    sun: 'M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8',
+25    tracker: 'M12 2.8l2.4 1.6l2.9.1l1 2.7l2.3 1.8l-.8 2.8l.8 2.8l-2.3 1.8l-1 2.7l-2.9.1L12 21.2l-2.4-1.6l-2.9-.1l-1-2.7l-2.3-1.8l.8-2.8l-.8-2.8l2.3-1.8l1-2.7l2.9-.1zM8.5 12.2l2.4 2.4l4.6-4.6',
+26    calendar: 'M12.5 4a7.5 7.5 0 1 0 7 10.5A6.5 6.5 0 0 1 12.5 4zM17.5 3v3M16 4.5h3M20.5 8.5v2M19.5 9.5h2',
+27    ramadan: 'M13.5 3a6 6 0 1 0 5.5 8.2A4.8 4.8 0 0 1 13.5 3zM3 16.5h18M5 19.5h14M8 22.5h8',
+28    more: 'M4.5 4.5h6v6h-6zM13.5 4.5h6v6h-6zM4.5 13.5h6v6h-6zM13.5 13.5h6v6h-6z',
+29    today: 'M3 17h18M6.5 17a5.5 5.5 0 0 1 11 0M12 6.5v2.5M5.3 9.3l1.6 1.6M18.7 9.3l-1.6 1.6M7 20.5h10',
+30    qibla: 'M12 3l3.5 15L12 15.5L8.5 18zM5 21h14',
+31    quran: 'M5 4.5h10.5a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h10.5M9 8.5h6',
+32    guides: 'M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5c2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19',
+33    settings: 'M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3a1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5a1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8a1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1a1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5a1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z',
+34  }
+35  const LABELS: Record<Tab, string> = { today: 'Today', sun: 'Sun', qibla: 'Qibla', tracker: 'Tracker', calendar: 'Calendar', ramadan: 'Ramadan', quran: 'Quran', guides: 'Guides', settings: 'Settings', more: 'More' }
+36  /** The sidebar's list, in the Mac app's order; Settings sits at its foot, as on the Mac. */
+37  const MAIN: Tab[] = ['today', 'sun', 'qibla', 'tracker', 'calendar', 'ramadan', 'quran', 'guides']
+38  /** The tab bar on narrow screens keeps to five, as on iPhone; the rest are under More (the apps' MoreView). */
+39  const TABS: Tab[] = ['today', 'qibla', 'quran', 'more', 'settings']
+40  const IN_MORE: Tab[] = MAIN.filter((id) => !TABS.includes(id))
+41  
+42  // #today, #qibla, #ramadan, #settings, #more, #guides, #guides/<guide>, #guides/<guide>/<item>, #quran/…
+43  const route = () => location.hash.replace(/^#/, '').split('/').map(decodeURIComponent)
+44  const tabFromHash = (): Tab => {
+45    const h = route()[0] as Tab
+46    return h in LABELS ? h : 'today'
+47  }
+48  
+49  /** The line under the place in the Mac sidebar (AppModel.methodSummary). */
+50  function methodSummary(state: State): string {
+51    const s = state.settings
+52    const parts = [s.method === 'isna' ? t('ISNA') : t(METHOD_TITLES[s.method][0]), tf('%@ Asr', t(ASR_TITLES[s.asrMethod][0]))]
+53    if (state.place && (Math.abs(state.place.latitude) > 48 || s.highLatitude !== 'automatic')) {
+54      parts.push(s.highLatitude === 'automatic' ? t('1/7 night rule') : t(HIGH_LATITUDE_TITLES[s.highLatitude][0]))
+55    }
+56    return parts.join(' · ')
+57  }
+58  
+59  /**
+60   * The page background, as on the Mac: the sky of the part of the day that the current time marker begins
+61   * (Theme.sky). The Quran, the guides and Settings sit on the plain night colour, as their Mac screens do
+62   * not use a sky.
+63   */
+64  function useSky(state: State, tab: Tab): PrayerKind | 'night' {
+65    const now = useNow(30_000)
+66    if (!state.onboarded || !state.place) return 'fajr' // the Mac's first-launch screens use the Fajr sky
+67    // The Hijri calendar sits on the Maghrib sky, as on the Mac (MacPage(sky: .maghrib)).
+68    if (tab === 'calendar') return 'maghrib'
+69    // The tracker sits on the Isha sky (MacPage(sky: .isha)).
+70    if (tab === 'tracker') return 'isha'
+71    if (tab !== 'today' && tab !== 'qibla' && tab !== 'sun' && tab !== 'more') return 'night'
+72    return moment(now, state.place, state.settings)?.current.kind ?? 'isha'
+73  }
+74  
+75  export function App() {
+76    const state = useStore()
+77    // The language whose strings are loaded; a change re-renders every screen once its strings arrive.
+78    const [loaded, setLoaded] = useState<string | null>(null)
+79    const [tab, setTab] = useState<Tab>(tabFromHash())
+80    const [path, setPath] = useState(route())
+81    const lang = state.language ?? deviceLanguage()
+82    const sky = useSky(state, tab)
+83  
+84    useEffect(() => {
+85      let live = true
+86      loadLanguage(lang).then(() => live && setLoaded(lang))
+87      return () => { live = false }
+88    }, [lang])
+89    useEffect(() => {
+90      const on = () => { setTab(tabFromHash()); setPath(route()) }
+91      addEventListener('hashchange', on)
+92      return () => removeEventListener('hashchange', on)
+93    }, [])
+94    // A link opens its page at the top; Back and Forward keep the place the browser restores.
+95    const followed = useRef(false)
+96    useEffect(() => {
+97      const on = (e: MouseEvent) => {
+98        const href = (e.target as Element | null)?.closest?.('a[href^="#"]')?.getAttribute('href')
+99        if (href && href !== location.hash) followed.current = true
+100      }
+101      addEventListener('click', on)
+102      return () => removeEventListener('click', on)
+103    }, [])
+104    // Before the page's own effects, which may scroll to today's row or an ayah.
+105    useLayoutEffect(() => {
+106      if (followed.current) scrollTo(0, 0)
+107      followed.current = false
+108    }, [path])
+109    useEffect(() => { document.documentElement.dataset.sky = sky }, [sky])
+110  
+111    if (loaded === null) return null
+112    if (!state.onboarded || !state.place) return <main class="app solo"><Onboarding /></main>
+113  
+114    // On the tab bar, More stays lit while one of its pages is open.
+115    const moreLink = () => (
+116      <a key="more" href="#more" class="on">
+117        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS.more} /></svg>
+118        <span>{t(LABELS.more)}</span>
+119      </a>
+120    )
+121    const link = (id: Tab) => (
+122      <a key={id} href={`#${id}`} class={tab === id ? 'on' : ''} aria-current={tab === id ? 'page' : undefined}>
+123        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[id]} /></svg>
+124        <span>{t(LABELS[id])}</span>
+125      </a>
+126    )
+127  
+128    return (
+129      <div class="shell">
+130        {state.alerts && <AlertWatcher />}
+131        <nav class="sidebar" aria-label="Urooj">
+132          <div class="brand"><img src="./icons/icon-192.png" alt="" width="28" height="28" />Urooj</div>
+133          <div class="list">{MAIN.map(link)}</div>
+134          <div class="foot">
+135            <p class="where">
+136              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11zM12 7.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 1 0 0-5" /></svg>
+137              <span>{state.place.name || t('Current location')}</span>
+138            </p>
+139            <p class="method">{methodSummary(state)}</p>
+140            {link('settings')}
+141          </div>
+142        </nav>
+143        <div class="app">
+144          {/* The tab bar has no place for these pages, so narrow screens get a way back to More. */}
+145          {IN_MORE.includes(tab) && !(tab === 'guides' && path[1]) && <div class="to-more"><BackLink href="#more" label={t(LABELS.more)} /></div>}
+146          <main>{tab === 'today' ? <Today /> : tab === 'qibla' ? <Qibla /> : tab === 'sun' ? <Sun /> : tab === 'tracker' ? <Tracker /> : tab === 'calendar' ? <Calendar /> : tab === 'ramadan' ? <Ramadan /> : tab === 'quran' ? <Quran surah={path[1]} ayah={path[2]} /> : tab === 'guides' ? <Guides file={path[1]} item={path[2]} /> : tab === 'more' ? <More /> : <Settings />}</main>
+147        </div>
+148        <PlayerBar />
+149        <nav class="tabs" aria-label="Urooj">{TABS.map((id) => id === 'more' && IN_MORE.includes(tab) ? moreLink() : link(id))}</nav>
+150      </div>
+151    )
+152  }
+
+
+===== src/app/Today.tsx =====
+1  import { useState } from 'preact/hooks'
+2  import { type RowKind, moment, momentProgress, rows, schedule, timeOf, zoneOf } from '../core/calculator'
+3  import { arabicDigits, hijriDate, HIJRI_MONTHS_AR } from '../core/hijri'
+4  import { fastingLabel } from '../core/ramadan'
+5  import { addingDays } from '../core/tz'
+6  import { ARABIC, alertName } from '../alerts'
+7  import { countdown, hijriText, longDate, time } from '../format'
+8  import { language, t, tf } from '../i18n'
+9  import { useNow, useStore } from '../store'
+10  
+11  // Line icons after the SF Symbols the apps show beside each row (ShownTimes.symbol).
+12  const SUN = 'M12 8.5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7'
+13  const ICON: Record<RowKind, string> = {
+14    imsak: 'M14.5 4a6.5 6.5 0 1 0 5.5 9.5A6 6 0 0 1 14.5 4zM4 19h7M14 19h6M7 22h10',
+15    fajr: 'M3 17h18M7 17a5 5 0 0 1 10 0M12 7v2.5M5.6 10.6l1.6 1.6M18.4 10.6l-1.6 1.6M7 20.5h10',
+16    sunrise: 'M3 18h18M7 18a5 5 0 0 1 10 0M12 3v6M9.5 5.5L12 3l2.5 2.5M5 11.5l1.5 1.5M19 11.5L17.5 13',
+17    duha: `${SUN}M12 3v2M5.6 5.6L7 7M3 12h2M19 12h2M18.4 5.6L17 7M4 19h7M14 19h6M7 22h10`,
+18    dhuhr: `${SUN}M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8`,
+19    asr: 'M12 9.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 1 0 0-5M12 5v1.5M12 17.5V19M5 12h1.5M17.5 12H19M7 7l1 1M16 16l1 1M7 17l1-1M16 8l1-1',
+20    sunset: 'M3 18h18M7 18a5 5 0 0 1 10 0M12 9V3M9.5 6.5L12 9l2.5-2.5M5 11.5l1.5 1.5M19 11.5L17.5 13',
+21    maghrib: 'M3 18h18M7 18a5 5 0 0 1 10 0M12 9V3M9.5 6.5L12 9l2.5-2.5M5 11.5l1.5 1.5M19 11.5L17.5 13',
+22    isha: 'M13 4a7.5 7.5 0 1 0 7 10.5A6.5 6.5 0 0 1 13 4zM18 3.5v3M16.5 5h3M20.5 9v2M19.5 10h2',
+23    firstThird: 'M14 4a7.5 7.5 0 1 0 6 11.5A6.5 6.5 0 0 1 14 4z',
+24    midnight: 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M13.5 7.5a4.5 4.5 0 1 0 3 7A4 4 0 0 1 13.5 7.5z',
+25    lastThird: 'M10 3.5l1.6 4.4L16 9.5l-4.4 1.6L10 15.5l-1.6-4.4L4 9.5l4.4-1.6zM17.5 13.5l.8 2.2l2.2.8l-2.2.8l-.8 2.2l-.8-2.2l-2.2-.8l2.2-.8zM18 3l.5 1.5L20 5l-1.5.5L18 7l-.5-1.5L16 5l1.5-.5z',
+26  }
+27  
+28  const Icon = ({ kind }: { kind: RowKind }) => (
+29    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={ICON[kind]} /></svg>
+30  )
+31  
+32  /** Today, laid out as on the Mac (MacTodayView): the date at the top, the next prayer beside the day's times. */
+33  export function Today() {
+34    const { settings, place } = useStore()
+35    const now = useNow(1000)
+36    const [offset, setOffset] = useState(0)
+37    if (!place) return null
+38    const tz = zoneOf(place)
+39    const day = offset === 0 ? now : addingDays(now, offset, tz)
+40    const s = schedule(day, place, settings)
+41    const m = offset === 0 ? moment(now, place, settings) : null
+42    const maghrib = s && settings.hijriAdvancesAtMaghrib && offset === 0 ? timeOf(s, 'maghrib') : null
+43    const h = hijriDate(day, tz, settings.hijriOffset, maghrib)
+44    const arabicHijri = `${arabicDigits(h.day)} ${HIJRI_MONTHS_AR[h.month - 1] ?? ''} ${arabicDigits(h.year)} هـ`
+45    const list = s ? rows(s, settings) : []
+46    const currentKind = m?.current.dayKey === s?.dayKey ? m?.current.kind : null
+47    const next = m?.next
+48    // During Ramadan, the next Fajr is the end of suhoor and the next Maghrib is iftar.
+49    const fasting = next ? fastingLabel(next.kind, next.date, tz, settings.hijriOffset) : null
+50    // The Arabic names would only repeat the titles in an Arabic interface.
+51    const showArabic = language() !== 'ar'
+52  
+53    return (
+54      <section class="today">
+55        <header class="day-head veil">
+56          <p class="place-line">{place.name || t('Current location')}</p>
+57          <h1>{longDate(day, tz)}</h1>
+58          <p class="hijri">{hijriText(day, tz, settings.hijriOffset, maghrib)}</p>
+59          <p class="hijri-ar" lang="ar" dir="rtl">{arabicHijri}</p>
+60        </header>
+61  
+62        <nav class="days" aria-label={t('Prayer times')}>
+63          <button type="button" onClick={() => setOffset(offset - 1)} aria-label={t('Previous')}><svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+64          <button type="button" class={offset === 0 ? 'on' : ''} onClick={() => setOffset(0)}>{t('Today')}</button>
+65          <button type="button" onClick={() => setOffset(offset + 1)} aria-label={t('Next')}><svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+66        </nav>
+67  
+68        <div class={`pair${m && next ? '' : ' single'}`}>
+69          {m && next && (
+70            <div class="card next" aria-live="polite">
+71              <p class="label">{fasting ? tf('%@ · Ramadan', t(fasting)) : next.kind === 'sunrise' ? t('Fajr ends at sunrise') : t('Next prayer')}</p>
+72              <p class="next-name">
+73                <span class="serif">{alertName(next, settings)}</span>
+74                {showArabic && <span class="ar" lang="ar" dir="rtl">{ARABIC[next.kind]}</span>}
+75              </p>
+76              <p class="next-count" dir="ltr">{countdown(next.date - now)}</p>
+77              <p class="at">{tf('at %@', time(next.date, tz))}</p>
+78              <div class="progress" role="presentation"><span style={{ width: `${momentProgress(m, now) * 100}%` }} /></div>
+79            </div>
+80          )}
+81  
+82          {s ? (
+83            <ul class="card times">
+84              {list.map((r) => (
+85                <li key={r.kind} class={`${r.prayer ? 'prayer' : 'extra'}${r.prayer && r.prayer === currentKind ? ' current' : ''}`}>
+86                  <Icon kind={r.kind} />
+87                  <span class="name">
+88                    <span class="title">{t(r.title)}</span>
+89                    {r.prayer && showArabic && <span class="ar" lang="ar" dir="rtl">{ARABIC[r.prayer]}</span>}
+90                    {r.note && r.date !== null && <small>{t(r.note)}</small>}
+91                  </span>
+92                  <bdi class="at">{r.date === null ? t('After Maghrib') : time(r.date, tz)}</bdi>
+93                </li>
+94              ))}
+95            </ul>
+96          ) : (
+97            <p class="card muted">{t('Show no times')}</p>
+98          )}
+99        </div>
+100  
+101        {s && !settings.showMidnight && !settings.showLastThird && s.middleOfTheNight !== null && s.lastThirdOfTheNight !== null && (
+102          <div class="card night">
+103            <div>
+104              <p class="label"><Icon kind="imsak" />{t('Middle of the night')}</p>
+105              <bdi class="at">{time(s.middleOfTheNight, tz)}</bdi>
+106            </div>
+107            <div class="divider" />
+108            <div>
+109              <p class="label"><Icon kind="lastThird" />{t('Last third begins')}</p>
+110              <bdi class="at">{time(s.lastThirdOfTheNight, tz)}</bdi>
+111            </div>
+112          </div>
+113        )}
+114        {s?.estimate && <p class="veil small">{t('Estimated times')}</p>}
+115      </section>
+116    )
+117  }
+
+
+===== src/app/Onboarding.tsx =====
+1  import { useState } from 'preact/hooks'
+2  import { type School, type Tradition, chooseSchool, chooseTradition, schoolOptions } from '../core/settings'
+3  import { t } from '../i18n'
+4  import { SCHOOL_TITLES, TRADITION_TITLES } from '../labels'
+5  import { update, updateSettings, useStore } from '../store'
+6  import { FindSchool } from './FindSchool'
+7  import { PlacePicker } from './PlacePicker'
+8  
+9  /** First run, as in the apps: tradition, school, then the place. */
+10  export function Onboarding() {
+11    const { settings } = useStore()
+12    const [step, setStep] = useState<'tradition' | 'school' | 'find' | 'place'>('tradition')
+13  
+14    const pick = (v: School) => {
+15      updateSettings((s) => chooseSchool(s, v))
+16      setStep('place')
+17    }
+18  
+19    return (
+20      <section class="onboarding">
+21        <img src="./icons/icon-192.png" alt="" width="96" height="96" class="logo" />
+22        <h1 class="serif">Urooj <span class="ar" lang="ur" dir="rtl">عروج</span></h1>
+23        {step === 'tradition' && (
+24          <>
+25            <h2>{t('Which tradition do you follow?')}</h2>
+26            <div class="stack">
+27              {(['sunni', 'shia'] as Tradition[]).map((v) => (
+28                <button key={v} type="button" class="big" onClick={() => {
+29                  updateSettings((s) => chooseTradition(s, v))
+30                  setStep(v === 'shia' ? 'place' : 'school')
+31                }}>{t(TRADITION_TITLES[v])}</button>
+32              ))}
+33            </div>
+34            <p class="muted small">{t('You can change this any time in Settings.')}</p>
+35          </>
+36        )}
+37        {step === 'school' && (
+38          <>
+39            <h2>{t('Which school (madhhab) do you follow?')}</h2>
+40            <div class="stack">
+41              {schoolOptions(settings.tradition).map((v: School) => (
+42                <button key={v} type="button" class="big" onClick={() => pick(v)}>{t(SCHOOL_TITLES[v])}</button>
+43              ))}
+44              <button type="button" class="big" onClick={() => setStep('find')}>{t("I don't know, help me find out")}</button>
+45            </div>
+46            <p class="muted small">{t('You can change this any time in Settings.')}</p>
+47          </>
+48        )}
+49        {step === 'find' && <FindSchool onChoose={pick} onSeeAll={() => setStep('school')} onSkip={() => pick('unspecified')} />}
+50        {step === 'place' && (
+51          <>
+52            <h2>{t('Set location')}</h2>
+53            <PlacePicker onPick={(p) => update({ place: p, onboarded: true })} />
+54            <p class="muted small">{t("Times are computed on your device from the sun's position. For congregational prayers, follow your masjid's timetable.")}</p>
+55          </>
+56        )}
+57      </section>
+58    )
+59  }
+
+
+===== src/app/FindSchool.tsx =====
+1  import { useRef, useState } from 'preact/hooks'
+2  import { schedule, timeOf, zoneOf } from '../core/calculator'
+3  import { FINDER_QUESTIONS, type FinderAnswers, type FoundSchool, suggestSchools } from '../core/findSchool'
+4  import type { AsrMethod } from '../core/settings'
+5  import { time } from '../format'
+6  import { t } from '../i18n'
+7  import { SCHOOL_TITLES } from '../labels'
+8  import { useStore } from '../store'
+9  
+10  /** "Help me find out": five questions on practice, then the closest school, two, or none. Answers are never stored. */
+11  export function FindSchool({ onChoose, onSeeAll, onSkip }: { onChoose: (school: FoundSchool) => void; onSeeAll: () => void; onSkip: () => void }) {
+12    const [answers, setAnswers] = useState<FinderAnswers>({})
+13    const [index, setIndex] = useState(0)
+14    const heading = useRef<HTMLHeadingElement>(null)
+15    const go = (n: number) => { setIndex(n); requestAnimationFrame(() => heading.current?.focus()) }
+16    const previous = index > 0 && <button type="button" class="plain" onClick={() => go(index - 1)}>{t('Previous')}</button>
+17  
+18    const question = FINDER_QUESTIONS[index]
+19    if (question) {
+20      return (
+21        <div class="finder">
+22          {index === 0 && <p class="muted small">{t("Think of the people you learnt to pray from. If they prayed in different ways or you can't remember, choose “Not sure”.")}</p>}
+23          <p class="muted small count" dir="ltr">{index + 1} / {FINDER_QUESTIONS.length}</p>
+24          <h2 ref={heading} tabIndex={-1}>{t(question.title)}</h2>
+25          <div class="stack">
+26            {question.answers.map((a) => (
+27              <button key={question.id + a.id} type="button" class={answers[question.id] === a.id ? 'big on' : 'big'} onClick={() => {
+28                setAnswers({ ...answers, [question.id]: a.id })
+29                go(index + 1)
+30              }}>{t(a.title)}</button>
+31            ))}
+32          </div>
+33          {previous}
+34          <p class="muted small">{t('Your answers never leave this device and are not saved.')}</p>
+35        </div>
+36      )
+37    }
+38  
+39    const found = suggestSchools(answers)
+40    return (
+41      <div class="finder">
+42        <h2 ref={heading} tabIndex={-1}>{t(found.length ? 'Closest to what you described' : 'No clear match')}</h2>
+43        <div class="stack">
+44          {found.map((s) => <button key={s} type="button" class="big primary" onClick={() => onChoose(s)}>{t(SCHOOL_TITLES[s])}</button>)}
+45        </div>
+46        <p>{t(found.length
+47          ? 'Muslims of other schools may pray this way too. This is only a suggestion, and an imam or teacher you trust can help you check.'
+48          : 'Your answers do not point to one school, and that is common. You can continue without choosing, or ask an imam or teacher you trust.')}</p>
+49        {found.includes('hanafi') && <AsrTimes />}
+50        {found.length > 0 && <p class="muted small">{t("The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.")}</p>}
+51        <div class="stack">
+52          <button type="button" class="big" onClick={onSeeAll}>{t('See all schools')}</button>
+53          <button type="button" class="big" onClick={onSkip}>{t('Continue without choosing')}</button>
+54        </div>
+55        {previous}
+56      </div>
+57    )
+58  }
+59  
+60  /** Hanafi moves Asr later, so today's two times are shown before anything changes (once a place is set). */
+61  function AsrTimes() {
+62    const { settings, place } = useStore()
+63    if (!place) return null
+64    const at = (asrMethod: AsrMethod) => {
+65      const day = schedule(Date.now() / 1000, place, { ...settings, asrMethod })
+66      return day && timeOf(day, 'asr')
+67    }
+68    const [standard, hanafi] = [at('standard'), at('hanafi')]
+69    if (standard == null || hanafi == null) return null
+70    const zone = zoneOf(place)
+71    return (
+72      <div class="asr-times">
+73        <p class="small">{t('Asr time')}</p>
+74        <dl>
+75          <div><dt>{t('Standard')}</dt><dd>{time(standard, zone)}</dd></div>
+76          <div><dt>{t('Hanafi')}</dt><dd>{time(hanafi, zone)}</dd></div>
+77        </dl>
+78      </div>
+79    )
+80  }
+
+
+===== src/app/Settings.tsx =====
+1  import { useState } from 'preact/hooks'
+2  import type { ComponentChildren } from 'preact'
+3  import {
+4    type AsrMethod, type CalculationMethodOption, type HighLatitudeOption, type PolarRule, type PrayerKind, type School, type Tradition,
+5    CustomRanges, HIGH_LATITUDE_OPTIONS, PRAYER_KINDS, ShiaDefaults, chooseSchool, chooseTradition, methodOptions, schoolOptions,
+6  } from '../core/settings'
+7  import { chime, notificationsSupported, unlockSound } from '../alerts'
+8  import { LANGUAGES, nativeName, t, tf } from '../i18n'
+9  import { ASR_TITLES, HIGH_LATITUDE_TITLES, METHOD_TITLES, POLAR_TITLES, PRAYER_NAMES, SCHOOL_TITLES, TRADITION_TITLES } from '../labels'
+10  import { update, updateSettings, useStore } from '../store'
+11  import { FindSchool } from './FindSchool'
+12  import { PlacePicker } from './PlacePicker'
+13  
+14  function Section({ title, children }: { title: string; children: ComponentChildren }) {
+15    return (
+16      <section class="card setting">
+17        <h2>{title}</h2>
+18        {children}
+19      </section>
+20    )
+21  }
+22  
+23  function Choice<T extends string>({ name, value, options, onChange }: {
+24    name: string
+25    value: T
+26    options: [T, string, string?][]
+27    onChange: (v: T) => void
+28  }) {
+29    return (
+30      <div class="choices" role="radiogroup">
+31        {options.map(([v, title, detail]) => (
+32          <label key={v} class={v === value ? 'on' : ''}>
+33            <input type="radio" name={name} checked={v === value} onChange={() => onChange(v)} />
+34            <span>
+35              {t(title)}
+36              {detail && <small class="muted">{t(detail)}</small>}
+37            </span>
+38          </label>
+39        ))}
+40      </div>
+41    )
+42  }
+43  
+44  function Toggle({ label, checked, onChange }: { label: string; checked: boolean; onChange: (v: boolean) => void }) {
+45    return (
+46      <label class="toggle">
+47        <span>{label}</span>
+48        <input type="checkbox" role="switch" checked={checked} onChange={(e) => onChange((e.target as HTMLInputElement).checked)} />
+49      </label>
+50    )
+51  }
+52  
+53  function NumberField({ label, value, min, max, step = 1, onChange }: {
+54    label: string; value: number; min: number; max: number; step?: number; onChange: (v: number) => void
+55  }) {
+56    return (
+57      <label class="number">
+58        <span>{label}</span>
+59        <input type="number" inputMode="decimal" value={value} min={min} max={max} step={step}
+60          onChange={(e) => {
+61            const v = Number((e.target as HTMLInputElement).value)
+62            if (Number.isFinite(v)) onChange(Math.min(Math.max(v, min), max))
+63          }} />
+64      </label>
+65    )
+66  }
+67  
+68  export function Settings() {
+69    const { settings: s, place, language, alerts, alertSound } = useStore()
+70    const [permission, setPermission] = useState(notificationsSupported() ? Notification.permission : 'unsupported')
+71    const [picking, setPicking] = useState(false)
+72    const [finding, setFinding] = useState(false)
+73    const shia = s.tradition === 'shia'
+74    const c = s.customMethod
+75    const minutesRule = s.maghribRule.rule === 'minutesAfterSunset'
+76  
+77    return (
+78      <div class="settings">
+79        <h1>{t('Settings')}</h1>
+80  
+81        <Section title={t('Location')}>
+82          <p>{place?.name || t('Current location')} {place?.followsDevice && <small class="muted">· {t('Follows your location')}</small>}</p>
+83          {picking ? (
+84            <PlacePicker onPick={(p) => { update({ place: p }); setPicking(false) }} />
+85          ) : (
+86            <button type="button" onClick={() => setPicking(true)}>{t('Change')}</button>
+87          )}
+88        </Section>
+89  
+90        <Section title={t('Prayer alerts')}>
+91          <Toggle label={t('Turn on prayer alerts')} checked={alerts} onChange={async (on) => {
+92            unlockSound()
+93            if (on && notificationsSupported() && Notification.permission === 'default') {
+94              setPermission(await Notification.requestPermission())
+95            }
+96            update({ alerts: on })
+97          }} />
+98          <Toggle label={t('Alert sound')} checked={alertSound} onChange={(v) => { unlockSound(); update({ alertSound: v }) }} />
+99          <button type="button" onClick={() => { unlockSound(); chime() }}>{t('Preview')}</button>
+100          {alerts && permission === 'denied' && <p class="small warn">{t("Notifications are blocked for this site. Allow them in your browser's site settings, then turn alerts on again.")}</p>}
+101          {alerts && permission === 'unsupported' && <p class="small warn">{t("This browser can't show notifications. Urooj will still play the chime while it's open.")}</p>}
+102          <p class="muted small">{t("Alerts come only while Urooj is open, in a browser tab or as an installed app. A minimised window still rings; a closed one doesn't.")}</p>
+103        </Section>
+104  
+105        <Section title={t('Tradition')}>
+106          <Choice<Tradition> name="tradition" value={s.tradition}
+107            options={(['sunni', 'shia'] as Tradition[]).map((v) => [v, TRADITION_TITLES[v]])}
+108            onChange={(v) => updateSettings((x) => chooseTradition(x, v))} />
+109        </Section>
+110  
+111        <Section title={t('School (madhhab)')}>
+112          <Choice<School> name="school" value={s.school}
+113            options={schoolOptions(s.tradition).map((v) => [v, SCHOOL_TITLES[v]])}
+114            onChange={(v) => updateSettings((x) => chooseSchool(x, v))} />
+115          {s.tradition === 'sunni' && (finding
+116            ? <FindSchool onSeeAll={() => setFinding(false)} onSkip={() => setFinding(false)}
+117                onChoose={(v) => { updateSettings((x) => chooseSchool(x, v)); setFinding(false) }} />
+118            : <button type="button" onClick={() => setFinding(true)}>{t("I don't know, help me find out")}</button>)}
+119        </Section>
+120  
+121        <Section title={t('Method')}>
+122          <Choice<CalculationMethodOption> name="method" value={s.method}
+123            options={methodOptions(s.tradition).map((v) => [v, ...METHOD_TITLES[v]])}
+124            onChange={(v) => updateSettings({ method: v })} />
+125          {s.method === 'custom' && (
+126            <div class="fields">
+127              <NumberField label={t('Fajr angle')} value={c.fajrAngle} min={CustomRanges.angle[0]} max={CustomRanges.angle[1]} step={0.1}
+128                onChange={(v) => updateSettings({ customMethod: { ...c, fajrAngle: v } })} />
+129              <Toggle label={t('Minutes after Maghrib')} checked={c.ishaMinutes !== null}
+130                onChange={(on) => updateSettings({ customMethod: { ...c, ishaMinutes: on ? 90 : null } })} />
+131              {c.ishaMinutes === null ? (
+132                <NumberField label={t('Isha angle')} value={c.ishaAngle} min={CustomRanges.angle[0]} max={CustomRanges.angle[1]} step={0.1}
+133                  onChange={(v) => updateSettings({ customMethod: { ...c, ishaAngle: v } })} />
+134              ) : (
+135                <NumberField label={t('Minutes after Maghrib')} value={c.ishaMinutes} min={CustomRanges.ishaMinutes[0]} max={CustomRanges.ishaMinutes[1]}
+136                  onChange={(v) => updateSettings({ customMethod: { ...c, ishaMinutes: v } })} />
+137              )}
+138              <Toggle label={t('Maghrib angle')} checked={c.maghribAngle !== null}
+139                onChange={(on) => updateSettings({ customMethod: { ...c, maghribAngle: on ? 4 : null, maghribMinutes: on ? null : c.maghribMinutes } })} />
+140              {c.maghribAngle !== null ? (
+141                <NumberField label={t('Maghrib angle')} value={c.maghribAngle} min={CustomRanges.maghribAngle[0]} max={CustomRanges.maghribAngle[1]} step={0.1}
+142                  onChange={(v) => updateSettings({ customMethod: { ...c, maghribAngle: v } })} />
+143              ) : (
+144                <NumberField label={t('Minutes after sunset')} value={c.maghribMinutes ?? 0} min={CustomRanges.maghribMinutes[0]} max={CustomRanges.maghribMinutes[1]}
+145                  onChange={(v) => updateSettings({ customMethod: { ...c, maghribMinutes: v || null } })} />
+146              )}
+147            </div>
+148          )}
+149        </Section>
+150  
+151        {shia && s.method !== 'custom' && (
+152          <Section title={t('Shia times')}>
+153            <Choice<'angle' | 'minutes'> name="maghrib" value={minutesRule ? 'minutes' : 'angle'}
+154              options={[['angle', "By the method's angle"], ['minutes', 'Minutes after sunset']]}
+155              onChange={(v) => updateSettings({ maghribRule: v === 'angle' ? { rule: 'angle' } : { rule: 'minutesAfterSunset', minutes: ShiaDefaults.maghribMinutesAfterSunset } })} />
+156            {s.maghribRule.rule === 'minutesAfterSunset' && (
+157              <NumberField label={t('Minutes after sunset')} value={s.maghribRule.minutes} min={ShiaDefaults.maghribMinutesRange[0]} max={ShiaDefaults.maghribMinutesRange[1]}
+158                onChange={(v) => updateSettings({ maghribRule: { rule: 'minutesAfterSunset', minutes: v } })} />
+159            )}
+160            <NumberField label={t('Fajr precaution')} value={s.fajrPrecautionMinutes} min={ShiaDefaults.fajrPrecautionRange[0]} max={ShiaDefaults.fajrPrecautionRange[1]}
+161              onChange={(v) => updateSettings({ fajrPrecautionMinutes: v })} />
+162            <Toggle label={t('Show Asr (prime time)')} checked={s.showAsr} onChange={(v) => updateSettings({ showAsr: v })} />
+163            <Toggle label={t('Show Isha')} checked={s.showIsha} onChange={(v) => updateSettings({ showIsha: v })} />
+164          </Section>
+165        )}
+166  
+167        {!shia && (
+168          <Section title={t('Asr')}>
+169            <Choice<AsrMethod> name="asr" value={s.asrMethod}
+170              options={(['standard', 'hanafi'] as AsrMethod[]).map((v) => [v, ...ASR_TITLES[v]])}
+171              onChange={(v) => updateSettings({ asrMethod: v })} />
+172          </Section>
+173        )}
+174  
+175        <Section title={t('High-latitude rule')}>
+176          <Choice<HighLatitudeOption> name="hl" value={s.highLatitude}
+177            options={HIGH_LATITUDE_OPTIONS.map((v) => [v, ...HIGH_LATITUDE_TITLES[v]])}
+178            onChange={(v) => updateSettings({ highLatitude: v })} />
+179        </Section>
+180  
+181        <Section title={t('Prayer at High Latitudes')}>
+182          <Choice<PolarRule> name="polar" value={s.polarRule}
+183            options={(['nearestPlace', 'nearestDay', 'none'] as PolarRule[]).map((v) => [v, POLAR_TITLES[v]])}
+184            onChange={(v) => updateSettings({ polarRule: v })} />
+185        </Section>
+186  
+187        <Section title={t('Adjust times (minutes)')}>
+188          <div class="fields">
+189            {PRAYER_KINDS.map((k: PrayerKind) => (
+190              <NumberField key={k} label={t(PRAYER_NAMES[k])} value={s.adjustments[k] ?? 0} min={-60} max={60}
+191                onChange={(v) => updateSettings((x) => {
+192                  const adjustments = { ...x.adjustments }
+193                  if (v === 0) delete adjustments[k]
+194                  else adjustments[k] = v
+195                  return { ...x, adjustments }
+196                })} />
+197            ))}
+198          </div>
+199        </Section>
+200  
+201        <Section title={t('Times shown')}>
+202          <Toggle label={t('Imsak')} checked={s.showImsak} onChange={(v) => updateSettings({ showImsak: v })} />
+203          <Toggle label={t('Duha')} checked={s.showDuha} onChange={(v) => updateSettings({ showDuha: v })} />
+204          <Toggle label={t('First third of the night')} checked={s.showFirstThird} onChange={(v) => updateSettings({ showFirstThird: v })} />
+205          <Toggle label={t(shia ? 'Islamic midnight' : 'Middle of the night')} checked={s.showMidnight} onChange={(v) => updateSettings({ showMidnight: v })} />
+206          <Toggle label={t('Last third of the night')} checked={s.showLastThird} onChange={(v) => updateSettings({ showLastThird: v })} />
+207        </Section>
+208  
+209        <Section title={t('Hijri date')}>
+210          <NumberField label={t('Date adjustment')} value={s.hijriOffset} min={-2} max={2}
+211            onChange={(v) => updateSettings({ hijriOffset: v })} />
+212          <Toggle label={t('Hijri date changes at Maghrib')} checked={s.hijriAdvancesAtMaghrib}
+213            onChange={(v) => updateSettings({ hijriAdvancesAtMaghrib: v })} />
+214          <p class="muted small">{t('Hijri dates follow the Umm al-Qura calculation; adjust them in Settings to match local moon sighting.')}</p>
+215        </Section>
+216  
+217        <Section title={t('Language')}>
+218          <select value={language ?? ''} onChange={(e) => update({ language: (e.target as HTMLSelectElement).value || null })}>
+219            <option value="">{t('Same as device')}</option>
+220            {LANGUAGES.map((code) => <option key={code} value={code}>{nativeName(code)}</option>)}
+221          </select>
+222        </Section>
+223  
+224        <Section title={t('About')}>
+225          <p class="small">{t("Times are computed on your device from the sun's position. For congregational prayers, follow your masjid's timetable.")}</p>
+226          <p class="small">{t('No ads, now or ever. No account is needed, and your prayer times are worked out on your device.')}</p>
+227          <p class="small muted" dir="ltr">
+228            {t('Calculations: Adhan library (MIT)')} · <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> (CC BY 4.0)
+229          </p>
+230          <p class="small"><a href="../privacy/">{t('Privacy Policy')}</a> · <a href="../support/">{t('Support')}</a></p>
+231          <p class="small muted">{tf('Version %@', __APP_VERSION__)}</p>
+232        </Section>
+233      </div>
+234    )
+235  }
+
+
+===== src/app/Ramadan.tsx =====
+1  import { useEffect, useRef } from 'preact/hooks'
+2  import { zoneOf } from '../core/calculator'
+3  import { hijriDate } from '../core/hijri'
+4  import { daysBetween, timetable } from '../core/ramadan'
+5  import { dayKey } from '../core/tz'
+6  import { countFasts, effectiveFast, FAST_STATUSES, FAST_TITLES, type FastStatus, fastStatus, owedFasts, setFast, useFasting } from '../fasting'
+7  import { time } from '../format'
+8  import { formatNumber, locale, t, tf } from '../i18n'
+9  import { useNow, useStore } from '../store'
+10  
+11  // Line icons after the SF Symbols of FastStatus.symbolName (circle, checkmark.circle.fill, xmark.circle,
+12  // arrow.uturn.backward.circle).
+13  const RING = 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18'
+14  const FAST_ICON: Record<FastStatus, string> = {
+15    none: RING,
+16    fasted: `${RING}M8 12.3l2.7 2.7L16.2 9.4`,
+17    notFasted: `${RING}M9 9l6 6M15 9l-6 6`,
+18    excused: `${RING}M9.5 8.5L7 11l2.5 2.5M7 11h6.5a3 3 0 0 1 0 6H11`,
+19  }
+20  
+21  const dayFormat = (tz: string, options: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(locale(), { timeZone: tz, ...options })
+22  
+23  /** Suhoor and iftar for every day of the current (or next) Ramadan, with a fasting log (the apps' RamadanView). */
+24  export function Ramadan() {
+25    const { place, settings } = useStore()
+26    const log = useFasting()
+27    // Redrawn each minute so "today" moves on at midnight while the page stays open.
+28    const now = useNow(60_000)
+29    const todayRow = useRef<HTMLLIElement>(null)
+30    useEffect(() => todayRow.current?.scrollIntoView({ block: 'center' }), [])
+31    if (!place) return null
+32    const tz = zoneOf(place)
+33    const table = timetable(now, place, settings)
+34    const todayKey = dayKey(now, tz)
+35    const first = table[0]
+36    const last = table[table.length - 1]
+37    const longDay = dayFormat(tz, { weekday: 'long', day: 'numeric', month: 'long' })
+38    const shortDay = dayFormat(tz, { weekday: 'short', day: 'numeric', month: 'short' })
+39  
+40    let lead = null
+41    if (first && last) {
+42      const year = new Intl.NumberFormat(locale(), { useGrouping: false }).format(hijriDate(first.date, tz, settings.hijriOffset).year)
+43      let status
+44      if (first.dayKey > todayKey) {
+45        const days = daysBetween(now, first.date, tz)
+46        status = <p class="begins">{days === 1 ? t('Begins tomorrow, in shā’ Allāh') : tf('Begins in %lld days, in shā’ Allāh', days)}</p>
+47      } else {
+48        // Days so far (later days can't be logged yet).
+49        const past = table.map((d) => d.dayKey).filter((k) => k <= todayKey)
+50        status = (
+51          <div class="stats">
+52            <p><strong>{formatNumber(countFasts('fasted', past, log))}</strong><span>{t('Fasted')}</span></p>
+53            <p><strong>{formatNumber(owedFasts(past, log))}</strong><span>{t('Fasts to make up')}</span></p>
+54          </div>
+55        )
+56      }
+57      lead = (
+58        <>
+59          <div class="card pad ramadan-head">
+60            <h2 class="serif">{tf('Ramadan %@', year)}</h2>
+61            <p class="muted"><bdi>{longDay.format(first.date * 1000)}</bdi> – <bdi>{longDay.format(last.date * 1000)}</bdi></p>
+62            {status}
+63          </div>
+64          <p class="small muted note">{t("Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.")}</p>
+65        </>
+66      )
+67    }
+68  
+69    return (
+70      <section class="ramadan">
+71        <h1>{t('Ramadan')}</h1>
+72        {lead}
+73        {table.length > 0 && (
+74          <>
+75            <h2 class="group">{t('Timetable')}</h2>
+76            <ul class="card ramadan-days">
+77              {table.map((day) => {
+78                const isToday = day.dayKey === todayKey
+79                const open = day.dayKey <= todayKey
+80                return (
+81                  <li key={day.dayKey} class={isToday ? 'today-row' : undefined} ref={isToday ? todayRow : undefined} aria-current={isToday ? 'date' : undefined}>
+82                    <span class="when">
+83                      <strong>{tf('%lld Ramadan', day.hijriDay)}</strong>
+84                      <small class="muted">{shortDay.format(day.date * 1000)}</small>
+85                    </span>
+86                    <span class="at">
+87                      <small class="muted">{t('Suhoor ends')}</small>
+88                      <bdi>{time(day.suhoorEnds, tz)}</bdi>
+89                    </span>
+90                    <span class="at iftar">
+91                      <small class="muted">{t('Iftar')}</small>
+92                      <bdi>{time(day.iftar, tz)}</bdi>
+93                    </span>
+94                    <FastPick day={day.dayKey} label={`${tf('%lld Ramadan', day.hijriDay)}, ${shortDay.format(day.date * 1000)}`}
+95                      status={open ? effectiveFast(day.dayKey, log) : fastStatus(day.dayKey, log)} enabled={open} />
+96                  </li>
+97                )
+98              })}
+99            </ul>
+100          </>
+101        )}
+102      </section>
+103    )
+104  }
+105  
+106  /** The fast-status menu: the status icon, over a native menu of the four statuses. */
+107  function FastPick({ day, label, status, enabled }: { day: string; label: string; status: FastStatus; enabled: boolean }) {
+108    return (
+109      <label class={`fast-pick ${status}`} title={t(FAST_TITLES[status])}>
+110        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={FAST_ICON[status]} /></svg>
+111        <select aria-label={`${label}: ${t(FAST_TITLES[status])}`} disabled={!enabled} value={status}
+112          onChange={(e) => setFast((e.target as HTMLSelectElement).value as FastStatus, day)}>
+113          {FAST_STATUSES.map((s) => <option key={s} value={s}>{t(FAST_TITLES[s])}</option>)}
+114        </select>
+115      </label>
+116    )
+117  }
+
+
+===== src/app/Tracker.tsx =====
+1  import { schedule, timeOf, zoneOf } from '../core/calculator'
+2  import { dayKey } from '../core/tz'
+3  import { formatNumber, locale, t, tf } from '../i18n'
+4  import { useNow, useStore } from '../store'
+5  import {
+6    addDays, completionRate, countStatus, dayKeys, effectiveStatus, importMissed, MAKE_UP_PRAYERS, makeUpCount, type MakeUpPrayer,
+7    missedToImportCount, type Obligatory, OBLIGATORY, type PrayerStatus, selectableStatuses, setMakeUp, setStatus, STATUS_TITLES,
+8    streak, totalMakeUpPrayers, useTracker,
+9  } from '../tracker'
+10  
+11  export const NAMES: Record<Obligatory, string> = { fajr: 'Fajr', dhuhr: 'Dhuhr', asr: 'Asr', maghrib: 'Maghrib', isha: 'Isha' }
+12  const MAKE_UP_NAMES: Record<MakeUpPrayer, string> = { ...NAMES, witr: 'Witr' }
+13  
+14  // Line icons after the SF Symbols of PrayerStatus.symbolName.
+15  const RING = 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18'
+16  const STATUS_ICON: Record<PrayerStatus, string> = {
+17    none: RING,
+18    onTime: `${RING}M8 12.3l2.7 2.7L16.2 9.4`,
+19    congregation: 'M12 6a2.2 2.2 0 1 0 0 4.4a2.2 2.2 0 1 0 0-4.4M6 8.5a1.8 1.8 0 1 0 0 3.6a1.8 1.8 0 1 0 0-3.6M18 8.5a1.8 1.8 0 1 0 0 3.6a1.8 1.8 0 1 0 0-3.6M7.5 18.5a4.5 4.5 0 0 1 9 0M2.5 17.5a3.6 3.6 0 0 1 5.3-3.1M21.5 17.5a3.6 3.6 0 0 0-5.3-3.1',
+20    late: 'M19.5 12.5a8 8 0 1 1-8-8M11.5 8v4.5l3 1.8M15 6.5l2 2l3.5-3.5',
+21    missed: `${RING}M9 9l6 6M15 9l-6 6`,
+22    excused: 'M13 4a7.5 7.5 0 1 0 7 10.5A6.5 6.5 0 0 1 13 4zM16 3h3.5L16 7h3.5',
+23    missedNotOwed: 'M12 2.8l2.4 1.6l2.9 0.1l1 2.7l2.3 1.8l-.8 2.8l.8 2.8l-2.3 1.8l-1 2.7l-2.9.1L12 21.2l-2.4-1.6l-2.9-.1l-1-2.7l-2.3-1.8l.8-2.8l-.8-2.8l2.3-1.8l1-2.7l2.9-.1zM9.5 9.5l5 5M14.5 9.5l-5 5',
+24  }
+25  const FLAME = 'M12 21c-3.6 0-6-2.5-6-5.8c0-3.4 2.6-5.3 3.6-8.7c.2-.7 1-.9 1.4-.3c.9 1.3 1.3 2.6 1.3 3.8c1-.6 1.6-1.6 1.8-2.6c.1-.6.9-.8 1.3-.3C17.2 9.3 18 11.7 18 14.6C18 18.3 15.6 21 12 21z'
+26  
+27  const percent = (v: number) => new Intl.NumberFormat(locale(), { style: 'percent', maximumFractionDigits: 0 }).format(v)
+28  
+29  /** The prayer tracker (the apps' TrackerView / MacTrackerView) and the make-up counts (MakeUpView). */
+30  export function Tracker() {
+31    const { place, settings } = useStore()
+32    const { log, makeUp } = useTracker()
+33    // Redrawn each minute so today, and which of today's prayers can be marked, move on.
+34    const now = useNow(60_000)
+35    if (!place) return null
+36    const tz = zoneOf(place)
+37    const today = dayKey(now, tz)
+38    const last30 = dayKeys(today, 30)
+39    const last14 = last30.slice(-14)
+40    const last7 = last30.slice(-7)
+41    const days = streak(today, log)
+42    const todaySchedule = schedule(now, place, settings)
+43    const options = selectableStatuses(settings.school)
+44    const weekday = new Intl.DateTimeFormat(locale(), { weekday: 'narrow', timeZone: 'UTC' })
+45    const longDay = new Intl.DateTimeFormat(locale(), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' })
+46    const utcNoon = (key: string) => Date.parse(`${key}T12:00:00Z`)
+47    // Earlier days, and today's prayers once their time has begun.
+48    const editable = (key: string, kind: Obligatory) => {
+49      if (key < today) return true
+50      if (key > today) return false
+51      const start = todaySchedule ? timeOf(todaySchedule, kind) : null
+52      return start !== null && start <= now
+53    }
+54  
+55    return (
+56      <section class="tracker">
+57        <header class="tracker-head">
+58          <h1 class="serif">{t('Prayer Tracker')}</h1>
+59          <p class={`streak${days > 0 ? ' on' : ''}`}>
+60            <svg viewBox="0 0 24 24" aria-hidden="true"><path d={FLAME} /></svg>
+61            {tf('%lld day streak', days)}
+62          </p>
+63        </header>
+64  
+65        <div class="stats-row">
+66          <Stat title={t('Last 7 days')} value={percent(completionRate(last7, log))} />
+67          <Stat title={t('Last 30 days')} value={percent(completionRate(last30, log))} />
+68          <Stat title={t('In congregation')} value={formatNumber(countStatus('congregation', last30, log))} />
+69          <Stat title={t('Missed')} value={formatNumber(countStatus('missed', last30, log))} />
+70        </div>
+71  
+72        <div class="card week" role="table" aria-label={t('Prayer Tracker')}>
+73          <div class="week-row head" role="row">
+74            <span role="columnheader" />
+75            {last14.map((key, i) => (
+76              <span key={key} role="columnheader" class={`${i < 7 ? 'older' : ''}${key === today ? ' today' : ''}`} aria-label={longDay.format(utcNoon(key))}>
+77                <strong>{weekday.format(utcNoon(key))}</strong>
+78                {/* The day number straight from the key, so it always matches the weekday above. */}
+79                <small>{formatNumber(Number(key.slice(8)))}</small>
+80              </span>
+81            ))}
+82          </div>
+83          {OBLIGATORY.map((kind) => (
+84            <div key={kind} class="week-row" role="row">
+85              <span role="rowheader" class="name">{t(NAMES[kind])}</span>
+86              {last14.map((key, i) => (
+87                <span key={key} role="cell" class={i < 7 ? 'older' : ''}>
+88                  <StatusPick day={key} kind={kind} status={effectiveStatus(key, kind, log)} options={options}
+89                    enabled={editable(key, kind)} label={`${t(NAMES[kind])}, ${longDay.format(utcNoon(key))}`} />
+90                </span>
+91              ))}
+92            </div>
+93          ))}
+94        </div>
+95  
+96        <div class="card pad by-prayer">
+97          <h2>{t('Last 30 days by prayer')}</h2>
+98          {OBLIGATORY.map((kind) => {
+99            const rate = completionRate(last30, log, [kind])
+100            return (
+101              <div key={kind} class="bar-row">
+102                <span>{t(NAMES[kind])}</span>
+103                <span class="bar" role="progressbar" aria-label={t(NAMES[kind])} aria-valuenow={Math.round(rate * 100)} aria-valuemin={0} aria-valuemax={100}>
+104                  <span style={{ width: `${rate * 100}%` }} />
+105                </span>
+106                <bdi>{percent(rate)}</bdi>
+107              </div>
+108            )
+109          })}
+110        </div>
+111  
+112        <MakeUp today={today} total={totalMakeUpPrayers(makeUp)} fasts={makeUp.fasts} missed={missedToImportCount(addDays(today, -1), log, makeUp)} />
+113      </section>
+114    )
+115  }
+116  
+117  const Stat = ({ title, value }: { title: string; value: string }) => (
+118    <p class="card stat"><strong>{value}</strong><span>{title}</span></p>
+119  )
+120  
+121  /** A prayer's status: its icon, over a native menu of the statuses the user's school offers. */
+122  export function StatusPick({ day, kind, status, options, enabled, label }: {
+123    day: string; kind: Obligatory; status: PrayerStatus; options: PrayerStatus[]; enabled: boolean; label: string
+124  }) {
+125    const list = options.includes(status) ? options : [...options, status]
+126    return (
+127      <label class={`status-pick ${status}`} title={t(STATUS_TITLES[status])}>
+128        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={STATUS_ICON[status]} /></svg>
+129        <select aria-label={`${label}: ${t(STATUS_TITLES[status])}`} disabled={!enabled} value={status}
+130          onChange={(e) => setStatus((e.target as HTMLSelectElement).value as PrayerStatus, day, kind)}>
+131          {list.map((s) => <option key={s} value={s} disabled={s === 'excused'}>{t(STATUS_TITLES[s])}</option>)}
+132        </select>
+133      </label>
+134    )
+135  }
+136  
+137  /** Counts of prayers and fasts owed from the past (qaḍāʾ), with − / + and a typed number (MakeUpView). */
+138  function MakeUp({ today, total, fasts, missed }: { today: string; total: number; fasts: number; missed: number }) {
+139    const row = (title: string, target: MakeUpPrayer | 'fasts', count: number) => (
+140      <li key={target} class="counter">
+141        <span>{title}</span>
+142        <button type="button" class="round" aria-label={`${t('Remove one')}: ${title}`} disabled={count === 0} onClick={() => setMakeUp(target, count - 1)}>−</button>
+143        <input type="text" inputMode="numeric" aria-label={`${title}: ${t('Type a number')}`} value={formatNumber(count)}
+144          onChange={(e) => {
+145            const el = e.target as HTMLInputElement
+146            const n = parseDigits(el.value)
+147            if (n === null) el.value = formatNumber(count)
+148            else setMakeUp(target, n)
+149          }} />
+150        <button type="button" class="round" aria-label={`${t('Add one')}: ${title}`} onClick={() => setMakeUp(target, count + 1)}>+</button>
+151      </li>
+152    )
+153    return (
+154      <div class="card pad make-up" id="make-up">
+155        <h2>{t('Make-up prayers')}</h2>
+156        <p class="small muted">{total === 0 && fasts === 0 ? t('Keep count of prayers and fasts owed from the past.') : tf('%lld prayers · %lld fasts', total, fasts)}</p>
+157        {missed > 0 && (
+158          <div class="import">
+159            <button type="button" onClick={() => importMissed(addDays(today, -1))}>{tf('Add missed prayers from my tracker (%lld)', missed)}</button>
+160            <p class="small muted">{t('Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.')}</p>
+161          </div>
+162        )}
+163        <h3>{t('Prayers')}</h3>
+164        <ul class="plain counters">{MAKE_UP_PRAYERS.map((p) => row(t(MAKE_UP_NAMES[p]), p, makeUpCount(p)))}</ul>
+165        <p class="small muted">{t('Witr is listed for those who make it up; schools differ on whether it is required.')}</p>
+166        <ul class="plain counters">{row(t('Fasts'), 'fasts', fasts)}</ul>
+167      </div>
+168    )
+169  }
+170  
+171  /** A whole number typed with Western or local digits (e.g. Arabic-Indic or Devanagari); null if it isn't one. */
+172  export function parseDigits(text: string): number | null {
+173    const western = text.trim().replace(/[\u0660-\u0669\u06F0-\u06F9\u0966-\u096F\u09E6-\u09EF\u0AE6-\u0AEF\u0BE6-\u0BEF\u0D66-\u0D6F]/g, (d) => {
+174      const c = d.charCodeAt(0)
+175      for (const zero of [0x0660, 0x06f0, 0x0966, 0x09e6, 0x0ae6, 0x0be6, 0x0d66]) if (c >= zero && c <= zero + 9) return String(c - zero)
+176      return d
+177    }).replace(/[,.\u066C\u00A0\u202F\s]/g, '')
+178    return /^\d+$/.test(western) ? Math.max(0, parseInt(western, 10)) : null
+179  }
+
+
+===== src/app/Calendar.tsx =====
+1  import { useState } from 'preact/hooks'
+2  import { rows, schedule, zoneOf } from '../core/calculator'
+3  import { type EventKind, eventsOn, hijriDay, isWhiteDay, upcoming } from '../core/events'
+4  import { arabicDigits, HIJRI_MONTHS, HIJRI_MONTHS_AR, type HijriDate } from '../core/hijri'
+5  import { dayKey, fromWallTime, wallTime } from '../core/tz'
+6  import { hijriText, time } from '../format'
+7  import { formatNumber, locale, t, tf } from '../i18n'
+8  import { useNow, useStore } from '../store'
+9  
+10  /** The apps' eventColor (TraditionSettings.swift). */
+11  const EVENT_COLOR: Record<EventKind, string> = {
+12    eid: '#f4ce80',            // Theme.gold
+13    fasting: '#5ccc8f',        // Theme.success
+14    sacred: '#8cb3ff',
+15    night: '#c79eff',
+16    birth: '#73dbcc',
+17    martyrdom: '#e67373',
+18    passing: '#bfbfbf',
+19    commemoration: '#f2bf73',
+20  }
+21  
+22  const monthName = (h: HijriDate) => t(HIJRI_MONTHS[h.month - 1] ?? '')
+23  const year = (n: number) => new Intl.NumberFormat(locale(), { useGrouping: false }).format(n)
+24  const fmt = (tz: string, options: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(locale(), { timeZone: tz, ...options })
+25  
+26  /** First day of the week for the browser's region, 1 = Monday … 7 = Sunday (as Calendar.current.firstWeekday). */
+27  function firstWeekday(): number {
+28    try {
+29      const l = new Intl.Locale(navigator.language) as Intl.Locale & { getWeekInfo?: () => { firstDay: number }; weekInfo?: { firstDay: number } }
+30      const info = l.getWeekInfo?.() ?? l.weekInfo
+31      if (info?.firstDay) return info.firstDay
+32    } catch {
+33      // Older browsers: guess from the region below.
+34    }
+35    const region = navigator.language.split('-')[1]?.toUpperCase() ?? ''
+36    return ['US', 'CA', 'MX', 'BR', 'JP', 'IN', 'PH', 'IL', 'SA', 'ZA', 'KR', 'TW', 'HK'].includes(region) ? 7 : 1
+37  }
+38  
+39  /** The Hijri calendar: a Gregorian month with its Hijri days and events, the chosen day, and upcoming events. */
+40  export function Calendar() {
+41    const { place, settings } = useStore()
+42    // Redrawn each minute so today and the upcoming list move on while the page stays open.
+43    const now = useNow(60_000)
+44    const [monthOffset, setMonthOffset] = useState(0)
+45    const [selected, setSelected] = useState<number | null>(null)
+46    const [showAll, setShowAll] = useState(false)
+47    if (!place) return null
+48    const tz = zoneOf(place)
+49    const offset = settings.hijriOffset
+50    const tradition = settings.tradition
+51    // The white days note is from the Sunni list (al-Ayyām al-Bīḍ); shown with the Sunni calendar.
+52    const showsWhiteDays = tradition === 'sunni'
+53  
+54    const w = wallTime(now, tz)
+55    const first = new Date(Date.UTC(w.year, w.month - 1 + monthOffset, 1))
+56    const y = first.getUTCFullYear()
+57    const m = first.getUTCMonth() + 1
+58    const dayCount = new Date(Date.UTC(y, m, 0)).getUTCDate()
+59    const noons = Array.from({ length: dayCount }, (_, i) => fromWallTime(tz, y, m, i + 1, 12))
+60    const fw = firstWeekday()
+61    // Monday-first index of the 1st (getUTCDay: 0 = Sunday).
+62    const weekday1 = (first.getUTCDay() + 6) % 7 + 1
+63    const leading = (weekday1 - fw + 7) % 7
+64    const narrow = fmt('UTC', { weekday: 'short' })
+65    // 2024-01-01 was a Monday.
+66    const symbols = Array.from({ length: 7 }, (_, i) => narrow.format(Date.UTC(2024, 0, ((fw - 1 + i) % 7) + 1)))
+67  
+68    const firstHijri = hijriDay(noons[0]!, tz, offset).hijri
+69    const lastHijri = hijriDay(noons[dayCount - 1]!, tz, offset).hijri
+70    const hijriTitle = firstHijri.month === lastHijri.month
+71      ? `${monthName(firstHijri)} ${year(firstHijri.year)}`
+72      : `${monthName(firstHijri)} – ${monthName(lastHijri)} ${year(lastHijri.year)}`
+73    const todayKey = dayKey(now, tz)
+74    const selectedKey = selected !== null ? dayKey(selected, tz) : null
+75    const items = upcoming(now, tz, offset, tradition, 380)
+76    const shown = showAll ? items : items.slice(0, 12)
+77    const longDay = fmt(tz, { weekday: 'long', day: 'numeric', month: 'long' })
+78    const shortDay = fmt(tz, { weekday: 'short', day: 'numeric', month: 'short' })
+79    const relative = (days: number) => (days === 0 ? t('Today') : days === 1 ? t('Tomorrow') : tf('in %lld days', days))
+80    const move = (by: number) => { setMonthOffset(by === 0 ? 0 : monthOffset + by); setSelected(null) }
+81  
+82    return (
+83      <section class="calendar">
+84        <h1 class="serif">{t('Hijri Calendar')}</h1>
+85        <div class="card month">
+86          <div class="month-head">
+87            <button type="button" onClick={() => move(-1)} aria-label={t('Previous')}><svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+88            <button type="button" class="title" onClick={() => move(0)}>
+89              <strong>{fmt('UTC', { month: 'long', year: 'numeric' }).format(Date.UTC(y, m - 1, 15))}</strong>
+90              <small>{hijriTitle}</small>
+91            </button>
+92            <button type="button" onClick={() => move(1)} aria-label={t('Next')}><svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
+93          </div>
+94          <div class="grid" role="grid">
+95            {symbols.map((s, i) => <span key={`w${i}`} class="weekday" aria-hidden="true">{s}</span>)}
+96            {Array.from({ length: leading }, (_, i) => <span key={`b${i}`} />)}
+97            {noons.map((noon, i) => {
+98              const { hijri } = hijriDay(noon, tz, offset)
+99              const event = eventsOn(noon, tz, offset, tradition)[0]
+100              const key = dayKey(noon, tz)
+101              const dot = event ? EVENT_COLOR[event.kind] : showsWhiteDays && isWhiteDay(hijri) ? 'rgba(255,255,255,0.5)' : 'transparent'
+102              return (
+103                <button key={key} type="button" class={`day${key === todayKey ? ' today' : ''}${key === selectedKey ? ' selected' : ''}`}
+104                  aria-pressed={key === selectedKey} aria-current={key === todayKey ? 'date' : undefined}
+105                  aria-label={`${longDay.format(noon * 1000)}, ${hijriText(noon, tz, offset, null)}${event ? `, ${t(event.title)}` : ''}`}
+106                  title={event ? t(event.title) : hijriText(noon, tz, offset, null)}
+107                  onClick={() => setSelected(noon)}>
+108                  <span class="g">{formatNumber(i + 1)}</span>
+109                  <span class={`h${hijri.day === 1 ? ' first' : ''}`}>{hijri.day === 1 ? [...monthName(hijri)].slice(0, 3).join('') : formatNumber(hijri.day)}</span>
+110                  <span class="dot" style={{ background: dot }} />
+111                </button>
+112              )
+113            })}
+114          </div>
+115        </div>
+116  
+117        <div class="calendar-cards">
+118          {selected !== null && <DayDetail noon={selected} showsWhiteDays={showsWhiteDays} longDay={longDay} />}
+119          <div class="card pad upcoming">
+120            <h2>{t('Upcoming')}</h2>
+121            <ul class="plain">
+122              {shown.map((item) => (
+123                <li key={`${item.event.title}-${item.date}`}>
+124                  <span class="dot" style={{ background: EVENT_COLOR[item.event.kind] }} />
+125                  <span class="what">
+126                    <strong>{t(item.event.title)}</strong>
+127                    {/* Disputed Shia dates: "Dates differ between sources". */}
+128                    {item.event.note && <small class="muted">{t(item.event.note)}</small>}
+129                    <small class="muted">{shortDay.format(item.date * 1000)} · {formatNumber(item.hijri.day)} {monthName(item.hijri)}</small>
+130                  </span>
+131                  <span class="away">{relative(item.daysAway)}</span>
+132                </li>
+133              ))}
+134            </ul>
+135            {items.length > 12 && <button type="button" class="link" onClick={() => setShowAll(!showAll)}>{showAll ? t('Show fewer') : t('Show all')}</button>}
+136          </div>
+137        </div>
+138        <p class="small muted note">{t('Hijri dates follow the Umm al-Qura calculation; adjust them in Settings to match local moon sighting.')}</p>
+139      </section>
+140    )
+141  }
+142  
+143  function DayDetail({ noon, showsWhiteDays, longDay }: { noon: number; showsWhiteDays: boolean; longDay: Intl.DateTimeFormat }) {
+144    const { place, settings } = useStore()
+145    if (!place) return null
+146    const tz = zoneOf(place)
+147    const { hijri } = hijriDay(noon, tz, settings.hijriOffset)
+148    const events = eventsOn(noon, tz, settings.hijriOffset, settings.tradition)
+149    const s = schedule(noon, place, settings)
+150    const prayers = s ? rows(s, settings).filter((r) => r.prayer && r.prayer !== 'sunrise' && r.date !== null) : []
+151    return (
+152      <div class="card pad day-detail" aria-live="polite">
+153        <h2>{longDay.format(noon * 1000)}</h2>
+154        <p>{hijriText(noon, tz, settings.hijriOffset, null)}</p>
+155        <p class="muted" lang="ar" dir="rtl">{arabicDigits(hijri.day)} {HIJRI_MONTHS_AR[hijri.month - 1]} {arabicDigits(hijri.year)} هـ</p>
+156        {events.map((e) => (
+157          <p key={e.title} class="event">
+158            <span class="dot" style={{ background: EVENT_COLOR[e.kind] }} />
+159            <span><strong>{t(e.title)}</strong>{e.note && <small class="muted">{t(e.note)}</small>}</span>
+160          </p>
+161        ))}
+162        {showsWhiteDays && isWhiteDay(hijri) && <p class="small white-day">{t('One of the white days (al-Ayyām al-Bīḍ), recommended for fasting')}</p>}
+163        {prayers.length > 0 && (
+164          <ul class="day-times">
+165            {prayers.map((r) => <li key={r.kind}><small class="muted">{t(r.title)}</small><bdi>{time(r.date!, tz)}</bdi></li>)}
+166          </ul>
+167        )}
+168      </div>
+169    )
+170  }
+
+
+===== src/app/AlertWatcher.tsx =====
+1  import { useEffect, useRef } from 'preact/hooks'
+2  import { dueTimes, ring } from '../alerts'
+3  import { getState } from '../store'
+4  
+5  /**
+6   * Checks the clock every few seconds while alerts are on. Hidden tabs are throttled by the browser to about once a
+7   * minute, so an alert can come up to a minute late there; that's the most a page can do without a server.
+8   */
+9  export function AlertWatcher() {
+10    const last = useRef(Date.now() / 1000)
+11    useEffect(() => {
+12      const check = () => {
+13        const now = Date.now() / 1000
+14        const { place, settings, alertSound } = getState()
+15        if (place) for (const p of dueTimes(last.current, now, place, settings)) void ring(p, place, settings, alertSound)
+16        last.current = now
+17      }
+18      const id = setInterval(check, 5000)
+19      document.addEventListener('visibilitychange', check)
+20      return () => {
+21        clearInterval(id)
+22        document.removeEventListener('visibilitychange', check)
+23      }
+24    }, [])
+25    return null
+26  }
+
+
+===== src/app/PlacePicker.tsx =====
+1  import { useEffect, useRef, useState } from 'preact/hooks'
+2  import { type City, locate, placeFromCity, searchCities } from '../places'
+3  import { t } from '../i18n'
+4  import type { Place } from '../store'
+5  
+6  export function PlacePicker({ onPick }: { onPick: (p: Place) => void }) {
+7    const [query, setQuery] = useState('')
+8    const [results, setResults] = useState<City[]>([])
+9    const [busy, setBusy] = useState(false)
+10    const [failed, setFailed] = useState(false)
+11    const seq = useRef(0)
+12  
+13    useEffect(() => {
+14      const n = ++seq.current
+15      if (!query.trim()) return setResults([])
+16      const id = setTimeout(() => {
+17        searchCities(query).then((r) => n === seq.current && setResults(r)).catch(() => n === seq.current && setResults([]))
+18      }, 150)
+19      return () => clearTimeout(id)
+20    }, [query])
+21  
+22    const useMine = async () => {
+23      setBusy(true)
+24      setFailed(false)
+25      try {
+26        onPick(await locate())
+27      } catch {
+28        setFailed(true)
+29      } finally {
+30        setBusy(false)
+31      }
+32    }
+33  
+34    return (
+35      <div class="picker">
+36        <button type="button" class="primary" onClick={useMine} disabled={busy}>{t('Use my location')}</button>
+37        {failed && <p class="muted small">{t('Choose a city instead')}</p>}
+38        <label class="search">
+39          <span class="visually-hidden">{t('Choose a city')}</span>
+40          <input type="search" placeholder={t('Choose a city')} value={query} onInput={(e) => setQuery((e.target as HTMLInputElement).value)} autocomplete="off" />
+41        </label>
+42        {results.length > 0 && (
+43          <ul class="card results">
+44            {results.map((c) => (
+45              <li key={`${c.name}|${c.latitude}|${c.longitude}`}>
+46                <button type="button" onClick={() => onPick(placeFromCity(c))}>
+47                  <strong>{c.name}</strong>
+48                  <span class="muted small">{[c.region, c.country].filter(Boolean).join(', ')}</span>
+49                </button>
+50              </li>
+51            ))}
+52          </ul>
+53        )}
+54      </div>
+55    )
+56  }
+
+
+===== src/app/Qibla.tsx =====
+1  import { useEffect, useState } from 'preact/hooks'
+2  import { cardinal, qiblaBearing, qiblaDistanceKm } from '../core/calculator'
+3  import { formatNumber, t, tf } from '../i18n'
+4  import { useStore } from '../store'
+5  
+6  /** Compass heading from the device's orientation sensor, where it has one (phones, some tablets). */
+7  function useHeading(): number | null {
+8    const [heading, setHeading] = useState<number | null>(null)
+9    useEffect(() => {
+10      const onAbsolute = (e: DeviceOrientationEvent) => {
+11        if (e.alpha !== null) setHeading((360 - e.alpha) % 360)
+12      }
+13      const onWebkit = (e: DeviceOrientationEvent & { webkitCompassHeading?: number }) => {
+14        if (typeof e.webkitCompassHeading === 'number') setHeading(e.webkitCompassHeading)
+15      }
+16      window.addEventListener('deviceorientationabsolute' as 'deviceorientation', onAbsolute)
+17      window.addEventListener('deviceorientation', onWebkit)
+18      return () => {
+19        window.removeEventListener('deviceorientationabsolute' as 'deviceorientation', onAbsolute)
+20        window.removeEventListener('deviceorientation', onWebkit)
+21      }
+22    }, [])
+23    return heading
+24  }
+25  
+26  export function Qibla() {
+27    const { place, settings } = useStore()
+28    const heading = useHeading()
+29    if (!place) return null
+30    const bearing = qiblaBearing(place, settings.qiblaMethod)
+31    const km = qiblaDistanceKm(place)
+32    const dial = heading === null ? 0 : -heading
+33    const facing = heading !== null && Math.abs(((bearing - heading + 540) % 360) - 180) < 3
+34  
+35    return (
+36      <section class="qibla">
+37        <header class="veil">
+38          <h1 class="serif">{t('Qibla')}</h1>
+39          <p class="ar" lang="ar" dir="rtl">القبلة</p>
+40          <p class="muted">{place.name || t('Current location')}</p>
+41        </header>
+42        <div class={`dial${facing ? ' facing' : ''}`} aria-hidden="true">
+43          <svg viewBox="-110 -110 220 220" style={{ transform: `rotate(${dial}deg)` }}>
+44            <circle r="100" class="ring" />
+45            {Array.from({ length: 72 }, (_, i) => (
+46              <line key={i} x1="0" y1={-100} x2="0" y2={i % 18 === 0 ? -86 : i % 2 === 0 ? -93 : -96} transform={`rotate(${i * 5})`} class="tick" />
+47            ))}
+48            <text y="-70" class="north">{t('N')}</text>
+49            <g transform={`rotate(${bearing})`}>
+50              <line x1="0" y1="10" x2="0" y2="-78" class="needle" />
+51              <path d="M0,-92 l-9,16 h18 z" class="needle-head" />
+52              <rect x="-7" y="-106" width="14" height="14" rx="2" class="kaaba" />
+53            </g>
+54            <circle r="5" class="hub" />
+55          </svg>
+56        </div>
+57        <div class="card info">
+58        <p class="bearing">{tf('%.1f° from true north (%@)', bearing, t(cardinal(bearing)))}</p>
+59        <p class="muted">{tf('%@ km to Makkah', formatNumber(Math.round(km)))}</p>
+60        {heading === null ? (
+61          <p class="muted small">{tf('This device has no compass. Face %lld° from north.', Math.round(bearing))}</p>
+62        ) : facing ? (
+63          <p class="ok">{t('You are facing the Qibla')}</p>
+64        ) : (
+65          <p class="muted small">{t('Directions come from the compass; keep away from metal and magnets.')}</p>
+66        )}
+67        </div>
+68      </section>
+69    )
+70  }
+
