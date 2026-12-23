@@ -1,6 +1,23 @@
 // A value kept in this browser (localStorage) and shared by every open Urooj tab and window. Each write starts from
 // what is stored now, so a tab left open in the background never puts back its older copy.
 
+// Keys whose last change the browser refused to save (storage full, or turned off as in some private windows).
+const unsaved = new Set<string>()
+const unsavedListeners = new Set<() => void>()
+const mark = (key: string, refused: boolean) => {
+  if (unsaved.has(key) === refused) return
+  if (refused) unsaved.add(key)
+  else unsaved.delete(key)
+  unsavedListeners.forEach((f) => f())
+}
+
+/** True while a change lives only in this window and would be lost when it closes. */
+export const hasUnsaved = () => unsaved.size > 0
+export const onUnsaved = (f: () => void): (() => void) => {
+  unsavedListeners.add(f)
+  return () => void unsavedListeners.delete(f)
+}
+
 export class Stored<T> {
   value: T
   private raw: string | null = null
@@ -49,8 +66,10 @@ export class Stored<T> {
       const raw = JSON.stringify(this.value)
       localStorage.setItem(this.key, raw)
       this.raw = raw
+      mark(this.key, false)
     } catch {
-      // Private windows can refuse storage; the change still shows for this visit.
+      // The change still shows for this visit; the app says that it won't last.
+      mark(this.key, true)
     }
     this.listeners.forEach((f) => f())
   }

@@ -93,3 +93,20 @@ describe('damaged storage', () => {
     expect(getState().settings).toMatchObject({ hijriOffset: 2, adjustments: { isha: 60, fajr: 2 } })
   })
 })
+
+describe('a browser that refuses to save', () => {
+  it('says so until a later change is saved', async () => {
+    const tracker = await tab(() => import('../src/tracker'))
+    const { hasUnsaved, onUnsaved } = await import('../src/stored')
+    let told = 0
+    onUnsaved(() => told++)
+    vi.stubGlobal('localStorage', { getItem: () => null, setItem: () => { throw new Error('QuotaExceededError') } })
+    tracker.setStatus('onTime', '2026-12-22', 'fajr')
+    tracker.setStatus('late', '2026-12-22', 'dhuhr')
+    expect([hasUnsaved(), told, tracker.status('2026-12-22', 'fajr')]).toEqual([true, 1, 'onTime'])
+    vi.stubGlobal('localStorage', { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, v) })
+    tracker.setStatus('onTime', '2026-12-22', 'asr')
+    expect([hasUnsaved(), told]).toEqual([false, 2])
+    expect(store.get('urooj.web.prayers')).toContain('late')
+  })
+})
