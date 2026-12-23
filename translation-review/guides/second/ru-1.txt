@@ -1,0 +1,80 @@
+#ru1
+EN: view: Its 5th-session resolution (1402 AH, as reported by Alukah) estimates the times by the nearest places with a distinct day and night within 24 hours. Its 9th-session resolution sets all the times above 66° by proportion to their times at latitude 45°.
+OLD: Его решение 9-й сессии устанавливает всё время намазов выше 66° пропорционально их времени на широте 45°.
+NEW: Его решение 9-й сессии устанавливает время всех намазов выше 66° пропорционально их времени на широте 45°.
+
+#ru2
+EN: view: The start and end of Ramadan and the daily times of starting and breaking the fast are set by the nearest land where night and day are distinct, so that each day totals 24 hours.
+OLD: Начало и конец Рамадана, а также ежедневное время начала и прерывания поста устанавливаются по ближайшей стране, где ночь и день различимы, так чтобы каждые сутки составляли 24 часа.
+NEW: Начало и конец Рамадана, а также ежедневное время начала поста и разговения устанавливаются по ближайшей стране, где ночь и день различимы, так чтобы каждые сутки составляли 24 часа.
+
+#ru3
+EN: differences: With the Moonsighting Committee method, the library ignores this setting and uses that method's own seasonal adjustment;
+OLD: С методом Moonsighting Committee библиотека игнорирует эту настройку и использует собственную сезонную поправку этого метода;
+NEW: С методом «Комитет по наблюдению за Луной» библиотека игнорирует эту настройку и использует собственную сезонную поправку этого метода;
+
+#ru4
+EN: view: She prays that prayer and the one joined to it: Dhuhr and Asr if she is clean before sunset, Maghrib and Isha if before dawn, and Fajr if before sunrise. A report from Malik makes the earlier prayer owed only if enough time is left for five rakʿahs.
+OLD: Она совершает этот намаз и тот, который можно объединить с ним: Зухр и Аср, если очистилась до заката, Магриб и Иша, если до рассвета, и Фаджр, если до восхода солнца. Согласно одному сообщению от Малика, предыдущий намаз обязателен, только если остаётся время на пять ракатов.
+NEW: Она совершает этот намаз и тот, который можно объединить с ним: Зухр и Аср, если очистилась до заката, Магриб и Ишу, если до рассвета, и Фаджр, если до восхода солнца. Согласно одному сообщению от Малика, предыдущий намаз обязателен, только если остаётся время на пять ракаатов.
+
+#ru5
+EN: view: She prays Dhuhr and Asr if she is clean before sunset, Maghrib and Isha if before dawn, and Fajr if before sunrise (Fatawa al-Lajnah al-Daʾimah 6/161).
+OLD: Она совершает Зухр и Аср, если очистилась до заката, Магриб и Иша, если до рассвета, и Фаджр, если до восхода солнца (Фатава аль-Ляджна ад-Даима 6/161).
+NEW: Она совершает Зухр и Аср, если очистилась до заката, Магриб и Ишу, если до рассвета, и Фаджр, если до восхода солнца (Фатава аль-Ляджна ад-Даима 6/161).
+
+#ru6
+EN: view: Owed if enough time for one rakʿah had passed before the period started;
+OLD: Намаз необходимо восполнить, если до начала месячных прошло достаточно времени для совершения одного раката;
+NEW: Намаз необходимо восполнить, если до начала месячных прошло достаточно времени для совершения одного ракаата;
+
+#ru7
+EN: view: Owed if she caught as much of the prayer's time as it takes to say the opening takbir (al-Buhuti, Kashshaf al-Qinaʿ 1/260).
+OLD: Намаз необходимо восполнить, если с начала его времени до наступления месячных прошло столько времени, сколько требуется для произнесения вступительного такбира (аль-Бухути, Кашшаф аль-кина 1/260).
+NEW: Намаз необходимо восполнить, если с начала его времени до наступления месячных прошло столько времени, сколько требуется для произнесения открывающего такбира (аль-Бухути, Кашшаф аль-кина 1/260).
+
+#ru8
+EN: view: Owed if enough time remains for ghusl, getting dressed and the opening takbir.
+OLD: Намаз необходимо совершить, если остаётся достаточно времени для полного омовения (гусля), одевания и произнесения вступительного такбира.
+NEW: Намаз необходимо совершить, если остаётся достаточно времени для полного омовения (гусля), одевания и произнесения открывающего такбира.
+
+#ru9
+EN: differences: IslamQA also names al-Albani among those who hold that such a prayer is not made up.
+OLD: IslamQA также называет аль-Албани среди тех, кто считает, что такой намаз не восполняется.
+NEW: IslamQA также называет аль-Альбани среди тех, кто считает, что такой намаз не восполняется.
+
+#ru10
+EN: title: "Pray as you have seen me pray"
+OLD: «Молитесь так, как вы видели, как молюсь я»
+NEW: «Молитесь так, как на ваших глазах молюсь я»
+
+#ru11
+EN: summary: When sending a group of young companions home to teach their families, the Prophet ﷺ told them to pray as they had seen him praying.
+OLD: Отправляя группу молодых сподвижников домой, чтобы они обучали свои семьи, Пророк ﷺ велел им молиться так, как они видели, как молится он.
+NEW: Отправляя группу молодых сподвижников домой, чтобы они обучали свои семьи, Пророк ﷺ велел им молиться так, как он молился на их глазах.
+
+#ru12
+EN: summary: A traveller who prays behind an imam praying in full completes the prayer with him;
+OLD: Путник, который молится за имамом, совершающим намаз полностью, завершает намаз вместе с ним;
+NEW: Путник, который молится за имамом, совершающим намаз полностью, совершает его вместе с ним полностью;
+
+#ru13
+EN: summary: Most schools set a minimum distance, given in classical measures such as days of travel, mail-stages (burud), farsakh and miles.
+OLD: Большинство мазхабов устанавливают минимальное расстояние, выраженное в классических мерах: днях пути, почтовых перегонах (бурд), фарсахах и милях.
+NEW: Большинство мазхабов устанавливают минимальное расстояние, выраженное в классических мерах: днях пути, почтовых перегонах (баридах), фарсахах и милях.
+
+#ru14
+EN: view: Four mail-stages (burud), which is forty-eight miles.
+OLD: Четыре почтовых перегона (бурд), то есть сорок восемь миль.
+NEW: Четыре почтовых перегона (барида), то есть сорок восемь миль.
+
+#ru15
+EN: view: The position attributed to Imam Malik himself is that he need neither pray nor make the prayer up.
+OLD: Мнение, приписываемое самому имаму Малику, состоит в том, что он не должен ни молиться, ни восполнять намаз.
+NEW: Мнение, приписываемое самому имаму Малику, состоит в том, что он не обязан ни молиться, ни восполнять намаз.
+
+#ru16
+EN: Ibn ʿUthaymin allowed a wall built of stone or mud brick, and a painted wall or a bed only if there is dust on it;
+OLD: Ибн Усаймин разрешал стену, построенную из камня или глиняного кирпича, а окрашенную стену или кровать — только если на них есть пыль;
+NEW: Ибн Усаймин разрешал стену, построенную из камня или кирпича-сырца, а окрашенную стену или кровать — только если на них есть пыль;
+

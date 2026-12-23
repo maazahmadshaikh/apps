@@ -1,0 +1,75 @@
+#bn1
+EN: Its 9th-session resolution sets all the times above 66° by proportion to their times at latitude 45°.
+OLD: এর ৯ম অধিবেশনের সিদ্ধান্ত ৬৬°-এর ওপরে সব সময় ৪৫° অক্ষাংশে সেগুলোর সময়ের অনুপাতে নির্ধারণ করে।
+NEW: এর ৯ম অধিবেশনের সিদ্ধান্ত ৬৬°-এর ওপরে সব নামাজের সময় ৪৫° অক্ষাংশে সেগুলোর সময়ের অনুপাতে নির্ধারণ করে।
+
+#bn2
+EN: view: Fatwa no. 2347 estimates by Makkah, which it calls the mother of towns, and regards estimating by the nearest moderate country as very unstable in practice.
+OLD: ২৩৪৭ নং ফতোয়া মক্কার ভিত্তিতে অনুমান করে, যাকে এটি ‘জনপদসমূহের জননী’ (উম্মুল কুরা) বলে অভিহিত করে, এবং নিকটতম মাঝারি আবহাওয়ার দেশের ভিত্তিতে অনুমান করাকে বাস্তবে খুবই অস্থিতিশীল মনে করে।
+NEW: ২৩৪৭ নং ফতোয়া মক্কার ভিত্তিতে অনুমান করে, যাকে এটি ‘জনপদসমূহের জননী’ (উম্মুল কুরা) বলে অভিহিত করে, এবং নিকটতম নাতিশীতোষ্ণ দেশের ভিত্তিতে অনুমান করাকে বাস্তবে খুবই অস্থিতিশীল মনে করে।
+
+#bn3
+EN: Several bodies have issued more than one resolution over the years, and these are given as reported by the sources linked.
+OLD: কয়েকটি সংস্থা বছরের পর বছর একাধিক সিদ্ধান্ত দিয়েছে, এবং সংযুক্ত সূত্রগুলো যেভাবে বর্ণনা করেছে, সেভাবেই এগুলো দেওয়া হয়েছে।
+NEW: কয়েকটি সংস্থা বিভিন্ন বছরে একাধিক সিদ্ধান্ত দিয়েছে, এবং সংযুক্ত সূত্রগুলো যেভাবে বর্ণনা করেছে, সেভাবেই এগুলো দেওয়া হয়েছে।
+
+#bn4
+EN: Dar al-Ifta al-Misriyyah gives this as the Hanafi view and the one it chooses for fatwa.
+OLD: দারুল ইফতা আল-মিসরিয়া একে হানাফি মত বলে উল্লেখ করে এবং ফতোয়ার জন্য এটিই গ্রহণ করে।
+NEW: দারুল ইফতা আল-মিসরিয়্যাহ একে হানাফি মত বলে উল্লেখ করে এবং ফতোয়ার জন্য এটিই গ্রহণ করে।
+
+#bn5
+EN: Islamweb adds that Ibn Taymiyyah held the same.
+OLD: ইসলামওয়েব আরও উল্লেখ করে যে ইবনে তাইমিয়ারও একই মত ছিল।
+NEW: IslamWeb আরও উল্লেখ করে যে ইবনে তাইমিয়ারও একই মত ছিল।
+
+#bn6
+EN: SeekersGuidance notes that the four schools agree on this and that al-Nawawi recorded a consensus on it, which Ibn Hazm went against.
+OLD: SeekersGuidance উল্লেখ করে যে চার মাজহাব এ বিষয়ে একমত এবং ইমাম নববী এ বিষয়ে ইজমা বর্ণনা করেছেন, যার বিরোধিতা করেছেন ইবনে হাজম।
+NEW: SeekersGuidance উল্লেখ করে যে চার মাজহাব এ বিষয়ে একমত এবং ইমাম নববি এ বিষয়ে ইজমা বর্ণনা করেছেন, যার বিরোধিতা করেছেন ইবনে হাজম।
+
+#bn7
+EN: 34).
+OLD: 34)।
+NEW: ৩৪)।
+
+#bn8
+EN: view: The stronger view is that it is not made up, because an act of worship with a set time, delayed without excuse until that time has ended, is not accepted (Majmuʿ Fatawa, vol. 19, question 45).
+OLD: অধিক শক্তিশালী মত হলো এর কাজা নেই, কারণ নির্দিষ্ট সময়ের কোনো ইবাদত বিনা ওজরে এত দেরিতে করা হলে যে তার নির্ধারিত সময় পার হয়ে যায়, তা কবুল হয় না (মাজমু আল-ফাতাওয়া, খণ্ড 19, প্রশ্ন 45)।
+NEW: অধিক শক্তিশালী মত হলো এর কাজা নেই, কারণ নির্দিষ্ট সময়ের কোনো ইবাদত বিনা ওজরে এত দেরিতে করা হলে যে তার নির্ধারিত সময় পার হয়ে যায়, তা কবুল হয় না (মাজমু আল-ফাতাওয়া, খণ্ড ১৯, প্রশ্ন ৪৫)।
+
+#bn9
+EN: view: Owed if she caught as much of the prayer's time as it takes to say the opening takbir (al-Buhuti, Kashshaf al-Qinaʿ 1/260).
+OLD: নামাজের সময়ের মধ্যে তাকবিরে তাহরিমা বলার পরিমাণ সময় পেয়ে থাকলে কাজা আবশ্যক (আল-বুহুতি, কাশশাফ আল-কিনা 1/260)।
+NEW: নামাজের সময়ের মধ্যে তাকবিরে তাহরিমা বলার পরিমাণ সময় পেয়ে থাকলে কাজা আবশ্যক (আল-বুহুতি, কাশশাফ আল-কিনা ১/২৬০)।
+
+#bn10
+EN: view: Owed only if the period started when too little of the prayer's time was left to pray it (Majmuʿ al-Fatawa 21/101–102).
+OLD: কেবল তখনই কাজা আবশ্যক, যখন নামাজের সময় এত কম বাকি থাকতে ঋতুস্রাব শুরু হয় যে নামাজটি পড়া সম্ভব ছিল না (মাজমু আল-ফাতাওয়া 21/101–102)।
+NEW: কেবল তখনই কাজা আবশ্যক, যখন নামাজের সময় এত কম বাকি থাকতে ঋতুস্রাব শুরু হয় যে নামাজটি পড়া সম্ভব ছিল না (মাজমু আল-ফাতাওয়া ২১/১০১–১০২)।
+
+#bn11
+EN: In al-Sharh al-Mumtiʿ (2/131) he calls the case for not making it up very strong, and making it up the more prudent course.
+OLD: আশ-শারহুল মুমতি (2/131)-তে তিনি কাজা না করার দলিলকে খুব শক্তিশালী বলেছেন, আর কাজা করাকে বেশি সতর্কতাপূর্ণ পথ বলেছেন।
+NEW: আশ-শারহুল মুমতি (২/১৩১)-তে তিনি কাজা না করার দলিলকে খুব শক্তিশালী বলেছেন, আর কাজা করাকে বেশি সতর্কতাপূর্ণ পথ বলেছেন।
+
+#bn12
+EN: view: She prays Dhuhr and Asr if she is clean before sunset, Maghrib and Isha if before dawn, and Fajr if before sunrise (Fatawa al-Lajnah al-Daʾimah 6/161).
+OLD: সূর্যাস্তের আগে পবিত্র হলে সে যোহর ও আসর পড়বে, সুবহে সাদিকের আগে পবিত্র হলে মাগরিব ও এশা, আর সূর্যোদয়ের আগে পবিত্র হলে ফজর (ফাতাওয়া আল-লাজনা আদ-দাইমা 6/161)।
+NEW: সূর্যাস্তের আগে পবিত্র হলে সে যোহর ও আসর পড়বে, সুবহে সাদিকের আগে পবিত্র হলে মাগরিব ও এশা, আর সূর্যোদয়ের আগে পবিত্র হলে ফজর (ফাতাওয়া আল-লাজনা আদ-দাইমা ৬/১৬১)।
+
+#bn13
+EN: an airport inside the city limits does not yet count.
+OLD: শহরের সীমার ভেতরে অবস্থিত বিমানবন্দর এখনো এর মধ্যে গণ্য হয় না।
+NEW: শহরের সীমার ভেতরে অবস্থিত বিমানবন্দরে থাকা অবস্থায়ও কসর শুরু হয় না।
+
+#bn14
+EN: If the flow will stop long enough to purify and pray within the time, one waits for that.
+OLD: যদি প্রবাহ এতটা সময় বন্ধ থাকবে যে সময়ের মধ্যে পবিত্র হয়ে নামাজ পড়া যায়, তবে সেই সময়ের জন্য অপেক্ষা করতে হবে।
+NEW: যদি প্রবাহ এতটা সময় বন্ধ থাকে যে নামাজের সময়ের মধ্যে পবিত্র হয়ে নামাজ পড়া যায়, তবে সেই সময়ের জন্য অপেক্ষা করতে হবে।
+
+#bn15
+EN: meaning: I testify that there is no god but Allah and that Muhammad is the servant of Allah and His Messenger.
+OLD: আমি সাক্ষ্য দিচ্ছি যে আল্লাহ ছাড়া কোনো ইলাহ নেই এবং মুহাম্মাদ আল্লাহর বান্দা ও তাঁর রাসুল।
+NEW: আমি সাক্ষ্য দিচ্ছি যে আল্লাহ ছাড়া কোনো ইলাহ নেই এবং মুহাম্মাদ আল্লাহর বান্দা ও তাঁর রাসূল।
+

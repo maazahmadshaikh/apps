@@ -1,0 +1,65 @@
+#id1
+EN: He is the All-Hearing, the All-Knowing.
+OLD: Dialah Yang Mahamendengar lagi Mahamengetahui.
+NEW: Dialah Yang Maha Mendengar lagi Maha Mengetahui.
+
+#id2
+EN: You are the Forgiving, the Merciful.
+OLD: Engkaulah Yang Mahapengampun lagi Mahapenyayang.
+NEW: Engkaulah Yang Maha Pengampun lagi Maha Penyayang.
+
+#id3
+EN: You are Praiseworthy and Glorious. O Allah, bless Muhammad and his family as You blessed Ibrahim and his family; You are Praiseworthy and Glorious.
+OLD: Engkau Mahaterpuji lagi Mahamulia. Engkau Mahaterpuji lagi Mahamulia.
+NEW: Engkau Maha Terpuji lagi Mahamulia. Engkau Maha Terpuji lagi Mahamulia.
+
+#id4
+EN: view: Owed if she caught as much of the prayer's time as it takes to say the opening takbir (al-Buhuti, Kashshaf al-Qinaʿ 1/260).
+OLD: Wajib diqada jika sebelum haid datang telah berlalu waktu yang cukup sejak masuknya waktu salat untuk mengucapkan takbiratul ihram (al-Buhuti, Kasysyaf al-Qina' 1/260).
+NEW: Wajib diqada jika sebelum haid datang telah berlalu waktu yang cukup sejak masuknya waktu salat untuk mengucapkan takbiratulihram (al-Buhuti, Kasysyaf al-Qina' 1/260).
+
+#id5
+EN: view: Owed if enough time remains for ghusl, getting dressed and the opening takbir.
+OLD: Wajib dikerjakan jika waktu yang tersisa cukup untuk mandi wajib, berpakaian, dan mengucapkan takbiratul ihram.
+NEW: Wajib dikerjakan jika waktu yang tersisa cukup untuk mandi wajib, berpakaian, dan mengucapkan takbiratulihram.
+
+#id6
+EN: summary: Saying this a hundred times in a day earns the reward of freeing ten slaves, a hundred good deeds recorded, a hundred misdeeds erased, and protection from Satan for the rest of that day until evening.
+OLD: Mengucapkannya seratus kali dalam sehari mendatangkan pahala seperti memerdekakan sepuluh budak, dicatat seratus kebaikan, dihapus seratus keburukan, dan perlindungan dari setan sepanjang sisa hari itu hingga petang.
+NEW: Mengucapkannya seratus kali dalam sehari mendatangkan pahala seperti memerdekakan sepuluh budak, pencatatan seratus kebaikan, penghapusan seratus keburukan, dan perlindungan dari setan sepanjang sisa hari itu hingga petang.
+
+#id7
+EN: when: During the day (commonly in the morning)
+OLD: Pada siang hari (umumnya pagi hari)
+NEW: Sepanjang hari (umumnya pagi hari)
+
+#id8
+EN: Dar al-Ifta al-Misriyyah gives this as the Hanafi view and the one it chooses for fatwa.
+OLD: Dar al-Ifta al-Misriyyah menyatakan bahwa ini adalah pendapat mazhab Hanafi sekaligus pendapat yang dipilihnya dalam menetapkan fatwa.
+NEW: Darul Ifta Mesir menyatakan bahwa ini adalah pendapat mazhab Hanafi sekaligus pendapat yang dipilihnya dalam menetapkan fatwa.
+
+#id9
+EN: view: In a 2011 article series, Dr Yasir Qadhi judged the strongest view to be that a traveller is one who customarily understands his situation to be travel, noting that the Prophet ﷺ did not specify any distance and that a trip of 80 km can be more like a picnic than a journey. In lectures in 2020 he said that travel is a state of mind set by custom, culture and what a reasonable person would call travel, so that someone who flies to work and back every day is not a traveller while someone making the same trip once may be. He also wrote that following one of the fixed figures of the classical schools should be encouraged and not looked down upon, and, discussing his own example of a 30-minute flight to a business meeting with a return home the same day, said he had not yet reached a decisive opinion on a long journey made in a short time.
+OLD: Dalam ceramah-ceramah pada 2020, ia mengatakan bahwa bepergian adalah suatu keadaan pikiran yang ditentukan oleh kebiasaan, budaya, dan apa yang oleh orang yang berakal sehat disebut bepergian, sehingga orang yang setiap hari terbang ke tempat kerja lalu pulang bukanlah musafir, sedangkan orang yang menempuh perjalanan yang sama sekali saja bisa jadi musafir.
+NEW: Dalam ceramah-ceramah pada 2020, ia mengatakan bahwa bepergian adalah suatu keadaan pikiran yang ditentukan oleh kebiasaan, budaya, dan apa yang oleh orang yang berakal sehat disebut bepergian, sehingga orang yang setiap hari terbang ke tempat kerja lalu pulang bukanlah musafir, sedangkan orang yang menempuh perjalanan yang sama hanya satu kali bisa jadi musafir.
+
+#id10
+EN: summary: A patient who can use water performs wudu, with help if needed;
+OLD: Pasien yang dapat menggunakan air berwudu, dengan bantuan jika perlu;
+NEW: Jika pasien dapat menggunakan air, ia berwudu, dengan bantuan jika perlu;
+
+#id11
+EN: view: A bedridden person who cannot use water performs tayammum;
+OLD: Orang yang terbaring di tempat tidur dan tidak dapat menggunakan air bertayamum;
+NEW: Jika orang yang terbaring di tempat tidur tidak dapat menggunakan air, ia bertayamum;
+
+#id12
+EN: view: A sick person who cannot find anyone to bring him water performs tayammum;
+OLD: Orang sakit yang tidak menemukan siapa pun yang dapat membawakan air untuknya bertayamum;
+NEW: Jika orang sakit tidak menemukan siapa pun yang dapat membawakan air untuknya, ia bertayamum;
+
+#id13
+EN: view: Someone who fears that using water, or searching for it, will make him miss the prayer's time performs tayammum, because praying in time takes precedence.
+OLD: Orang yang khawatir bahwa menggunakan air, atau mencarinya, akan membuatnya tertinggal waktu salat bertayamum, karena salat tepat waktu lebih didahulukan.
+NEW: Jika seseorang khawatir bahwa menggunakan air, atau mencarinya, akan membuatnya tertinggal waktu salat, ia bertayamum, karena salat tepat waktu lebih didahulukan.
+

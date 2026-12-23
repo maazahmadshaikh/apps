@@ -1,0 +1,35 @@
+#ar1
+EN: summary: Imam al-Bāqir (ʿa) said he knew of no fixed tasbīḥ except the tasbīḥ of Fāṭimah (ʿa) and saying this ten times after the morning prayer, and that beyond these one may glorify Allah as much as one wishes.
+OLD: قال الإمام الباقر (ع) إنه لا يعلم تسبيحًا مؤقّتًا إلا تسبيح فاطمة (عليها السلام) وقول هذا عشر مرات بعد صلاة الصبح، وإن ما وراء ذلك يسبّح الله فيه المرء ما شاء.
+NEW: قال الإمام الباقر (ع) إنه لا يعلم تسبيحًا محدّدًا إلا تسبيح فاطمة (عليها السلام) وقول هذا عشر مرات بعد صلاة الصبح، وإن ما وراء ذلك يسبّح الله فيه المرء ما شاء.
+
+#ar2
+EN: when: For example on a plane, in hospital or outdoors without a turbah
+OLD: مثلًا في الطائرة أو المستشفى أو في الخارج من دون تربة
+NEW: مثلًا في الطائرة أو المستشفى أو في الهواء الطلق من دون تربة
+
+#ar3
+EN: not intending, before covering the distance, to stop in one's home town or to stay ten days somewhere;
+OLD: وألّا ينوي، قبل قطع المسافة، المرور بوطنه أو الإقامة عشرة أيام في مكان؛
+NEW: وألّا ينوي، قبل قطع المسافة، النزول في وطنه أو الإقامة عشرة أيام في مكان؛
+
+#ar4
+EN: summary: Soil, a clod of earth, pebbles and stone are valid, as are gypsum, limestone and a mud wall;
+OLD: يصحّ التيمم بالتراب والمدر والحصى والحجر، وكذلك بالجصّ والنورة والجدار الطيني؛
+NEW: يصحّ التيمم بالتراب والمدر والحصى والحجر، وكذلك بحجر الجصّ وحجر الكلس والجدار الطيني؛
+
+#ar5
+EN: intro: How the traveller's prayer works on Friday, and when a traveller and a resident pray together.
+OLD: كيف تكون صلاة المسافر يوم الجمعة، ومتى يصلي المسافر والمقيم معًا.
+NEW: كيف تكون صلاة المسافر يوم الجمعة، وكيف تكون حين يصلي المسافر والمقيم معًا.
+
+#ar6
+EN: The one they mark as preferred (al-mukhtar) is to pray the regular sunnahs when safe and settled at a stop and to leave them when on the move or in fear;
+OLD: والقول الذي تنصّ على أنه المختار أن يصلي المسافر السنن الرواتب إذا كان في حال أمن وقرار في منزل، ويتركها إذا كان سائرًا أو خائفًا؛
+NEW: والقول الذي تنصّ على أنه المختار أن يصلي المسافر السنن الرواتب إذا كان في حال أمن وقرار في موضع نزوله، ويتركها إذا كان سائرًا أو خائفًا؛
+
+#ar7
+EN: view: One strike, for the face and the hands to the wrists, is obligatory; the second strike and wiping to the elbows are sunnah. In the well-known position, someone who wiped only to the wrists repeats the prayer if still within its time.
+OLD: الضربة الواحدة، للوجه واليدين إلى الكوعين، فرض؛ وفي المشهور، من اقتصر في المسح على الكوعين أعاد الصلاة ما دام في وقتها.
+NEW: الضربة الواحدة، للوجه واليدين إلى الرسغين، فرض؛ وفي المشهور، من اقتصر في المسح على اليدين إلى الرسغين أعاد الصلاة ما دام في وقتها.
+

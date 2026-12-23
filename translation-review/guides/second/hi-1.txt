@@ -1,0 +1,80 @@
+#hi1
+EN: It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
+OLD: इसके बजाय यह सूरज निकलने और डूबने वाले सबसे क़रीबी दिन के वक़्त भी दिखा सकता है, या कोई वक़्त नहीं दिखा सकता, और उस सूरत में कोई दूसरा टाइमटेबल ज़रूरी होता है।
+NEW: इसके बजाय यह सूरज निकलने और डूबने वाले सबसे क़रीबी दिन के वक़्त दिखा सकता है, या इसे कोई भी वक़्त न दिखाने पर सेट किया जा सकता है, और उस सूरत में कोई दूसरा टाइमटेबल ज़रूरी होता है।
+
+#hi2
+EN: summary: Where dawn and sunset both occur, the councils cited here hold that the fast runs from local dawn to local sunset, however long.
+OLD: जहाँ सुबह-ए-सादिक़ और सूरज डूबना दोनों होते हों, वहाँ यहाँ जिन कौंसिलों का हवाला है उनकी राय है कि रोज़ा स्थानीय सुबह-ए-सादिक़ से स्थानीय सूरज डूबने तक होता है, चाहे कितना ही लंबा हो।
+NEW: यहाँ जिन कौंसिलों का हवाला है, उनकी राय है कि जहाँ सुबह-ए-सादिक़ और सूरज डूबना दोनों होते हों, वहाँ रोज़ा स्थानीय सुबह-ए-सादिक़ से स्थानीय सूरज डूबने तक होता है, चाहे कितना ही लंबा हो।
+
+#hi3
+EN: summary: Where there is no sunset or no sunrise within 24 hours, the bodies cited here do not follow the sun alone, and they differ on what replaces it.
+OLD: जहाँ 24 घंटे के अंदर सूरज न डूबे या न निकले, वहाँ यहाँ जिन इदारों का हवाला है वे सिर्फ़ सूरज पर नहीं चलते, और इसमें इख़्तिलाफ़ रखते हैं कि उसकी जगह किस चीज़ को लिया जाए।
+NEW: यहाँ जिन इदारों का हवाला है, वे उन जगहों के लिए जहाँ 24 घंटे के अंदर सूरज न डूबे या न निकले, सिर्फ़ सूरज पर नहीं चलते, और इसमें इख़्तिलाफ़ रखते हैं कि उसकी जगह किस चीज़ को लिया जाए।
+
+#hi4
+EN: summary: Where the sun is up for only ten minutes, his office answered that there is still a zawal: Dhuhr is prayed at the midpoint between sunrise and sunset, and if there is not time for both prayers before sunset even at their shortest, Asr is prayed after Dhuhr with the intention of qurba mutlaqa (seeking nearness to Allah, without specifying whether the prayer is on time or made up).
+OLD: जहाँ सूरज सिर्फ़ दस मिनट के लिए ऊपर रहे, उनके दफ़्तर ने जवाब दिया कि वहाँ भी ज़वाल होता है: ज़ुहर सूरज निकलने और डूबने के बीच के वक़्त पर पढ़ी जाए, और अगर सूरज डूबने से पहले दोनों नमाज़ों के लिए, उन्हें सबसे मुख़्तसर पढ़कर भी, वक़्त न हो, तो ज़ुहर के बाद अस्र क़ुरबत-ए-मुतलक़ा (अल्लाह की क़ुरबत की नीयत, यह तय किए बग़ैर कि नमाज़ अदा है या क़ज़ा) की नीयत से पढ़ी जाए।
+NEW: जहाँ सूरज सिर्फ़ दस मिनट के लिए ऊपर रहे, उनके दफ़्तर ने जवाब दिया कि वहाँ भी ज़वाल होता है: ज़ुहर सूरज निकलने और डूबने के ठीक बीच के वक़्त पर पढ़ी जाए, और अगर सूरज डूबने से पहले दोनों नमाज़ों के लिए, उन्हें सबसे मुख़्तसर पढ़कर भी, वक़्त न हो, तो ज़ुहर के बाद अस्र क़ुरबत-ए-मुतलक़ा (अल्लाह की क़ुरबत की नीयत, यह तय किए बग़ैर कि नमाज़ अदा है या क़ज़ा) की नीयत से पढ़ी जाए।
+
+#hi5
+EN: adds that if the light stays the same from sunset until sunrise, the precaution is to take the middle point as the start of Fajr.
+OLD: यह इज़ाफ़ा करता है कि अगर रोशनी सूरज डूबने से निकलने तक एक जैसी रहे, तो एहतियात यह है कि बीच के वक़्त को फ़ज्र की शुरुआत माना जाए।
+NEW: यह इज़ाफ़ा करता है कि अगर रोशनी सूरज डूबने से निकलने तक एक जैसी रहे, तो एहतियात यह है कि दोनों के ठीक बीच के वक़्त को फ़ज्र की शुरुआत माना जाए।
+
+#hi6
+EN: Its English answer to the same question (25374) says instead that the precaution is to take the middle point as the start of the fast.
+OLD: उसी सवाल पर उसका अंग्रेज़ी जवाब (25374) इसके बजाय कहता है कि एहतियात यह है कि बीच के वक़्त को रोज़े की शुरुआत माना जाए।
+NEW: उसी सवाल पर उसका अंग्रेज़ी जवाब (25374) इसके बजाय कहता है कि एहतियात यह है कि सूरज डूबने और निकलने के ठीक बीच के वक़्त को रोज़े की शुरुआत माना जाए।
+
+#hi7
+EN: once he has a definite time, he need not stop earlier as a precaution, even if dawn might have come sooner.
+OLD: जब उसके पास एक यक़ीनी वक़्त हो, तो उसे एहतियातन उससे पहले रुकने की ज़रूरत नहीं, चाहे सुबह-ए-सादिक़ पहले आ गई हो।
+NEW: जब उसके पास एक यक़ीनी वक़्त हो, तो उसे एहतियातन उससे पहले रुकने की ज़रूरत नहीं, चाहे मुमकिन हो कि सुबह-ए-सादिक़ उससे पहले आ चुकी हो।
+
+#hi8
+EN: disclaimer: This guide summarises the rulings of Sayyid Ali al-Sistani, as published by his office and by I.M.A.M., on prayer and fasting where twilight, sunset or sunrise do not follow the usual pattern. The app's high-latitude settings are calculation conventions, not rulings. It is not a fatwa: Shia Muslims follow the rulings of their own marjaʿ, so please check his rulings or ask your local centre.
+OLD: इस गाइड में आम जानकारी के लिए सैयद अली सीस्तानी के उन अहकाम का ख़ुलासा है, जैसा कि उनके दफ़्तर और I.M.A.M. ने शाया किए हैं, जो ऐसी जगहों पर नमाज़ और रोज़े से मुताल्लिक़ हैं जहाँ धुंधलका, सूरज डूबना या सूरज निकलना आम तरीक़े पर नहीं होता।
+NEW: इस गाइड में आम जानकारी के लिए सैयद अली सीस्तानी के उन अहकाम का ख़ुलासा है, जो उनके दफ़्तर और I.M.A.M. ने शाया किए हैं और जो ऐसी जगहों पर नमाज़ और रोज़े से मुताल्लिक़ हैं जहाँ धुंधलका, सूरज डूबना या सूरज निकलना आम तरीक़े पर नहीं होता।
+
+#hi9
+EN: summary: The parts are performed in their order;
+OLD: आज़ा-ए-नमाज़ अपनी तरतीब से अदा किए जाते हैं;
+NEW: नमाज़ के हिस्से अपनी तरतीब से अदा किए जाते हैं;
+
+#hi10
+EN: The forehead, both palms, both knees and both big toes are placed on the ground, and the forehead may be no more than four closed fingers higher or lower than the knees and toes.
+OLD: पेशानी, दोनों हथेलियाँ, दोनों घुटने और दोनों अंगूठे ज़मीन पर रखे जाते हैं, और पेशानी घुटनों और अंगूठों से बंद चार उंगलियों से ज़्यादा ऊँची या नीची नहीं हो सकती।
+NEW: पेशानी, दोनों हथेलियाँ, दोनों घुटने और पैरों के दोनों अंगूठे ज़मीन पर रखे जाते हैं, और पेशानी घुटनों और पैरों के अंगूठों से बंद चार उंगलियों से ज़्यादा ऊँची या नीची नहीं हो सकती।
+
+#hi11
+EN: summary: The nāfilah of Dhuhr and Asr is prayed before each obligatory prayer, that of Maghrib and Isha after it, and that of Ṣubḥ before Ṣubḥ.
+OLD: ज़ुहर और अस्र की नाफ़िला हर वाजिब नमाज़ से पहले पढ़ी जाती है, मग़रिब और इशा की उसके बाद, और सुब्ह की सुब्ह से पहले।
+NEW: ज़ुहर और अस्र की नाफ़िला अपनी-अपनी वाजिब नमाज़ से पहले पढ़ी जाती है, मग़रिब और इशा की उसके बाद, और सुब्ह की सुब्ह से पहले।
+
+#hi12
+EN: Sūrat al-Ḍuḥā with al-Sharḥ, and al-Fīl with Quraysh, count as one surah (obligatory precaution).
+OLD: सूरह ज़ुहा और सूरह शर्ह (अलम नशरह), और सूरह फ़ील और सूरह क़ुरैश, एक सूरह गिनी जाती हैं (एहतियात-ए-वाजिब)।
+NEW: सूरह ज़ुहा सूरह शर्ह (अलम नशरह) के साथ, और सूरह फ़ील सूरह क़ुरैश के साथ, मिलकर एक सूरह गिनी जाती है (एहतियात-ए-वाजिब)।
+
+#hi13
+EN: sunnahBefore: 20 (Friday nāfilah)
+OLD: 20 (जुमे का नाफ़िला)
+NEW: 20 (जुमे की नाफ़िला)
+
+#hi14
+EN: title: The Friday prayer and Friday nāfilah
+OLD: जुमे की नमाज़ और जुमे का नाफ़िला
+NEW: जुमे की नमाज़ और जुमे की नाफ़िला
+
+#hi15
+EN: intro: Sayyid al-Sistani's rulings on making up missed prayers, and on the prayers at the start and end of a woman's period.
+OLD: छूटी हुई नमाज़ों की क़ज़ा, और औरत के हैज़ के शुरू और ख़त्म होने के वक़्त की नमाज़ों के बारे में आयतुल्लाह सीस्तानी के अहकाम।
+NEW: छूटी हुई नमाज़ों की क़ज़ा, और औरत के हैज़ के शुरू और ख़त्म होने के वक़्त की नमाज़ों के बारे में सैयद सीस्तानी के अहकाम।
+
+#hi16
+EN: summary: Whoever does not pray a daily prayer in its time must make it up, even if they slept through the whole of its time (ruling 1355). It need not be made up at once, but must not be neglected (ruling 1357). Missed prayers need not be made up in the order they were missed, except prayers of the same day that are prayed in order, such as Dhuhr and Asr, or Maghrib and Isha (ruling 1360).
+OLD: जो शख़्स रोज़ाना की कोई नमाज़ उसके वक़्त पर न पढ़े, उस पर उसकी क़ज़ा वाजिब है, चाहे वह पूरे वक़्त सोता रहा हो (मसअला 1355)। क़ज़ा फ़ौरन करना वाजिब नहीं, लेकिन इसमें कोताही करना जायज़ नहीं (मसअला 1357)। छूटी हुई नमाज़ों की क़ज़ा उसी तरतीब से करना वाजिब नहीं जिस तरतीब से वे छूटी थीं, सिवाय एक ही दिन की उन नमाज़ों के जिन्हें तरतीब से पढ़ना होता है, जैसे ज़ुहर और अस्र, या मग़रिब और इशा (मसअला 1360)।
+NEW: जो शख़्स रोज़ाना की कोई नमाज़ उसके वक़्त पर न पढ़े, उस पर उसकी क़ज़ा वाजिब है, चाहे वह पूरे वक़्त सोता रहा हो (मसला 1355)। क़ज़ा फ़ौरन करना वाजिब नहीं, लेकिन इसमें कोताही करना जायज़ नहीं (मसला 1357)। छूटी हुई नमाज़ों की क़ज़ा उसी तरतीब से करना वाजिब नहीं जिस तरतीब से वे छूटी थीं, सिवाय एक ही दिन की उन नमाज़ों के जिन्हें तरतीब से पढ़ना होता है, जैसे ज़ुहर और अस्र, या मग़रिब और इशा (मसला 1360)।
+

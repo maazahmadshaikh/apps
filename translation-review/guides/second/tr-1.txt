@@ -1,0 +1,40 @@
+#tr1
+EN: summary: Fajr begins at true dawn and Isha when the evening twilight has disappeared. Calculation methods express these signs as angles of the sun below the horizon: the Muslim World League method uses 18° for Fajr and 17° for Isha, ISNA uses 15° for both, and the methods listed by PrayTimes.org range from 12° to 20°.
+OLD: Hesaplama yöntemleri bu alametleri güneşin ufkun altındaki açısı olarak ifade eder: Muslim World League yöntemi Sabah için 18°, Yatsı için 17°, ISNA ise her ikisi için 15° kullanır;
+NEW: Hesaplama yöntemleri bu alametleri güneşin ufkun altındaki açısı olarak ifade eder: Dünya İslam Birliği yöntemi Sabah için 18°, Yatsı için 17°, ISNA ise her ikisi için 15° kullanır;
+
+#tr2
+EN: differences: The Saudi Council of Senior Scholars, the Islamic Fiqh Council of the Muslim World League and Dar al-Ifta al-Misriyyah all cite this hadith as the basis for estimating times where the signs do not appear, but they differ on what to estimate by (see below). IslamQA cites the same hadith from Sahih Muslim (no. 2937).
+OLD: Suudi Arabistan Büyük Âlimler Heyeti, Rabıtatü’l-Âlemi’l-İslâmî’nin İslam Fıkıh Konseyi ve Mısır Dârülifta Kurumu (Dâru’l-İftâ el-Mısriyye), alametlerin görünmediği yerlerde vakitleri takdir etmenin dayanağı olarak bu hadisi zikreder;
+NEW: Suudi Arabistan Büyük Âlimler Heyeti, Dünya İslam Birliği’nin (Râbıta) İslam Fıkıh Konseyi ve Mısır Dârülifta Kurumu (Dâru’l-İftâ el-Mısriyye), alametlerin görünmediği yerlerde vakitleri takdir etmenin dayanağı olarak bu hadisi zikreder;
+
+#tr3
+EN: summary: Uses one-seventh of the night north of 48°N and the middle of the night elsewhere, including the far south, following the default built into the calculation library. The 48° figure is also where the Muslim World League's Fiqh Council began its zone of missing Isha and Fajr signs, although the library does not give that as its reason.
+OLD: 48° rakamı aynı zamanda Rabıtatü’l-Âlemi’l-İslâmî’nin Fıkıh Konseyi’nin, Yatsı ve Sabah alametlerinin bulunmadığı bölgeyi başlattığı enlemdir;
+NEW: 48° rakamı aynı zamanda Dünya İslam Birliği’ne (Râbıta) bağlı Fıkıh Konseyi’nin, Yatsı ve Sabah alametlerinin bulunmadığı bölgeyi başlattığı enlemdir;
+
+#tr4
+EN: Dar al-Ifta al-Misriyyah gives this as the Hanafi view and the one it chooses for fatwa.
+OLD: Mısır Dârü'l-İftâsı bunu Hanefî görüşü ve fetvada tercih ettiği görüş olarak verir.
+NEW: Mısır Dârülifta Kurumu bunu Hanefî görüşü ve fetvada tercih ettiği görüş olarak verir.
+
+#tr5
+EN: intro: How the traveller's prayer works on Friday, and when a traveller and a resident pray together.
+OLD: Yolcunun namazının Cuma günü nasıl olduğu ve bir yolcu ile bir mukimin ne zaman birlikte namaz kıldığı.
+NEW: Yolcunun Cuma günü ve bir mukimle birlikte namaz kıldığında namazını nasıl kılacağı.
+
+#tr6
+EN: view: Wash the injured area if possible; if not, wipe it; if that is not possible, wipe over most of the bandage; and if even that would reasonably cause harm, it may be left. Harm is established by past experience, clear signs or the advice of a skilled, upright Muslim doctor.
+OLD: bu bile makul ölçüde zarar verecekse terk edilebilir.
+NEW: bunun bile zarar vermesi makul olarak bekleniyorsa terk edilebilir.
+
+#tr7
+EN: view: The period begins from the first wiping after wudu is broken, not from putting them on. Al-Nawawi reports this from al-Awzaʿi and Abu Thawr and in a narration from Ahmad, and Ibn ʿUthaymin preferred it.
+OLD: Nevevî bu görüşü Evzâî ve Ebû Sevr’den ve Ahmed’den gelen bir rivayette nakleder;
+NEW: Nevevî bu görüşü Evzâî’den, Ebû Sevr’den ve bir rivayete göre Ahmed’den nakleder;
+
+#tr8
+EN: view: Doubt breaks wudu, because an obligation is only discharged with certainty, so someone unsure whether he broke his wudu must renew it. If the doubt arises during a prayer begun in wudu, he continues and repeats only if the doubt remains afterwards; these rulings do not apply to someone troubled by such doubts every day.
+OLD: Şüphe abdesti bozar, çünkü bir yükümlülükten ancak kesinlikle kurtulunur;
+NEW: Şüphe abdesti bozar, çünkü bir yükümlülükten ancak kesin bilgiyle kurtulunur;
+

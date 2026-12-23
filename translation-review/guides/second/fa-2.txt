@@ -1,0 +1,10 @@
+#fa16
+EN: summary: Allah commands the believers, when they stand up for prayer, to wash their faces and their hands up to the elbows, to wipe a part of their heads and their feet up to the ankles, and to purify themselves when junub.
+OLD: خداوند به مؤمنان فرمان می‌دهد که هرگاه برای نماز برخیزند، صورت‌ها و دست‌های خود را تا آرنج بشویند، بخشی از سر و پاهای خود را تا قوزک مسح کنند، و اگر جُنُب‌اند خود را پاک کنند.
+NEW: خداوند به مؤمنان فرمان می‌دهد که هرگاه برای نماز برخیزند، صورت‌ها و دست‌های خود را تا آرنج بشویند، بخشی از سر و پاهای خود را تا مفصل پا مسح کنند، و اگر جُنُب‌اند خود را پاک کنند.
+
+#fa17
+EN: When you stand up for prayer, wash your faces and your hands up to the elbows, and wipe a part of your heads and your feet, up to the ankles.
+OLD: هرگاه برای نماز برخاستید، صورت‌ها و دست‌هایتان را تا آرنج بشویید، و بخشی از سرهایتان و پاهایتان را تا قوزک مسح کنید.
+NEW: هرگاه برای نماز برخاستید، صورت‌ها و دست‌هایتان را تا آرنج بشویید، و بخشی از سرهایتان و پاهایتان را تا مفصل پا مسح کنید.
+

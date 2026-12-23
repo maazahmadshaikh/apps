@@ -1,0 +1,10 @@
+#hi28
+EN: view: Wudu is broken by blood or pus that flows beyond the place it comes out, by a mouthful of vomit, and by an adult laughing aloud in a prayer that has bowing and prostration, which also invalidates the prayer.
+OLD: जो ख़ून या पीप निकलने की जगह से आगे बह जाए, मुँह भर उल्टी, और किसी बालिग़ का रुकू और सज्दे वाली नमाज़ में ज़ोर से हँसना वुज़ू तोड़ देते हैं;
+NEW: जो ख़ून या पीप निकलने की जगह से आगे बह जाए, मुँह भर उल्टी, और किसी बालिग़ का रुकू और सजदे वाली नमाज़ में ज़ोर से हँसना वुज़ू तोड़ देते हैं;
+
+#hi29
+EN: view: He imitates the movements of the prayer out of respect for its time, standing, bowing and prostrating without reciting and without intending an actual prayer, and makes the prayer up once he can purify himself.
+OLD: वह नमाज़ के वक़्त के एहतिराम में नमाज़ की हरकतों की नक़ल करे, क़िरात के बग़ैर और असल नमाज़ की नीयत के बग़ैर क़ियाम, रुकू और सज्दा करे, और जब तहारत हासिल कर सके तो उस नमाज़ की क़ज़ा करे।
+NEW: वह नमाज़ के वक़्त के एहतिराम में नमाज़ की हरकतों की नक़ल करे, क़िरात के बग़ैर और असल नमाज़ की नीयत के बग़ैर क़ियाम, रुकू और सजदा करे, और जब तहारत हासिल कर सके तो उस नमाज़ की क़ज़ा करे।
+

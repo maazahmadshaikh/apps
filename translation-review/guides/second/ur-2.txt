@@ -1,0 +1,55 @@
+#ur8
+EN: intro: Seventeen rakʿahs are obligatory each day. The daily nāfilah prayers add thirty-four, for fifty-one in all, as narrated from the Imams of the Ahl al-Bayt (ʿa). The table and the times in the notes follow the rulings of Sayyid al-Sistani.
+OLD: ہر روز سترہ رکعتیں واجب ہیں۔ روزانہ کی نوافل چونتیس رکعتوں کا اضافہ کرتی ہیں، یوں کل اکیاون ہو جاتی ہیں، جیسا کہ ائمۂ اہلِ بیت (ع) سے روایت ہے۔ جدول اور نوٹس میں دیے گئے اوقات سید سیستانی کے احکام کے مطابق ہیں۔
+NEW: ہر روز سترہ رکعتیں واجب ہیں۔ روزانہ کے نوافل چونتیس رکعتوں کا اضافہ کرتے ہیں، یوں کل اکیاون ہو جاتی ہیں، جیسا کہ ائمۂ اہلِ بیت (ع) سے روایت ہے۔ جدول اور نوٹس میں دیے گئے اوقات سید سیستانی کے احکام کے مطابق ہیں۔
+
+#ur9
+EN: differences: Sayyid al-Sistani lists the thirty-four as 8 before Dhuhr, 8 before Asr, 4 after Maghrib, 2 after Isha (sitting, counted as one), 11 of the night prayer and 2 before Ṣubḥ, and says that, among the recommended prayers, the daily nāfilah are the more strongly recommended.
+OLD: سید سیستانی چونتیس رکعتوں کو یوں گنواتے ہیں: ظہر سے پہلے 8، عصر سے پہلے 8، مغرب کے بعد 4، عشاء کے بعد 2 (بیٹھ کر، ایک شمار ہوتی ہیں)، نمازِ شب کی 11 اور صبح سے پہلے 2، اور فرماتے ہیں کہ مستحب نمازوں میں روزانہ کی نوافل زیادہ تاکید والی ہیں۔
+NEW: سید سیستانی چونتیس رکعتوں کو یوں گنواتے ہیں: ظہر سے پہلے 8، عصر سے پہلے 8، مغرب کے بعد 4، عشاء کے بعد 2 (بیٹھ کر، ایک شمار ہوتی ہیں)، نمازِ شب کی 11 اور صبح سے پہلے 2، اور فرماتے ہیں کہ مستحب نمازوں میں روزانہ کے نوافل زیادہ تاکید والے ہیں۔
+
+#ur10
+EN: summary: Nāfilah prayers may be prayed sitting by choice, and two sitting rakʿahs need not then be counted as one, although standing is better, except for the nāfilah of Isha, which is prayed sitting. A traveller does not pray the nāfilah of Dhuhr and Asr, and may pray the nāfilah of Isha with the intention of rajāʾ (in the hope that it is wanted by Allah).
+OLD: نوافل اختیاری طور پر بیٹھ کر پڑھی جا سکتی ہیں، اور اس صورت میں دو بیٹھی رکعتوں کو ایک شمار کرنا ضروری نہیں، اگرچہ کھڑے ہو کر پڑھنا بہتر ہے، سوائے عشاء کی نافلہ کے، جو بیٹھ کر پڑھی جاتی ہے۔ مسافر ظہر و عصر کی نافلہ نہیں پڑھتا، اور عشاء کی نافلہ رجاء کی نیت سے (اس امید پر کہ وہ اللہ کو مطلوب ہو) پڑھ سکتا ہے۔
+NEW: نوافل اختیاری طور پر بیٹھ کر پڑھے جا سکتے ہیں، اور اس صورت میں دو بیٹھی رکعتوں کو ایک شمار کرنا ضروری نہیں، اگرچہ کھڑے ہو کر پڑھنا بہتر ہے، سوائے عشاء کی نافلہ کے، جو بیٹھ کر پڑھی جاتی ہے۔ مسافر ظہر و عصر کی نافلہ نہیں پڑھتا، اور عشاء کی نافلہ رجاء کی نیت سے (اس امید پر کہ وہ اللہ کو مطلوب ہو) پڑھ سکتا ہے۔
+
+#ur11
+EN: intro: The Qur'an tells the Prophet ﷺ to rise in part of the night with additional prayer, and praises those who seek forgiveness before dawn. The night prayer is the eleven rakʿahs of the daily nāfilah prayed at night.
+OLD: قرآن نبی ﷺ کو حکم دیتا ہے کہ رات کے کچھ حصے میں اضافی نماز کے ساتھ اٹھیں، اور سحر کے وقت استغفار کرنے والوں کی تعریف کرتا ہے۔ نمازِ شب روزانہ کی نوافل کی وہ گیارہ رکعتیں ہیں جو رات میں پڑھی جاتی ہیں۔
+NEW: قرآن نبی ﷺ کو حکم دیتا ہے کہ رات کے کچھ حصے میں اضافی نماز کے ساتھ اٹھیں، اور سحر کے وقت استغفار کرنے والوں کی تعریف کرتا ہے۔ نمازِ شب روزانہ کے نوافل کی وہ گیارہ رکعتیں ہیں جو رات میں پڑھی جاتی ہیں۔
+
+#ur12
+EN: intro: Sayyid al-Sistani's rulings on making up missed prayers, and on the prayers at the start and end of a woman's period.
+OLD: چھوٹی ہوئی نمازوں کی قضا، اور عورت کے حیض کے شروع اور ختم ہونے کے وقت کی نمازوں کے بارے میں آیت اللہ سیستانی کے احکام۔
+NEW: چھوٹی ہوئی نمازوں کی قضا، اور عورت کے حیض کے شروع اور ختم ہونے کے وقت کی نمازوں کے بارے میں سید سیستانی کے احکام۔
+
+#ur13
+EN: summary: A traveller who intends to stay ten consecutive days in one place, or knows he will have to, prays in full and keeps obligatory fasts there, and may pray the nafilahs of Dhuhr, Asr and Isha. The ten days must be in one place, so ten days split between two cities do not count. A trip of less than four farsakh planned from the start does not break the stay if it is brief, such as half a day out and back (even returning after sunset), but one planned to last a whole day or a whole night does, and he shortens. If he changes his mind or becomes unsure before praying one four-rak'ah prayer in full there within its time, he returns to shortening; if after, he keeps praying in full for as long as he stays.
+OLD: جو مسافر ایک جگہ مسلسل دس دن ٹھہرنے کا ارادہ کرے، یا جانتا ہو کہ اسے ٹھہرنا پڑے گا، وہ وہاں پوری نماز پڑھے اور واجب روزے رکھے، اور ظہر، عصر اور عشاء کی نوافل پڑھ سکتا ہے۔ دس دن ایک ہی جگہ ہونے ضروری ہیں، لہٰذا دو شہروں میں بٹے ہوئے دس دن شمار نہیں ہوتے۔ شروع سے منصوبہ بند چار فرسخ سے کم کا سفر قیام کو نہیں توڑتا اگر مختصر ہو، جیسے آدھے دن کا جانا اور آنا (چاہے غروب کے بعد واپسی ہو)، لیکن جس کا منصوبہ پورے دن یا پوری رات کا ہو وہ قیام کو توڑ دیتا ہے، اور وہ قصر کرے۔ اگر وہاں کسی چار رکعتی نماز کو اس کے وقت میں پوری پڑھنے سے پہلے وہ ارادہ بدل دے یا تردد میں پڑ جائے تو دوبارہ قصر کرے؛
+NEW: جو مسافر ایک جگہ مسلسل دس دن ٹھہرنے کا ارادہ کرے، یا جانتا ہو کہ اسے ٹھہرنا پڑے گا، وہ وہاں پوری نماز پڑھے اور واجب روزے رکھے، اور ظہر، عصر اور عشاء کے نوافل پڑھ سکتا ہے۔ دس دن ایک ہی جگہ ہونے ضروری ہیں، لہٰذا دو شہروں میں بٹے ہوئے دس دن شمار نہیں ہوتے۔ شروع سے منصوبہ بند چار فرسخ سے کم کا سفر قیام کو نہیں توڑتا اگر مختصر ہو، جیسے آدھے دن کا جانا اور آنا (چاہے غروب کے بعد واپسی ہو)، لیکن جس کا منصوبہ پورے دن یا پوری رات کا ہو وہ قیام کو توڑ دیتا ہے، اور وہ قصر کرے۔ اگر وہاں کسی چار رکعتی نماز کو اس کے وقت میں پوری پڑھنے سے پہلے وہ ارادہ بدل دے یا تردد میں پڑ جائے تو دوبارہ قصر کرے؛
+
+#ur14
+EN: intro: Some daily nafilahs are dropped on a journey, recommended prayers may be prayed on the move, and the obligatory prayer is prayed as fully as the vehicle allows.
+OLD: سفر میں روزانہ کی کچھ نوافل ساقط ہو جاتی ہیں، مستحب نمازیں چلتے ہوئے پڑھی جا سکتی ہیں، اور واجب نماز اتنی مکمل پڑھی جاتی ہے جتنی سواری اجازت دے۔
+NEW: سفر میں روزانہ کے کچھ نوافل ساقط ہو جاتے ہیں، مستحب نمازیں چلتے ہوئے پڑھی جا سکتی ہیں، اور واجب نماز اتنی مکمل پڑھی جاتی ہے جتنی سواری اجازت دے۔
+
+#ur15
+EN: title: The daily nafilahs on a journey
+OLD: سفر میں روزانہ کی نوافل
+NEW: سفر میں روزانہ کے نوافل
+
+#ur16
+EN: summary: A traveller does not pray the nafilah of Dhuhr and Asr; the Minhaj says the daytime nafilahs and al-watīrah (the nafilah of Isha) are dropped on a journey. Sayyid al-Sistani adds that there is no harm in praying the nafilah of Isha with the intention of rajāʾ, that is, in the hope that it is wanted by Allah.
+OLD: منہاج میں ہے کہ سفر میں دن کی نوافل اور وتیرہ (عشاء کی نافلہ) ساقط ہو جاتی ہیں۔ سید سیستانی مزید فرماتے ہیں کہ عشاء کی نافلہ رجاء کی نیت سے، یعنی اس امید پر کہ وہ اللہ کو مطلوب ہو، پڑھنے میں کوئی حرج نہیں۔
+NEW: منہاج میں ہے کہ سفر میں دن کے نوافل اور وتیرہ (عشاء کی نافلہ) ساقط ہو جاتے ہیں۔ سید سیستانی مزید فرماتے ہیں کہ عشاء کی نافلہ رجاء کی نیت سے، یعنی اس امید پر کہ وہ اللہ کو مطلوب ہو، پڑھنے میں کوئی حرج نہیں۔
+
+#ur17
+EN: summary: A recommended prayer may be prayed while walking or riding, and then it is not necessary to face the qibla. The Minhaj adds that the regular nafilahs and others may be prayed while walking, and may also be prayed sitting by choice.
+OLD: مستحب نماز چلتے ہوئے یا سوار ہو کر پڑھی جا سکتی ہے، اور اس صورت میں قبلہ رخ ہونا ضروری نہیں۔ منہاج میں یہ بھی ہے کہ رواتب نوافل اور دوسری نوافل چلتے ہوئے پڑھی جا سکتی ہیں، اور اختیاری طور پر بیٹھ کر بھی پڑھی جا سکتی ہیں۔
+NEW: مستحب نماز چلتے ہوئے یا سوار ہو کر پڑھی جا سکتی ہے، اور اس صورت میں قبلہ رخ ہونا ضروری نہیں۔ منہاج میں یہ بھی ہے کہ رواتب نوافل اور دوسرے نوافل چلتے ہوئے پڑھے جا سکتے ہیں، اور اختیاری طور پر بیٹھ کر بھی پڑھے جا سکتے ہیں۔
+
+#ur18
+EN: when: Severe cold, danger or taqiyyah, when the footwear cannot be removed
+OLD: سخت سردی، خطرہ یا تقیہ، جب جوتا یا جراب اتارا نہ جا سکے
+NEW: سخت سردی، خطرہ یا تقیہ، جب جوتے یا جرابیں اتاری نہ جا سکیں
+

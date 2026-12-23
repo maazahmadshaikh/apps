@@ -1,0 +1,75 @@
+#fa1
+EN: if it becomes unbearable during the day, he may eat or drink, and as an obligatory precaution he takes only what is necessary and refrains for the rest of the day, then makes the day up later with no kaffarah.
+OLD: اگر در میان روز تحمل‌ناپذیر شود، می‌تواند بخورد یا بنوشد، و بنابر احتیاط واجب تنها به اندازهٔ ضرورت برمی‌دارد و بقیهٔ روز را امساک می‌کند، سپس آن روز را بعداً قضا می‌کند و کفاره‌ای ندارد.
+NEW: اگر در میان روز تحمل‌ناپذیر شود، می‌تواند بخورد یا بیاشامد، و بنابر احتیاط واجب تنها به اندازهٔ ضرورت می‌خورد و می‌آشامد و بقیهٔ روز را امساک می‌کند، سپس آن روز را بعداً قضا می‌کند و کفاره‌ای ندارد.
+
+#fa2
+EN: summary: Where the sun is up for only ten minutes, his office answered that there is still a zawal: Dhuhr is prayed at the midpoint between sunrise and sunset, and if there is not time for both prayers before sunset even at their shortest, Asr is prayed after Dhuhr with the intention of qurba mutlaqa (seeking nearness to Allah, without specifying whether the prayer is on time or made up).
+OLD: در جایی که خورشید تنها ده دقیقه بالای افق است، دفتر ایشان پاسخ داد که باز هم زوالی هست: ظهر در نقطهٔ میانی طلوع و غروب خوانده می‌شود، و اگر حتی با کوتاه‌ترین صورت، پیش از غروب برای هر دو نماز وقت نباشد، عصر پس از ظهر به قصد قربت مطلق (یعنی به قصد نزدیکی به خدا، بی‌آنکه معین شود نماز ادا است یا قضا) خوانده می‌شود.
+NEW: در جایی که خورشید تنها ده دقیقه بالای افق است، دفتر ایشان پاسخ داد که باز هم زوالی هست: ظهر در نقطهٔ میانی طلوع و غروب خوانده می‌شود، و اگر حتی با کوتاه‌ترین صورت، پیش از غروب برای هر دو نماز وقت نباشد، عصر پس از ظهر به قصد قربت مطلقه (یعنی به قصد نزدیکی به خدا، بی‌آنکه معین شود نماز ادا است یا قضا) خوانده می‌شود.
+
+#fa3
+EN: summary: Where the sun does not set, or does not rise, for days or months, Sayyid al-Sistani's ruling, as an obligatory precaution, is to follow the timings of the closest place that has a night and a day within 24 hours, even if short, and to pray the five prayers by its times with the intention of qurba mutlaqa (seeking nearness to Allah, without specifying whether the prayer is on time or made up).
+OLD: در جایی که خورشید روزها یا ماه‌ها غروب یا طلوع نمی‌کند، حکم سید سیستانی، بنابر احتیاط واجب، پیروی از اوقات نزدیک‌ترین جایی است که در 24 ساعت شب و روز دارد، هرچند کوتاه، و خواندن نمازهای پنج‌گانه بر پایهٔ اوقات آنجا به قصد قربت مطلق (یعنی به قصد نزدیکی به خدا، بی‌آنکه معین شود نماز ادا است یا قضا).
+NEW: در جایی که خورشید روزها یا ماه‌ها غروب یا طلوع نمی‌کند، حکم سید سیستانی، بنابر احتیاط واجب، پیروی از اوقات نزدیک‌ترین جایی است که در 24 ساعت شب و روز دارد، هرچند کوتاه، و خواندن نمازهای پنج‌گانه بر پایهٔ اوقات آنجا به قصد قربت مطلقه (یعنی به قصد نزدیکی به خدا، بی‌آنکه معین شود نماز ادا است یا قضا).
+
+#fa4
+EN: Calculation methods express it as an angle of the sun below the horizon: PrayTimes.org lists 16° for the Leva Research Institute in Qum and 17.7° for the University of Tehran's Institute of Geophysics, and its methods range from 12° to 20°.
+OLD: روش‌های محاسبه آن را به‌صورت زاویهٔ خورشید زیر افق بیان می‌کنند: PrayTimes.org برای Leva Research Institute در قم 16° و برای مؤسسهٔ ژئوفیزیک دانشگاه تهران 17.7° را فهرست می‌کند، و روش‌های آن از 12° تا 20° متغیرند.
+NEW: روش‌های محاسبه آن را به‌صورت زاویهٔ خورشید زیر افق بیان می‌کنند: PrayTimes.org برای مؤسسهٔ لوا در قم 16° و برای مؤسسهٔ ژئوفیزیک دانشگاه تهران 17.7° را فهرست می‌کند، و روش‌های آن از 12° تا 20° متغیرند.
+
+#fa5
+EN: summary: It is good to say this before the opening takbīr, with the intention of rajāʾ.
+OLD: خوب است این دعا پیش از تکبیر آغاز، به قصد رجا گفته شود.
+NEW: خوب است این دعا پیش از تکبیرة الاحرام، به قصد رجا گفته شود.
+
+#fa6
+EN: intro: Sayyid al-Sistani's rulings on making up missed prayers, and on the prayers at the start and end of a woman's period.
+OLD: احکام آیت‌الله سیستانی دربارهٔ قضای نمازهای ازدست‌رفته و نمازهای هنگام آغاز و پایان حیض.
+NEW: احکام سید سیستانی دربارهٔ قضای نمازهای ازدست‌رفته و نمازهای هنگام آغاز و پایان حیض.
+
+#fa7
+EN: summary: An obligatory prayer may be prayed in a car, train, ship and the like while it is stopped, or while it moves if the movement does not stop the body being steady. If one has to pray where it is not steady, for lack of time or another reason, one stays as still as possible and faces the qibla, turning back to it as the vehicle turns; failing that, within less than ninety degrees, then at least for the opening takbir, and otherwise facing the qibla is dropped.
+OLD: نماز واجب را می‌توان در خودرو، قطار، کشتی و مانند آن خواند هنگامی که ایستاده است، یا در حال حرکت اگر حرکت مانع آرامش بدن نشود. اگر ممکن نباشد، در محدودهٔ کمتر از نود درجه، سپس دست‌کم برای تکبیرة الاحرام، و وگرنه رو به قبله بودن ساقط می‌شود.
+NEW: نماز واجب را می‌توان در خودرو، قطار، کشتی و مانند آن خواند هنگامی که وسیله متوقف است، یا در حال حرکت، اگر حرکت مانع آرامش بدن نشود. اگر ممکن نباشد، در محدودهٔ کمتر از نود درجه، سپس دست‌کم برای تکبیرة الاحرام، وگرنه رو به قبله بودن ساقط می‌شود.
+
+#fa8
+EN: The condition of a steady floor is waived when it cannot be met, the other conditions are kept as far as possible, and the prayer must never be delayed beyond its time.
+OLD: شرط قرار داشتن مکان هنگامی که رعایت آن ممکن نباشد ساقط می‌شود، دیگر شرایط تا حد امکان رعایت می‌شود، و هرگز نباید نماز را از وقتش به تأخیر انداخت.
+NEW: شرط استقرار مکان هنگامی که رعایت آن ممکن نباشد ساقط می‌شود، دیگر شرایط تا حد امکان رعایت می‌شود، و هرگز نباید نماز را از وقتش به تأخیر انداخت.
+
+#fa9
+EN: If a journey is a little short of eight farsakh, or the traveller does not know whether it reaches it, he prays in full and need not investigate.
+OLD: اگر سفر اندکی کمتر از هشت فرسخ باشد، یا مسافر نداند که به آن می‌رسد یا نه، نماز را تمام می‌خواند و لازم نیست جست‌وجو کند.
+NEW: اگر سفر اندکی کمتر از هشت فرسخ باشد، یا مسافر نداند که به آن می‌رسد یا نه، نماز را تمام می‌خواند و لازم نیست تحقیق کند.
+
+#fa10
+EN: summary: Tayammum is broken by whatever breaks the wudu or ghusl it replaces, and it ends as soon as the excuse ends, for example once water is found and can be used, even if it becomes unavailable again.
+OLD: تیمم با هر چیزی که وضو یا غسلِ جایگزینش را باطل می‌کند باطل می‌شود، و به محض برطرف شدن عذر پایان می‌یابد، مثلاً همین که آب یافت شود و بتوان آن را به کار برد، حتی اگر دوباره در دسترس نباشد.
+NEW: هر چیزی که وضو یا غسلی را که تیمم بدل از آن است باطل کند، تیمم را نیز باطل می‌کند، و به محض برطرف شدن عذر پایان می‌یابد، مثلاً همین که آب یافت شود و بتوان آن را به کار برد، حتی اگر دوباره در دسترس نباشد.
+
+#fa11
+EN: summary: Soil, a clod of earth, pebbles and stone are valid, as are gypsum, limestone and a mud wall;
+OLD: خاک، کلوخ، سنگ‌ریزه و سنگ معتبرند، و همچنین سنگ گچ، سنگ آهک و دیوار گلی؛
+NEW: تیمم بر خاک، کلوخ، سنگ‌ریزه و سنگ صحیح است، و همچنین بر سنگ گچ، سنگ آهک و دیوار گلی؛
+
+#fa12
+EN: differences: If something stuck on a part of wudu cannot be removed, or removing it is unbearably difficult, the duty is tayammum;
+OLD: اگر چیزی که بر عضوی از اعضای وضو چسبیده است برداشته نشود، یا برداشتن آن به‌طور طاقت‌فرسایی دشوار باشد، وظیفه تیمم است؛
+NEW: اگر چیزی که بر عضوی از اعضای وضو چسبیده است قابل برداشتن نباشد، یا برداشتن آن به‌طور طاقت‌فرسایی دشوار باشد، وظیفه تیمم است؛
+
+#fa13
+EN: needing it for another duty that is more important or just as important, such as washing impure clothing or body, or having only water or a container that is unlawful to use;
+OLD: نیاز به آن برای تکلیف دیگری که مهم‌تر یا هم‌اندازه مهم است، مانند شستن لباس یا بدن نجس، یا داشتن تنها آب یا ظرفی که استفاده از آن حرام است؛
+NEW: نیاز به آن برای تکلیف دیگری که مهم‌تر یا هم‌اندازه مهم است، مانند شستن لباس یا بدن نجس، یا اینکه تنها آب یا ظرفی در اختیار داشته باشد که استفاده از آن حرام است؛
+
+#fa14
+EN: Then wipe the top of each foot from the tip of a toe to the ankle.
+OLD: سپس روی هر پا را از سر یکی از انگشتان تا قوزک مسح کنید.
+NEW: سپس روی هر پا را از سر یکی از انگشتان تا مفصل پا مسح کنید.
+
+#fa15
+EN: With the moisture left on the hands, wipe the front of the head, then the top of the right foot from the toes to the ankle, then the left foot.
+OLD: با رطوبتی که بر دست‌ها مانده است، جلوی سر را مسح کنید، سپس روی پای راست را از انگشتان تا قوزک، و پس از آن پای چپ را.
+NEW: با رطوبتی که بر دست‌ها مانده است، جلوی سر را مسح کنید، سپس روی پای راست را از انگشتان تا مفصل پا، و پس از آن پای چپ را.
+
