@@ -108,7 +108,7 @@
 [65] Choose a city
   = Pilih bandar
 [66] Choose a city instead
-  = Pilih bandar sahaja
+  = Pilih bandar sebagai ganti
 [67] Close
   = Tutup
 [68] Continue reading
@@ -238,7 +238,7 @@
 [177] Maliki
   = Maliki
 [178] Mark %@ as prayed
-  = Tanda %@ sudah ditunaikan
+  = Tandakan %@ sudah ditunaikan
 [179] Martyrdom of Fāṭima al-Zahrāʾ
   = Kesyahidan Fatimah az-Zahra
 [180] Martyrdom of Imam Jaʿfar al-Ṣādiq
@@ -1098,21 +1098,21 @@
 [745] Manage subscription
   = Urus langganan
 [747] Mark Current Prayer as Prayed
-  = Tanda Solat Semasa Sudah Ditunaikan
+  = Tandakan Solat Semasa Sudah Ditunaikan
 [748] Mark Prayed
-  = Tanda Sudah Solat
+  = Tandakan Sudah Solat
 [749] Mark Prayer as Prayed
-  = Tanda Solat Sudah Ditunaikan
+  = Tandakan Solat Sudah Ditunaikan
 [750] Mark as prayed
-  = Tanda sudah ditunaikan
+  = Tandakan sudah ditunaikan
 [751] Mark prayed
-  = Tanda sudah solat
+  = Tandakan sudah solat
 [752] Mark your prayers in the tracker and your statistics will appear here.
   = Tandakan solat anda dalam penjejak, dan statistik anda akan dipaparkan di sini.
 [753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
   = Tandakan solat anda pada Hari Ini atau dalam penjejak, dan statistik anda akan dipaparkan di sini.
 [754] Marked %@ as prayed.
-  = %@ ditanda sudah ditunaikan.
+  = %@ ditandakan sudah ditunaikan.
 [756] Masjid
   = Masjid
 [757] Masjid calendar link
