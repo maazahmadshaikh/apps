@@ -1,4 +1,4 @@
-CODE REVIEW of Urooj on the web (part 1 of 3), commit 83742c6 of github.com/maazahmadshaikh/apps, folder urooj-web/
+CODE REVIEW of Urooj on the web (part 1 of 3), commit ccd083b of github.com/maazahmadshaikh/apps, folder urooj-web/
 
 Urooj is a free prayer-time app. This web version (Preact, TypeScript, no server, everything stays on the device) is a port of the Swift app. People plan their prayers and fasts by it, so a wrong time or a lost record matters most.
 
@@ -965,85 +965,117 @@ For each finding give: severity (critical, high, medium, low), file and line num
 117    }
 118  }
 119  
-120  export const clampInt = (v: number, lo: number, hi: number) => Math.min(Math.max(v, lo), hi)
-121  export const clampDouble = (v: number, [lo, hi]: readonly [number, number]) => (Number.isNaN(v) ? lo : Math.min(Math.max(v, lo), hi))
-122  
-123  export const adjustment = (s: PrayerSettings, k: PrayerKind) => s.adjustments[k] ?? 0
-124  
-125  export function maghribRuleMinutes(r: MaghribRule): number | null {
-126    if (r.rule !== 'minutesAfterSunset') return null
-127    return clampInt(r.minutes, ...ShiaDefaults.maghribMinutesRange)
-128  }
-129  
-130  export const custom = {
-131    fajrAngle: (c: CustomMethod) => clampDouble(c.fajrAngle, CustomRanges.angle),
-132    ishaAngle: (c: CustomMethod) => clampDouble(c.ishaAngle, CustomRanges.angle),
-133    ishaMinutes: (c: CustomMethod) => (c.ishaMinutes === null ? null : clampInt(c.ishaMinutes, ...CustomRanges.ishaMinutes)),
-134    maghribAngle: (c: CustomMethod) => (c.maghribAngle === null ? null : clampDouble(c.maghribAngle, CustomRanges.maghribAngle)),
-135    maghribMinutes: (c: CustomMethod) => (c.maghribMinutes === null ? null : clampInt(c.maghribMinutes, ...CustomRanges.maghribMinutes)),
-136  }
-137  
-138  export function effectiveFajrPrecaution(s: PrayerSettings): number {
-139    if (s.tradition !== 'shia') return 0
-140    return clampInt(s.fajrPrecautionMinutes, ...ShiaDefaults.fajrPrecautionRange)
-141  }
-142  export const effectiveImsakMinutes = (s: PrayerSettings) => clampInt(s.imsakMinutes, ...ShiaDefaults.imsakMinutesRange)
-143  export const effectiveDuhaMinutes = (s: PrayerSettings) => clampInt(s.duhaMinutes, ...ExtraTimes.duhaMinutesRange)
-144  
-145  /** `PrayerSettings.choose(_ tradition:)`. */
-146  export function chooseTradition(s: PrayerSettings, tradition: Tradition): PrayerSettings {
-147    const n = { ...s, tradition }
-148    if (tradition === 'shia') {
-149      n.method = ShiaDefaults.defaultMethod
-150      n.asrMethod = 'standard'
-151      n.maghribRule = { rule: 'angle' }
-152      n.fajrPrecautionMinutes = ShiaDefaults.fajrPrecautionMinutes
-153      n.showImsak = true
-154      n.showMidnight = true
-155      n.showAsr = false
-156      n.showIsha = false
-157      n.hijriAdvancesAtMaghrib = true
-158      n.school = 'jafari'
-159    } else {
-160      if (isShiaMethod(n.method)) n.method = defaultSettings().method
-161      if (n.school === 'jafari') n.school = 'unspecified'
-162      n.showImsak = false
-163      n.showMidnight = false
-164    }
-165    return n
-166  }
-167  
-168  /** `PrayerSettings.choose(school:)`: Hanafi sets the Hanafi Asr, the other Sunni schools the standard one. */
-169  export function chooseSchool(s: PrayerSettings, school: School): PrayerSettings {
-170    const n = { ...s, school }
-171    if (school === 'hanafi') n.asrMethod = 'hanafi'
-172    else if (school === 'maliki' || school === 'shafii' || school === 'hanbali' || school === 'salafi') n.asrMethod = 'standard'
-173    return n
-174  }
-175  
-176  export function methodOptions(tradition: Tradition): CalculationMethodOption[] {
-177    return tradition === 'shia' ? ['najaf', 'leva', 'tehran', 'custom'] : CALCULATION_METHODS.filter((m) => !isShiaMethod(m))
-178  }
-179  
-180  export function schoolOptions(tradition: Tradition): School[] {
-181    return tradition === 'sunni' ? ['hanafi', 'maliki', 'shafii', 'hanbali', 'salafi', 'unspecified'] : ['jafari']
-182  }
-183  
-184  export interface SavedLocation {
-185    name: string
-186    latitude: number
-187    longitude: number
-188    timeZoneID: string
-189  }
-190  
-191  /** Haversine distance in km (`SavedLocation.distance`). */
-192  export function distanceKm(from: SavedLocation, lat: number, lon: number): number {
-193    const r = 6371.0088
-194    const p1 = (from.latitude * Math.PI) / 180, p2 = (lat * Math.PI) / 180
-195    const dp = ((lat - from.latitude) * Math.PI) / 180, dl = ((lon - from.longitude) * Math.PI) / 180
-196    const a = Math.sin(dp / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2
-197    return 2 * r * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a))
+120  /** Saved settings with every missing, unknown or damaged field replaced by its default. */
+121  export function cleanSettings(saved: unknown): PrayerSettings {
+122    const object = (v: unknown) => (typeof v === 'object' && v !== null ? (v as Record<string, unknown>) : {})
+123    const isNumber = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v)
+124    const s = object(saved)
+125    const out = defaultSettings()
+126    const any = out as unknown as Record<string, unknown>
+127    for (const [key, base] of Object.entries(out)) {
+128      if (typeof base === 'boolean' && typeof s[key] === 'boolean') any[key] = s[key]
+129      if (typeof base === 'number' && isNumber(s[key])) any[key] = s[key]
+130    }
+131    const choices: [string, readonly string[]][] = [
+132      ['method', CALCULATION_METHODS],
+133      ['asrMethod', ['standard', 'hanafi']],
+134      ['highLatitude', HIGH_LATITUDE_OPTIONS],
+135      ['tradition', ['sunni', 'shia']],
+136      ['school', ['unspecified', 'hanafi', 'maliki', 'shafii', 'hanbali', 'salafi', 'jafari']],
+137      ['qiblaMethod', ['greatCircle', 'rhumbLine']],
+138      ['polarRule', ['nearestPlace', 'nearestDay', 'none']],
+139    ]
+140    for (const [key, values] of choices) if (values.includes(s[key] as string)) any[key] = s[key]
+141    const adjustments = object(s.adjustments)
+142    for (const k of PRAYER_KINDS) if (isNumber(adjustments[k])) out.adjustments[k] = adjustments[k]
+143    const rule = object(s.maghribRule)
+144    if (rule.rule === 'minutesAfterSunset' && isNumber(rule.minutes)) out.maghribRule = { rule: 'minutesAfterSunset', minutes: rule.minutes }
+145    const c = object(s.customMethod)
+146    if (isNumber(c.fajrAngle)) out.customMethod.fajrAngle = c.fajrAngle
+147    if (isNumber(c.ishaAngle)) out.customMethod.ishaAngle = c.ishaAngle
+148    for (const k of ['ishaMinutes', 'maghribAngle', 'maghribMinutes'] as const) if (isNumber(c[k])) out.customMethod[k] = c[k]
+149    return out
+150  }
+151  
+152  export const clampInt = (v: number, lo: number, hi: number) => Math.min(Math.max(v, lo), hi)
+153  export const clampDouble = (v: number, [lo, hi]: readonly [number, number]) => (Number.isNaN(v) ? lo : Math.min(Math.max(v, lo), hi))
+154  
+155  export const adjustment = (s: PrayerSettings, k: PrayerKind) => s.adjustments[k] ?? 0
+156  
+157  export function maghribRuleMinutes(r: MaghribRule): number | null {
+158    if (r.rule !== 'minutesAfterSunset') return null
+159    return clampInt(r.minutes, ...ShiaDefaults.maghribMinutesRange)
+160  }
+161  
+162  export const custom = {
+163    fajrAngle: (c: CustomMethod) => clampDouble(c.fajrAngle, CustomRanges.angle),
+164    ishaAngle: (c: CustomMethod) => clampDouble(c.ishaAngle, CustomRanges.angle),
+165    ishaMinutes: (c: CustomMethod) => (c.ishaMinutes === null ? null : clampInt(c.ishaMinutes, ...CustomRanges.ishaMinutes)),
+166    maghribAngle: (c: CustomMethod) => (c.maghribAngle === null ? null : clampDouble(c.maghribAngle, CustomRanges.maghribAngle)),
+167    maghribMinutes: (c: CustomMethod) => (c.maghribMinutes === null ? null : clampInt(c.maghribMinutes, ...CustomRanges.maghribMinutes)),
+168  }
+169  
+170  export function effectiveFajrPrecaution(s: PrayerSettings): number {
+171    if (s.tradition !== 'shia') return 0
+172    return clampInt(s.fajrPrecautionMinutes, ...ShiaDefaults.fajrPrecautionRange)
+173  }
+174  export const effectiveImsakMinutes = (s: PrayerSettings) => clampInt(s.imsakMinutes, ...ShiaDefaults.imsakMinutesRange)
+175  export const effectiveDuhaMinutes = (s: PrayerSettings) => clampInt(s.duhaMinutes, ...ExtraTimes.duhaMinutesRange)
+176  
+177  /** `PrayerSettings.choose(_ tradition:)`. */
+178  export function chooseTradition(s: PrayerSettings, tradition: Tradition): PrayerSettings {
+179    const n = { ...s, tradition }
+180    if (tradition === 'shia') {
+181      n.method = ShiaDefaults.defaultMethod
+182      n.asrMethod = 'standard'
+183      n.maghribRule = { rule: 'angle' }
+184      n.fajrPrecautionMinutes = ShiaDefaults.fajrPrecautionMinutes
+185      n.showImsak = true
+186      n.showMidnight = true
+187      n.showAsr = false
+188      n.showIsha = false
+189      n.hijriAdvancesAtMaghrib = true
+190      n.school = 'jafari'
+191    } else {
+192      if (isShiaMethod(n.method)) n.method = defaultSettings().method
+193      if (n.school === 'jafari') n.school = 'unspecified'
+194      n.showImsak = false
+195      n.showMidnight = false
+196    }
+197    return n
 198  }
+199  
+200  /** `PrayerSettings.choose(school:)`: Hanafi sets the Hanafi Asr, the other Sunni schools the standard one. */
+201  export function chooseSchool(s: PrayerSettings, school: School): PrayerSettings {
+202    const n = { ...s, school }
+203    if (school === 'hanafi') n.asrMethod = 'hanafi'
+204    else if (school === 'maliki' || school === 'shafii' || school === 'hanbali' || school === 'salafi') n.asrMethod = 'standard'
+205    return n
+206  }
+207  
+208  export function methodOptions(tradition: Tradition): CalculationMethodOption[] {
+209    return tradition === 'shia' ? ['najaf', 'leva', 'tehran', 'custom'] : CALCULATION_METHODS.filter((m) => !isShiaMethod(m))
+210  }
+211  
+212  export function schoolOptions(tradition: Tradition): School[] {
+213    return tradition === 'sunni' ? ['hanafi', 'maliki', 'shafii', 'hanbali', 'salafi', 'unspecified'] : ['jafari']
+214  }
+215  
+216  export interface SavedLocation {
+217    name: string
+218    latitude: number
+219    longitude: number
+220    timeZoneID: string
+221  }
+222  
+223  /** Haversine distance in km (`SavedLocation.distance`). */
+224  export function distanceKm(from: SavedLocation, lat: number, lon: number): number {
+225    const r = 6371.0088
+226    const p1 = (from.latitude * Math.PI) / 180, p2 = (lat * Math.PI) / 180
+227    const dp = ((lat - from.latitude) * Math.PI) / 180, dl = ((lon - from.longitude) * Math.PI) / 180
+228    const a = Math.sin(dp / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2
+229    return 2 * r * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a))
+230  }
 
 
 ===== src/core/calculator.ts =====
@@ -1055,569 +1087,599 @@ For each finding give: severity (critical, high, medium, low), file and line num
 6    methodParameters, prayerTimes, roundHalfAway, noAdjustments, qiblaDirection, KAABA,
 7  } from './adhan'
 8  import { sunDeclination, sunPosition } from './astronomy'
-9  import {
-10    type PrayerKind, type PrayerSettings, type SavedLocation, type IshaEnd, OBLIGATORY,
-11    ShiaDefaults, ExtraTimes, adjustment, custom, maghribRuleMinutes, effectiveFajrPrecaution, effectiveImsakMinutes,
-12    effectiveDuhaMinutes, distanceKm,
-13  } from './settings'
-14  import { addingDays, dayKey, formatDayKey, fromWallTime, isValidTimeZone, startOfDay, utcSeconds, wallTime, weekdayOfDayKey } from './tz'
-15  
-16  export interface PrayerTime {
-17    kind: PrayerKind
-18    date: number
-19    dayKey: string
-20  }
-21  
-22  export type PolarEstimate = { kind: 'nearestPlace'; latitude: number } | { kind: 'nearestDay'; dayKey: string }
-23  
-24  export interface DaySchedule {
-25    dayKey: string
-26    referenceDate: number
-27    times: PrayerTime[]
-28    middleOfTheNight: number | null
-29    lastThirdOfTheNight: number | null
-30    sunset: number | null
-31    firstThirdOfTheNight: number | null
-32    islamicMidnight: number | null
-33    imsak: number | null
-34    duha: number | null
-35    duhaPreferred: number | null
-36    duhaEnd: number | null
-37    asrPrimeStart: number | null
-38    asrPrimeEnd: number | null
-39    /** The Isha row's time; null when the method publishes no Isha angle (Najaf): show "After Maghrib". */
-40    ishaTime: number | null
-41    nextFajr: number | null
-42    tradition: PrayerSettings['tradition']
-43    estimate: PolarEstimate | null
-44    solarNoon: number | null
-45  }
-46  
-47  export const timeOf = (s: DaySchedule, k: PrayerKind): number | null => s.times.find((t) => t.kind === k)?.date ?? null
-48  
-49  /** Time zone of a saved place, or the device's own when the runtime doesn't know it (as `TimeZone(identifier:) ?? .current`). */
-50  export function zoneOf(location: SavedLocation): string {
-51    return isValidTimeZone(location.timeZoneID) ? location.timeZoneID : Intl.DateTimeFormat().resolvedOptions().timeZone
-52  }
-53  
-54  // MARK: Parameters
-55  
-56  export function parameters(settings: PrayerSettings): CalculationParameters {
-57    let p: CalculationParameters
-58    switch (settings.method) {
-59      case 'leva':
-60        p = methodParameters('other')
-61        p.fajrAngle = ShiaDefaults.levaFajrAngle
-62        p.ishaAngle = ShiaDefaults.levaIshaAngle
-63        p.maghribAngle = ShiaDefaults.levaMaghribAngle
-64        break
-65      case 'najaf':
-66        p = methodParameters('other')
-67        p.fajrAngle = ShiaDefaults.najafFajrAngle
-68        // No Isha angle is published; the Fajr angle stands in only so Adhan's Maghrib check has a later bound.
-69        p.ishaAngle = ShiaDefaults.najafFajrAngle
-70        p.maghribAngle = ShiaDefaults.najafMaghribAngle
-71        break
-72      case 'custom': {
-73        const c = settings.customMethod
-74        p = methodParameters('other')
-75        p.fajrAngle = custom.fajrAngle(c)
-76        p.ishaAngle = custom.ishaAngle(c)
-77        const n = custom.ishaMinutes(c)
-78        if (n !== null) p.ishaInterval = n
-79        p.maghribAngle = custom.maghribAngle(c)
-80        break
-81      }
-82      case 'isna': p = methodParameters('northAmerica'); break
-83      default: p = methodParameters(settings.method)
-84    }
-85    if (settings.tradition === 'shia' && settings.method !== 'custom' && maghribRuleMinutes(settings.maghribRule) !== null) p.maghribAngle = null
-86    p.madhab = settings.asrMethod === 'hanafi' ? 'hanafi' : 'shafi'
-87    p.highLatitudeRule = settings.highLatitude === 'automatic' ? null : settings.highLatitude
-88    p.adjustments = {
-89      fajr: adjustment(settings, 'fajr'),
-90      sunrise: adjustment(settings, 'sunrise'),
-91      dhuhr: adjustment(settings, 'dhuhr'),
-92      asr: adjustment(settings, 'asr'),
-93      maghrib: adjustment(settings, 'maghrib'),
-94      isha: adjustment(settings, 'isha'),
-95    }
-96    return p
-97  }
-98  
-99  /** Minutes after sunset for Maghrib, if a minutes rule applies (Shia rule first, then the custom method's). */
-100  export function maghribMinutes(settings: PrayerSettings): number | null {
-101    const shiaMinutes = maghribRuleMinutes(settings.maghribRule)
-102    if (settings.tradition === 'shia' && settings.method !== 'custom' && shiaMinutes !== null) return shiaMinutes
-103    if (settings.method === 'custom' && settings.customMethod.maghribAngle === null) return custom.maghribMinutes(settings.customMethod)
-104    return null
-105  }
-106  
-107  function sunsetParameters(params: CalculationParameters): CalculationParameters {
-108    const p = methodParameters('other')
-109    p.fajrAngle = params.fajrAngle
-110    p.ishaAngle = params.ishaAngle
-111    p.ishaInterval = params.ishaInterval
-112    p.madhab = params.madhab
-113    p.highLatitudeRule = params.highLatitudeRule
-114    p.maghribAngle = null
-115    p.adjustments = noAdjustments()
-116    return p
-117  }
-118  
-119  /** Rounds to the nearest minute (30 s rounds up), like Adhan's `roundedMinute()`. */
-120  export function roundedMinute(t: number): number {
-121    const whole = Math.floor(t)
-122    const second = whole - 60 * Math.floor(whole / 60)
-123    return whole - second + (second >= 30 ? 60 : 0)
-124  }
-125  
-126  /** Twilight angles of the chosen method; Isha null for interval methods and Najaf (`HighLatitude.swift`). */
-127  export function twilightAngles(settings: PrayerSettings): { fajr: number; isha: number | null } {
-128    const p = parameters(settings)
-129    return { fajr: p.fajrAngle, isha: settings.method === 'najaf' || p.ishaInterval > 0 ? null : p.ishaAngle }
-130  }
-131  
-132  // MARK: Library day (date-line fix)
-133  
-134  type LibraryTimes = PrayerTimes
-135  interface LibraryPart { date: DayComponents; shift: number; weight: number }
-136  
-137  class LibraryDay {
-138    constructor(readonly latitude: number, readonly longitude: number, readonly parts: LibraryPart[]) {}
-139  
-140    static single(latitude: number, longitude: number, date: DayComponents): LibraryDay {
-141      return new LibraryDay(latitude, longitude, [{ date, shift: 0, weight: 1 }])
-142    }
-143  
-144    times(p: CalculationParameters): LibraryTimes | null {
-145      const days: [LibraryPart, PrayerTimes][] = []
-146      for (const part of this.parts) {
-147        const t = prayerTimes(this.latitude, this.longitude, part.date, p)
-148        if (t) days.push([part, t])
-149      }
-150      if (days.length !== this.parts.length || days.length === 0) return null
-151      const first = days[0]!
-152      const at = (k: keyof PrayerTimes): number => {
-153        if (days.length === 1) return first[1][k] + first[0].shift
-154        const seconds = days.reduce((sum, [part, t]) => sum + (t[k] + part.shift) * part.weight, 0)
-155        return roundHalfAway(seconds / 60) * 60
-156      }
-157      return { fajr: at('fajr'), sunrise: at('sunrise'), dhuhr: at('dhuhr'), asr: at('asr'), maghrib: at('maghrib'), isha: at('isha') }
-158    }
-159  }
-160  
-161  function utcComponents(t: number): DayComponents {
-162    const d = new Date(t * 1000)
-163    return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() }
-164  }
-165  
-166  /**
-167   * The library puts solar noon between 00:00 and 24:00 UTC of the date it is given, so near the date line it can
-168   * return the neighbouring local day's times. Such a day is worked out from the date whose noon does fall on it.
-169   */
-170  function libraryDay(day: DayComponents, latitude: number, longitude: number, params: CalculationParameters, timeZone: string): LibraryDay {
-171    const same = LibraryDay.single(latitude, longitude, day)
-172    const expected = fromWallTime(timeZone, day.year, day.month, day.day, 12)
-173    const date = utcSeconds(day.year, day.month, day.day)
-174    const hour = (12 - longitude / 15 + 24) % 24
-175    const limit = 18 * 3600
-176    if (hour > 1 && hour < 23 && Math.abs(date + hour * 3600 - expected) < limit - 3600) return same
-177  
-178    const plain = sunsetParameters(params)
-179    const components = (offset: number) => utcComponents(date + offset * 86_400)
-180    const noon = (offset: number) => LibraryDay.single(latitude, longitude, components(offset)).times(plain)?.dhuhr ?? null
-181    let before: { days: number; date: DayComponents } | null = null
-182    let after: { days: number; date: DayComponents } | null = null
-183    for (const offset of [0, -1, 1, -2, 2, -3, 3]) {
-184      const c = components(offset)
-185      const n = noon(offset)
-186      const next = noon(offset + 1)
-187      if (n === null || next === null || !(Math.abs(next - n - 86_400) < 3600)) continue
-188      const off = n - expected
-189      if (Math.abs(off) <= limit) return LibraryDay.single(latitude, longitude, c)
-190      const days = Math.ceil((Math.abs(off) - limit) / 86_400)
-191      if (off < 0 && days < (before?.days ?? Infinity)) before = { days, date: c }
-192      if (off > 0 && days < (after?.days ?? Infinity)) after = { days, date: c }
-193    }
-194    if (!before || !after) return same
-195    const gap = before.days + after.days
-196    return new LibraryDay(latitude, longitude, [
-197      { date: before.date, shift: before.days * 86_400, weight: after.days / gap },
-198      { date: after.date, shift: -after.days * 86_400, weight: before.days / gap },
-199    ])
-200  }
-201  
-202  // MARK: Shadow time (Shia Asr prime time)
-203  
-204  /** When the afternoon shadow reaches `ratio` × the object's height beyond the noon shadow (bisection). */
-205  export function shadowTime(ratio: number, latitude: number, longitude: number, noon: number, sunset: number): number | null {
-206    const f = (t: number) => {
-207      const dec = sunDeclination(t)
-208      const target = (Math.atan(1 / (ratio + Math.tan((Math.abs(latitude - dec) * Math.PI) / 180))) * 180) / Math.PI
-209      return sunPosition(t, latitude, longitude).altitude - target
-210    }
-211    let lo = noon
-212    let hi = sunset
-213    if (!(hi > lo) || !(f(lo) > 0) || !(f(hi) < 0)) return null
-214    for (let i = 0; i < 60; i++) {
-215      const mid = (lo + hi) / 2
-216      if (f(mid) > 0) lo = mid
-217      else hi = mid
-218    }
-219    return (lo + hi) / 2
-220  }
-221  
-222  // MARK: Exact schedule
-223  
-224  /** Times for the local day containing `t`, or null when the sun doesn't rise or set there that day. */
-225  export function exactSchedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
-226    const tz = zoneOf(location)
-227    const w = wallTime(t, tz)
-228    const comps: DayComponents = { year: w.year, month: w.month, day: w.day }
-229    const { latitude, longitude } = location
-230    const params = parameters(settings)
-231    if (settings.highLatitude === 'automatic') {
-232      // Adhan's own pick compares the signed latitude (> 48), which would treat 52° S like 52° N's south.
-233      params.highLatitudeRule = Math.abs(latitude) > 48 ? 'seventhOfTheNight' : 'middleOfTheNight'
-234    }
-235    const lday = libraryDay(comps, latitude, longitude, params, tz)
-236    const times = lday.times(params)
-237    if (!times) return null
-238    const key = formatDayKey(comps.year, comps.month, comps.day)
-239    const shia = settings.tradition === 'shia'
-240  
-241    const plain = lday.times(sunsetParameters(params))
-242    const sunset = plain?.maghrib ?? null
-243    let maghrib = times.maghrib
-244    let isha = times.isha
-245    if (shia && maghribMinutes(settings) === null && params.maghribAngle !== null) {
-246      const unbounded = { ...params, ishaInterval: 20 * 60 }
-247      const u = lday.times(unbounded)
-248      if (u) maghrib = u.maghrib
-249    }
-250    const minutes = maghribMinutes(settings)
-251    if (minutes !== null && sunset !== null) {
-252      const candidate = sunset + (minutes + adjustment(settings, 'maghrib')) * 60
-253      if (shia || candidate < isha || (settings.method === 'custom' && custom.ishaMinutes(settings.customMethod) !== null)) {
-254        maghrib = candidate
-255      }
-256    }
-257    const customIsha = settings.method === 'custom' ? custom.ishaMinutes(settings.customMethod) : null
-258    if (customIsha !== null) {
-259      isha = maghrib + (customIsha + adjustment(settings, 'isha')) * 60
-260    }
-261    let ishaTime: number | null = isha
-262    if (settings.method === 'najaf') {
-263      isha = maghrib
-264      ishaTime = null
-265    }
-266    if (isha < maghrib) {
-267      isha = maghrib
-268      ishaTime = null
-269    }
-270    const precaution = effectiveFajrPrecaution(settings) * 60
-271    const fajr = precaution > 0 && times.fajr + precaution >= times.sunrise ? times.fajr : times.fajr + precaution
-272    let asr = times.asr
-273    let asrPrimeStart: number | null = null
-274    let asrPrimeEnd: number | null = null
-275    if (shia && plain && sunset !== null) {
-276      const noon = plain.dhuhr
-277      const adjust = adjustment(settings, 'asr') * 60
-278      const start = shadowTime(ShiaDefaults.asrPrimeStartShadow, latitude, longitude, noon, sunset)
-279      const end = shadowTime(ShiaDefaults.asrPrimeEndShadow, latitude, longitude, noon, sunset)
-280      asrPrimeStart = start === null ? null : roundedMinute(start) + adjust
-281      asrPrimeEnd = end === null ? null : roundedMinute(end) + adjust
-282      if (asrPrimeStart !== null) asr = asrPrimeStart
-283    }
-284  
-285    const list: PrayerTime[] = [
-286      { kind: 'fajr', date: fajr, dayKey: key },
-287      { kind: 'sunrise', date: times.sunrise, dayKey: key },
-288      { kind: 'dhuhr', date: times.dhuhr, dayKey: key },
-289      { kind: 'asr', date: asr, dayKey: key },
-290      { kind: 'maghrib', date: maghrib, dayKey: key },
-291      { kind: 'isha', date: isha, dayKey: key },
-292    ]
-293  
-294    // The night runs from sunset to the next day's (computed) Fajr, in both traditions.
-295    const nextComps = utcComponents(utcSeconds(comps.year, comps.month, comps.day) + 86_400)
-296    const nextFajr = libraryDay(nextComps, latitude, longitude, params, tz).times(params)?.fajr ?? null
-297    let first: number | null = null
-298    let middle: number | null = null
-299    let lastThird: number | null = null
-300    if (nextFajr !== null) {
-301      const start = sunset ?? maghrib
-302      const night = nextFajr - start
-303      first = roundedMinute(start + night / 3)
-304      middle = roundedMinute(start + night / 2)
-305      lastThird = roundedMinute(start + night * (2 / 3))
-306    }
-307  
-308    let duha: number | null = null
-309    let duhaPreferred: number | null = null
-310    let duhaEnd: number | null = null
-311    if (plain) {
-312      duha = plain.sunrise + effectiveDuhaMinutes(settings) * 60
-313      duhaPreferred = roundedMinute(plain.sunrise + (plain.dhuhr - plain.sunrise) / 2)
-314      duhaEnd = plain.dhuhr - ExtraTimes.duhaEndMinutesBeforeNoon * 60
-315      if (duha >= duhaEnd) {
-316        duha = duhaPreferred = duhaEnd = null
-317      } else if (!(duhaPreferred >= duha && duhaPreferred < duhaEnd)) {
-318        duhaPreferred = null
-319      }
-320    }
-321  
-322    return {
-323      dayKey: key,
-324      referenceDate: fromWallTime(tz, comps.year, comps.month, comps.day, 12),
-325      times: list,
-326      middleOfTheNight: middle,
-327      lastThirdOfTheNight: lastThird,
-328      sunset,
-329      firstThirdOfTheNight: first,
-330      islamicMidnight: middle,
-331      imsak: times.fajr - effectiveImsakMinutes(settings) * 60,
-332      duha,
-333      duhaPreferred,
-334      duhaEnd,
-335      asrPrimeStart,
-336      asrPrimeEnd,
-337      ishaTime,
-338      nextFajr,
-339      tradition: settings.tradition,
-340      estimate: null,
-341      solarNoon: plain?.dhuhr ?? null,
-342    }
-343  }
-344  
-345  // MARK: Polar days
-346  
-347  /** Fajr < Sunrise < Dhuhr < Asr < Maghrib, each strictly after the one before. */
-348  export function isDaytimeInOrder(s: DaySchedule): boolean {
-349    const order: PrayerKind[] = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib']
-350    const dates = order.map((k) => timeOf(s, k)).filter((d): d is number => d !== null)
-351    if (dates.length !== order.length) return false
-352    for (let i = 1; i < dates.length; i++) if (!(dates[i - 1]! < dates[i]!)) return false
-353    return true
-354  }
-355  
-356  /** Whether a day's own times can stand in for a day without sunrise or sunset. */
-357  export function isInOrder(s: DaySchedule, settings: PrayerSettings): boolean {
-358    const maghrib = timeOf(s, 'maghrib')
-359    const isha = timeOf(s, 'isha')
-360    if (!isDaytimeInOrder(s) || maghrib === null || isha === null) return false
-361    const ishaMayBeMaghrib = settings.tradition === 'shia' || settings.method === 'najaf'
-362    return ishaMayBeMaghrib ? isha >= maghrib : isha > maghrib
-363  }
-364  
-365  function nearestPlaceSchedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
-366    const sign = location.latitude < 0 ? -1 : 1
-367    const at = (absLatitude: number): DaySchedule | null => {
-368      const place = { ...location, latitude: sign * absLatitude }
-369      const s = exactSchedule(t, place, settings)
-370      return s && isInOrder(s, settings) ? s : null
-371    }
-372    let lo = 60.0
-373    let hi = Math.abs(location.latitude)
-374    if (!(hi > lo)) return null
-375    while (hi - lo > 0.01) {
-376      const mid = (lo + hi) / 2
-377      if (at(mid) !== null) lo = mid
-378      else hi = mid
-379    }
-380    let result = at(lo)
-381    while (result === null) {
-382      lo -= 1
-383      if (lo < 50) return null
-384      result = at(lo)
-385    }
-386    result.estimate = { kind: 'nearestPlace', latitude: sign * lo }
-387    return result
-388  }
-389  
-390  function moved(s: DaySchedule, t: number, tz: string, source: number): DaySchedule {
-391    const targetStart = startOfDay(t, tz)
-392    const delta = targetStart - startOfDay(source, tz)
-393    const key = dayKey(targetStart, tz)
-394    const m = (d: number | null) => (d === null ? null : d + delta)
-395    return {
-396      dayKey: key,
-397      referenceDate: targetStart + 12 * 3600,
-398      times: s.times.map((p) => ({ kind: p.kind, date: p.date + delta, dayKey: key })),
-399      middleOfTheNight: m(s.middleOfTheNight),
-400      lastThirdOfTheNight: m(s.lastThirdOfTheNight),
-401      sunset: m(s.sunset),
-402      firstThirdOfTheNight: m(s.firstThirdOfTheNight),
-403      islamicMidnight: m(s.islamicMidnight),
-404      imsak: m(s.imsak),
-405      duha: m(s.duha),
-406      duhaPreferred: m(s.duhaPreferred),
-407      duhaEnd: m(s.duhaEnd),
-408      asrPrimeStart: m(s.asrPrimeStart),
-409      asrPrimeEnd: m(s.asrPrimeEnd),
-410      ishaTime: m(s.ishaTime),
-411      nextFajr: m(s.nextFajr),
-412      tradition: s.tradition,
-413      estimate: { kind: 'nearestDay', dayKey: s.dayKey },
-414      solarNoon: m(s.solarNoon),
+9  import { hijriDate } from './hijri'
+10  import {
+11    type PrayerKind, type PrayerSettings, type SavedLocation, type IshaEnd, OBLIGATORY,
+12    ShiaDefaults, ExtraTimes, adjustment, custom, maghribRuleMinutes, effectiveFajrPrecaution, effectiveImsakMinutes,
+13    effectiveDuhaMinutes, distanceKm,
+14  } from './settings'
+15  import { addingDays, dayKey, formatDayKey, fromWallTime, isValidTimeZone, startOfDay, utcSeconds, wallTime, weekdayOfDayKey } from './tz'
+16  
+17  export interface PrayerTime {
+18    kind: PrayerKind
+19    date: number
+20    dayKey: string
+21  }
+22  
+23  export type PolarEstimate = { kind: 'nearestPlace'; latitude: number } | { kind: 'nearestDay'; dayKey: string }
+24  
+25  export interface DaySchedule {
+26    dayKey: string
+27    referenceDate: number
+28    times: PrayerTime[]
+29    middleOfTheNight: number | null
+30    lastThirdOfTheNight: number | null
+31    sunset: number | null
+32    firstThirdOfTheNight: number | null
+33    islamicMidnight: number | null
+34    imsak: number | null
+35    duha: number | null
+36    duhaPreferred: number | null
+37    duhaEnd: number | null
+38    asrPrimeStart: number | null
+39    asrPrimeEnd: number | null
+40    /** The Isha row's time; null when the method publishes no Isha angle (Najaf): show "After Maghrib". */
+41    ishaTime: number | null
+42    nextFajr: number | null
+43    tradition: PrayerSettings['tradition']
+44    estimate: PolarEstimate | null
+45    solarNoon: number | null
+46  }
+47  
+48  export const timeOf = (s: DaySchedule, k: PrayerKind): number | null => s.times.find((t) => t.kind === k)?.date ?? null
+49  
+50  /** Time zone of a saved place, or the device's own when the runtime doesn't know it (as `TimeZone(identifier:) ?? .current`). */
+51  export function zoneOf(location: SavedLocation): string {
+52    return isValidTimeZone(location.timeZoneID) ? location.timeZoneID : Intl.DateTimeFormat().resolvedOptions().timeZone
+53  }
+54  
+55  // MARK: Parameters
+56  
+57  export function parameters(settings: PrayerSettings): CalculationParameters {
+58    let p: CalculationParameters
+59    switch (settings.method) {
+60      case 'leva':
+61        p = methodParameters('other')
+62        p.fajrAngle = ShiaDefaults.levaFajrAngle
+63        p.ishaAngle = ShiaDefaults.levaIshaAngle
+64        p.maghribAngle = ShiaDefaults.levaMaghribAngle
+65        break
+66      case 'najaf':
+67        p = methodParameters('other')
+68        p.fajrAngle = ShiaDefaults.najafFajrAngle
+69        // No Isha angle is published; the Fajr angle stands in only so Adhan's Maghrib check has a later bound.
+70        p.ishaAngle = ShiaDefaults.najafFajrAngle
+71        p.maghribAngle = ShiaDefaults.najafMaghribAngle
+72        break
+73      case 'custom': {
+74        const c = settings.customMethod
+75        p = methodParameters('other')
+76        p.fajrAngle = custom.fajrAngle(c)
+77        p.ishaAngle = custom.ishaAngle(c)
+78        const n = custom.ishaMinutes(c)
+79        if (n !== null) p.ishaInterval = n
+80        p.maghribAngle = custom.maghribAngle(c)
+81        break
+82      }
+83      case 'isna': p = methodParameters('northAmerica'); break
+84      default: p = methodParameters(settings.method)
+85    }
+86    if (settings.tradition === 'shia' && settings.method !== 'custom' && maghribRuleMinutes(settings.maghribRule) !== null) p.maghribAngle = null
+87    p.madhab = settings.asrMethod === 'hanafi' ? 'hanafi' : 'shafi'
+88    p.highLatitudeRule = settings.highLatitude === 'automatic' ? null : settings.highLatitude
+89    p.adjustments = {
+90      fajr: adjustment(settings, 'fajr'),
+91      sunrise: adjustment(settings, 'sunrise'),
+92      dhuhr: adjustment(settings, 'dhuhr'),
+93      asr: adjustment(settings, 'asr'),
+94      maghrib: adjustment(settings, 'maghrib'),
+95      isha: adjustment(settings, 'isha'),
+96    }
+97    return p
+98  }
+99  
+100  /** Minutes after sunset for Maghrib, if a minutes rule applies (Shia rule first, then the custom method's). */
+101  export function maghribMinutes(settings: PrayerSettings): number | null {
+102    const shiaMinutes = maghribRuleMinutes(settings.maghribRule)
+103    if (settings.tradition === 'shia' && settings.method !== 'custom' && shiaMinutes !== null) return shiaMinutes
+104    if (settings.method === 'custom' && settings.customMethod.maghribAngle === null) return custom.maghribMinutes(settings.customMethod)
+105    return null
+106  }
+107  
+108  function sunsetParameters(params: CalculationParameters): CalculationParameters {
+109    const p = methodParameters('other')
+110    p.fajrAngle = params.fajrAngle
+111    p.ishaAngle = params.ishaAngle
+112    p.ishaInterval = params.ishaInterval
+113    p.madhab = params.madhab
+114    p.highLatitudeRule = params.highLatitudeRule
+115    p.maghribAngle = null
+116    p.adjustments = noAdjustments()
+117    return p
+118  }
+119  
+120  /** Rounds to the nearest minute (30 s rounds up), like Adhan's `roundedMinute()`. */
+121  export function roundedMinute(t: number): number {
+122    const whole = Math.floor(t)
+123    const second = whole - 60 * Math.floor(whole / 60)
+124    return whole - second + (second >= 30 ? 60 : 0)
+125  }
+126  
+127  /** Twilight angles of the chosen method; Isha null for interval methods and Najaf (`HighLatitude.swift`). */
+128  export function twilightAngles(settings: PrayerSettings): { fajr: number; isha: number | null } {
+129    const p = parameters(settings)
+130    return { fajr: p.fajrAngle, isha: settings.method === 'najaf' || p.ishaInterval > 0 ? null : p.ishaAngle }
+131  }
+132  
+133  // MARK: Library day (date-line fix)
+134  
+135  type LibraryTimes = PrayerTimes
+136  interface LibraryPart { date: DayComponents; shift: number; weight: number }
+137  
+138  class LibraryDay {
+139    constructor(readonly latitude: number, readonly longitude: number, readonly parts: LibraryPart[]) {}
+140  
+141    static single(latitude: number, longitude: number, date: DayComponents): LibraryDay {
+142      return new LibraryDay(latitude, longitude, [{ date, shift: 0, weight: 1 }])
+143    }
+144  
+145    times(p: CalculationParameters): LibraryTimes | null {
+146      const days: [LibraryPart, PrayerTimes][] = []
+147      for (const part of this.parts) {
+148        const t = prayerTimes(this.latitude, this.longitude, part.date, p)
+149        if (t) days.push([part, t])
+150      }
+151      if (days.length !== this.parts.length || days.length === 0) return null
+152      const first = days[0]!
+153      const at = (k: keyof PrayerTimes): number => {
+154        if (days.length === 1) return first[1][k] + first[0].shift
+155        const seconds = days.reduce((sum, [part, t]) => sum + (t[k] + part.shift) * part.weight, 0)
+156        return roundHalfAway(seconds / 60) * 60
+157      }
+158      return { fajr: at('fajr'), sunrise: at('sunrise'), dhuhr: at('dhuhr'), asr: at('asr'), maghrib: at('maghrib'), isha: at('isha') }
+159    }
+160  }
+161  
+162  function utcComponents(t: number): DayComponents {
+163    const d = new Date(t * 1000)
+164    return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() }
+165  }
+166  
+167  /**
+168   * The library puts solar noon between 00:00 and 24:00 UTC of the date it is given, so near the date line it can
+169   * return the neighbouring local day's times. Such a day is worked out from the date whose noon does fall on it.
+170   */
+171  function libraryDay(day: DayComponents, latitude: number, longitude: number, params: CalculationParameters, timeZone: string): LibraryDay {
+172    const same = LibraryDay.single(latitude, longitude, day)
+173    const expected = fromWallTime(timeZone, day.year, day.month, day.day, 12)
+174    const date = utcSeconds(day.year, day.month, day.day)
+175    const hour = (12 - longitude / 15 + 24) % 24
+176    const limit = 18 * 3600
+177    if (hour > 1 && hour < 23 && Math.abs(date + hour * 3600 - expected) < limit - 3600) return same
+178  
+179    const plain = sunsetParameters(params)
+180    const components = (offset: number) => utcComponents(date + offset * 86_400)
+181    const noon = (offset: number) => LibraryDay.single(latitude, longitude, components(offset)).times(plain)?.dhuhr ?? null
+182    let before: { days: number; date: DayComponents } | null = null
+183    let after: { days: number; date: DayComponents } | null = null
+184    for (const offset of [0, -1, 1, -2, 2, -3, 3]) {
+185      const c = components(offset)
+186      const n = noon(offset)
+187      const next = noon(offset + 1)
+188      if (n === null || next === null || !(Math.abs(next - n - 86_400) < 3600)) continue
+189      const off = n - expected
+190      if (Math.abs(off) <= limit) return LibraryDay.single(latitude, longitude, c)
+191      const days = Math.ceil((Math.abs(off) - limit) / 86_400)
+192      if (off < 0 && days < (before?.days ?? Infinity)) before = { days, date: c }
+193      if (off > 0 && days < (after?.days ?? Infinity)) after = { days, date: c }
+194    }
+195    if (!before || !after) return same
+196    const gap = before.days + after.days
+197    return new LibraryDay(latitude, longitude, [
+198      { date: before.date, shift: before.days * 86_400, weight: after.days / gap },
+199      { date: after.date, shift: -after.days * 86_400, weight: before.days / gap },
+200    ])
+201  }
+202  
+203  // MARK: Shadow time (Shia Asr prime time)
+204  
+205  /** When the afternoon shadow reaches `ratio` × the object's height beyond the noon shadow (bisection). */
+206  export function shadowTime(ratio: number, latitude: number, longitude: number, noon: number, sunset: number): number | null {
+207    const f = (t: number) => {
+208      const dec = sunDeclination(t)
+209      const target = (Math.atan(1 / (ratio + Math.tan((Math.abs(latitude - dec) * Math.PI) / 180))) * 180) / Math.PI
+210      return sunPosition(t, latitude, longitude).altitude - target
+211    }
+212    let lo = noon
+213    let hi = sunset
+214    if (!(hi > lo) || !(f(lo) > 0) || !(f(hi) < 0)) return null
+215    for (let i = 0; i < 60; i++) {
+216      const mid = (lo + hi) / 2
+217      if (f(mid) > 0) lo = mid
+218      else hi = mid
+219    }
+220    return (lo + hi) / 2
+221  }
+222  
+223  /**
+224   * An angle-based Maghrib, checked against the sun itself. Where the sun only just reaches the angle, or only just
+225   * misses it, the library's single correction step can land hours away, even after the next Fajr. Such a time is worked
+226   * out again; when the sun never gets that low that night, Maghrib is at sunset, as the library falls back to elsewhere.
+227   */
+228  function checkedMaghrib(maghrib: number, angle: number, sunset: number, noon: number, latitude: number, longitude: number): number {
+229    const above = (t: number) => sunPosition(t, latitude, longitude).altitude + angle
+230    let lo = sunset
+231    let hi = noon + 12 * 3600
+232    if (above(hi) > 0) return sunset
+233    if (Math.abs(above(maghrib)) < 0.3 || above(lo) <= 0) return maghrib
+234    while (hi - lo > 1) {
+235      const mid = (lo + hi) / 2
+236      if (above(mid) > 0) lo = mid
+237      else hi = mid
+238    }
+239    return roundedMinute(hi)
+240  }
+241  
+242  // MARK: Exact schedule
+243  
+244  /**
+245   * Minutes from Maghrib to Isha in Ramadan by the Umm al-Qura calendar, instead of 90 (Saudi Ministry of Islamic
+246   * Affairs: spa.gov.sa/907467, okaz.com.sa/news/local/2064960). Adhan leaves this to the app (its METHODS.md).
+247   */
+248  export const UMM_AL_QURA_RAMADAN_ISHA = 120
+249  
+250  /** Times for the local day containing `t`, or null when the sun doesn't rise or set there that day. */
+251  export function exactSchedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
+252    const tz = zoneOf(location)
+253    const w = wallTime(t, tz)
+254    const comps: DayComponents = { year: w.year, month: w.month, day: w.day }
+255    const { latitude, longitude } = location
+256    const params = parameters(settings)
+257    if (settings.method === 'ummAlQura' && hijriDate(t, tz, settings.hijriOffset).month === 9) params.ishaInterval = UMM_AL_QURA_RAMADAN_ISHA
+258    if (settings.highLatitude === 'automatic') {
+259      // Adhan's own pick compares the signed latitude (> 48), which would treat 52° S like 52° N's south.
+260      params.highLatitudeRule = Math.abs(latitude) > 48 ? 'seventhOfTheNight' : 'middleOfTheNight'
+261    }
+262    const lday = libraryDay(comps, latitude, longitude, params, tz)
+263    const times = lday.times(params)
+264    if (!times) return null
+265    const key = formatDayKey(comps.year, comps.month, comps.day)
+266    const shia = settings.tradition === 'shia'
+267  
+268    const plain = lday.times(sunsetParameters(params))
+269    const sunset = plain?.maghrib ?? null
+270    let maghrib = times.maghrib
+271    let isha = times.isha
+272    if (shia && maghribMinutes(settings) === null && params.maghribAngle !== null) {
+273      const unbounded = { ...params, ishaInterval: 20 * 60 }
+274      const u = lday.times(unbounded)
+275      if (u && plain) {
+276        const adjust = adjustment(settings, 'maghrib') * 60
+277        maghrib = checkedMaghrib(u.maghrib - adjust, params.maghribAngle, plain.maghrib, plain.dhuhr, latitude, longitude) + adjust
+278      }
+279    }
+280    const minutes = maghribMinutes(settings)
+281    if (minutes !== null && sunset !== null) {
+282      const candidate = sunset + (minutes + adjustment(settings, 'maghrib')) * 60
+283      if (shia || candidate < isha || (settings.method === 'custom' && custom.ishaMinutes(settings.customMethod) !== null)) {
+284        maghrib = candidate
+285      }
+286    }
+287    const customIsha = settings.method === 'custom' ? custom.ishaMinutes(settings.customMethod) : null
+288    if (customIsha !== null) {
+289      isha = maghrib + (customIsha + adjustment(settings, 'isha')) * 60
+290    }
+291    let ishaTime: number | null = isha
+292    if (settings.method === 'najaf') {
+293      isha = maghrib
+294      ishaTime = null
+295    }
+296    if (isha < maghrib) {
+297      isha = maghrib
+298      ishaTime = null
+299    }
+300    const precaution = effectiveFajrPrecaution(settings) * 60
+301    const fajr = precaution > 0 && times.fajr + precaution >= times.sunrise ? times.fajr : times.fajr + precaution
+302    let asr = times.asr
+303    let asrPrimeStart: number | null = null
+304    let asrPrimeEnd: number | null = null
+305    if (shia && plain && sunset !== null) {
+306      const noon = plain.dhuhr
+307      const adjust = adjustment(settings, 'asr') * 60
+308      const start = shadowTime(ShiaDefaults.asrPrimeStartShadow, latitude, longitude, noon, sunset)
+309      const end = shadowTime(ShiaDefaults.asrPrimeEndShadow, latitude, longitude, noon, sunset)
+310      asrPrimeStart = start === null ? null : roundedMinute(start) + adjust
+311      asrPrimeEnd = end === null ? null : roundedMinute(end) + adjust
+312      if (asrPrimeStart !== null) asr = asrPrimeStart
+313    }
+314  
+315    const list: PrayerTime[] = [
+316      { kind: 'fajr', date: fajr, dayKey: key },
+317      { kind: 'sunrise', date: times.sunrise, dayKey: key },
+318      { kind: 'dhuhr', date: times.dhuhr, dayKey: key },
+319      { kind: 'asr', date: asr, dayKey: key },
+320      { kind: 'maghrib', date: maghrib, dayKey: key },
+321      { kind: 'isha', date: isha, dayKey: key },
+322    ]
+323  
+324    // The night runs from sunset to the next day's (computed) Fajr, in both traditions.
+325    const nextComps = utcComponents(utcSeconds(comps.year, comps.month, comps.day) + 86_400)
+326    const nextFajr = libraryDay(nextComps, latitude, longitude, params, tz).times(params)?.fajr ?? null
+327    let first: number | null = null
+328    let middle: number | null = null
+329    let lastThird: number | null = null
+330    if (nextFajr !== null) {
+331      const start = sunset ?? maghrib
+332      const night = nextFajr - start
+333      first = roundedMinute(start + night / 3)
+334      middle = roundedMinute(start + night / 2)
+335      lastThird = roundedMinute(start + night * (2 / 3))
+336    }
+337  
+338    let duha: number | null = null
+339    let duhaPreferred: number | null = null
+340    let duhaEnd: number | null = null
+341    if (plain) {
+342      duha = plain.sunrise + effectiveDuhaMinutes(settings) * 60
+343      duhaPreferred = roundedMinute(plain.sunrise + (plain.dhuhr - plain.sunrise) / 2)
+344      duhaEnd = plain.dhuhr - ExtraTimes.duhaEndMinutesBeforeNoon * 60
+345      if (duha >= duhaEnd) {
+346        duha = duhaPreferred = duhaEnd = null
+347      } else if (!(duhaPreferred >= duha && duhaPreferred < duhaEnd)) {
+348        duhaPreferred = null
+349      }
+350    }
+351  
+352    return {
+353      dayKey: key,
+354      referenceDate: fromWallTime(tz, comps.year, comps.month, comps.day, 12),
+355      times: list,
+356      middleOfTheNight: middle,
+357      lastThirdOfTheNight: lastThird,
+358      sunset,
+359      firstThirdOfTheNight: first,
+360      islamicMidnight: middle,
+361      imsak: times.fajr - effectiveImsakMinutes(settings) * 60,
+362      duha,
+363      duhaPreferred,
+364      duhaEnd,
+365      asrPrimeStart,
+366      asrPrimeEnd,
+367      ishaTime,
+368      nextFajr,
+369      tradition: settings.tradition,
+370      estimate: null,
+371      solarNoon: plain?.dhuhr ?? null,
+372    }
+373  }
+374  
+375  // MARK: Polar days
+376  
+377  /** Fajr < Sunrise < Dhuhr < Asr < Maghrib, each strictly after the one before. */
+378  export function isDaytimeInOrder(s: DaySchedule): boolean {
+379    const order: PrayerKind[] = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib']
+380    const dates = order.map((k) => timeOf(s, k)).filter((d): d is number => d !== null)
+381    if (dates.length !== order.length) return false
+382    for (let i = 1; i < dates.length; i++) if (!(dates[i - 1]! < dates[i]!)) return false
+383    return true
+384  }
+385  
+386  /** Whether a day's own times can stand in for a day without sunrise or sunset. */
+387  export function isInOrder(s: DaySchedule, settings: PrayerSettings): boolean {
+388    const maghrib = timeOf(s, 'maghrib')
+389    const isha = timeOf(s, 'isha')
+390    if (!isDaytimeInOrder(s) || maghrib === null || isha === null) return false
+391    const ishaMayBeMaghrib = settings.tradition === 'shia' || settings.method === 'najaf'
+392    return ishaMayBeMaghrib ? isha >= maghrib : isha > maghrib
+393  }
+394  
+395  function nearestPlaceSchedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
+396    const sign = location.latitude < 0 ? -1 : 1
+397    const at = (absLatitude: number): DaySchedule | null => {
+398      const place = { ...location, latitude: sign * absLatitude }
+399      const s = exactSchedule(t, place, settings)
+400      return s && isInOrder(s, settings) ? s : null
+401    }
+402    let lo = 60.0
+403    let hi = Math.abs(location.latitude)
+404    if (!(hi > lo)) return null
+405    while (hi - lo > 0.01) {
+406      const mid = (lo + hi) / 2
+407      if (at(mid) !== null) lo = mid
+408      else hi = mid
+409    }
+410    let result = at(lo)
+411    while (result === null) {
+412      lo -= 1
+413      if (lo < 50) return null
+414      result = at(lo)
 415    }
-416  }
-417  
-418  function nearestDaySchedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
-419    const tz = zoneOf(location)
-420    const start = startOfDay(t, tz)
-421    for (let offset = 1; offset <= 200; offset++) {
-422      for (const sign of [-1, 1]) {
-423        const other = addingDays(start, sign * offset, tz)
-424        const source = exactSchedule(other + 12 * 3600, location, settings)
-425        if (!source || !isInOrder(source, settings)) continue
-426        return moved(source, t, tz, other)
-427      }
-428    }
-429    return null
-430  }
-431  
-432  /** The calculated times for the local day containing `t` (polar days estimated by `settings.polarRule`). */
-433  export function schedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
-434    const exact = exactSchedule(t, location, settings)
-435    if (exact && isDaytimeInOrder(exact)) return exact
-436    switch (settings.polarRule) {
-437      case 'none': return null
-438      case 'nearestPlace': return nearestPlaceSchedule(t, location, settings)
-439      case 'nearestDay': return nearestDaySchedule(t, location, settings)
-440    }
-441  }
-442  
-443  /** Consecutive local days starting with the day containing `start`. */
-444  export function schedules(start: number, days: number, location: SavedLocation, settings: PrayerSettings): DaySchedule[] {
-445    const tz = zoneOf(location)
-446    const first = startOfDay(start, tz)
-447    const out: DaySchedule[] = []
-448    for (let offset = 0; offset < Math.max(days, 0); offset++) {
-449      const day = addingDays(first, offset, tz)
-450      const s = schedule(day + 12 * 3600, location, settings)
-451      if (s) out.push(s)
-452    }
-453    return out
-454  }
-455  
-456  export interface PrayerMoment {
-457    current: PrayerTime
-458    next: PrayerTime
-459    nextPrayer: PrayerTime
+416    result.estimate = { kind: 'nearestPlace', latitude: sign * lo }
+417    return result
+418  }
+419  
+420  function moved(s: DaySchedule, t: number, tz: string, source: number): DaySchedule {
+421    const targetStart = startOfDay(t, tz)
+422    const delta = targetStart - startOfDay(source, tz)
+423    const key = dayKey(targetStart, tz)
+424    const m = (d: number | null) => (d === null ? null : d + delta)
+425    return {
+426      dayKey: key,
+427      referenceDate: targetStart + 12 * 3600,
+428      times: s.times.map((p) => ({ kind: p.kind, date: p.date + delta, dayKey: key })),
+429      middleOfTheNight: m(s.middleOfTheNight),
+430      lastThirdOfTheNight: m(s.lastThirdOfTheNight),
+431      sunset: m(s.sunset),
+432      firstThirdOfTheNight: m(s.firstThirdOfTheNight),
+433      islamicMidnight: m(s.islamicMidnight),
+434      imsak: m(s.imsak),
+435      duha: m(s.duha),
+436      duhaPreferred: m(s.duhaPreferred),
+437      duhaEnd: m(s.duhaEnd),
+438      asrPrimeStart: m(s.asrPrimeStart),
+439      asrPrimeEnd: m(s.asrPrimeEnd),
+440      ishaTime: m(s.ishaTime),
+441      nextFajr: m(s.nextFajr),
+442      tradition: s.tradition,
+443      estimate: { kind: 'nearestDay', dayKey: s.dayKey },
+444      solarNoon: m(s.solarNoon),
+445    }
+446  }
+447  
+448  function nearestDaySchedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
+449    const tz = zoneOf(location)
+450    const start = startOfDay(t, tz)
+451    for (let offset = 1; offset <= 200; offset++) {
+452      for (const sign of [-1, 1]) {
+453        const other = addingDays(start, sign * offset, tz)
+454        const source = exactSchedule(other + 12 * 3600, location, settings)
+455        if (!source || !isInOrder(source, settings)) continue
+456        return moved(source, t, tz, other)
+457      }
+458    }
+459    return null
 460  }
 461  
-462  /** Where `now` sits between prayer times (looks at yesterday, today and tomorrow). */
-463  export function moment(now: number, location: SavedLocation, settings: PrayerSettings): PrayerMoment | null {
-464    const tz = zoneOf(location)
-465    const events = schedules(addingDays(now, -1, tz), 3, location, settings).flatMap((s) => s.times).sort((a, b) => a.date - b.date)
-466    const current = [...events].reverse().find((e) => e.date <= now)
-467    const next = events.find((e) => e.date > now)
-468    const nextPrayer = events.find((e) => e.date > now && OBLIGATORY.includes(e.kind))
-469    if (!current || !next || !nextPrayer) return null
-470    return { current, next, nextPrayer }
+462  /** The calculated times for the local day containing `t` (polar days estimated by `settings.polarRule`). */
+463  export function schedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
+464    const exact = exactSchedule(t, location, settings)
+465    if (exact && isDaytimeInOrder(exact)) return exact
+466    switch (settings.polarRule) {
+467      case 'none': return null
+468      case 'nearestPlace': return nearestPlaceSchedule(t, location, settings)
+469      case 'nearestDay': return nearestDaySchedule(t, location, settings)
+470    }
 471  }
 472  
-473  export function momentProgress(m: PrayerMoment, now: number): number {
-474    const total = m.next.date - m.current.date
-475    if (!(total > 0)) return 0
-476    return Math.min(Math.max((now - m.current.date) / total, 0), 1)
-477  }
-478  
-479  /** Upcoming time markers after `now`, starting with yesterday, whose Isha can fall after midnight. */
-480  export function upcoming(now: number, count: number, location: SavedLocation, settings: PrayerSettings, includeSunrise = true): PrayerTime[] {
-481    if (count <= 0) return []
-482    const tz = zoneOf(location)
-483    const days = Math.max(2, Math.trunc(count / 5) + 2) + 1
-484    return schedules(addingDays(now, -1, tz), days, location, settings)
-485      .flatMap((s) => s.times)
-486      .filter((e) => e.date > now && (includeSunrise || OBLIGATORY.includes(e.kind)))
-487      .sort((a, b) => a.date - b.date)
-488      .slice(0, count)
-489  }
-490  
-491  // MARK: Rows and ends
-492  
-493  /** When a prayer's time ends (`DaySchedule.end(of:ishaEnd:)`). */
-494  export function endOf(s: DaySchedule, kind: PrayerKind, ishaEnd: IshaEnd = 'midnight'): number | null {
-495    const shia = s.tradition === 'shia'
-496    switch (kind) {
-497      case 'fajr': return timeOf(s, 'sunrise')
-498      case 'sunrise': return null
-499      case 'dhuhr': return shia ? s.sunset : timeOf(s, 'asr')
-500      case 'asr': return s.sunset ?? timeOf(s, 'maghrib')
-501      case 'maghrib': return shia ? s.islamicMidnight : timeOf(s, 'isha')
-502      case 'isha': return ishaEnd === 'fajr' ? s.nextFajr : s.islamicMidnight
-503    }
-504  }
-505  
-506  export type RowKind = 'imsak' | 'fajr' | 'sunrise' | 'duha' | 'dhuhr' | 'asr' | 'sunset' | 'maghrib' | 'isha' | 'firstThird' | 'midnight' | 'lastThird'
-507  
-508  export interface ScheduleRow {
-509    kind: RowKind
-510    /** null only for Isha with a method that has no Isha angle ("After Maghrib", see `note`). */
-511    date: number | null
-512    /** English string key, translated by the interface (the app's Localizable.xcstrings keys). */
-513    title: string
-514    prayer: PrayerKind | null
-515    note: string | null
-516    dayKey: string
-517  }
-518  
-519  /** The rows of a day's timetable, in order, as `settings` asks (`DaySchedule.rows`). */
-520  export function rows(s: DaySchedule, settings: PrayerSettings): ScheduleRow[] {
-521    const shia = s.tradition === 'shia'
-522    const out: ScheduleRow[] = []
-523    const add = (kind: RowKind, date: number | null, title: string, prayer: PrayerKind | null = null, note: string | null = null) =>
-524      out.push({ kind, date, title, prayer, note, dayKey: s.dayKey })
-525    const p = (k: PrayerKind) => timeOf(s, k)
-526    if (settings.showImsak) add('imsak', s.imsak, 'Imsak', null, 'A precaution before Fajr')
-527    add('fajr', p('fajr'), 'Fajr', 'fajr')
-528    add('sunrise', p('sunrise'), 'Sunrise', 'sunrise')
-529    if (settings.showDuha) add('duha', s.duha, 'Duha', null, 'Until shortly before Dhuhr')
-530    add('dhuhr', p('dhuhr'), weekdayOfDayKey(s.dayKey) === 6 ? 'Jumuʿah' : 'Dhuhr', 'dhuhr')
-531    if (shia) {
-532      if (settings.showAsr) add('asr', p('asr'), 'Asr (prime time)', 'asr')
-533      add('sunset', s.sunset, 'Sunset')
-534      add('maghrib', p('maghrib'), 'Maghrib', 'maghrib')
-535      if (settings.showIsha) {
-536        add('isha', s.ishaTime, 'Isha', 'isha', s.ishaTime === null ? 'After Maghrib' : "The method's conventional Isha angle")
-537      }
-538    } else {
-539      add('asr', p('asr'), 'Asr', 'asr')
-540      add('maghrib', p('maghrib'), 'Maghrib', 'maghrib')
-541      add('isha', p('isha'), 'Isha', 'isha')
-542    }
-543    if (settings.showFirstThird) add('firstThird', s.firstThirdOfTheNight, 'First third of the night')
-544    if (settings.showMidnight) add('midnight', s.islamicMidnight, shia ? 'Islamic midnight' : 'Middle of the night')
-545    if (settings.showLastThird) add('lastThird', s.lastThirdOfTheNight, 'Last third of the night')
-546    return out
+473  /** Consecutive local days starting with the day containing `start`. */
+474  export function schedules(start: number, days: number, location: SavedLocation, settings: PrayerSettings): DaySchedule[] {
+475    const tz = zoneOf(location)
+476    const first = startOfDay(start, tz)
+477    const out: DaySchedule[] = []
+478    for (let offset = 0; offset < Math.max(days, 0); offset++) {
+479      const day = addingDays(first, offset, tz)
+480      const s = schedule(day + 12 * 3600, location, settings)
+481      if (s) out.push(s)
+482    }
+483    return out
+484  }
+485  
+486  export interface PrayerMoment {
+487    current: PrayerTime
+488    next: PrayerTime
+489    nextPrayer: PrayerTime
+490  }
+491  
+492  /** Where `now` sits between prayer times (looks at yesterday, today and tomorrow). */
+493  export function moment(now: number, location: SavedLocation, settings: PrayerSettings): PrayerMoment | null {
+494    const tz = zoneOf(location)
+495    const events = schedules(addingDays(now, -1, tz), 3, location, settings).flatMap((s) => s.times).sort((a, b) => a.date - b.date)
+496    const current = [...events].reverse().find((e) => e.date <= now)
+497    const next = events.find((e) => e.date > now)
+498    const nextPrayer = events.find((e) => e.date > now && OBLIGATORY.includes(e.kind))
+499    if (!current || !next || !nextPrayer) return null
+500    return { current, next, nextPrayer }
+501  }
+502  
+503  export function momentProgress(m: PrayerMoment, now: number): number {
+504    const total = m.next.date - m.current.date
+505    if (!(total > 0)) return 0
+506    return Math.min(Math.max((now - m.current.date) / total, 0), 1)
+507  }
+508  
+509  /** Upcoming time markers after `now`, starting with yesterday, whose Isha can fall after midnight. */
+510  export function upcoming(now: number, count: number, location: SavedLocation, settings: PrayerSettings, includeSunrise = true): PrayerTime[] {
+511    if (count <= 0) return []
+512    const tz = zoneOf(location)
+513    const days = Math.max(2, Math.trunc(count / 5) + 2) + 1
+514    return schedules(addingDays(now, -1, tz), days, location, settings)
+515      .flatMap((s) => s.times)
+516      .filter((e) => e.date > now && (includeSunrise || OBLIGATORY.includes(e.kind)))
+517      .sort((a, b) => a.date - b.date)
+518      .slice(0, count)
+519  }
+520  
+521  // MARK: Rows and ends
+522  
+523  /** When a prayer's time ends (`DaySchedule.end(of:ishaEnd:)`). */
+524  export function endOf(s: DaySchedule, kind: PrayerKind, ishaEnd: IshaEnd = 'midnight'): number | null {
+525    const shia = s.tradition === 'shia'
+526    switch (kind) {
+527      case 'fajr': return timeOf(s, 'sunrise')
+528      case 'sunrise': return null
+529      case 'dhuhr': return shia ? s.sunset : timeOf(s, 'asr')
+530      case 'asr': return s.sunset ?? timeOf(s, 'maghrib')
+531      case 'maghrib': return shia ? s.islamicMidnight : timeOf(s, 'isha')
+532      case 'isha': return ishaEnd === 'fajr' ? s.nextFajr : s.islamicMidnight
+533    }
+534  }
+535  
+536  export type RowKind = 'imsak' | 'fajr' | 'sunrise' | 'duha' | 'dhuhr' | 'asr' | 'sunset' | 'maghrib' | 'isha' | 'firstThird' | 'midnight' | 'lastThird'
+537  
+538  export interface ScheduleRow {
+539    kind: RowKind
+540    /** null only for Isha with a method that has no Isha angle ("After Maghrib", see `note`). */
+541    date: number | null
+542    /** English string key, translated by the interface (the app's Localizable.xcstrings keys). */
+543    title: string
+544    prayer: PrayerKind | null
+545    note: string | null
+546    dayKey: string
 547  }
 548  
-549  // MARK: Qibla
-550  
-551  export function qiblaBearing(location: SavedLocation, method: PrayerSettings['qiblaMethod'] = 'greatCircle'): number {
-552    return method === 'greatCircle' ? qiblaDirection(location.latitude, location.longitude) : rhumbLineBearing(location.latitude, location.longitude)
-553  }
-554  
-555  export function rhumbLineBearing(latitude: number, longitude: number): number {
-556    const p1 = (latitude * Math.PI) / 180
-557    const p2 = (KAABA.latitude * Math.PI) / 180
-558    let dl = ((KAABA.longitude - longitude) * Math.PI) / 180
-559    if (dl > Math.PI) dl -= 2 * Math.PI
-560    if (dl < -Math.PI) dl += 2 * Math.PI
-561    const dpsi = Math.log(Math.tan(Math.PI / 4 + p2 / 2) / Math.tan(Math.PI / 4 + p1 / 2))
-562    const theta = (Math.atan2(dl, dpsi) * 180) / Math.PI
-563    return (theta + 360) % 360
-564  }
-565  
-566  export const qiblaDistanceKm = (location: SavedLocation) => distanceKm(location, KAABA.latitude, KAABA.longitude)
-567  
-568  /** Eight-point compass key for a bearing ("N", "NE", …), translated by the interface. */
-569  export function cardinal(bearing: number): string {
-570    const names = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW']
-571    const normalized = ((bearing % 360) + 360) % 360
-572    return names[Math.trunc((normalized + 22.5) / 45) % 8]!
-573  }
+549  /** The rows of a day's timetable, in order, as `settings` asks (`DaySchedule.rows`). */
+550  export function rows(s: DaySchedule, settings: PrayerSettings): ScheduleRow[] {
+551    const shia = s.tradition === 'shia'
+552    const out: ScheduleRow[] = []
+553    const add = (kind: RowKind, date: number | null, title: string, prayer: PrayerKind | null = null, note: string | null = null) =>
+554      out.push({ kind, date, title, prayer, note, dayKey: s.dayKey })
+555    const p = (k: PrayerKind) => timeOf(s, k)
+556    if (settings.showImsak) add('imsak', s.imsak, 'Imsak', null, 'A precaution before Fajr')
+557    add('fajr', p('fajr'), 'Fajr', 'fajr')
+558    add('sunrise', p('sunrise'), 'Sunrise', 'sunrise')
+559    if (settings.showDuha) add('duha', s.duha, 'Duha', null, 'Until shortly before Dhuhr')
+560    add('dhuhr', p('dhuhr'), weekdayOfDayKey(s.dayKey) === 6 ? 'Jumuʿah' : 'Dhuhr', 'dhuhr')
+561    if (shia) {
+562      if (settings.showAsr) add('asr', p('asr'), 'Asr (prime time)', 'asr')
+563      add('sunset', s.sunset, 'Sunset')
+564      add('maghrib', p('maghrib'), 'Maghrib', 'maghrib')
+565      if (settings.showIsha) {
+566        add('isha', s.ishaTime, 'Isha', 'isha', s.ishaTime === null ? 'After Maghrib' : "The method's conventional Isha angle")
+567      }
+568    } else {
+569      add('asr', p('asr'), 'Asr', 'asr')
+570      add('maghrib', p('maghrib'), 'Maghrib', 'maghrib')
+571      add('isha', p('isha'), 'Isha', 'isha')
+572    }
+573    if (settings.showFirstThird) add('firstThird', s.firstThirdOfTheNight, 'First third of the night')
+574    if (settings.showMidnight) add('midnight', s.islamicMidnight, shia ? 'Islamic midnight' : 'Middle of the night')
+575    if (settings.showLastThird) add('lastThird', s.lastThirdOfTheNight, 'Last third of the night')
+576    return out
+577  }
+578  
+579  // MARK: Qibla
+580  
+581  export function qiblaBearing(location: SavedLocation, method: PrayerSettings['qiblaMethod'] = 'greatCircle'): number {
+582    return method === 'greatCircle' ? qiblaDirection(location.latitude, location.longitude) : rhumbLineBearing(location.latitude, location.longitude)
+583  }
+584  
+585  export function rhumbLineBearing(latitude: number, longitude: number): number {
+586    const p1 = (latitude * Math.PI) / 180
+587    const p2 = (KAABA.latitude * Math.PI) / 180
+588    let dl = ((KAABA.longitude - longitude) * Math.PI) / 180
+589    if (dl > Math.PI) dl -= 2 * Math.PI
+590    if (dl < -Math.PI) dl += 2 * Math.PI
+591    const dpsi = Math.log(Math.tan(Math.PI / 4 + p2 / 2) / Math.tan(Math.PI / 4 + p1 / 2))
+592    const theta = (Math.atan2(dl, dpsi) * 180) / Math.PI
+593    return (theta + 360) % 360
+594  }
+595  
+596  export const qiblaDistanceKm = (location: SavedLocation) => distanceKm(location, KAABA.latitude, KAABA.longitude)
+597  
+598  /** Eight-point compass key for a bearing ("N", "NE", …), translated by the interface. */
+599  export function cardinal(bearing: number): string {
+600    const names = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW']
+601    const normalized = ((bearing % 360) + 360) % 360
+602    return names[Math.trunc((normalized + 22.5) / 45) % 8]!
+603  }
 

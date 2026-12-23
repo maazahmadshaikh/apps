@@ -1,4 +1,4 @@
-CODE REVIEW of Urooj on the web (part 2 of 3), commit 83742c6 of github.com/maazahmadshaikh/apps, folder urooj-web/
+CODE REVIEW of Urooj on the web (part 2 of 3), commit ccd083b of github.com/maazahmadshaikh/apps, folder urooj-web/
 
 Urooj is a free prayer-time app. This web version (Preact, TypeScript, no server, everything stays on the device) is a port of the Swift app. People plan their prayers and fasts by it, so a wrong time or a lost record matters most.
 
@@ -246,24 +246,29 @@ For each finding give: severity (critical, high, medium, low), file and line num
 110  
 111  export interface UpcomingEvent {
 112    event: IslamicEvent
-113    /** Local noon of the Gregorian day the event falls on. */
+113    /** Local noon of the Gregorian day the event falls on; for a night, the day whose sunset begins it. */
 114    date: number
-115    hijri: HijriDate
-116    daysAway: number
-117  }
-118  
-119  /** Events within `horizonDays` from the day containing `start`, nearest first. */
-120  export function upcoming(start: number, timeZone: string, offset: number, tradition: Tradition, horizonDays = 400): UpcomingEvent[] {
-121    const today = startOfDay(start, timeZone)
-122    const list = eventsFor(tradition)
-123    const out: UpcomingEvent[] = []
-124    for (let i = 0; i < horizonDays; i++) {
-125      const noon = addingDays(today, i, timeZone) + 12 * 3600
-126      const { hijri, isLast } = hijriDay(noon, timeZone, offset)
-127      for (const event of list) if (falls(event, hijri, isLast)) out.push({ event, date: noon, hijri, daysAway: i })
-128    }
-129    return out
-130  }
+115    /** The event's own Hijri date: a night belongs to the day after it, so this is a day ahead of `date`. */
+116    hijri: HijriDate
+117    daysAway: number
+118  }
+119  
+120  /** Events within `horizonDays` from the day containing `start`, nearest first. */
+121  export function upcoming(start: number, timeZone: string, offset: number, tradition: Tradition, horizonDays = 400): UpcomingEvent[] {
+122    const today = startOfDay(start, timeZone)
+123    const nights = eventsFor(tradition).filter((e) => e.kind === 'night')
+124    const days = eventsFor(tradition).filter((e) => e.kind !== 'night')
+125    const noonOf = (i: number) => addingDays(today, i, timeZone) + 12 * 3600
+126    const out: UpcomingEvent[] = []
+127    let day = hijriDay(noonOf(0), timeZone, offset)
+128    for (let i = 0; i < horizonDays; i++) {
+129      const next = hijriDay(noonOf(i + 1), timeZone, offset)
+130      for (const event of days) if (falls(event, day.hijri, day.isLast)) out.push({ event, date: noonOf(i), hijri: day.hijri, daysAway: i })
+131      for (const event of nights) if (falls(event, next.hijri, next.isLast)) out.push({ event, date: noonOf(i), hijri: next.hijri, daysAway: i })
+132      day = next
+133    }
+134    return out
+135  }
 
 
 ===== src/core/findSchool.ts =====
@@ -352,106 +357,150 @@ For each finding give: severity (critical, high, medium, low), file and line num
 83  }
 
 
+===== src/stored.ts =====
+1  // A value kept in this browser (localStorage) and shared by every open Urooj tab and window. Each write starts from
+2  // what is stored now, so a tab left open in the background never puts back its older copy.
+3  
+4  export class Stored<T> {
+5    value: T
+6    private raw: string | null = null
+7    private listeners = new Set<() => void>()
+8  
+9    /** `parse` turns the saved JSON (`undefined` when there is none, or it can't be read) into a sound value. */
+10    constructor(private key: string, private parse: (saved: unknown) => T) {
+11      this.value = parse(undefined)
+12      this.read()
+13      if (typeof addEventListener !== 'function' || typeof document === 'undefined') return
+14      addEventListener('storage', (e) => {
+15        if (e.key === null || e.key === key) this.refresh()
+16      })
+17      // A frozen background tab can miss storage events.
+18      document.addEventListener('visibilitychange', () => {
+19        if (!document.hidden) this.refresh()
+20      })
+21    }
+22  
+23    /** Takes up what another tab saved; true if that changed anything. */
+24    private read(): boolean {
+25      let raw: string | null
+26      try {
+27        raw = localStorage.getItem(this.key)
+28      } catch {
+29        return false
+30      }
+31      if (raw === this.raw) return false
+32      this.raw = raw
+33      let saved: unknown
+34      try {
+35        saved = raw === null ? undefined : JSON.parse(raw)
+36      } catch {
+37        saved = undefined
+38      }
+39      this.value = this.parse(saved)
+40      return true
+41    }
+42  
+43    refresh() {
+44      if (this.read()) this.listeners.forEach((f) => f())
+45    }
+46  
+47    update(change: (now: T) => T) {
+48      this.read()
+49      this.value = change(this.value)
+50      try {
+51        const raw = JSON.stringify(this.value)
+52        localStorage.setItem(this.key, raw)
+53        this.raw = raw
+54      } catch {
+55        // Private windows can refuse storage; the change still shows for this visit.
+56      }
+57      this.listeners.forEach((f) => f())
+58    }
+59  
+60    subscribe(f: () => void): () => void {
+61      this.listeners.add(f)
+62      return () => void this.listeners.delete(f)
+63    }
+64  }
+65  
+66  /** `v` as an object whose fields can be read safely. */
+67  export const fields = (v: unknown): Record<string, unknown> => (typeof v === 'object' && v !== null ? (v as Record<string, unknown>) : {})
+
+
 ===== src/fasting.ts =====
 1  // The fasting log, as PrayerCore's `FastingLog` (Community.swift): one status per Ramadan day, kept in this browser
 2  // only (localStorage). Nothing is sent anywhere.
 3  import { useEffect, useState } from 'preact/hooks'
-4  
-5  export type FastStatus = 'none' | 'fasted' | 'notFasted' | 'excused'
-6  
-7  export const FAST_STATUSES: FastStatus[] = ['none', 'fasted', 'notFasted', 'excused']
-8  
-9  export const FAST_TITLES: Record<FastStatus, string> = {
-10    none: 'Not logged',
-11    fasted: 'Fasted',
-12    notFasted: "Didn't fast",
-13    excused: 'Excused (to make up)',
-14  }
-15  
-16  interface Entry {
-17    status: FastStatus
-18    /** Seconds since 1970, for merging later (as the apps' `updatedAt`). */
-19    updatedAt: number
-20  }
-21  
-22  /** dayKey ("yyyy-MM-dd") → entry */
-23  export type FastingLog = Record<string, Entry>
-24  
-25  const KEY = 'urooj.web.fasting'
-26  
-27  function load(): FastingLog {
-28    try {
-29      const saved = JSON.parse(localStorage.getItem(KEY) ?? '{}')
-30      const out: FastingLog = {}
-31      // Unknown values (from a newer version) read as not logged, as in the apps.
-32      for (const [day, e] of Object.entries(saved ?? {})) {
-33        const entry = e as Partial<Entry>
-34        if (/^\d{4}-\d{2}-\d{2}$/.test(day) && FAST_STATUSES.includes(entry?.status as FastStatus)) {
-35          out[day] = { status: entry.status as FastStatus, updatedAt: Number(entry.updatedAt) || 0 }
-36        }
-37      }
-38      return out
-39    } catch {
-40      return {}
-41    }
-42  }
+4  import { fields, Stored } from './stored'
+5  
+6  export type FastStatus = 'none' | 'fasted' | 'notFasted' | 'excused'
+7  
+8  export const FAST_STATUSES: FastStatus[] = ['none', 'fasted', 'notFasted', 'excused']
+9  
+10  export const FAST_TITLES: Record<FastStatus, string> = {
+11    none: 'Not logged',
+12    fasted: 'Fasted',
+13    notFasted: "Didn't fast",
+14    excused: 'Excused (to make up)',
+15  }
+16  
+17  interface Entry {
+18    status: FastStatus
+19    /** Seconds since 1970, for merging later (as the apps' `updatedAt`). */
+20    updatedAt: number
+21  }
+22  
+23  /** dayKey ("yyyy-MM-dd") → entry */
+24  export type FastingLog = Record<string, Entry>
+25  
+26  const KEY = 'urooj.web.fasting'
+27  
+28  function parse(saved: unknown): FastingLog {
+29    const out: FastingLog = {}
+30    // Unknown values (from a newer version) read as not logged, as in the apps.
+31    for (const [day, e] of Object.entries(fields(saved))) {
+32      const entry = fields(e) as Partial<Entry>
+33      if (/^\d{4}-\d{2}-\d{2}$/.test(day) && FAST_STATUSES.includes(entry.status as FastStatus)) {
+34        out[day] = { status: entry.status as FastStatus, updatedAt: Number(entry.updatedAt) || 0 }
+35      }
+36    }
+37    return out
+38  }
+39  
+40  const log = new Stored<FastingLog>(KEY, parse)
+41  
+42  export const fastStatus = (day: string, l: FastingLog = log.value): FastStatus => l[day]?.status ?? 'none'
 43  
-44  let log = load()
-45  const listeners = new Set<() => void>()
-46  
-47  export const fastStatus = (day: string, l: FastingLog = log): FastStatus => l[day]?.status ?? 'none'
-48  
-49  export function setFast(status: FastStatus, day: string) {
-50    log = { ...log, [day]: { status, updatedAt: Date.now() / 1000 } }
-51    try {
-52      localStorage.setItem(KEY, JSON.stringify(log))
-53    } catch {
-54      // Private windows can refuse storage; the change still shows for this visit.
-55    }
-56    listeners.forEach((f) => f())
-57  }
-58  
-59  /**
-60   * The stored status if one is logged; otherwise `excused` on an excused day (a fast to make up); otherwise `none`.
-61   * `excused` tells whether a day is an excused day (none are kept on the web yet).
-62   */
-63  export function effectiveFast(day: string, l: FastingLog = log, excused: (day: string) => boolean = () => false): FastStatus {
-64    const stored = fastStatus(day, l)
-65    if (stored !== 'none') return stored
-66    return excused(day) ? 'excused' : 'none'
-67  }
+44  export function setFast(status: FastStatus, day: string) {
+45    log.update((l) => ({ ...l, [day]: { status, updatedAt: Date.now() / 1000 } }))
+46  }
+47  
+48  /**
+49   * The stored status if one is logged; otherwise `excused` on an excused day (a fast to make up); otherwise `none`.
+50   * `excused` tells whether a day is an excused day (none are kept on the web yet).
+51   */
+52  export function effectiveFast(day: string, l: FastingLog = log.value, excused: (day: string) => boolean = () => false): FastStatus {
+53    const stored = fastStatus(day, l)
+54    if (stored !== 'none') return stored
+55    return excused(day) ? 'excused' : 'none'
+56  }
+57  
+58  /** Number of the given days with this (effective) status. */
+59  export const countFasts = (status: FastStatus, days: string[], l: FastingLog = log.value, excused?: (day: string) => boolean) =>
+60    days.filter((d) => effectiveFast(d, l, excused) === status).length
+61  
+62  /** Fasts to make up among the given Ramadan days: effective "didn't fast" plus "excused". */
+63  export const owedFasts = (days: string[], l: FastingLog = log.value, excused?: (day: string) => boolean) =>
+64    days.filter((d) => {
+65      const s = effectiveFast(d, l, excused)
+66      return s === 'notFasted' || s === 'excused'
+67    }).length
 68  
-69  /** Number of the given days with this (effective) status. */
-70  export const countFasts = (status: FastStatus, days: string[], l: FastingLog = log, excused?: (day: string) => boolean) =>
-71    days.filter((d) => effectiveFast(d, l, excused) === status).length
-72  
-73  /** Fasts to make up among the given Ramadan days: effective "didn't fast" plus "excused". */
-74  export const owedFasts = (days: string[], l: FastingLog = log, excused?: (day: string) => boolean) =>
-75    days.filter((d) => {
-76      const s = effectiveFast(d, l, excused)
-77      return s === 'notFasted' || s === 'excused'
-78    }).length
-79  
-80  export function useFasting(): FastingLog {
-81    const [, setTick] = useState(0)
-82    useEffect(() => {
-83      const f = () => setTick((n) => n + 1)
-84      listeners.add(f)
-85      // Another Urooj tab changed the log.
-86      const onStorage = (e: StorageEvent) => {
-87        if (e.key === KEY) {
-88          log = load()
-89          f()
-90        }
-91      }
-92      addEventListener('storage', onStorage)
-93      return () => {
-94        listeners.delete(f)
-95        removeEventListener('storage', onStorage)
-96      }
-97    }, [])
-98    return log
-99  }
+69  export function useFasting(): FastingLog {
+70    const [, setTick] = useState(0)
+71    useEffect(() => log.subscribe(() => setTick((n) => n + 1)), [])
+72    return log.value
+73  }
 
 
 ===== src/tracker.ts =====
@@ -459,232 +508,227 @@ For each finding give: severity (critical, high, medium, low), file and line num
 2  // kept in this browser only (localStorage). Nothing is sent anywhere.
 3  import { useEffect, useState } from 'preact/hooks'
 4  import type { PrayerKind, School } from './core/settings'
-5  
-6  export type PrayerStatus = 'none' | 'onTime' | 'congregation' | 'late' | 'missed' | 'excused' | 'missedNotOwed'
-7  export type Obligatory = Exclude<PrayerKind, 'sunrise'>
-8  export const OBLIGATORY: Obligatory[] = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha']
-9  const STATUSES: PrayerStatus[] = ['none', 'onTime', 'congregation', 'late', 'missed', 'excused', 'missedNotOwed']
-10  
-11  export const STATUS_TITLES: Record<PrayerStatus, string> = {
-12    none: 'Not logged',
-13    onTime: 'Prayed on time',
-14    congregation: 'Prayed in congregation',
-15    late: 'Prayed late (qadaʾ)',
-16    missed: 'Missed',
-17    excused: 'Excused',
-18    missedNotOwed: 'Missed, no make-up owed',
-19  }
-20  
-21  /**
-22   * The statuses a user picks from (not `excused`). The four schools and the Jaʿfari school make up every missed
-23   * prayer, so only the Salafi school also offers "Missed, no make-up owed".
-24   */
-25  export const selectableStatuses = (school: School): PrayerStatus[] =>
-26    school === 'salafi' ? ['none', 'onTime', 'congregation', 'late', 'missed', 'missedNotOwed'] : ['none', 'onTime', 'congregation', 'late', 'missed']
-27  
-28  export const countsAsPrayed = (s: PrayerStatus) => s === 'onTime' || s === 'congregation' || s === 'late'
-29  export const isMissed = (s: PrayerStatus) => s === 'missed' || s === 'missedNotOwed'
-30  
-31  interface Entry {
-32    status: PrayerStatus
-33    /** Seconds since 1970 (the apps' `updatedAt`, for merging later). */
-34    updatedAt: number
-35  }
-36  
-37  /** dayKey ("yyyy-MM-dd") → prayer → entry */
-38  export type PrayerLog = Record<string, Partial<Record<Obligatory, Entry>>>
-39  
-40  export const MAKE_UP_PRAYERS = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha', 'witr'] as const
-41  export type MakeUpPrayer = (typeof MAKE_UP_PRAYERS)[number]
-42  
-43  export interface MakeUpLog {
-44    prayers: Partial<Record<MakeUpPrayer, number>>
-45    fasts: number
-46    /** Missed prayers from the tracker have been added up to and including this day. */
-47    importedMissedThrough: string | null
-48    updatedAt: number
-49  }
-50  
-51  /** The most a count can hold: far beyond a lifetime of prayers. */
-52  export const MAX_COUNT = 1_000_000
-53  const clampCount = (n: number) => Math.min(Math.max(0, Math.floor(Number(n) || 0)), MAX_COUNT)
-54  
-55  const LOG_KEY = 'urooj.web.prayers'
-56  const MAKE_UP_KEY = 'urooj.web.makeup'
-57  const DAY = /^\d{4}-\d{2}-\d{2}$/
-58  
-59  function loadLog(): PrayerLog {
-60    try {
-61      const saved = JSON.parse(localStorage.getItem(LOG_KEY) ?? '{}') ?? {}
-62      const out: PrayerLog = {}
-63      for (const [day, entries] of Object.entries(saved)) {
-64        if (!DAY.test(day) || typeof entries !== 'object' || !entries) continue
-65        for (const kind of OBLIGATORY) {
-66          const e = (entries as Record<string, Partial<Entry>>)[kind]
-67          // Unknown values (from a newer version) read as not logged, as in the apps.
-68          if (e && STATUSES.includes(e.status as PrayerStatus)) (out[day] ??= {})[kind] = { status: e.status as PrayerStatus, updatedAt: Number(e.updatedAt) || 0 }
-69        }
+5  import { fields, Stored } from './stored'
+6  
+7  export type PrayerStatus = 'none' | 'onTime' | 'congregation' | 'late' | 'missed' | 'excused' | 'missedNotOwed'
+8  export type Obligatory = Exclude<PrayerKind, 'sunrise'>
+9  export const OBLIGATORY: Obligatory[] = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha']
+10  const STATUSES: PrayerStatus[] = ['none', 'onTime', 'congregation', 'late', 'missed', 'excused', 'missedNotOwed']
+11  
+12  export const STATUS_TITLES: Record<PrayerStatus, string> = {
+13    none: 'Not logged',
+14    onTime: 'Prayed on time',
+15    congregation: 'Prayed in congregation',
+16    late: 'Prayed late (qadaʾ)',
+17    missed: 'Missed',
+18    excused: 'Excused',
+19    missedNotOwed: 'Missed, no make-up owed',
+20  }
+21  
+22  /**
+23   * The statuses a user picks from (not `excused`). The four schools and the Jaʿfari school make up every missed
+24   * prayer, so only the Salafi school also offers "Missed, no make-up owed".
+25   */
+26  export const selectableStatuses = (school: School): PrayerStatus[] =>
+27    school === 'salafi' ? ['none', 'onTime', 'congregation', 'late', 'missed', 'missedNotOwed'] : ['none', 'onTime', 'congregation', 'late', 'missed']
+28  
+29  export const countsAsPrayed = (s: PrayerStatus) => s === 'onTime' || s === 'congregation' || s === 'late'
+30  export const isMissed = (s: PrayerStatus) => s === 'missed' || s === 'missedNotOwed'
+31  
+32  interface Entry {
+33    status: PrayerStatus
+34    /** Seconds since 1970 (the apps' `updatedAt`, for merging later). */
+35    updatedAt: number
+36  }
+37  
+38  /** dayKey ("yyyy-MM-dd") → prayer → entry */
+39  export type PrayerLog = Record<string, Partial<Record<Obligatory, Entry>>>
+40  
+41  export const MAKE_UP_PRAYERS = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha', 'witr'] as const
+42  export type MakeUpPrayer = (typeof MAKE_UP_PRAYERS)[number]
+43  
+44  export interface MakeUpLog {
+45    prayers: Partial<Record<MakeUpPrayer, number>>
+46    fasts: number
+47    /** Missed prayers from the tracker have been added up to and including this day. */
+48    importedMissedThrough: string | null
+49    /** The missed prayers already added, as "2026-12-19.asr", so one marked missed after an import can still be added. */
+50    imported: string[]
+51    updatedAt: number
+52  }
+53  
+54  /** The most a count can hold: far beyond a lifetime of prayers. */
+55  export const MAX_COUNT = 1_000_000
+56  const clampCount = (n: number) => Math.min(Math.max(0, Math.floor(Number(n) || 0)), MAX_COUNT)
+57  
+58  const LOG_KEY = 'urooj.web.prayers'
+59  const MAKE_UP_KEY = 'urooj.web.makeup'
+60  const DAY = /^\d{4}-\d{2}-\d{2}$/
+61  
+62  function parseLog(saved: unknown): PrayerLog {
+63    const out: PrayerLog = {}
+64    for (const [day, entries] of Object.entries(fields(saved))) {
+65      if (!DAY.test(day)) continue
+66      for (const kind of OBLIGATORY) {
+67        const e = fields(fields(entries)[kind])
+68        // Unknown values (from a newer version) read as not logged, as in the apps.
+69        if (STATUSES.includes(e.status as PrayerStatus)) (out[day] ??= {})[kind] = { status: e.status as PrayerStatus, updatedAt: Number(e.updatedAt) || 0 }
 70      }
-71      return out
-72    } catch {
-73      return {}
-74    }
-75  }
+71    }
+72    return out
+73  }
+74  
+75  const logStore = new Stored<PrayerLog>(LOG_KEY, parseLog)
 76  
-77  function loadMakeUp(): MakeUpLog {
-78    try {
-79      const s = JSON.parse(localStorage.getItem(MAKE_UP_KEY) ?? '{}') ?? {}
-80      const prayers: MakeUpLog['prayers'] = {}
-81      for (const p of MAKE_UP_PRAYERS) {
-82        const n = clampCount(s.prayers?.[p])
-83        if (n > 0) prayers[p] = n
-84      }
-85      return { prayers, fasts: clampCount(s.fasts), importedMissedThrough: DAY.test(s.importedMissedThrough) ? s.importedMissedThrough : null, updatedAt: Number(s.updatedAt) || 0 }
-86    } catch {
-87      return { prayers: {}, fasts: 0, importedMissedThrough: null, updatedAt: 0 }
-88    }
-89  }
-90  
-91  let log = loadLog()
-92  let makeUp = loadMakeUp()
-93  const listeners = new Set<() => void>()
+77  function parseMakeUp(saved: unknown): MakeUpLog {
+78    const s = fields(saved)
+79    const prayers: MakeUpLog['prayers'] = {}
+80    for (const p of MAKE_UP_PRAYERS) {
+81      const n = clampCount(fields(s.prayers)[p] as number)
+82      if (n > 0) prayers[p] = n
+83    }
+84    const through = typeof s.importedMissedThrough === 'string' && DAY.test(s.importedMissedThrough) ? s.importedMissedThrough : null
+85    const updatedAt = Number(s.updatedAt) || 0
+86    // Counts saved before `imported` was kept: what was already marked missed when they were last changed has been added.
+87    const imported = Array.isArray(s.imported)
+88      ? s.imported.filter((x): x is string => typeof x === 'string')
+89      : through === null ? [] : missedPrayers(through, logStore.value).filter((x) => x.updatedAt <= updatedAt).map((x) => x.id)
+90    return { prayers, fasts: clampCount(s.fasts as number), importedMissedThrough: through, imported, updatedAt }
+91  }
+92  
+93  const makeUpStore = new Stored<MakeUpLog>(MAKE_UP_KEY, parseMakeUp)
 94  
-95  function save(key: string, value: unknown) {
-96    try {
-97      localStorage.setItem(key, JSON.stringify(value))
-98    } catch {
-99      // Private windows can refuse storage; the change still shows for this visit.
-100    }
-101    listeners.forEach((f) => f())
+95  export const status = (day: string, kind: Obligatory, l: PrayerLog = logStore.value): PrayerStatus => l[day]?.[kind]?.status ?? 'none'
+96  
+97  /** The stored status if one is logged; otherwise `excused` on an excused day (none are kept on the web yet). */
+98  export function effectiveStatus(day: string, kind: Obligatory, l: PrayerLog = logStore.value, excused: (day: string) => boolean = () => false): PrayerStatus {
+99    const stored = status(day, kind, l)
+100    if (stored !== 'none') return stored
+101    return excused(day) ? 'excused' : 'none'
 102  }
 103  
-104  export const status = (day: string, kind: Obligatory, l: PrayerLog = log): PrayerStatus => l[day]?.[kind]?.status ?? 'none'
-105  
-106  /** The stored status if one is logged; otherwise `excused` on an excused day (none are kept on the web yet). */
-107  export function effectiveStatus(day: string, kind: Obligatory, l: PrayerLog = log, excused: (day: string) => boolean = () => false): PrayerStatus {
-108    const stored = status(day, kind, l)
-109    if (stored !== 'none') return stored
-110    return excused(day) ? 'excused' : 'none'
-111  }
-112  
-113  export function setStatus(s: PrayerStatus, day: string, kind: Obligatory) {
-114    log = { ...log, [day]: { ...log[day], [kind]: { status: s, updatedAt: Date.now() / 1000 } } }
-115    save(LOG_KEY, log)
-116  }
-117  
-118  /** True when every obligatory prayer of the day is prayed or excused. */
-119  export const isComplete = (day: string, l: PrayerLog = log) =>
-120    OBLIGATORY.every((k) => {
-121      const s = effectiveStatus(day, k, l)
-122      return countsAsPrayed(s) || s === 'excused'
-123    })
-124  
-125  /** The key `days` days after (or before, if negative) a "yyyy-MM-dd" key (DayKey.adding). */
-126  export function addDays(key: string, days: number): string {
-127    const [y, m, d] = key.split('-').map(Number)
-128    return new Date(Date.UTC(y!, m! - 1, d! + days)).toISOString().slice(0, 10)
-129  }
-130  
-131  /** Day keys for the `count` days ending with `today`, oldest first (PrayerLog.dayKeys). */
-132  export const dayKeys = (today: string, count: number) => Array.from({ length: count }, (_, i) => addDays(today, i - count + 1))
-133  
-134  /**
-135   * Consecutive complete days ending today (or yesterday, if today is not complete yet). Excused days count as
-136   * complete, so the streak carries on through them.
-137   */
-138  export function streak(today: string, l: PrayerLog = log): number {
-139    let day = isComplete(today, l) ? today : addDays(today, -1)
-140    let count = 0
-141    while (isComplete(day, l)) {
-142      count++
-143      day = addDays(day, -1)
-144    }
-145    return count
-146  }
-147  
-148  /** Share of prayers logged as prayed over the given days, 0…1, leaving out excused ones; 0 when nothing is left. */
-149  export function completionRate(days: string[], l: PrayerLog = log, kinds: Obligatory[] = OBLIGATORY): number {
-150    let prayed = 0
-151    let counted = 0
-152    for (const day of days) {
-153      for (const k of kinds) {
-154        const s = effectiveStatus(day, k, l)
-155        if (s === 'excused') continue
-156        counted++
-157        if (countsAsPrayed(s)) prayed++
-158      }
-159    }
-160    return counted ? prayed / counted : 0
-161  }
-162  
-163  /** Number of obligatory prayers with this (effective) status over the given days. */
-164  export const countStatus = (s: PrayerStatus, days: string[], l: PrayerLog = log) =>
-165    days.reduce((n, day) => n + OBLIGATORY.filter((k) => effectiveStatus(day, k, l) === s).length, 0)
-166  
-167  // MARK: Make-up prayers
-168  
-169  export const makeUpCount = (p: MakeUpPrayer, m: MakeUpLog = makeUp) => m.prayers[p] ?? 0
-170  export const totalMakeUpPrayers = (m: MakeUpLog = makeUp) => MAKE_UP_PRAYERS.reduce((n, p) => n + makeUpCount(p, m), 0)
+104  export function setStatus(s: PrayerStatus, day: string, kind: Obligatory) {
+105    logStore.update((log) => ({ ...log, [day]: { ...log[day], [kind]: { status: s, updatedAt: Date.now() / 1000 } } }))
+106  }
+107  
+108  /** True when every obligatory prayer of the day is prayed or excused. */
+109  export const isComplete = (day: string, l: PrayerLog = logStore.value) =>
+110    OBLIGATORY.every((k) => {
+111      const s = effectiveStatus(day, k, l)
+112      return countsAsPrayed(s) || s === 'excused'
+113    })
+114  
+115  /** The key `days` days after (or before, if negative) a "yyyy-MM-dd" key (DayKey.adding). */
+116  export function addDays(key: string, days: number): string {
+117    const [y, m, d] = key.split('-').map(Number)
+118    return new Date(Date.UTC(y!, m! - 1, d! + days)).toISOString().slice(0, 10)
+119  }
+120  
+121  /** Day keys for the `count` days ending with `today`, oldest first (PrayerLog.dayKeys). */
+122  export const dayKeys = (today: string, count: number) => Array.from({ length: count }, (_, i) => addDays(today, i - count + 1))
+123  
+124  /**
+125   * Consecutive complete days ending today (or yesterday, if today is not complete yet). Excused days count as
+126   * complete, so the streak carries on through them.
+127   */
+128  export function streak(today: string, l: PrayerLog = logStore.value): number {
+129    let day = isComplete(today, l) ? today : addDays(today, -1)
+130    let count = 0
+131    while (isComplete(day, l)) {
+132      count++
+133      day = addDays(day, -1)
+134    }
+135    return count
+136  }
+137  
+138  /** Share of prayers logged as prayed over the given days, 0…1, leaving out excused ones; 0 when nothing is left. */
+139  export function completionRate(days: string[], l: PrayerLog = logStore.value, kinds: Obligatory[] = OBLIGATORY): number {
+140    let prayed = 0
+141    let counted = 0
+142    for (const day of days) {
+143      for (const k of kinds) {
+144        const s = effectiveStatus(day, k, l)
+145        if (s === 'excused') continue
+146        counted++
+147        if (countsAsPrayed(s)) prayed++
+148      }
+149    }
+150    return counted ? prayed / counted : 0
+151  }
+152  
+153  /** Number of obligatory prayers with this (effective) status over the given days. */
+154  export const countStatus = (s: PrayerStatus, days: string[], l: PrayerLog = logStore.value) =>
+155    days.reduce((n, day) => n + OBLIGATORY.filter((k) => effectiveStatus(day, k, l) === s).length, 0)
+156  
+157  // MARK: Make-up prayers
+158  
+159  export const makeUpCount = (p: MakeUpPrayer, m: MakeUpLog = makeUpStore.value) => m.prayers[p] ?? 0
+160  export const totalMakeUpPrayers = (m: MakeUpLog = makeUpStore.value) => MAKE_UP_PRAYERS.reduce((n, p) => n + makeUpCount(p, m), 0)
+161  
+162  /** Changes one count from what it is now, so two open tabs add up instead of one undoing the other. */
+163  export function changeMakeUp(target: MakeUpPrayer | 'fasts', change: (count: number) => number) {
+164    makeUpStore.update((m) => {
+165      const n = clampCount(change(target === 'fasts' ? m.fasts : makeUpCount(target, m)))
+166      return target === 'fasts'
+167        ? { ...m, fasts: n, updatedAt: Date.now() / 1000 }
+168        : { ...m, prayers: { ...m.prayers, [target]: n || undefined }, updatedAt: Date.now() / 1000 }
+169    })
+170  }
 171  
-172  export function setMakeUp(target: MakeUpPrayer | 'fasts', value: number) {
-173    const n = clampCount(value)
-174    makeUp = target === 'fasts'
-175      ? { ...makeUp, fasts: n, updatedAt: Date.now() / 1000 }
-176      : { ...makeUp, prayers: { ...makeUp.prayers, [target]: n || undefined }, updatedAt: Date.now() / 1000 }
-177    save(MAKE_UP_KEY, makeUp)
-178  }
-179  
-180  /** Prayers marked missed (not "no make-up owed") after the last import, up to and including `through`. */
-181  export function missedToImport(through: string, l: PrayerLog = log, m: MakeUpLog = makeUp): Partial<Record<MakeUpPrayer, number>> {
-182    const out: Partial<Record<MakeUpPrayer, number>> = {}
-183    for (const day of Object.keys(l)) {
-184      if (day > through || (m.importedMissedThrough !== null && day <= m.importedMissedThrough)) continue
-185      for (const k of OBLIGATORY) if (effectiveStatus(day, k, l) === 'missed') out[k] = (out[k] ?? 0) + 1
-186    }
-187    return out
-188  }
-189  
-190  export const missedToImportCount = (through: string, l: PrayerLog = log, m: MakeUpLog = makeUp) =>
-191    Object.values(missedToImport(through, l, m)).reduce((a, b) => a + (b ?? 0), 0)
+172  /** Prayers marked missed (not "no make-up owed") up to and including `through`. */
+173  function missedPrayers(through: string, l: PrayerLog) {
+174    const out: { id: string; kind: Obligatory; updatedAt: number }[] = []
+175    for (const day of Object.keys(l)) {
+176      if (day > through) continue
+177      for (const kind of OBLIGATORY) {
+178        const entry = l[day]?.[kind]
+179        if (entry?.status === 'missed') out.push({ id: `${day}.${kind}`, kind, updatedAt: entry.updatedAt })
+180      }
+181    }
+182    return out
+183  }
+184  
+185  /** The missed prayers up to `through` that haven't been added to the make-up counts yet, by prayer. */
+186  export function missedToImport(through: string, l: PrayerLog = logStore.value, m: MakeUpLog = makeUpStore.value): Partial<Record<MakeUpPrayer, number>> {
+187    const done = new Set(m.imported)
+188    const out: Partial<Record<MakeUpPrayer, number>> = {}
+189    for (const { id, kind } of missedPrayers(through, l)) if (!done.has(id)) out[kind] = (out[kind] ?? 0) + 1
+190    return out
+191  }
 192  
-193  /**
-194   * Adds the tracker's missed prayers after the last import up to `through` and moves the marker there, so nothing is
-195   * counted twice. Pass yesterday's key so today's prayers can still change.
-196   */
-197  export function importMissed(through: string): number {
-198    if (makeUp.importedMissedThrough !== null && through <= makeUp.importedMissedThrough) return 0
-199    const found = missedToImport(through)
-200    const prayers = { ...makeUp.prayers }
-201    let added = 0
-202    for (const [p, n] of Object.entries(found) as [MakeUpPrayer, number][]) {
-203      prayers[p] = clampCount((prayers[p] ?? 0) + n)
-204      added += n
-205    }
-206    makeUp = { ...makeUp, prayers, importedMissedThrough: through, updatedAt: Date.now() / 1000 }
-207    save(MAKE_UP_KEY, makeUp)
-208    return added
-209  }
-210  
-211  /** Re-renders on any change to the log or the make-up counts (also from another Urooj tab). */
-212  export function useTracker(): { log: PrayerLog; makeUp: MakeUpLog } {
-213    const [, setTick] = useState(0)
-214    useEffect(() => {
-215      const f = () => setTick((n) => n + 1)
-216      listeners.add(f)
-217      const onStorage = (e: StorageEvent) => {
-218        if (e.key === LOG_KEY) log = loadLog()
-219        else if (e.key === MAKE_UP_KEY) makeUp = loadMakeUp()
-220        else return
-221        f()
-222      }
-223      addEventListener('storage', onStorage)
-224      return () => {
-225        listeners.delete(f)
-226        removeEventListener('storage', onStorage)
-227      }
-228    }, [])
-229    return { log, makeUp }
-230  }
+193  export const missedToImportCount = (through: string, l: PrayerLog = logStore.value, m: MakeUpLog = makeUpStore.value) =>
+194    Object.values(missedToImport(through, l, m)).reduce((a, b) => a + (b ?? 0), 0)
+195  
+196  /**
+197   * Adds the tracker's missed prayers up to `through` that weren't added before, and remembers them, so nothing is
+198   * counted twice. Pass yesterday's key so today's prayers can still change.
+199   */
+200  export function importMissed(through: string): number {
+201    logStore.refresh()
+202    let added = 0
+203    makeUpStore.update((m) => {
+204      const prayers = { ...m.prayers }
+205      for (const [p, n] of Object.entries(missedToImport(through, logStore.value, m)) as [MakeUpPrayer, number][]) {
+206        prayers[p] = clampCount((prayers[p] ?? 0) + n)
+207        added += n
+208      }
+209      const imported = [...new Set([...m.imported, ...missedPrayers(through, logStore.value).map((x) => x.id)])]
+210      const last = m.importedMissedThrough !== null && m.importedMissedThrough > through ? m.importedMissedThrough : through
+211      return { ...m, prayers, imported, importedMissedThrough: last, updatedAt: Date.now() / 1000 }
+212    })
+213    return added
+214  }
+215  
+216  /** Re-renders on any change to the log or the make-up counts (also from another Urooj tab). */
+217  export function useTracker(): { log: PrayerLog; makeUp: MakeUpLog } {
+218    const [, setTick] = useState(0)
+219    useEffect(() => {
+220      const f = () => setTick((n) => n + 1)
+221      const stop = [logStore.subscribe(f), makeUpStore.subscribe(f)]
+222      return () => stop.forEach((s) => s())
+223    }, [])
+224    return { log: logStore.value, makeUp: makeUpStore.value }
+225  }
 
 
 ===== src/alerts.ts =====
@@ -711,227 +755,279 @@ For each finding give: severity (critical, high, medium, low), file and line num
 21    const tz = zoneOf(place)
 22    const from = Math.max(after, now - LATE_LIMIT)
 23    return schedules(addingDays(now, -1, tz), 2, place, settings)
-24      .flatMap((s) => s.times)
-25      .filter((e) => OBLIGATORY.includes(e.kind) && e.date > from && e.date <= now)
-26      .sort((a, b) => a.date - b.date)
-27  }
-28  
-29  /** The name the apps use: Jumuʿah on Fridays, "Asr (prime time)" in the Shia tradition. */
-30  export function alertName(p: PrayerTime, settings: PrayerSettings): string {
-31    if (p.kind === 'dhuhr' && weekdayOfDayKey(p.dayKey) === 6) return t('Jumuʿah')
-32    if (p.kind === 'asr' && settings.tradition === 'shia') return t('Asr (prime time)')
-33    return t({ fajr: 'Fajr', sunrise: 'Sunrise', dhuhr: 'Dhuhr', asr: 'Asr', maghrib: 'Maghrib', isha: 'Isha' }[p.kind])
-34  }
-35  
-36  export function alertText(p: PrayerTime, place: Place, settings: PrayerSettings): { title: string; body: string } {
-37    const name = alertName(p, settings)
-38    return { title: `${name} · ${ARABIC[p.kind]}`, body: tf('It is time for %1$@ (%2$@).', name, time(p.date, zoneOf(place))) }
-39  }
-40  
-41  export const notificationsSupported = () => typeof Notification !== 'undefined'
-42  
-43  /** One tab rings for a prayer: the first to claim it in localStorage. */
-44  function claim(p: PrayerTime): boolean {
-45    const key = `urooj.web.alerted.${p.dayKey}.${p.kind}`
-46    try {
-47      if (localStorage.getItem(key)) return false
-48      localStorage.setItem(key, '1')
-49      // Forget claims more than three days old.
-50      const prefix = 'urooj.web.alerted.'
-51      for (let i = localStorage.length - 1; i >= 0; i--) {
-52        const k = localStorage.key(i)
-53        if (k?.startsWith(prefix) && Date.parse(p.dayKey) - Date.parse(k.slice(prefix.length, prefix.length + 10)) > 3 * 86400_000) {
-54          localStorage.removeItem(k)
-55        }
-56      }
-57    } catch {
-58      // No storage: ring anyway.
-59    }
-60    return true
-61  }
-62  
-63  export async function ring(p: PrayerTime, place: Place, settings: PrayerSettings, sound: boolean): Promise<void> {
-64    if (!claim(p)) return
-65    const { title, body } = alertText(p, place, settings)
-66    if (sound) chime()
-67    if (!notificationsSupported() || Notification.permission !== 'granted') return
-68    const options: NotificationOptions = {
-69      body, tag: `urooj-${p.dayKey}-${p.kind}`, icon: './icons/icon-192.png', badge: './icons/icon-192.png',
-70      lang: language(), dir: isRightToLeft(language()) ? 'rtl' : 'ltr', silent: sound,
-71    }
-72    try {
-73      const reg = await navigator.serviceWorker?.getRegistration()
-74      if (reg) return void (await reg.showNotification(title, options))
-75    } catch {
-76      // Fall through to a page notification.
-77    }
-78    new Notification(title, options)
-79  }
-80  
-81  let audio: AudioContext | null = null
-82  
-83  /** Browsers only let a page make sound after the person has used it; call this from a click. */
-84  export function unlockSound() {
-85    try {
-86      audio ??= new AudioContext()
-87      if (audio.state === 'suspended') void audio.resume()
-88    } catch {
-89      audio = null
-90    }
-91  }
-92  
-93  /** A soft three-note bell, synthesised (no recording, nothing to license). */
-94  export function chime() {
-95    try {
-96      audio ??= new AudioContext()
-97      const ctx = audio
-98      if (ctx.state === 'suspended') void ctx.resume()
-99      const master = ctx.createGain()
-100      master.gain.value = 0.25
-101      master.connect(ctx.destination)
-102      const notes = [659.25, 783.99, 987.77] // E5, G5, B5
-103      notes.forEach((f, i) => {
-104        const start = ctx.currentTime + 0.05 + i * 0.45
-105        for (const [mult, level] of [[1, 1], [2.76, 0.25], [5.4, 0.08]] as const) {
-106          const osc = ctx.createOscillator()
-107          const gain = ctx.createGain()
-108          osc.type = 'sine'
-109          osc.frequency.value = f * mult
-110          gain.gain.setValueAtTime(0, start)
-111          gain.gain.linearRampToValueAtTime(level, start + 0.01)
-112          gain.gain.exponentialRampToValueAtTime(0.0001, start + 2.4 / mult)
-113          osc.connect(gain).connect(master)
-114          osc.start(start)
-115          osc.stop(start + 2.5)
-116        }
-117      })
-118    } catch {
-119      // No audio here: the notification still shows.
-120    }
-121  }
+24      // With a method that has no Isha time of its own (Najaf), Isha stands at Maghrib: one alert, not two.
+25      .flatMap((s) => s.times.filter((e) => e.kind !== 'isha' || s.ishaTime !== null))
+26      .filter((e) => OBLIGATORY.includes(e.kind) && e.date > from && e.date <= now)
+27      .sort((a, b) => a.date - b.date)
+28  }
+29  
+30  /** The name the apps use: Jumuʿah on Fridays, "Asr (prime time)" in the Shia tradition. */
+31  export function alertName(p: PrayerTime, settings: PrayerSettings): string {
+32    if (p.kind === 'dhuhr' && weekdayOfDayKey(p.dayKey) === 6) return t('Jumuʿah')
+33    if (p.kind === 'asr' && settings.tradition === 'shia') return t('Asr (prime time)')
+34    return t({ fajr: 'Fajr', sunrise: 'Sunrise', dhuhr: 'Dhuhr', asr: 'Asr', maghrib: 'Maghrib', isha: 'Isha' }[p.kind])
+35  }
+36  
+37  export function alertText(p: PrayerTime, place: Place, settings: PrayerSettings): { title: string; body: string } {
+38    const name = alertName(p, settings)
+39    return { title: `${name} · ${ARABIC[p.kind]}`, body: tf('It is time for %1$@ (%2$@).', name, time(p.date, zoneOf(place))) }
+40  }
+41  
+42  export const notificationsSupported = () => typeof Notification !== 'undefined'
+43  
+44  /** A prayer time that moves by more than this after its alert (a change of school or method) gets another alert. */
+45  const MOVED = 10 * 60
+46  
+47  /** One tab rings for a prayer: the first to claim it in localStorage. */
+48  function claim(p: PrayerTime): boolean {
+49    const key = `urooj.web.alerted.${p.dayKey}.${p.kind}`
+50    try {
+51      const claimed = localStorage.getItem(key)
+52      if (claimed && !(Number(claimed) > 1 && Math.abs(p.date - Number(claimed)) > MOVED)) return false
+53      localStorage.setItem(key, String(p.date))
+54      // Forget claims more than three days old.
+55      const prefix = 'urooj.web.alerted.'
+56      for (let i = localStorage.length - 1; i >= 0; i--) {
+57        const k = localStorage.key(i)
+58        if (k?.startsWith(prefix) && Date.parse(p.dayKey) - Date.parse(k.slice(prefix.length, prefix.length + 10)) > 3 * 86400_000) {
+59          localStorage.removeItem(k)
+60        }
+61      }
+62    } catch {
+63      // No storage: ring anyway.
+64    }
+65    return true
+66  }
+67  
+68  export async function ring(p: PrayerTime, place: Place, settings: PrayerSettings, sound: boolean): Promise<void> {
+69    if (!claim(p)) return
+70    const { title, body } = alertText(p, place, settings)
+71    if (sound) chime()
+72    if (!notificationsSupported() || Notification.permission !== 'granted') return
+73    const options: NotificationOptions = {
+74      body, tag: `urooj-${p.dayKey}-${p.kind}`, icon: './icons/icon-192.png', badge: './icons/icon-192.png',
+75      lang: language(), dir: isRightToLeft(language()) ? 'rtl' : 'ltr', silent: sound,
+76    }
+77    try {
+78      const reg = await navigator.serviceWorker?.getRegistration()
+79      if (reg) return void (await reg.showNotification(title, options))
+80    } catch {
+81      // Fall through to a page notification.
+82    }
+83    new Notification(title, options)
+84  }
+85  
+86  let audio: AudioContext | null = null
+87  
+88  /** Browsers only let a page make sound after the person has used it; call this from a click. */
+89  export function unlockSound() {
+90    try {
+91      audio ??= new AudioContext()
+92      if (audio.state === 'suspended') void audio.resume()
+93    } catch {
+94      audio = null
+95    }
+96  }
+97  
+98  /** A soft three-note bell, synthesised (no recording, nothing to license). */
+99  export function chime() {
+100    try {
+101      audio ??= new AudioContext()
+102      const ctx = audio
+103      if (ctx.state === 'suspended') void ctx.resume()
+104      const master = ctx.createGain()
+105      master.gain.value = 0.25
+106      master.connect(ctx.destination)
+107      const notes = [659.25, 783.99, 987.77] // E5, G5, B5
+108      notes.forEach((f, i) => {
+109        const start = ctx.currentTime + 0.05 + i * 0.45
+110        for (const [mult, level] of [[1, 1], [2.76, 0.25], [5.4, 0.08]] as const) {
+111          const osc = ctx.createOscillator()
+112          const gain = ctx.createGain()
+113          osc.type = 'sine'
+114          osc.frequency.value = f * mult
+115          gain.gain.setValueAtTime(0, start)
+116          gain.gain.linearRampToValueAtTime(level, start + 0.01)
+117          gain.gain.exponentialRampToValueAtTime(0.0001, start + 2.4 / mult)
+118          osc.connect(gain).connect(master)
+119          osc.start(start)
+120          osc.stop(start + 2.5)
+121        }
+122      })
+123    } catch {
+124      // No audio here: the notification still shows.
+125    }
+126  }
 
 
 ===== src/store.ts =====
 1  // Everything Urooj remembers, kept in this browser only (localStorage). Nothing is sent anywhere.
 2  import { useEffect, useState } from 'preact/hooks'
-3  import { defaultSettings, type PrayerSettings, type SavedLocation } from './core/settings'
-4  
-5  export interface Place extends SavedLocation {
-6    /** Times follow the device's location and time zone (set from "Use my location"). */
-7    followsDevice: boolean
-8  }
+3  import { cleanSettings, type PrayerSettings, type SavedLocation } from './core/settings'
+4  import { fields, Stored } from './stored'
+5  
+6  export interface Place extends SavedLocation {
+7    /** Times follow the device's location and time zone (set from "Use my location"). */
+8    followsDevice: boolean
+9  }
+10  
+11  export interface State {
+12    settings: PrayerSettings
+13    place: Place | null
+14    /** Interface language, or null to follow the browser. */
+15    language: string | null
+16    /** The first-run questions (tradition, school, place) have been answered. */
+17    onboarded: boolean
+18    /** Sound the adhan chime and show a notification at prayer times while Urooj is open. */
+19    alerts: boolean
+20    /** Play the chime with each alert. */
+21    alertSound: boolean
+22    /** The guides also list the other tradition's guides (the apps' "Include Shia/Sunni guides"). */
+23    guidesOther: boolean
+24  }
+25  
+26  const KEY = 'urooj.web.v1'
+27  
+28  function cleanPlace(v: unknown): Place | null {
+29    const p = fields(v)
+30    const { latitude, longitude } = p
+31    if (typeof latitude !== 'number' || typeof longitude !== 'number' || !(Math.abs(latitude) <= 90) || !(Math.abs(longitude) <= 180)) return null
+32    return {
+33      name: typeof p.name === 'string' ? p.name : '',
+34      latitude, longitude,
+35      timeZoneID: typeof p.timeZoneID === 'string' ? p.timeZoneID : '',
+36      followsDevice: p.followsDevice === true,
+37    }
+38  }
+39  
+40  /** Tolerant, like the apps: missing, unknown or damaged fields fall back to the defaults, and the rest is kept. */
+41  export function parseState(saved: unknown): State {
+42    const s = fields(saved)
+43    const on = (key: string, base: boolean) => (typeof s[key] === 'boolean' ? (s[key] as boolean) : base)
+44    return {
+45      settings: cleanSettings(s.settings),
+46      place: cleanPlace(s.place),
+47      language: typeof s.language === 'string' ? s.language : null,
+48      onboarded: on('onboarded', false),
+49      alerts: on('alerts', false),
+50      alertSound: on('alertSound', true),
+51      guidesOther: on('guidesOther', false),
+52    }
+53  }
+54  
+55  const store = new Stored<State>(KEY, parseState)
+56  
+57  export const getState = () => store.value
+58  
+59  export function update(change: Partial<State> | ((s: State) => Partial<State>)) {
+60    store.update((s) => ({ ...s, ...(typeof change === 'function' ? change(s) : change) }))
+61  }
+62  
+63  export function updateSettings(change: Partial<PrayerSettings> | ((s: PrayerSettings) => PrayerSettings)) {
+64    update((s) => ({ settings: typeof change === 'function' ? change(s.settings) : { ...s.settings, ...change } }))
+65  }
+66  
+67  export function useStore(): State {
+68    const [, setTick] = useState(0)
+69    useEffect(() => store.subscribe(() => setTick((n) => n + 1)), [])
+70    return store.value
+71  }
+72  
+73  /** Re-renders every `ms` milliseconds (the clock, countdowns). */
+74  export function useNow(ms = 1000): number {
+75    const [now, setNow] = useState(Date.now() / 1000)
+76    useEffect(() => {
+77      const id = setInterval(() => setNow(Date.now() / 1000), ms)
+78      return () => clearInterval(id)
+79    }, [ms])
+80    return now
+81  }
+
+
+===== src/dates.ts =====
+1  // Dates in the interface language. Chrome and Edge carry no month or weekday names for eight of Urooj's languages (they
+2  // print "M02 25, Thu" or English) and no proper order for Shahmukhi, so those come from dateNames.json (tools/build-dates.mjs).
+3  
+4  import names from './dateNames.json'
+5  import { locale } from './i18n'
+6  
+7  export interface DateFormat { format(ms: number): string }
+8  interface Names { pattern: string; m?: string[]; w?: string[] }
 9  
-10  export interface State {
-11    settings: PrayerSettings
-12    place: Place | null
-13    /** Interface language, or null to follow the browser. */
-14    language: string | null
-15    /** The first-run questions (tradition, school, place) have been answered. */
-16    onboarded: boolean
-17    /** Sound the adhan chime and show a notification at prayer times while Urooj is open. */
-18    alerts: boolean
-19    /** Play the chime with each alert. */
-20    alertSound: boolean
-21    /** The guides also list the other tradition's guides (the apps' "Include Shia/Sunni guides"). */
-22    guidesOther: boolean
-23  }
-24  
-25  const KEY = 'urooj.web.v1'
-26  
-27  function load(): State {
-28    const base: State = { settings: defaultSettings(), place: null, language: null, onboarded: false, alerts: false, alertSound: true, guidesOther: false }
-29    try {
-30      const raw = localStorage.getItem(KEY)
-31      if (!raw) return base
-32      const saved = JSON.parse(raw)
-33      // Tolerant, like the apps: unknown or missing fields fall back to defaults.
-34      return {
-35        ...base,
-36        ...saved,
-37        settings: { ...base.settings, ...saved.settings, customMethod: { ...base.settings.customMethod, ...saved.settings?.customMethod } },
-38      }
-39    } catch {
-40      return base
-41    }
-42  }
-43  
-44  let state = load()
-45  const listeners = new Set<() => void>()
-46  
-47  export const getState = () => state
-48  
-49  export function update(change: Partial<State> | ((s: State) => Partial<State>)) {
-50    const patch = typeof change === 'function' ? change(state) : change
-51    state = { ...state, ...patch }
-52    try {
-53      localStorage.setItem(KEY, JSON.stringify(state))
-54    } catch {
-55      // Private windows can refuse storage; the app still works for this visit.
-56    }
-57    listeners.forEach((l) => l())
-58  }
-59  
-60  export function updateSettings(change: Partial<PrayerSettings> | ((s: PrayerSettings) => PrayerSettings)) {
-61    update((s) => ({ settings: typeof change === 'function' ? change(s.settings) : { ...s.settings, ...change } }))
-62  }
-63  
-64  export function useStore(): State {
-65    const [, setTick] = useState(0)
-66    useEffect(() => {
-67      const l = () => setTick((n) => n + 1)
-68      listeners.add(l)
-69      return () => void listeners.delete(l)
-70    }, [])
-71    return state
-72  }
-73  
-74  /** Re-renders every `ms` milliseconds (the clock, countdowns). */
-75  export function useNow(ms = 1000): number {
-76    const [now, setNow] = useState(Date.now() / 1000)
-77    useEffect(() => {
-78      const id = setInterval(() => setNow(Date.now() / 1000), ms)
-79      return () => clearInterval(id)
-80    }, [ms])
-81    return now
-82  }
+10  /** Whether this browser can write the language's dates by itself. */
+11  function known(lang: string): boolean {
+12    if (!Intl.DateTimeFormat.supportedLocalesOf(lang).length) return false
+13    return !/^M\d/.test(new Intl.DateTimeFormat(lang, { calendar: 'gregory', month: 'long', timeZone: 'UTC' }).format(0))
+14  }
+15  
+16  const formats = new Map<string, DateFormat>()
+17  
+18  export function dateFormat(timeZone: string, options: Intl.DateTimeFormatOptions): DateFormat {
+19    const key = `${locale()}|${timeZone}|${JSON.stringify(options)}`
+20    let f = formats.get(key)
+21    if (!f) {
+22      // CLDR's one-letter weekdays for Urdu are English letters.
+23      if (locale() === 'ur' && options.weekday === 'narrow') options = { ...options, weekday: 'short' }
+24      f = persian(timeZone, options) ?? own(locale(), timeZone, options) ?? new Intl.DateTimeFormat(locale(), { timeZone, ...options })
+25      formats.set(key, f)
+26    }
+27    return f
+28  }
+29  
+30  /** Chrome puts a Persian date with its year in the wrong order ("۱۴۰۵ اسفند ۶, پنجشنبه"): the year goes last. */
+31  function persian(timeZone: string, o: Intl.DateTimeFormatOptions): DateFormat | null {
+32    if (locale() !== 'fa' || !o.weekday || !o.year) return null
+33    const { year, ...rest } = o
+34    const day = new Intl.DateTimeFormat('fa', { timeZone, ...rest })
+35    const y = new Intl.DateTimeFormat('fa', { timeZone, year, ...(o.calendar && { calendar: o.calendar }) })
+36    return { format: (ms) => `${day.format(ms)} ${y.formatToParts(ms).find((p) => p.type === 'year')!.value}` }
+37  }
+38  
+39  function own(code: string, timeZone: string, o: Intl.DateTimeFormatOptions): DateFormat | null {
+40    const lang = code === 'pa-Arab-PK' ? 'pa-Arab' : code
+41    if (!(lang in names) || o.hour || (lang !== 'pa-Arab' && known(lang))) return null
+42    const set = [o.weekday, o.month, o.year && 'year'].filter(Boolean).join(' ')
+43    const n = (names as unknown as Record<string, Record<string, Names>>)[lang]![set]
+44    if (!n) return null
+45    const parts = new Intl.DateTimeFormat('en-US-u-ca-gregory-nu-latn', { timeZone, year: 'numeric', month: 'numeric', day: 'numeric' })
+46    const number = new Intl.NumberFormat(code, { useGrouping: false })
+47    return {
+48      format(ms) {
+49        const p: Record<string, number> = {}
+50        for (const { type, value } of parts.formatToParts(ms)) p[type] = parseInt(value, 10)
+51        const weekday = new Date(Date.UTC(p.year!, p.month! - 1, p.day!)).getUTCDay()
+52        return n.pattern.replace('{w}', n.w?.[weekday] ?? '').replace('{d}', number.format(p.day!)).replace('{m}', n.m?.[p.month! - 1] ?? '').replace('{y}', number.format(p.year!))
+53      },
+54    }
+55  }
 
 
 ===== src/format.ts =====
-1  import { HIJRI_MONTHS, hijriDate } from './core/hijri'
-2  import { locale, t, tf, formatNumber } from './i18n'
-3  
-4  const cache = new Map<string, Intl.DateTimeFormat>()
-5  function fmt(timeZone: string, options: Intl.DateTimeFormatOptions): Intl.DateTimeFormat {
-6    const key = `${locale()}|${timeZone}|${JSON.stringify(options)}`
-7    let f = cache.get(key)
-8    if (!f) {
-9      f = new Intl.DateTimeFormat(locale(), { timeZone, ...options })
-10      cache.set(key, f)
-11    }
-12    return f
-13  }
-14  
-15  /** Clock time in the place's time zone, in the interface language's style. */
-16  export const time = (t: number, timeZone: string) => fmt(timeZone, { hour: 'numeric', minute: '2-digit' }).format(t * 1000)
-17  
-18  export const longDate = (t: number, timeZone: string) =>
-19    fmt(timeZone, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(t * 1000)
-20  
-21  export function hijriText(t: number, timeZone: string, offset: number, maghrib: number | null): string {
-22    const h = hijriDate(t, timeZone, offset, maghrib)
-23    return tf('%1$@ %2$@ %3$@ AH', formatNumber(h.day), t_(HIJRI_MONTHS[h.month - 1] ?? ''), new Intl.NumberFormat(locale(), { useGrouping: false }).format(h.year))
-24  }
-25  const t_ = t
-26  
-27  /** Countdown as h:mm:ss (or m:ss), in the interface language's digits. */
-28  export function countdown(seconds: number): string {
-29    const s = Math.max(0, Math.floor(seconds))
-30    const h = Math.floor(s / 3600)
-31    const m = Math.floor((s % 3600) / 60)
-32    const sec = s % 60
-33    const two = (n: number) => new Intl.NumberFormat(locale(), { minimumIntegerDigits: 2 }).format(n)
-34    return h > 0 ? `${formatNumber(h)}:${two(m)}:${two(sec)}` : `${formatNumber(m)}:${two(sec)}`
-35  }
+1  import { dateFormat } from './dates'
+2  import { HIJRI_MONTHS, hijriDate } from './core/hijri'
+3  import { locale, t, tf, formatNumber } from './i18n'
+4  
+5  /** Clock time in the place's time zone, in the interface language's style. */
+6  export const time = (t: number, timeZone: string) => dateFormat(timeZone, { hour: 'numeric', minute: '2-digit' }).format(t * 1000)
+7  
+8  export const longDate = (t: number, timeZone: string) =>
+9    dateFormat(timeZone, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(t * 1000)
+10  
+11  export function hijriText(t: number, timeZone: string, offset: number, maghrib: number | null): string {
+12    const h = hijriDate(t, timeZone, offset, maghrib)
+13    return tf('%1$@ %2$@ %3$@ AH', formatNumber(h.day), t_(HIJRI_MONTHS[h.month - 1] ?? ''), new Intl.NumberFormat(locale(), { useGrouping: false }).format(h.year))
+14  }
+15  const t_ = t
+16  
+17  /** Countdown as h:mm:ss (or m:ss), in the interface language's digits. */
+18  export function countdown(seconds: number): string {
+19    const s = Math.max(0, Math.floor(seconds))
+20    const h = Math.floor(s / 3600)
+21    const m = Math.floor((s % 3600) / 60)
+22    const sec = s % 60
+23    const two = (n: number) => new Intl.NumberFormat(locale(), { minimumIntegerDigits: 2 }).format(n)
+24    return h > 0 ? `${formatNumber(h)}:${two(m)}:${two(sec)}` : `${formatNumber(m)}:${two(sec)}`
+25  }
 
 
 ===== src/i18n.ts =====
@@ -990,150 +1086,243 @@ For each finding give: severity (critical, high, medium, low), file and line num
 53    return typeof v === 'string' ? v : key
 54  }
 55  
-56  /** Native name of a language, for the picker ("العربية", "Türkçe"). */
-57  export function nativeName(code: string): string {
-58    try {
-59      const name = new Intl.DisplayNames([code], { type: 'language' }).of(code) ?? code
-60      return name.charAt(0).toLocaleUpperCase(code) + name.slice(1)
-61    } catch {
-62      return code
-63    }
-64  }
-65  
-66  export const formatNumber = (n: number, digits = 0) =>
-67    new Intl.NumberFormat(locale(), { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(n)
-68  
-69  /**
-70   * A translated template with its arguments, as Foundation's String(format:): %@, %1$@, %lld, %d, %.1f. Numbers are
-71   * written in the interface language's digits; plural templates pick their form by the first number.
-72   */
-73  export function tf(key: string, ...args: (string | number)[]): string {
-74    let template = table[key] ?? key
-75    if (typeof template !== 'string') {
-76      const n = args.find((a) => typeof a === 'number') as number | undefined
-77      const rule = new Intl.PluralRules(locale()).select(n ?? 0)
-78      template = template[rule] ?? template.other ?? key
-79    }
-80    let next = 0
-81    // %02d pads with zeros to the width given ("%d h %02d min").
-82    return (template as string).replace(/%(?:(\d+)\$)?(?:0(\d))?(@|lld|ld|d|\.(\d)f|f|%)/g, (_m, pos: string | undefined, pad: string | undefined, spec: string, prec: string | undefined) => {
-83      if (spec === '%') return '%'
-84      const arg = args[pos ? Number(pos) - 1 : next++]
-85      if (arg === undefined) return ''
-86      if (typeof arg === 'string') return arg
-87      if (spec === '@') return formatNumber(arg)
-88      if (spec.endsWith('f')) return formatNumber(arg, prec === undefined ? 6 : Number(prec))
-89      if (pad) return new Intl.NumberFormat(locale(), { minimumIntegerDigits: Number(pad), useGrouping: false }).format(Math.trunc(arg))
-90      return formatNumber(Math.trunc(arg))
-91    })
-92  }
+56  /** Languages whose own names Chrome doesn't carry (it writes them in English). */
+57  const OWN_NAMES: Record<string, string> = { so: 'Soomaali', ha: 'Hausa', sq: 'Shqip', ps: 'پښتو' }
+58  
+59  /** Native name of a language, for the picker ("العربية", "Türkçe"). */
+60  export function nativeName(code: string): string {
+61    if (OWN_NAMES[code]) return OWN_NAMES[code]
+62    try {
+63      const name = new Intl.DisplayNames([code], { type: 'language' }).of(code) ?? code
+64      return name.charAt(0).toLocaleUpperCase(code) + name.slice(1)
+65    } catch {
+66      return code
+67    }
+68  }
+69  
+70  export const formatNumber = (n: number, digits = 0) =>
+71    new Intl.NumberFormat(locale(), { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(n)
+72  
+73  /**
+74   * A translated template with its arguments, as Foundation's String(format:): %@, %1$@, %lld, %d, %.1f. Numbers are
+75   * written in the interface language's digits; plural templates pick their form by the first number.
+76   */
+77  export function tf(key: string, ...args: (string | number)[]): string {
+78    let template = table[key] ?? key
+79    if (typeof template !== 'string') {
+80      const n = args.find((a) => typeof a === 'number') as number | undefined
+81      const rule = new Intl.PluralRules(locale()).select(n ?? 0)
+82      template = template[rule] ?? template.other ?? key
+83    }
+84    let next = 0
+85    // %02d pads with zeros to the width given ("%d h %02d min").
+86    return (template as string).replace(/%(?:(\d+)\$)?(?:0(\d))?(@|lld|ld|d|\.(\d)f|f|%)/g, (_m, pos: string | undefined, pad: string | undefined, spec: string, prec: string | undefined) => {
+87      if (spec === '%') return '%'
+88      const arg = args[pos ? Number(pos) - 1 : next++]
+89      if (arg === undefined) return ''
+90      if (typeof arg === 'string') return arg
+91      if (spec === '@') return formatNumber(arg)
+92      if (spec.endsWith('f')) return formatNumber(arg, prec === undefined ? 6 : Number(prec))
+93      if (pad) return new Intl.NumberFormat(locale(), { minimumIntegerDigits: Number(pad), useGrouping: false }).format(Math.trunc(arg))
+94      return formatNumber(Math.trunc(arg))
+95    })
+96  }
 
 
 ===== src/places.ts =====
 1  // Finding the place: the browser's location, or a search of an offline city list (GeoNames, CC BY 4.0). The list is
 2  // fetched from this site only when someone searches; no location ever leaves the device.
-3  import type { Place } from './store'
-4  
-5  export interface City {
-6    name: string
-7    latitude: number
-8    longitude: number
-9    countryCode: string
-10    country: string
-11    region: string
-12    population: number
-13    timeZone: string
-14  }
-15  
-16  interface CityData {
-17    countries: Record<string, string>
-18    regions: string[]
-19    cities: [string, number, number, string, number, number, string][]
-20  }
-21  
-22  let cities: Promise<{ list: City[]; keys: string[] }> | null = null
-23  
-24  export const fold = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
-25  
-26  export function loadCities() {
-27    cities ??= fetch('./data/cities.json')
-28      .then((r) => {
-29        if (!r.ok) throw new Error(String(r.status))
-30        return r.json() as Promise<CityData>
-31      })
-32      .then((data) => {
-33        const list = data.cities.map(([name, latitude, longitude, countryCode, region, population, timeZone]) => ({
-34          name, latitude, longitude, countryCode, population, timeZone,
-35          country: data.countries[countryCode] ?? countryCode,
-36          region: data.regions[region] ?? '',
-37        }))
-38        // Each key starts with a space and has one between words, so a typed word matches the start of a word only.
-39        const words = (s: string) => ' ' + fold(s).replace(/[\s\-'’()/.,]+/g, ' ').trim()
-40        return { list, keys: list.map((c) => `${words(c.name)}\n${words(c.region)}\n${words(c.country)}`) }
-41      })
-42    cities.catch(() => (cities = null))
-43    return cities
-44  }
-45  
-46  /** Cities where every word typed starts a word of the name, region or country; exact and starting names first, larger first. */
-47  export async function searchCities(query: string, limit = 20): Promise<City[]> {
-48    const words = fold(query).split(/[\s\-'’()/.,]+/).filter(Boolean)
-49    if (!words.length) return []
-50    const { list, keys } = await loadCities()
-51    const q = ' ' + words.join(' ')
-52    const starts = words.map((w) => ' ' + w)
-53    const hits: { city: City; rank: number }[] = []
-54    for (let i = 0; i < list.length; i++) {
-55      const key = keys[i]!
-56      if (!starts.every((w) => key.includes(w))) continue
-57      const name = key.slice(0, key.indexOf('\n'))
-58      const rank = name === q ? 0 : name.startsWith(q) ? 1 : 2
-59      hits.push({ city: list[i]!, rank })
-60    }
-61    // The list is sorted by population, so a stable sort keeps the larger city first within each rank.
-62    return hits.sort((a, b) => a.rank - b.rank).slice(0, limit).map((h) => h.city)
-63  }
-64  
-65  /** The nearest listed city, to name a place found by the browser's location. */
-66  export async function nearestCity(latitude: number, longitude: number): Promise<City | null> {
-67    const { list } = await loadCities()
-68    let best: City | null = null
-69    let bestD = Infinity
-70    const r = Math.PI / 180
-71    for (const c of list) {
-72      const dLat = (c.latitude - latitude) * r
-73      const dLon = (c.longitude - longitude) * r * Math.cos(latitude * r)
-74      const d = dLat * dLat + dLon * dLon
-75      if (d < bestD) { bestD = d; best = c }
-76    }
-77    return best
-78  }
-79  
-80  export const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone
-81  
-82  export function placeFromCity(c: City): Place {
-83    return { name: c.name, latitude: c.latitude, longitude: c.longitude, timeZoneID: c.timeZone, followsDevice: false }
-84  }
-85  
-86  /** The browser's location, in the device's time zone. */
-87  export function locate(): Promise<Place> {
+3  import { distanceKm } from './core/settings'
+4  import type { Place } from './store'
+5  
+6  export interface City {
+7    name: string
+8    latitude: number
+9    longitude: number
+10    countryCode: string
+11    country: string
+12    region: string
+13    population: number
+14    timeZone: string
+15  }
+16  
+17  interface CityData {
+18    countries: Record<string, string>
+19    regions: string[]
+20    cities: [string, number, number, string, number, number, string][]
+21  }
+22  
+23  let cities: Promise<{ list: City[]; keys: string[] }> | null = null
+24  
+25  export const fold = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+26  
+27  export function loadCities() {
+28    cities ??= fetch('./data/cities.json')
+29      .then((r) => {
+30        if (!r.ok) throw new Error(String(r.status))
+31        return r.json() as Promise<CityData>
+32      })
+33      .then((data) => {
+34        const list = data.cities.map(([name, latitude, longitude, countryCode, region, population, timeZone]) => ({
+35          name, latitude, longitude, countryCode, population, timeZone,
+36          country: data.countries[countryCode] ?? countryCode,
+37          region: data.regions[region] ?? '',
+38        }))
+39        // Each key starts with a space and has one between words, so a typed word matches the start of a word only.
+40        const words = (s: string) => ' ' + fold(s).replace(/[\s\-'’()/.,]+/g, ' ').trim()
+41        return { list, keys: list.map((c) => `${words(c.name)}\n${words(c.region)}\n${words(c.country)}`) }
+42      })
+43    cities.catch(() => (cities = null))
+44    return cities
+45  }
+46  
+47  /** Cities where every word typed starts a word of the name, region or country; exact and starting names first, larger first. */
+48  export async function searchCities(query: string, limit = 20): Promise<City[]> {
+49    const words = fold(query).split(/[\s\-'’()/.,]+/).filter(Boolean)
+50    if (!words.length) return []
+51    const { list, keys } = await loadCities()
+52    const q = ' ' + words.join(' ')
+53    const starts = words.map((w) => ' ' + w)
+54    const hits: { city: City; rank: number }[] = []
+55    for (let i = 0; i < list.length; i++) {
+56      const key = keys[i]!
+57      if (!starts.every((w) => key.includes(w))) continue
+58      const name = key.slice(0, key.indexOf('\n'))
+59      const rank = name === q ? 0 : name.startsWith(q) ? 1 : 2
+60      hits.push({ city: list[i]!, rank })
+61    }
+62    // The list is sorted by population, so a stable sort keeps the larger city first within each rank.
+63    return hits.sort((a, b) => a.rank - b.rank).slice(0, limit).map((h) => h.city)
+64  }
+65  
+66  /** The nearest listed city, to name a place found by the browser's location. */
+67  export async function nearestCity(latitude: number, longitude: number): Promise<City | null> {
+68    const { list } = await loadCities()
+69    let best: City | null = null
+70    let bestD = Infinity
+71    const r = Math.PI / 180
+72    for (const c of list) {
+73      const dLat = (c.latitude - latitude) * r
+74      const dLon = (c.longitude - longitude) * r * Math.cos(latitude * r)
+75      const d = dLat * dLat + dLon * dLon
+76      if (d < bestD) { bestD = d; best = c }
+77    }
+78    return best
+79  }
+80  
+81  export const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone
+82  
+83  export function placeFromCity(c: City): Place {
+84    return { name: c.name, latitude: c.latitude, longitude: c.longitude, timeZoneID: c.timeZone, followsDevice: false }
+85  }
+86  
+87  function position(): Promise<{ latitude: number; longitude: number }> {
 88    return new Promise((resolve, reject) => {
 89      if (!('geolocation' in navigator)) return reject(new Error('unavailable'))
 90      navigator.geolocation.getCurrentPosition(
-91        async (pos) => {
-92          const { latitude, longitude } = pos.coords
-93          let name = ''
-94          try {
-95            const near = await nearestCity(latitude, longitude)
-96            if (near) name = near.name
-97          } catch {
-98            // Name it later; the times don't need it.
-99          }
-100          resolve({ name, latitude, longitude, timeZoneID: deviceTimeZone(), followsDevice: true })
-101        },
-102        (err) => reject(err),
-103        { enableHighAccuracy: false, maximumAge: 10 * 60_000, timeout: 20_000 },
-104      )
-105    })
-106  }
+91        ({ coords: { latitude, longitude } }) => resolve({ latitude, longitude }),
+92        reject,
+93        { enableHighAccuracy: false, maximumAge: 10 * 60_000, timeout: 20_000 },
+94      )
+95    })
+96  }
+97  
+98  /** The browser's location, in the device's time zone. */
+99  export async function locate(at = position()): Promise<Place> {
+100    const { latitude, longitude } = await at
+101    let name = ''
+102    try {
+103      name = (await nearestCity(latitude, longitude))?.name ?? ''
+104    } catch {
+105      // Name it later; the times don't need it.
+106    }
+107    return { name, latitude, longitude, timeZoneID: deviceTimeZone(), followsDevice: true }
+108  }
+109  
+110  /**
+111   * Where the device is now, if `place` follows it and it has moved (over 2 km, or to another time zone); otherwise null.
+112   * Never asks: it looks only when the browser already lets Urooj use the location.
+113   */
+114  export async function movedPlace(place: Place): Promise<Place | null> {
+115    if (!place.followsDevice) return null
+116    try {
+117      if ((await navigator.permissions.query({ name: 'geolocation' })).state !== 'granted') return null
+118      const here = await position()
+119      const near = distanceKm(place, here.latitude, here.longitude) < 2
+120      if (near && place.name && place.timeZoneID === deviceTimeZone()) return null
+121      return await locate(Promise.resolve(here))
+122    } catch {
+123      return null
+124    }
+125  }
+
+
+===== public/sw.js =====
+1  // Urooj web: keeps the app, its strings and the city list for offline use. Nothing else is fetched or sent.
+2  const VERSION = '__BUILD__'
+3  const CACHE = `urooj-${VERSION}`
+4  
+5  self.addEventListener('install', (event) => {
+6    event.waitUntil((async () => {
+7      const cache = await caches.open(CACHE)
+8      const res = await fetch('./precache.json', { cache: 'no-store' })
+9      if (!res.ok) throw new Error('precache.json')
+10      const list = await res.clone().json()
+11      // Past the browser's own cache, which can still hold the files of the version before.
+12      await cache.addAll(['./', ...list.files].map((f) => new Request(f, { cache: 'reload' })))
+13      // A page from one version with the scripts of another would open blank offline: leave the old version in place
+14      // and let the browser try again on a later visit.
+15      const page = await (await cache.match('./')).text()
+16      if (!list.files.filter((f) => f.endsWith('.js')).every((f) => page.includes(f))) throw new Error('mixed versions')
+17      await cache.put('./precache.json', res)
+18      await self.skipWaiting()
+19    })())
+20  })
+21  
+22  const listOf = async (cache) => (await cache.match('./precache.json'))?.json().catch(() => null)
+23  
+24  /** Moves what was opened and kept for offline use (the Quran, guides, city list) into this version's cache. */
+25  async function carryOver(old) {
+26    const cache = await caches.open(CACHE)
+27    const { files, kept } = await listOf(cache)
+28    const before = (await listOf(old))?.kept ?? {}
+29    await Promise.all((await old.keys()).map(async (req) => {
+30      const f = './' + req.url.slice(self.registration.scope.length)
+31      if (files.includes(f) || !kept[f] || (await cache.match(req, { ignoreVary: true }))) return
+32      // The same file as before: keep it. Changed, or from before hashes were listed: fetch it, or keep it when offline.
+33      const copy = () => old.match(req, { ignoreVary: true })
+34      const fresh = kept[f] !== before[f] && (await fetch(new Request(req.url, { cache: 'reload' })).catch(() => null))
+35      await cache.put(req.url, fresh && fresh.ok ? fresh : await copy())
+36    }))
+37  }
+38  
+39  self.addEventListener('activate', (event) => {
+40    event.waitUntil((async () => {
+41      for (const key of await caches.keys()) {
+42        if (!key.startsWith('urooj-') || key === CACHE) continue
+43        await carryOver(await caches.open(key)).catch(() => {})
+44        await caches.delete(key)
+45      }
+46      await self.clients.claim()
+47    })())
+48  })
+49  
+50  // Same-origin GETs: cache first, then network (and keep a copy). The page itself: network first, cache when offline.
+51  self.addEventListener('fetch', (event) => {
+52    const req = event.request
+53    const url = new URL(req.url)
+54    if (req.method !== 'GET' || url.origin !== location.origin) return
+55    if (req.mode === 'navigate') {
+56      event.respondWith(fetch(req).catch(() => caches.match('./', { ignoreVary: true })))
+57      return
+58    }
+59    event.respondWith((async () => {
+60      // ignoreVary: module scripts carry an Origin header that the precached copies were fetched without.
+61      const hit = await caches.match(req, { ignoreVary: true })
+62      if (hit) return hit
+63      const res = await fetch(req)
+64      if (res.ok) (await caches.open(CACHE)).put(req, res.clone())
+65      return res
+66    })())
+67  })
 
