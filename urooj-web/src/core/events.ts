@@ -102,16 +102,18 @@ export function hijriDay(t: number, timeZone: string, offset: number): { hijri: 
   return { hijri, isLast: next.month !== hijri.month }
 }
 
-/** The events of a tradition's calendar on the local day containing `t` (handles last-day-of-month events). */
+/** The events of a tradition's calendar on the local day containing `t`; a night is on the day whose sunset begins it. */
 export function eventsOn(t: number, timeZone: string, offset: number, tradition: Tradition): IslamicEvent[] {
-  const { hijri, isLast } = hijriDay(t, timeZone, offset)
-  return eventsFor(tradition).filter((e) => falls(e, hijri, isLast))
+  const day = hijriDay(t, timeZone, offset)
+  const next = hijriDay(addingDays(t, 1, timeZone), timeZone, offset)
+  return eventsFor(tradition).filter((e) => (e.kind === 'night' ? falls(e, next.hijri, next.isLast) : falls(e, day.hijri, day.isLast)))
 }
 
 export interface UpcomingEvent {
   event: IslamicEvent
-  /** Local noon of the Gregorian day the event falls on. */
+  /** Local noon of the Gregorian day the event falls on; for a night, the day whose sunset begins it. */
   date: number
+  /** The event's own Hijri date: a night belongs to the day after it, so this is a day ahead of `date`. */
   hijri: HijriDate
   daysAway: number
 }
@@ -119,12 +121,16 @@ export interface UpcomingEvent {
 /** Events within `horizonDays` from the day containing `start`, nearest first. */
 export function upcoming(start: number, timeZone: string, offset: number, tradition: Tradition, horizonDays = 400): UpcomingEvent[] {
   const today = startOfDay(start, timeZone)
-  const list = eventsFor(tradition)
+  const nights = eventsFor(tradition).filter((e) => e.kind === 'night')
+  const days = eventsFor(tradition).filter((e) => e.kind !== 'night')
+  const noonOf = (i: number) => addingDays(today, i, timeZone) + 12 * 3600
   const out: UpcomingEvent[] = []
+  let day = hijriDay(noonOf(0), timeZone, offset)
   for (let i = 0; i < horizonDays; i++) {
-    const noon = addingDays(today, i, timeZone) + 12 * 3600
-    const { hijri, isLast } = hijriDay(noon, timeZone, offset)
-    for (const event of list) if (falls(event, hijri, isLast)) out.push({ event, date: noon, hijri, daysAway: i })
+    const next = hijriDay(noonOf(i + 1), timeZone, offset)
+    for (const event of days) if (falls(event, day.hijri, day.isLast)) out.push({ event, date: noonOf(i), hijri: day.hijri, daysAway: i })
+    for (const event of nights) if (falls(event, next.hijri, next.isLast)) out.push({ event, date: noonOf(i), hijri: next.hijri, daysAway: i })
+    day = next
   }
   return out
 }

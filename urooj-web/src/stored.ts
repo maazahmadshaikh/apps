@@ -30,13 +30,11 @@ export class Stored<T> {
     }
     if (raw === this.raw) return false
     this.raw = raw
-    let saved: unknown
     try {
-      saved = raw === null ? undefined : JSON.parse(raw)
+      this.value = this.parse(raw === null ? undefined : JSON.parse(raw))
     } catch {
-      saved = undefined
+      this.value = this.parse(undefined)
     }
-    this.value = this.parse(saved)
     return true
   }
 
@@ -65,3 +63,6 @@ export class Stored<T> {
 
 /** `v` as an object whose fields can be read safely. */
 export const fields = (v: unknown): Record<string, unknown> => (typeof v === 'object' && v !== null ? (v as Record<string, unknown>) : {})
+
+/** A saved number, or 0 for anything else. */
+export const number = (v: unknown): number => (typeof v === 'number' && Number.isFinite(v) ? v : 0)

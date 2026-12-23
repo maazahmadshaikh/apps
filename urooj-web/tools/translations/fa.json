@@ -11,6 +11,7 @@
  "%lld on time, %lld late, %lld missed": "‏%lld به‌موقع، %lld قضا خوانده‌شده، %lld ازدست‌رفته",
  "A real alarm each morning that moves with the time of Fajr.": "زنگی واقعی در هر بامداد که همراه با وقت نماز صبح جابه‌جا می‌شود.",
  "A real alarm that moves with Fajr every day. It rings at your alarm volume, even when your phone is on silent.": "زنگی واقعی که هر روز همراه با وقت صبح جابه‌جا می‌شود. با بلندی صدای زنگ هشدار پخش می‌شود، حتی وقتی گوشی بی‌صداست.",
+ "A reminder to read Sūrat al-Kahf today.": "یادآوری خواندن سورهٔ کهف امروز.",
  "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "در عرض‌های جغرافیایی بالاتر از 48°، شفق ممکن است در تابستان تمام شب باقی بماند؛ قاعدهٔ عرض‌های بالا وقت صبح و عشا را معقول نگه می‌دارد.",
  "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.": "برای علامت‌گذاری نماز به‌عنوان خوانده‌شده روی دایره کلیک کنید، یا منوی آن را برای «به جماعت»، «قضا خوانده شد» یا «ازدست‌رفته» باز کنید. Mac سابقهٔ خودش را نگه می‌دارد؛ همگام‌سازی با iPhone به iCloud نیاز دارد که همراه عضویت پولی توسعه‌دهنده ارائه می‌شود.",
  "Fajr began at %1$@. Sunrise is at %2$@.": "وقت صبح ساعت %1$@ آغاز شد. طلوع آفتاب ساعت %2$@ است.",

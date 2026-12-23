@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'preact/hooks'
-import { cardinal, type DaySchedule, type PrayerTime, schedule, timeOf, zoneOf } from '../core/calculator'
+import { cardinal, type DaySchedule, hijriNow, type PrayerTime, schedule, timeOf, zoneOf } from '../core/calculator'
 import { moon, MOON_PHASE_TITLES, shadowRatio, solarNoon, sunCrossings, type SunSample, sunPath, sunPosition } from '../core/astronomy'
-import { HIJRI_MONTHS, hijriDate } from '../core/hijri'
+import { HIJRI_MONTHS } from '../core/hijri'
 import type { PrayerKind } from '../core/settings'
 import { addingDays, startOfDay, weekdayOfDayKey } from '../core/tz'
+import { dateFormat } from '../dates'
 import { time } from '../format'
 import { formatNumber, locale, t, tf } from '../i18n'
 import { useNow, useStore } from '../store'
@@ -68,7 +69,7 @@ export function Sun() {
     <section class="sun">
       <header class="sun-head">
         <h1 class="serif">{t('The Sun')}</h1>
-        <p class="muted">{new Intl.DateTimeFormat(locale(), { timeZone: tz, weekday: 'long', day: 'numeric', month: 'long' }).format(now * 1000)}</p>
+        <p class="muted">{dateFormat(tz, { weekday: 'long', day: 'numeric', month: 'long' }).format(now * 1000)}</p>
       </header>
       <div class="card pad dial-card">
         <div class="dial-top">
@@ -202,8 +203,7 @@ function MoonCard({ at }: { at: number }) {
   if (!place) return null
   const tz = zoneOf(place)
   const m = moon(at, place.latitude, place.longitude)
-  const s = settings.hijriAdvancesAtMaghrib ? schedule(at, place, settings) : null
-  const h = hijriDate(at, tz, settings.hijriOffset, s ? timeOf(s, 'maghrib') : null)
+  const h = hijriNow(at, place, settings)
   return (
     <div class="card pad moon-card">
       <MoonIcon illumination={m.illumination} waxing={m.isWaxing} />

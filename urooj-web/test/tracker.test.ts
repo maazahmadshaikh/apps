@@ -45,6 +45,8 @@ describe('prayer tracker', () => {
     expect(parseDigits('١٢')).toBe(12)
     expect(parseDigits('۴۵')).toBe(45)
     expect(parseDigits('1,200')).toBe(1200)
+    expect(parseDigits('1,00,000')).toBe(100_000)
+    expect(parseDigits('1.5')).toBeNull()
     expect(parseDigits('abc')).toBeNull()
   })
 })

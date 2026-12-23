@@ -1,5 +1,6 @@
-import { schedule, timeOf, zoneOf } from '../core/calculator'
+import { markableFrom, schedule, zoneOf } from '../core/calculator'
 import { dayKey } from '../core/tz'
+import { dateFormat } from '../dates'
 import { formatNumber, locale, t, tf } from '../i18n'
 import { useNow, useStore } from '../store'
 import {
@@ -41,14 +42,15 @@ export function Tracker() {
   const days = streak(today, log)
   const todaySchedule = schedule(now, place, settings)
   const options = selectableStatuses(settings.school)
-  const weekday = new Intl.DateTimeFormat(locale(), { weekday: 'narrow', timeZone: 'UTC' })
-  const longDay = new Intl.DateTimeFormat(locale(), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' })
+  const weekday = dateFormat('UTC', { calendar: 'gregory', weekday: 'narrow' })
+  // Gregorian in every language, like the day numbers and the days themselves (Persian and Pashto would name their own).
+  const longDay = dateFormat('UTC', { calendar: 'gregory', weekday: 'long', day: 'numeric', month: 'long' })
   const utcNoon = (key: string) => Date.parse(`${key}T12:00:00Z`)
   // Earlier days, and today's prayers once their time has begun.
   const editable = (key: string, kind: Obligatory) => {
     if (key < today) return true
     if (key > today) return false
-    const start = todaySchedule ? timeOf(todaySchedule, kind) : null
+    const start = todaySchedule ? markableFrom(todaySchedule, kind) : null
     return start !== null && start <= now
   }
 
@@ -66,7 +68,7 @@ export function Tracker() {
         <Stat title={t('Last 7 days')} value={percent(completionRate(last7, log))} />
         <Stat title={t('Last 30 days')} value={percent(completionRate(last30, log))} />
         <Stat title={t('In congregation')} value={formatNumber(countStatus('congregation', last30, log))} />
-        <Stat title={t('Missed')} value={formatNumber(countStatus('missed', last30, log))} />
+        <Stat title={t('Missed')} value={formatNumber(countStatus('missed', last30, log) + countStatus('missedNotOwed', last30, log))} />
       </div>
 
       <div class="card week" role="table" aria-label={t('Prayer Tracker')}>
@@ -174,6 +176,8 @@ export function parseDigits(text: string): number | null {
     const c = d.charCodeAt(0)
     for (const zero of [0x0660, 0x06f0, 0x0966, 0x09e6, 0x0ae6, 0x0be6, 0x0d66]) if (c >= zero && c <= zero + 9) return String(c - zero)
     return d
-  }).replace(/[,.\u066C\u00A0\u202F\s]/g, '')
-  return /^\d+$/.test(western) ? Math.max(0, parseInt(western, 10)) : null
+  })
+  // Separators only where they group digits (1,234 or 1,23,456), so "1.5" isn't read as 15.
+  if (!/^(\d+|\d{1,3}([,.\u066C\u00A0\u202F\s]\d{2,3})*[,.\u066C\u00A0\u202F\s]\d{3})$/.test(western)) return null
+  return parseInt(western.replace(/\D/g, ''), 10)
 }

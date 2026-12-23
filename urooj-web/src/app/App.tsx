@@ -41,10 +41,16 @@ const TABS: Tab[] = ['today', 'qibla', 'quran', 'more', 'settings']
 const IN_MORE: Tab[] = MAIN.filter((id) => !TABS.includes(id))
 
 // #today, #qibla, #ramadan, #settings, #more, #guides, #guides/<guide>, #guides/<guide>/<item>, #quran/…
-const route = () => location.hash.replace(/^#/, '').split('/').map(decodeURIComponent)
+const route = () => location.hash.replace(/^#/, '').split('/').map((part) => {
+  try {
+    return decodeURIComponent(part)
+  } catch {
+    return '' // a damaged link
+  }
+})
 const tabFromHash = (): Tab => {
   const h = route()[0] as Tab
-  return h in LABELS ? h : 'today'
+  return Object.hasOwn(LABELS, h) ? h : 'today'
 }
 
 /** The line under the place in the Mac sidebar (AppModel.methodSummary). */

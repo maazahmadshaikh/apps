@@ -31,11 +31,11 @@ export function deviceLanguage(): string {
 let request = 0
 export async function loadLanguage(code: string): Promise<void> {
   const n = ++request
-  const res = await fetch(`./i18n/${code}.json`).catch(() => null)
-  const strings = res?.ok ? await res.json() : {}
+  // Offline, or a broken file: English, whose texts are the keys themselves.
+  const strings = await fetch(`./i18n/${code}.json`).then((res) => (res.ok ? res.json() : null)).catch(() => null)
   if (n !== request) return // a later choice won
-  table = strings
-  current = res?.ok ? code : 'en'
+  table = strings ?? {}
+  current = strings ? code : 'en'
   document.documentElement.lang = locale()
   document.documentElement.dir = isRightToLeft(current) ? 'rtl' : 'ltr'
 }
@@ -53,8 +53,12 @@ export function t(key: string): string {
   return typeof v === 'string' ? v : key
 }
 
+/** Languages whose own names Chrome doesn't carry (it writes them in English). */
+const OWN_NAMES: Record<string, string> = { so: 'Soomaali', ha: 'Hausa', sq: 'Shqip', ps: 'پښتو' }
+
 /** Native name of a language, for the picker ("العربية", "Türkçe"). */
 export function nativeName(code: string): string {
+  if (OWN_NAMES[code]) return OWN_NAMES[code]
   try {
     const name = new Intl.DisplayNames([code], { type: 'language' }).of(code) ?? code
     return name.charAt(0).toLocaleUpperCase(code) + name.slice(1)

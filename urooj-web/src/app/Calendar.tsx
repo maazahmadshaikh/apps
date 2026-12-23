@@ -3,6 +3,7 @@ import { rows, schedule, zoneOf } from '../core/calculator'
 import { type EventKind, eventsOn, hijriDay, isWhiteDay, upcoming } from '../core/events'
 import { arabicDigits, HIJRI_MONTHS, HIJRI_MONTHS_AR, type HijriDate } from '../core/hijri'
 import { dayKey, fromWallTime, wallTime } from '../core/tz'
+import { type DateFormat, dateFormat } from '../dates'
 import { hijriText, time } from '../format'
 import { formatNumber, locale, t, tf } from '../i18n'
 import { useNow, useStore } from '../store'
@@ -22,7 +23,7 @@ const EVENT_COLOR: Record<EventKind, string> = {
 const monthName = (h: HijriDate) => t(HIJRI_MONTHS[h.month - 1] ?? '')
 const year = (n: number) => new Intl.NumberFormat(locale(), { useGrouping: false }).format(n)
 /** The grid is a Gregorian month, so its dates are too, also in languages whose own calendar is another (Persian, Pashto). */
-const fmt = (tz: string, options: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(locale(), { calendar: 'gregory', timeZone: tz, ...options })
+const fmt = (tz: string, options: Intl.DateTimeFormatOptions) => dateFormat(tz, { calendar: 'gregory', ...options })
 
 /** First day of the week for the browser's region, 1 = Monday … 7 = Sunday (as Calendar.current.firstWeekday). */
 function firstWeekday(): number {
@@ -92,7 +93,7 @@ export function Calendar() {
           </button>
           <button type="button" onClick={() => move(1)} aria-label={t('Next')}><svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
         </div>
-        <div class="grid" role="grid">
+        <div class="grid">
           {symbols.map((s, i) => <span key={`w${i}`} class="weekday" aria-hidden="true">{s}</span>)}
           {Array.from({ length: leading }, (_, i) => <span key={`b${i}`} />)}
           {noons.map((noon, i) => {
@@ -103,8 +104,8 @@ export function Calendar() {
             return (
               <button key={key} type="button" class={`day${key === todayKey ? ' today' : ''}${key === selectedKey ? ' selected' : ''}`}
                 aria-pressed={key === selectedKey} aria-current={key === todayKey ? 'date' : undefined}
-                aria-label={`${longDay.format(noon * 1000)}, ${hijriText(noon, tz, offset, null)}${event ? `, ${t(event.title)}` : ''}`}
-                title={event ? t(event.title) : hijriText(noon, tz, offset, null)}
+                aria-label={`${longDay.format(noon * 1000)}, ${hijriText(hijri)}${event ? `, ${t(event.title)}` : ''}`}
+                title={event ? t(event.title) : hijriText(hijri)}
                 onClick={() => setSelected(noon)}>
                 <span class="g">{formatNumber(i + 1)}</span>
                 <span class={`h${hijri.day === 1 ? ' first' : ''}`}>{hijri.day === 1 ? [...monthName(hijri)].slice(0, 3).join('') : formatNumber(hijri.day)}</span>
@@ -127,7 +128,8 @@ export function Calendar() {
                   <strong>{t(item.event.title)}</strong>
                   {/* Disputed Shia dates: "Dates differ between sources". */}
                   {item.event.note && <small class="muted">{t(item.event.note)}</small>}
-                  <small class="muted">{shortDay.format(item.date * 1000)} · {formatNumber(item.hijri.day)} {monthName(item.hijri)}</small>
+                  {/* A night comes before its day: 19 Ramadan's begins at sunset on the 18th. */}
+                  <small class="muted">{shortDay.format(item.date * 1000)}{item.event.kind === 'night' && ` · ${t('At sunset')}`} · {formatNumber(item.hijri.day)} {monthName(item.hijri)}</small>
                 </span>
                 <span class="away">{relative(item.daysAway)}</span>
               </li>
@@ -141,7 +143,7 @@ export function Calendar() {
   )
 }
 
-function DayDetail({ noon, showsWhiteDays, longDay }: { noon: number; showsWhiteDays: boolean; longDay: Intl.DateTimeFormat }) {
+function DayDetail({ noon, showsWhiteDays, longDay }: { noon: number; showsWhiteDays: boolean; longDay: DateFormat }) {
   const { place, settings } = useStore()
   if (!place) return null
   const tz = zoneOf(place)
@@ -152,12 +154,13 @@ function DayDetail({ noon, showsWhiteDays, longDay }: { noon: number; showsWhite
   return (
     <div class="card pad day-detail" aria-live="polite">
       <h2>{longDay.format(noon * 1000)}</h2>
-      <p>{hijriText(noon, tz, settings.hijriOffset, null)}</p>
+      <p>{hijriText(hijri)}</p>
       <p class="muted" lang="ar" dir="rtl">{arabicDigits(hijri.day)} {HIJRI_MONTHS_AR[hijri.month - 1]} {arabicDigits(hijri.year)} هـ</p>
       {events.map((e) => (
         <p key={e.title} class="event">
           <span class="dot" style={{ background: EVENT_COLOR[e.kind] }} />
-          <span><strong>{t(e.title)}</strong>{e.note && <small class="muted">{t(e.note)}</small>}</span>
+          <span><strong>{t(e.title)}</strong>{e.note && <small class="muted">{t(e.note)}</small>}
+            {e.kind === 'night' && <small class="muted">{t('At sunset')} · {formatNumber(e.day)} {t(HIJRI_MONTHS[e.month - 1] ?? '')}</small>}</span>
         </p>
       ))}
       {showsWhiteDays && isWhiteDay(hijri) && <p class="small white-day">{t('One of the white days (al-Ayyām al-Bīḍ), recommended for fasting')}</p>}

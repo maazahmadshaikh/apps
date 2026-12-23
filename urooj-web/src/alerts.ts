@@ -20,7 +20,8 @@ export const LATE_LIMIT = 10 * 60
 export function dueTimes(after: number, now: number, place: Place, settings: PrayerSettings): PrayerTime[] {
   const tz = zoneOf(place)
   const from = Math.max(after, now - LATE_LIMIT)
-  return schedules(addingDays(now, -1, tz), 2, place, settings)
+  // Tomorrow's Fajr can come before midnight in the far north.
+  return schedules(addingDays(now, -1, tz), 3, place, settings)
     // With a method that has no Isha time of its own (Najaf), Isha stands at Maghrib: one alert, not two.
     .flatMap((s) => s.times.filter((e) => e.kind !== 'isha' || s.ishaTime !== null))
     .filter((e) => OBLIGATORY.includes(e.kind) && e.date > from && e.date <= now)

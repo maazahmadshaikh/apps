@@ -1,19 +1,25 @@
 {
  "Fajr and Isha never cross the midpoint of the night": "Bomdod tun yarmidan oldin emas, Xufton undan keyin emas",
- "Missed, no make-up owed": "Qoldirilgan, qazo qilish shart emas",
+ "Kuwait": "Quvayt",
+ "Missed, no make-up owed": "Qoldirilgan, qazosini oʻqish shart emas",
  "Prayed late (qadaʾ)": "Qazosi oʻqildi",
+ "Show no times": "Vaqtlarni koʻrsatmaslik",
  "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "%@. 48° kenglikdan yuqorida yozda Bomdod va Xufton vaqtini belgilovchi shafaq alomatlari yuzaga kelmasligi mumkin; yuqori kenglik qoidasi bu vaqtlarni maqbul darajada saqlaydi.",
  "%lld on time, %lld late, %lld missed": "Oʻz vaqtida: %lld, qazosi oʻqilgan: %lld, qoldirilgan: %lld",
  "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "48° kenglikdan yuqorida yozda Bomdod va Xufton vaqtini belgilovchi shafaq alomatlari yuzaga kelmasligi mumkin; yuqori kenglik qoidasi bu vaqtlarni maqbul darajada saqlaydi.",
  "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.": "Namozni oʻqilgan deb belgilash uchun doirachani bosing yoki jamoat bilan, qazosi oʻqilgan yoki qoldirilgan variantlari uchun uning menyusini oching. Mac oʻz qaydlarini alohida yuritadi; iPhone bilan sinxronlash uchun pullik dasturchi aʼzoligi bilan beriladigan iCloud kerak.",
  "I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.": "Guvohlik beramanki, Ali moʻminlar amiri va Allohning noibidir.",
+ "Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.": "Ibn Taymiya, Ibn Boz va Ibn Usaymin vaqti chiqquncha qasddan tark etilgan namoz qazo qilinmaydi, deb hisoblaganlar: inson tavba qiladi va koʻproq nafl namoz oʻqiydi. Uyqu yoki unutish sababli qoldirilgan namoz qazo qilinadi. Faqat oʻzingiz amal qiladigan qarashga koʻra qazo qilishingiz shart boʻlgan namozlarni hisoblang.",
  "Late": "Qazosi oʻqilgan",
  "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak": "Najaf, Leva yoki Tehron usullari, sharq tomondagi qizillik yoʻqolgandan keyingi Shom, yarim tun va imsok",
  "No make-up": "Qazo shart emas",
  "Prayer times through %@": "%@-yil namoz vaqtlari",
- "Prayers marked “Missed, no make-up owed” in your tracker are not added here.": "Kuzatuvchida “Qoldirilgan, qazo qilish shart emas” deb belgilangan namozlar bu yerga qoʻshilmaydi.",
+ "Prayers marked “Missed, no make-up owed” in your tracker are not added here.": "Kuzatuvchida “Qoldirilgan, qazosini oʻqish shart emas” deb belgilangan namozlar bu yerga qoʻshilmaydi.",
  "Reminders come at Dhuhr and Maghrib for both prayers.": "Peshin va Asr uchun eslatma Peshin vaqtida, Shom va Xufton uchun esa Shom vaqtida keladi.",
  "Starts in": "Boshlanish oyi",
  "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.": "Namozni belgilash uchun doirachaga bosing; jamoat bilan, qazosi oʻqilgan yoki qoldirilgan variantlari uchun bosib turing. Kuzatuvchi Apple Watch bilan sinxronlanadi.",
- "Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.": "Boshqa Urooj foydalanuvchilari bu masjid uchun ulashgan vaqtlar. Oʻz vaqtlar jadvallaringiz doimo ustuvor. Ulashilgan vaqtlar toʻgʻri boʻlishiga yordam berish uchun ularni tasdiqlang yoki xatosi haqida xabar bering."
+ "Times other Urooj users shared for this masjid. Your own timetables always take priority. Confirm or report shared times to help keep them right.": "Boshqa Urooj foydalanuvchilari bu masjid uchun ulashgan vaqtlar. Oʻz vaqtlar jadvallaringiz doimo ustuvor. Ulashilgan vaqtlar toʻgʻri boʻlishiga yordam berish uchun ularni tasdiqlang yoki xatosi haqida xabar bering.",
+ "Tonight's moon and how much of it is lit.": "Bu oqshomgi oy va uning qancha qismi yoritilgani.",
+ "Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.": "Urooj ushbu masjidning vaqtlar jadvalida koʻrsatilgan azon vaqtlaridan foydalanadi, qolgan vaqtlarni hisoblaydi. Jadvalda koʻrsatilgan vaqt hisoblangan vaqtdan ancha farq qilsa, u ishlatilmaydi.",
+ "Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.": "Eng yaqin joyning namoz vaqtlaridan foydalanish usulini Saudiya Arabistonining Katta ulamolar kengashi, AMJA, sayyid Sistoniy va boshqalar ma’qullaydi. Yuqori geografik kengliklar boʻyicha qoʻllanmada har bir usulni kim qoʻllab-quvvatlashi koʻrsatilgan."
 }

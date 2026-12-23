@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { defaultSettings } from '../src/core/settings'
+import { schedule, timeOf } from '../src/core/calculator'
+import { chooseTradition, defaultSettings } from '../src/core/settings'
 import { daysBetween, fastingLabel, ramadanDays, timetable } from '../src/core/ramadan'
 import { dayKey, fromWallTime } from '../src/core/tz'
 
@@ -15,8 +16,8 @@ describe('Ramadan timetable', () => {
     expect(table.length).toBeLessThanOrEqual(30)
     expect(table.map((d) => d.hijriDay)).toEqual(table.map((_, i) => i + 1))
     for (const d of table) {
-      expect(d.suhoorEnds).toBeLessThan(d.iftar)
-      expect(dayKey(d.suhoorEnds, 'America/Edmonton')).toBe(d.dayKey)
+      expect(d.suhoorEnds!).toBeLessThan(d.iftar!)
+      expect(dayKey(d.suhoorEnds!, 'America/Edmonton')).toBe(d.dayKey)
     }
   })
 
@@ -35,14 +36,47 @@ describe('Ramadan timetable', () => {
   })
 
   it('labels Fajr and Maghrib only in Ramadan', () => {
-    expect(fastingLabel('maghrib', at(2027, 2, 10, 17), 'America/Edmonton', 0)).toBe('Iftar')
-    expect(fastingLabel('fajr', at(2027, 2, 10, 6), 'America/Edmonton', 0)).toBe('Suhoor ends')
-    expect(fastingLabel('dhuhr', at(2027, 2, 10), 'America/Edmonton', 0)).toBeNull()
-    expect(fastingLabel('maghrib', at(2027, 1, 10, 17), 'America/Edmonton', 0)).toBeNull()
+    expect(fastingLabel('maghrib', at(2027, 2, 10, 17), 'America/Edmonton', defaultSettings())).toBe('Iftar')
+    expect(fastingLabel('fajr', at(2027, 2, 10, 6), 'America/Edmonton', defaultSettings())).toBe('Suhoor ends')
+    expect(fastingLabel('dhuhr', at(2027, 2, 10), 'America/Edmonton', defaultSettings())).toBeNull()
+    expect(fastingLabel('maghrib', at(2027, 1, 10, 17), 'America/Edmonton', defaultSettings())).toBeNull()
+  })
+
+  it('ends suhoor at dawn, before a Fajr delayed by the Shia precaution', () => {
+    const plain = { ...chooseTradition(defaultSettings(), 'shia'), fajrPrecautionMinutes: 0 }
+    const later = { ...plain, fajrPrecautionMinutes: 15 }
+    const [a, b] = [plain, later].map((s) => timetable(at(2027, 2, 10), edmonton, s)[2]!)
+    expect(b!.suhoorEnds).toBe(a!.suhoorEnds)
+    expect(fastingLabel('fajr', at(2027, 2, 10, 6), 'America/Edmonton', later)).toBeNull()
+  })
+
+  it('lists every day of Ramadan where the sun gives no times', () => {
+    const longyearbyen = { name: 'Longyearbyen', latitude: 78.2232, longitude: 15.6267, timeZoneID: 'Arctic/Longyearbyen' }
+    const table = timetable(at(2027, 2, 8), longyearbyen, { ...defaultSettings(), polarRule: 'none' })
+    expect([table[0]!.dayKey, table[0]!.suhoorEnds, table[0]!.iftar]).toEqual(['2027-02-08', null, null])
+    expect(table.length).toBe(29)
+    expect(table.at(-1)!.iftar).not.toBeNull()
   })
 
   it('counts whole days', () => {
     expect(daysBetween(at(2027, 2, 7, 23), at(2027, 2, 8, 1), 'America/Edmonton')).toBe(1)
     expect(daysBetween(at(2026, 12, 22), at(2027, 2, 8), 'America/Edmonton')).toBe(48)
+  })
+})
+
+describe('Umm al-Qura Isha', () => {
+  it('is 120 minutes after Maghrib in Ramadan, 90 otherwise', () => {
+    const makkah = { name: 'Makkah', latitude: 21.4225, longitude: 39.8262, timeZoneID: 'Asia/Riyadh' }
+    const s = { ...defaultSettings(), method: 'ummAlQura' as const }
+    const gap = (m: number, d: number, x = s) => {
+      const day = schedule(fromWallTime('Asia/Riyadh', 2027, m, d, 12), makkah, x)!
+      return (timeOf(day, 'isha')! - timeOf(day, 'maghrib')!) / 60
+    }
+    // 1 Ramadan 1448 is 8 Feb, 1 Shawwal 9 Mar 2027.
+    expect([gap(2, 7), gap(2, 8), gap(3, 8), gap(3, 9)]).toEqual([90, 120, 120, 90])
+    // A community a day behind the calendar begins and ends a day later.
+    const later = { ...s, hijriOffset: -1 }
+    expect([gap(2, 8, later), gap(2, 9, later), gap(3, 9, later), gap(3, 10, later)]).toEqual([90, 120, 120, 90])
+    expect(gap(2, 8, { ...s, method: 'qatar' as never })).toBe(90)
   })
 })

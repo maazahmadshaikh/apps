@@ -21,6 +21,14 @@ self.addEventListener('install', (event) => {
 
 const listOf = async (cache) => (await cache.match('./precache.json'))?.json().catch(() => null)
 
+/** Marks an older copy kept for lack of a connection, so the next request tries for the current file first. */
+const STALE = 'x-urooj-stale'
+function marked(res) {
+  const headers = new Headers(res.headers)
+  headers.set(STALE, '1')
+  return new Response(res.body, { status: 200, headers })
+}
+
 /** Moves what was opened and kept for offline use (the Quran, guides, city list) into this version's cache. */
 async function carryOver(old) {
   const cache = await caches.open(CACHE)
@@ -30,9 +38,10 @@ async function carryOver(old) {
     const f = './' + req.url.slice(self.registration.scope.length)
     if (files.includes(f) || !kept[f] || (await cache.match(req, { ignoreVary: true }))) return
     // The same file as before: keep it. Changed, or from before hashes were listed: fetch it, or keep it when offline.
-    const copy = () => old.match(req, { ignoreVary: true })
-    const fresh = kept[f] !== before[f] && (await fetch(new Request(req.url, { cache: 'reload' })).catch(() => null))
-    await cache.put(req.url, fresh && fresh.ok ? fresh : await copy())
+    const copy = await old.match(req, { ignoreVary: true })
+    const changed = kept[f] !== before[f] || copy.headers.has(STALE)
+    const fresh = changed && (await fetch(new Request(req.url, { cache: 'reload' })).catch(() => null))
+    await cache.put(req.url, fresh && fresh.ok ? fresh : changed ? marked(copy) : copy)
   }))
 }
 
@@ -59,8 +68,9 @@ self.addEventListener('fetch', (event) => {
   event.respondWith((async () => {
     // ignoreVary: module scripts carry an Origin header that the precached copies were fetched without.
     const hit = await caches.match(req, { ignoreVary: true })
-    if (hit) return hit
-    const res = await fetch(req)
+    if (hit && !hit.headers.has(STALE)) return hit
+    const res = await (hit ? fetch(req, { cache: 'reload' }).catch(() => null) : fetch(req))
+    if (hit && !res?.ok) return hit
     if (res.ok) (await caches.open(CACHE)).put(req, res.clone())
     return res
   })())

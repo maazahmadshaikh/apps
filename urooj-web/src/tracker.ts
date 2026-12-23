@@ -2,7 +2,7 @@
 // kept in this browser only (localStorage). Nothing is sent anywhere.
 import { useEffect, useState } from 'preact/hooks'
 import type { PrayerKind, School } from './core/settings'
-import { fields, Stored } from './stored'
+import { fields, number, Stored } from './stored'
 
 export type PrayerStatus = 'none' | 'onTime' | 'congregation' | 'late' | 'missed' | 'excused' | 'missedNotOwed'
 export type Obligatory = Exclude<PrayerKind, 'sunrise'>
@@ -53,7 +53,7 @@ export interface MakeUpLog {
 
 /** The most a count can hold: far beyond a lifetime of prayers. */
 export const MAX_COUNT = 1_000_000
-const clampCount = (n: number) => Math.min(Math.max(0, Math.floor(Number(n) || 0)), MAX_COUNT)
+const clampCount = (n: number) => Math.min(Math.max(0, Math.floor(number(n))), MAX_COUNT)
 
 const LOG_KEY = 'urooj.web.prayers'
 const MAKE_UP_KEY = 'urooj.web.makeup'
@@ -66,7 +66,7 @@ function parseLog(saved: unknown): PrayerLog {
     for (const kind of OBLIGATORY) {
       const e = fields(fields(entries)[kind])
       // Unknown values (from a newer version) read as not logged, as in the apps.
-      if (STATUSES.includes(e.status as PrayerStatus)) (out[day] ??= {})[kind] = { status: e.status as PrayerStatus, updatedAt: Number(e.updatedAt) || 0 }
+      if (STATUSES.includes(e.status as PrayerStatus)) (out[day] ??= {})[kind] = { status: e.status as PrayerStatus, updatedAt: number(e.updatedAt) }
     }
   }
   return out
@@ -82,7 +82,7 @@ function parseMakeUp(saved: unknown): MakeUpLog {
     if (n > 0) prayers[p] = n
   }
   const through = typeof s.importedMissedThrough === 'string' && DAY.test(s.importedMissedThrough) ? s.importedMissedThrough : null
-  const updatedAt = Number(s.updatedAt) || 0
+  const updatedAt = number(s.updatedAt)
   // Counts saved before `imported` was kept: what was already marked missed when they were last changed has been added.
   const imported = Array.isArray(s.imported)
     ? s.imported.filter((x): x is string => typeof x === 'string')

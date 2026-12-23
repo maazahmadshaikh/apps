@@ -1,6 +1,7 @@
 {
  "Fajr and Isha never cross the midpoint of the night": "ફજર અડધી રાત પહેલાં નહીં, ઇશા અડધી રાત પછી નહીં",
  "Missed, no make-up owed": "છૂટી ગઈ, કઝા જરૂરી નથી",
+ "One surah of this set, al-Mu'minun (23), comes from Assabile instead and plays from Urooj's copy on GitHub.": "આ સેટની એક સૂરત, અલ-મુ'મિનૂન (23), Assabile પરથી છે અને GitHub પરની Uroojની નકલમાંથી ચાલે છે.",
  "Prayed late (qadaʾ)": "કઝા પઢી",
  "Shadow = 2× object (later Asr)": "પડછાયો = વસ્તુના 2× (અસરનો મોડો સમય)",
  "Support": "મદદ અને સંપર્ક",
@@ -12,8 +13,8 @@
  "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.": "કોઈ નમાઝને પઢેલી તરીકે નોંધવા તેના વર્તુળ પર ક્લિક કરો, અથવા જમાત સાથે, કઝા પઢેલી કે છૂટી ગયેલી માટે તેનું મેનૂ ખોલો. Mac પોતાનો અલગ લૉગ રાખે છે; તમારા iPhone સાથે સિંક કરવા iCloud જરૂરી છે, જે પેઇડ ડેવલપર મેમ્બરશિપ સાથે આવે છે.",
  "Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.": "ફજર સૂર્યોદય સાથે પૂરી થાય છે. અસર શરૂ થાય ત્યારે ઝોહર પૂરી થાય છે, અસર મગરિબ સાથે અને ઇશા અડધી રાતે (સુન્ની), અથવા તમારી પરંપરા મુજબ.",
  "Late": "કઝા પઢી",
- "Moved to 5 minutes before sunrise": "સૂર્યોદયની 5 મિનિટ પહેલાંના સમય પર ખસેડ્યો",
- "Moved to 5 minutes before sunrise.": "સૂર્યોદયની 5 મિનિટ પહેલાંના સમય પર ખસેડ્યો.",
+ "Moved to 5 minutes before sunrise": "સૂર્યોદયની 5 મિનિટ પહેલાંના સમય પર ખસેડાયો",
+ "Moved to 5 minutes before sunrise.": "સૂર્યોદયની 5 મિનિટ પહેલાંના સમય પર ખસેડાયો.",
  "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak": "નજફ, લેવા અથવા તેહરાનની પદ્ધતિઓ, પૂર્વ આકાશની લાલાશ ગાયબ થયા પછી મગરિબ, અડધી રાત અને ઇમ્સાક",
  "No make-up": "કઝા જરૂરી નથી",
  "Prayer times through %@": "%@ દરમિયાન નમાઝના સમય",

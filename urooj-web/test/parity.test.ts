@@ -34,7 +34,17 @@ describe('same answers as the Urooj apps', () => {
       const [pi, si, day, ...want] = row
       const p = cases.places[pi]
       const [y, m, d] = (day as string).split('-').map(Number)
-      const got = fields(schedule(fromWallTime(p.timeZoneID, y!, m!, d!, 12), place(pi), settings[si]!))
+      const noon = fromWallTime(p.timeZoneID, y!, m!, d!, 12)
+      const s = settings[si]!
+      const got = fields(schedule(noon, place(pi), s))
+      // Umm al-Qura's Isha in Ramadan is 120 minutes after Maghrib; the Swift app of this sample still had 90.
+      if (s.method === 'ummAlQura' && hijriDate(noon, p.timeZoneID, s.hijriOffset).month === 9) for (const i of [6, 17]) if (want[i] !== null) want[i] += 30 * 60
+      // The web app corrects the library's sunset where the sun only just sets, and so its estimates near polar day and
+      // night (farNorth.test.ts). There, only days with sunrise and sunset of their own are compared, by their times.
+      if (Math.abs(p.latitude) > 66) {
+        if (want.length > 1 && want[19] === null && got.length > 1 && got[19] === null) expect(got.slice(0, 8), `${p.name} ${cases.settings[si].label} ${day}`).toEqual(want.slice(0, 8))
+        continue
+      }
       if (tzSensitive.has(p.name) && want.length > 1) { got.pop(); want.pop() }
       expect(got, `${p.name} ${cases.settings[si].label} ${day}`).toEqual(want)
     }
@@ -42,6 +52,7 @@ describe('same answers as the Urooj apps', () => {
 
   it('next prayer and upcoming times', () => {
     for (const [pi, label, t, m, up] of expected.moments) {
+      if (Math.abs(cases.places[pi].latitude) > 66) continue
       const s = settingsFrom(cases.settings.find((c: any) => c.label === label).value)
       const mm = moment(t, place(pi), s)
       expect(mm ? [mm.current.kind, mm.current.date, mm.next.kind, mm.next.date, mm.nextPrayer.kind, mm.nextPrayer.date] : null).toEqual(m)
