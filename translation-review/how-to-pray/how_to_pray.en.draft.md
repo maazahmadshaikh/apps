@@ -57,7 +57,7 @@ Sources: [IslamQA 87749](https://islamqa.info/en/answers/87749)
 
 Wear loose clothes that aren’t see-through and stay in place when you bow. What must be covered differs a little by school.
 
-- **Hanafi:** Men: from the navel to the knee, the knee included. Women: everything except the face and hands. The feet may show. ([al-Jaziri, al-Fiqh ʿala al-Madhahib al-Arbaʿah ʿAwrah in prayer](https://fiqh.islamonline.net/%D8%AD%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/); [Dorar 874](https://dorar.net/feqhia/874))
+- **Hanafi:** Men: from the navel to the knee, the knee included. Women: everything except the face and hands. The feet may show, although covering them is the more careful choice. ([al-Jaziri, al-Fiqh ʿala al-Madhahib al-Arbaʿah ʿAwrah in prayer](https://fiqh.islamonline.net/%D8%AD%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/); [SeekersGuidance Should a Woman Cover Her Feet During Prayer?](https://seekersguidance.org/answers/hanafi-fiqh/should-a-woman-cover-her-feet-during-prayer/))
 - **Maliki:** Men: at least from the navel to the knees. Women: everything except the face and hands, with the tops of the feet covered. ([Risala of Ibn Abi Zayd al-Qayrawani Chapter 3](https://www.iium.edu.my/deed/lawbase/risalah_maliki/book03.html); [Risala of Ibn Abi Zayd al-Qayrawani Chapter 12](https://www.iium.edu.my/deed/lawbase/risalah_maliki/book12.html))
 - **Shafiʿi:** Men: what lies between the navel and the knees. Women: everything except the face and hands, with the feet covered. ([al-Jaziri, al-Fiqh ʿala al-Madhahib al-Arbaʿah ʿAwrah in prayer](https://fiqh.islamonline.net/%D8%AD%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/); [Dorar 874](https://dorar.net/feqhia/874))
 - **Hanbali:** Men: what lies between the navel and the knees, and one shoulder too in an obligatory prayer. Women: everything except the face, with the hands and feet covered. ([Hanbali Disciples What Must Men Cover in Prayer?](https://islamqa.org/hanbali/hanbalidisciples/154052/what-must-men-cover-in-prayer/); [IslamQA 125425](https://islamqa.info/ar/answers/125425); [Dorar 874](https://dorar.net/feqhia/874))
@@ -169,12 +169,12 @@ The first line, “In the name of Allah”, is said differently by the schools i
 
 In the first two rakʿahs, al-Fatiha is followed by some more of the Qur’an. Al-Ikhlas is short and a good one to begin with.
 
-بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ  
+قُلْ هُوَ ٱللَّهُ أَحَدٌ  
 ٱللَّهُ ٱلصَّمَدُ  
 لَمْ يَلِدْ وَلَمْ يُولَدْ  
 وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ
 
-Bismi llāhi r-raḥmāni r-raḥīm. Qul huwa llāhu aḥad. Allāhu ṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakun lahū kufuwan aḥad
+Qul huwa llāhu aḥad. Allāhu ṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakun lahū kufuwan aḥad
 
 Say, "He is Allāh, [who is] One, Allāh, the Eternal Refuge. He neither begets nor is born, Nor is there to Him any equivalent." (Saheeh International)
 
@@ -324,7 +324,7 @@ Sources: [Dar al-Ifta al-Misriyyah How to perform prayer](https://www.dar-alifta
 
 ### Qunut: a supplication you may hear
 
-Qunut is a supplication said standing in certain prayers. You don’t need to know it to begin.
+Qunut is a supplication said standing in certain prayers. Witr, named below, is a separate prayer after Isha and isn’t one of the five. You don’t need to know qunut to begin.
 
 - **Hanafi:** In witr all year, before bowing in the third rakʿah. Not in Fajr. ([Dar al-Ifta al-Misriyyah Fatwa 5358 (1956)](https://www.dar-alifta.org/ar/fatwa/details/15984); [Dorar 1255](https://dorar.net/feqhia/1255))
 - **Maliki:** In the second rakʿah of Fajr. ([Risala of Ibn Abi Zayd al-Qayrawani Chapter 10](https://www.iium.edu.my/deed/lawbase/risalah_maliki/book10.html); [Risala of Ibn Abi Zayd al-Qayrawani Chapter 40](https://www.iium.edu.my/deed/lawbase/risalah_maliki/book40.html))
@@ -337,9 +337,9 @@ Praying with others is one of the easiest ways to learn.
 
 ### Follow, and don’t go ahead
 
-Stand in the row and move just after the imam: bow when he bows and prostrate after him. When he says “Samiʿa llahu liman hamidah”, answer “Rabbana laka l-hamd”.
+Stand in the row and move just after the imam: bow when he bows and prostrate after him. When he says “Samiʿa llahu liman hamidah”, answer “Rabbana laka l-hamd” (or “Rabbana wa laka l-hamd”: both are reported).
 
-Sources: [Sahih al-Bukhari 722](https://sunnah.com/bukhari:722)
+Sources: [Sahih al-Bukhari 722](https://sunnah.com/bukhari:722); [Sahih al-Bukhari 738](https://sunnah.com/bukhari:738)
 
 ### Do I recite al-Fatiha myself?
 
@@ -351,7 +351,7 @@ Sources: [Sahih al-Bukhari 756](https://sunnah.com/bukhari:756); [Sahih Muslim 3
 
 ### If you arrive late
 
-Walk calmly, say the opening takbir standing and join the imam where he is. If you join while he is still bowing, that rakʿah counts. After his salam, stand up and complete what you missed.
+Walk calmly, say the opening takbir while you are still standing, and join the imam where he is. If you join while he is still bowing, that rakʿah counts. After his salam, stand up and complete what you missed.
 
 - **Hanafi:** Recite in what you make up as you would in the first rakʿahs, and sit as you would in the last ones. ([IslamQA 259183](https://islamqa.info/ar/answers/259183))
 - **Maliki:** Recite as the imam did in the rakʿahs you missed. The sittings follow on from what you have already prayed. ([Risala of Ibn Abi Zayd al-Qayrawani Chapter 11](https://www.iium.edu.my/deed/lawbase/risalah_maliki/book11.html))

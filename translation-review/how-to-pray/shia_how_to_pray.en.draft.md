@@ -12,6 +12,12 @@ You must learn it, and meanwhile you can pray behind an imam, who recites it for
 
 Sources: [Sayyid al-Sistani, Islamic Laws Rulings 983, 984](https://www.sistani.org/english/book/48/2233/); [Sayyid al-Sistani, Islamic Laws Ruling 1441](https://www.sistani.org/english/book/48/2270/)
 
+### What “precaution” means
+
+Some steps here are marked ‘obligatory precaution’. If you follow Sayyid al-Sistani, you either act on it or follow the next most learned marjaʿ on that point. A ‘recommended precaution’ is encouraged, and leaving it is allowed.
+
+Sources: [Sayyid al-Sistani, Islamic Laws Rulings 6, 7](https://www.sistani.org/english/book/48/2117/)
+
 ### If you don’t follow a marjaʿ yet
 
 This guide uses the rulings of Sayyid al-Sistani. Your local centre can tell you which marjaʿ its community follows and how to choose one. If yours is another, check the points marked as precautions with his office.
@@ -130,18 +136,19 @@ Sources: [Qur'an 1:1](https://quran.com/1/1); [Sayyid al-Sistani, Minhāj al-Ṣ
 
 In the first two rakʿahs, al-Ḥamd is followed by one complete surah (obligatory precaution). Al-Ikhlāṣ is short and a good one to begin with.
 
-بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ  
+بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ  
+قُلْ هُوَ ٱللَّهُ أَحَدٌ  
 ٱللَّهُ ٱلصَّمَدُ  
 لَمْ يَلِدْ وَلَمْ يُولَدْ  
 وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ
 
 Bismi llāhi r-raḥmāni r-raḥīm. Qul huwa llāhu aḥad. Allāhu ṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakun lahū kufuwan aḥad
 
-Say, "He is Allāh, [who is] One, Allāh, the Eternal Refuge. He neither begets nor is born, Nor is there to Him any equivalent." (Saheeh International)
+In the name of Allāh, the Entirely Merciful, the Especially Merciful. Say, "He is Allāh, [who is] One, Allāh, the Eternal Refuge. He neither begets nor is born, Nor is there to Him any equivalent." (Saheeh International)
 
 Sources: [Qur'an 112:1](https://quran.com/112/1); [Sayyid al-Sistani, Islamic Laws Rulings 964, 978, 980, 1003, 1004](https://www.sistani.org/english/book/48/2233/); [Sayyid al-Sistani, Islamic Laws Invalidators, fourth](https://www.sistani.org/english/book/48/2247/)
 
-### Aloud or quiet
+### Aloud or quiet, and what is recommended
 
 In the first two rakʿahs, Sūrat al-Ḥamd is recited, then a complete second surah (obligatory precaution). By obligatory precaution, men recite aloud in Ṣubḥ, Maghrib and Isha, and everyone recites quietly in Dhuhr and Asr; a woman may recite aloud or quietly in Ṣubḥ, Maghrib and Isha, but recites quietly if a non-maḥram man can hear her and it would be unlawful for her to let him hear her voice. It is recommended to seek refuge from Satan before al-Ḥamd in the first rakʿah, and to recite Sūrat al-Qadr in the first rakʿah and al-Ikhlāṣ in the second.
 
@@ -165,7 +172,7 @@ Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1008, 1014, 1015, 1026, 1029](
 
 ### 6. Prostrate twice (sujūd)
 
-Each rakʿah has two sajdahs, which together are a rukn. The forehead, both palms, both knees and both big toes are placed on the ground, and the forehead may be no more than four closed fingers higher or lower than the knees and toes. One sits still between the two sajdahs.
+Each rakʿah has two sajdahs, which together are a rukn (an essential part). The forehead, both palms, both knees and both big toes are placed on the ground, and the forehead may be no more than four closed fingers higher or lower than the knees and toes. One sits still between the two sajdahs.
 
 سُبْحَانَ رَبِّيَ الْأَعْلَىٰ وَبِحَمْدِهِ
 
@@ -247,9 +254,9 @@ Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1441–1446](https://www.sista
 
 ### If you arrive late
 
-If you reach the imam while he is bowing, that counts as your first rakʿah. If you join while he stands in his third or fourth rakʿah, recite al-Ḥamd and the surah yourself, or al-Ḥamd alone if there is no time for the surah. After his salām, stand and complete what you missed.
+Say the opening takbīr while you are still standing. If you then reach the imam while he is bowing, that counts as your first rakʿah. If you join while he stands in his third or fourth rakʿah, recite al-Ḥamd and the surah yourself, or al-Ḥamd alone if there is no time for the surah. After his salām, stand and complete what you missed.
 
-Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1407, 1411, 1419–1422](https://www.sistani.org/english/book/48/2268/)
+Sources: [Sayyid al-Sistani, Islamic Laws Rulings 1407, 1411, 1419–1422](https://www.sistani.org/english/book/48/2268/); [Sayyid al-Sistani, Islamic Laws Ruling 928](https://www.sistani.org/english/book/48/2229/)
 
 ## If You Make a Mistake
 
