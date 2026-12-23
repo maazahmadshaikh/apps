@@ -7,6 +7,7 @@ import { hijriDate, HIJRI_MONTHS } from '../core/hijri'
 import { daysBetween, ramadanDays } from '../core/ramadan'
 import type { Tradition } from '../core/settings'
 import { addingDays, dayKey, startOfDay } from '../core/tz'
+import { dateFormat } from '../dates'
 import { longDate, time } from '../format'
 import { guideFiles } from '../guides'
 import { formatNumber, language, locale, t, tf } from '../i18n'
@@ -138,7 +139,7 @@ function CalendarCard() {
   // Once the Hijri date has moved on at Maghrib, "Tomorrow" would contradict it; give the everyday day instead.
   const evening = maghrib !== null && now >= maghrib
   const when = (e: UpcomingEvent) =>
-    evening && e.daysAway < 2 ? new Intl.DateTimeFormat(locale(), { timeZone: tz, weekday: 'long', day: 'numeric', month: 'long' }).format(e.date * 1000)
+    evening && e.daysAway < 2 ? dateFormat(tz, { weekday: 'long', day: 'numeric', month: 'long' }).format(e.date * 1000)
       : e.daysAway === 0 ? t('Today') : e.daysAway === 1 ? t('Tomorrow') : tf('in %lld days', e.daysAway)
   return (
     <a class="card preview" data-sky="maghrib" href="#calendar">
@@ -157,7 +158,7 @@ function CalendarCard() {
               {event.note === DISPUTED && <small>{t(DISPUTED)}</small>}
             </Fragment>
           ))}
-          <span>{when(shown[0]!)}</span>
+          <span>{when(shown[0]!)}{shown[0]!.event.kind === 'night' && ` · ${t('At sunset')}`}</span>
         </p>
       )}
     </a>

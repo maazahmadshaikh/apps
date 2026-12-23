@@ -4,6 +4,7 @@ import { moon, MOON_PHASE_TITLES, shadowRatio, solarNoon, sunCrossings, type Sun
 import { HIJRI_MONTHS, hijriDate } from '../core/hijri'
 import type { PrayerKind } from '../core/settings'
 import { addingDays, startOfDay, weekdayOfDayKey } from '../core/tz'
+import { dateFormat } from '../dates'
 import { time } from '../format'
 import { formatNumber, locale, t, tf } from '../i18n'
 import { useNow, useStore } from '../store'
@@ -68,7 +69,7 @@ export function Sun() {
     <section class="sun">
       <header class="sun-head">
         <h1 class="serif">{t('The Sun')}</h1>
-        <p class="muted">{new Intl.DateTimeFormat(locale(), { timeZone: tz, weekday: 'long', day: 'numeric', month: 'long' }).format(now * 1000)}</p>
+        <p class="muted">{dateFormat(tz, { weekday: 'long', day: 'numeric', month: 'long' }).format(now * 1000)}</p>
       </header>
       <div class="card pad dial-card">
         <div class="dial-top">

@@ -1,0 +1,1091 @@
+{
+ "kk": {
+  "long long year": {
+   "pattern": "{y} ж. {d} {m}, {w}",
+   "m": [
+    "қаңтар",
+    "ақпан",
+    "наурыз",
+    "сәуір",
+    "мамыр",
+    "маусым",
+    "шілде",
+    "тамыз",
+    "қыркүйек",
+    "қазан",
+    "қараша",
+    "желтоқсан"
+   ],
+   "w": [
+    "жексенбі",
+    "дүйсенбі",
+    "сейсенбі",
+    "сәрсенбі",
+    "бейсенбі",
+    "жұма",
+    "сенбі"
+   ]
+  },
+  "long long": {
+   "pattern": "{d} {m}, {w}",
+   "m": [
+    "қаңтар",
+    "ақпан",
+    "наурыз",
+    "сәуір",
+    "мамыр",
+    "маусым",
+    "шілде",
+    "тамыз",
+    "қыркүйек",
+    "қазан",
+    "қараша",
+    "желтоқсан"
+   ],
+   "w": [
+    "жексенбі",
+    "дүйсенбі",
+    "сейсенбі",
+    "сәрсенбі",
+    "бейсенбі",
+    "жұма",
+    "сенбі"
+   ]
+  },
+  "short short": {
+   "pattern": "{d} {m}, {w}",
+   "m": [
+    "қаң.",
+    "ақп.",
+    "нау.",
+    "сәу.",
+    "мам.",
+    "мау.",
+    "шіл.",
+    "там.",
+    "қыр.",
+    "қаз.",
+    "қар.",
+    "жел."
+   ],
+   "w": [
+    "жс",
+    "дс",
+    "сс",
+    "ср",
+    "бс",
+    "жм",
+    "сб"
+   ]
+  },
+  "long year": {
+   "pattern": "{y} ж. {m}",
+   "m": [
+    "қаңтар",
+    "ақпан",
+    "наурыз",
+    "сәуір",
+    "мамыр",
+    "маусым",
+    "шілде",
+    "тамыз",
+    "қыркүйек",
+    "қазан",
+    "қараша",
+    "желтоқсан"
+   ]
+  },
+  "short": {
+   "pattern": "{w}",
+   "w": [
+    "жс",
+    "дс",
+    "сс",
+    "ср",
+    "бс",
+    "жм",
+    "сб"
+   ]
+  },
+  "narrow": {
+   "pattern": "{w}",
+   "w": [
+    "Ж",
+    "Д",
+    "С",
+    "С",
+    "Б",
+    "Ж",
+    "С"
+   ]
+  }
+ },
+ "uz": {
+  "long long year": {
+   "pattern": "{w}, {d}-{m}, {y}",
+   "m": [
+    "yanvar",
+    "fevral",
+    "mart",
+    "aprel",
+    "may",
+    "iyun",
+    "iyul",
+    "avgust",
+    "sentabr",
+    "oktabr",
+    "noyabr",
+    "dekabr"
+   ],
+   "w": [
+    "yakshanba",
+    "dushanba",
+    "seshanba",
+    "chorshanba",
+    "payshanba",
+    "juma",
+    "shanba"
+   ]
+  },
+  "long long": {
+   "pattern": "{w}, {d}-{m}",
+   "m": [
+    "yanvar",
+    "fevral",
+    "mart",
+    "aprel",
+    "may",
+    "iyun",
+    "iyul",
+    "avgust",
+    "sentabr",
+    "oktabr",
+    "noyabr",
+    "dekabr"
+   ],
+   "w": [
+    "yakshanba",
+    "dushanba",
+    "seshanba",
+    "chorshanba",
+    "payshanba",
+    "juma",
+    "shanba"
+   ]
+  },
+  "short short": {
+   "pattern": "{w}, {d}-{m}",
+   "m": [
+    "yan",
+    "fev",
+    "mar",
+    "apr",
+    "may",
+    "iyn",
+    "iyl",
+    "avg",
+    "sen",
+    "okt",
+    "noy",
+    "dek"
+   ],
+   "w": [
+    "Yak",
+    "Dush",
+    "Sesh",
+    "Chor",
+    "Pay",
+    "Jum",
+    "Shan"
+   ]
+  },
+  "long year": {
+   "pattern": "{m}, {y}",
+   "m": [
+    "yanvar",
+    "fevral",
+    "mart",
+    "aprel",
+    "may",
+    "iyun",
+    "iyul",
+    "avgust",
+    "sentabr",
+    "oktabr",
+    "noyabr",
+    "dekabr"
+   ]
+  },
+  "short": {
+   "pattern": "{w}",
+   "w": [
+    "Yak",
+    "Dush",
+    "Sesh",
+    "Chor",
+    "Pay",
+    "Jum",
+    "Shan"
+   ]
+  },
+  "narrow": {
+   "pattern": "{w}",
+   "w": [
+    "Y",
+    "D",
+    "S",
+    "C",
+    "P",
+    "J",
+    "S"
+   ]
+  }
+ },
+ "az": {
+  "long long year": {
+   "pattern": "{d} {m} {y}, {w}",
+   "m": [
+    "yanvar",
+    "fevral",
+    "mart",
+    "aprel",
+    "may",
+    "iyun",
+    "iyul",
+    "avqust",
+    "sentyabr",
+    "oktyabr",
+    "noyabr",
+    "dekabr"
+   ],
+   "w": [
+    "bazar",
+    "bazar ertəsi",
+    "çərşənbə axşamı",
+    "çərşənbə",
+    "cümə axşamı",
+    "cümə",
+    "şənbə"
+   ]
+  },
+  "long long": {
+   "pattern": "{d} {m}, {w}",
+   "m": [
+    "yanvar",
+    "fevral",
+    "mart",
+    "aprel",
+    "may",
+    "iyun",
+    "iyul",
+    "avqust",
+    "sentyabr",
+    "oktyabr",
+    "noyabr",
+    "dekabr"
+   ],
+   "w": [
+    "bazar",
+    "bazar ertəsi",
+    "çərşənbə axşamı",
+    "çərşənbə",
+    "cümə axşamı",
+    "cümə",
+    "şənbə"
+   ]
+  },
+  "short short": {
+   "pattern": "{d} {m}, {w}",
+   "m": [
+    "yan",
+    "fev",
+    "mar",
+    "apr",
+    "may",
+    "iyn",
+    "iyl",
+    "avq",
+    "sen",
+    "okt",
+    "noy",
+    "dek"
+   ],
+   "w": [
+    "B.",
+    "B.e.",
+    "Ç.a.",
+    "Ç.",
+    "C.a.",
+    "C.",
+    "Ş."
+   ]
+  },
+  "long year": {
+   "pattern": "{m} {y}",
+   "m": [
+    "yanvar",
+    "fevral",
+    "mart",
+    "aprel",
+    "may",
+    "iyun",
+    "iyul",
+    "avqust",
+    "sentyabr",
+    "oktyabr",
+    "noyabr",
+    "dekabr"
+   ]
+  },
+  "short": {
+   "pattern": "{w}",
+   "w": [
+    "B.",
+    "B.E.",
+    "Ç.A.",
+    "Ç.",
+    "C.A.",
+    "C.",
+    "Ş."
+   ]
+  },
+  "narrow": {
+   "pattern": "{w}",
+   "w": [
+    "B.",
+    "B.E.",
+    "Ç.A.",
+    "Ç.",
+    "C.A.",
+    "C.",
+    "Ş."
+   ]
+  }
+ },
+ "bs": {
+  "long long year": {
+   "pattern": "{w}, {d}. {m} {y}.",
+   "m": [
+    "januar",
+    "februar",
+    "mart",
+    "april",
+    "maj",
+    "juni",
+    "juli",
+    "august",
+    "septembar",
+    "oktobar",
+    "novembar",
+    "decembar"
+   ],
+   "w": [
+    "nedjelja",
+    "ponedjeljak",
+    "utorak",
+    "srijeda",
+    "četvrtak",
+    "petak",
+    "subota"
+   ]
+  },
+  "long long": {
+   "pattern": "{w}, {d}. {m}",
+   "m": [
+    "januar",
+    "februar",
+    "mart",
+    "april",
+    "maj",
+    "juni",
+    "juli",
+    "august",
+    "septembar",
+    "oktobar",
+    "novembar",
+    "decembar"
+   ],
+   "w": [
+    "nedjelja",
+    "ponedjeljak",
+    "utorak",
+    "srijeda",
+    "četvrtak",
+    "petak",
+    "subota"
+   ]
+  },
+  "short short": {
+   "pattern": "{w}, {d}. {m}",
+   "m": [
+    "jan",
+    "feb",
+    "mar",
+    "apr",
+    "maj",
+    "jun",
+    "jul",
+    "aug",
+    "sep",
+    "okt",
+    "nov",
+    "dec"
+   ],
+   "w": [
+    "ned",
+    "pon",
+    "uto",
+    "sri",
+    "čet",
+    "pet",
+    "sub"
+   ]
+  },
+  "long year": {
+   "pattern": "{m} {y}.",
+   "m": [
+    "januar",
+    "februar",
+    "mart",
+    "april",
+    "maj",
+    "juni",
+    "juli",
+    "august",
+    "septembar",
+    "oktobar",
+    "novembar",
+    "decembar"
+   ]
+  },
+  "short": {
+   "pattern": "{w}",
+   "w": [
+    "ned",
+    "pon",
+    "uto",
+    "sri",
+    "čet",
+    "pet",
+    "sub"
+   ]
+  },
+  "narrow": {
+   "pattern": "{w}",
+   "w": [
+    "n",
+    "p",
+    "u",
+    "s",
+    "č",
+    "p",
+    "s"
+   ]
+  }
+ },
+ "so": {
+  "long long year": {
+   "pattern": "{w}, {m} {d}, {y}",
+   "m": [
+    "Janaayo",
+    "Febraayo",
+    "Maarso",
+    "Abriil",
+    "Maayo",
+    "Juun",
+    "Luulyo",
+    "Agosto",
+    "Sebtembar",
+    "Oktoobar",
+    "Noofeembar",
+    "Diseembar"
+   ],
+   "w": [
+    "Axad",
+    "Isniin",
+    "Talaado",
+    "Arbaco",
+    "Khamiis",
+    "Jimco",
+    "Sabti"
+   ]
+  },
+  "long long": {
+   "pattern": "{w}, {m} {d}",
+   "m": [
+    "Janaayo",
+    "Febraayo",
+    "Maarso",
+    "Abriil",
+    "Maayo",
+    "Juun",
+    "Luulyo",
+    "Agosto",
+    "Sebtembar",
+    "Oktoobar",
+    "Noofeembar",
+    "Diseembar"
+   ],
+   "w": [
+    "Axad",
+    "Isniin",
+    "Talaado",
+    "Arbaco",
+    "Khamiis",
+    "Jimco",
+    "Sabti"
+   ]
+  },
+  "short short": {
+   "pattern": "{w}, {m} {d}",
+   "m": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Abr",
+    "May",
+    "Jun",
+    "Lul",
+    "Ogs",
+    "Seb",
+    "Okt",
+    "Nof",
+    "Dis"
+   ],
+   "w": [
+    "Axd",
+    "Isn",
+    "Tldo",
+    "Arbc",
+    "Khms",
+    "Jmc",
+    "Sbti"
+   ]
+  },
+  "long year": {
+   "pattern": "{m} {y}",
+   "m": [
+    "Janaayo",
+    "Febraayo",
+    "Maarso",
+    "Abriil",
+    "Maayo",
+    "Juun",
+    "Luulyo",
+    "Agosto",
+    "Sebtembar",
+    "Oktoobar",
+    "Noofeembar",
+    "Diseembar"
+   ]
+  },
+  "short": {
+   "pattern": "{w}",
+   "w": [
+    "Axd",
+    "Isn",
+    "Tldo",
+    "Arbc",
+    "Khms",
+    "Jmc",
+    "Sbti"
+   ]
+  },
+  "narrow": {
+   "pattern": "{w}",
+   "w": [
+    "A",
+    "I",
+    "T",
+    "A",
+    "Kh",
+    "J",
+    "S"
+   ]
+  }
+ },
+ "ha": {
+  "long long year": {
+   "pattern": "{w} {d} {m}, {y}",
+   "m": [
+    "Janairu",
+    "Faburairu",
+    "Maris",
+    "Afirilu",
+    "Mayu",
+    "Yuni",
+    "Yuli",
+    "Agusta",
+    "Satumba",
+    "Oktoba",
+    "Nuwamba",
+    "Disamba"
+   ],
+   "w": [
+    "Lahadi",
+    "Litinin",
+    "Talata",
+    "Laraba",
+    "Alhamis",
+    "Jummaʼa",
+    "Asabar"
+   ]
+  },
+  "long long": {
+   "pattern": "{w} {d} {m}",
+   "m": [
+    "Janairu",
+    "Faburairu",
+    "Maris",
+    "Afirilu",
+    "Mayu",
+    "Yuni",
+    "Yuli",
+    "Agusta",
+    "Satumba",
+    "Oktoba",
+    "Nuwamba",
+    "Disamba"
+   ],
+   "w": [
+    "Lahadi",
+    "Litinin",
+    "Talata",
+    "Laraba",
+    "Alhamis",
+    "Jummaʼa",
+    "Asabar"
+   ]
+  },
+  "short short": {
+   "pattern": "{w} {d} {m}",
+   "m": [
+    "Jan",
+    "Fab",
+    "Mar",
+    "Afi",
+    "May",
+    "Yun",
+    "Yul",
+    "Agu",
+    "Sat",
+    "Okt",
+    "Nuw",
+    "Dis"
+   ],
+   "w": [
+    "Lah",
+    "Lit",
+    "Tal",
+    "Lar",
+    "Alh",
+    "Jum",
+    "Asa"
+   ]
+  },
+  "long year": {
+   "pattern": "{m} {y}",
+   "m": [
+    "Janairu",
+    "Faburairu",
+    "Maris",
+    "Afirilu",
+    "Mayu",
+    "Yuni",
+    "Yuli",
+    "Agusta",
+    "Satumba",
+    "Oktoba",
+    "Nuwamba",
+    "Disamba"
+   ]
+  },
+  "short": {
+   "pattern": "{w}",
+   "w": [
+    "Lah",
+    "Lit",
+    "Tal",
+    "Lar",
+    "Alh",
+    "Jum",
+    "Asa"
+   ]
+  },
+  "narrow": {
+   "pattern": "{w}",
+   "w": [
+    "L",
+    "L",
+    "T",
+    "L",
+    "A",
+    "J",
+    "A"
+   ]
+  }
+ },
+ "sq": {
+  "long long year": {
+   "pattern": "{w}, {d} {m} {y}",
+   "m": [
+    "janar",
+    "shkurt",
+    "mars",
+    "prill",
+    "maj",
+    "qershor",
+    "korrik",
+    "gusht",
+    "shtator",
+    "tetor",
+    "nëntor",
+    "dhjetor"
+   ],
+   "w": [
+    "e diel",
+    "e hënë",
+    "e martë",
+    "e mërkurë",
+    "e enjte",
+    "e premte",
+    "e shtunë"
+   ]
+  },
+  "long long": {
+   "pattern": "{w}, {d} {m}",
+   "m": [
+    "janar",
+    "shkurt",
+    "mars",
+    "prill",
+    "maj",
+    "qershor",
+    "korrik",
+    "gusht",
+    "shtator",
+    "tetor",
+    "nëntor",
+    "dhjetor"
+   ],
+   "w": [
+    "e diel",
+    "e hënë",
+    "e martë",
+    "e mërkurë",
+    "e enjte",
+    "e premte",
+    "e shtunë"
+   ]
+  },
+  "short short": {
+   "pattern": "{w}, {d} {m}",
+   "m": [
+    "jan",
+    "shk",
+    "mar",
+    "pri",
+    "maj",
+    "qer",
+    "korr",
+    "gush",
+    "sht",
+    "tet",
+    "nën",
+    "dhj"
+   ],
+   "w": [
+    "die",
+    "hën",
+    "mar",
+    "mër",
+    "enj",
+    "pre",
+    "sht"
+   ]
+  },
+  "long year": {
+   "pattern": "{m} {y}",
+   "m": [
+    "janar",
+    "shkurt",
+    "mars",
+    "prill",
+    "maj",
+    "qershor",
+    "korrik",
+    "gusht",
+    "shtator",
+    "tetor",
+    "nëntor",
+    "dhjetor"
+   ]
+  },
+  "short": {
+   "pattern": "{w}",
+   "w": [
+    "die",
+    "hën",
+    "mar",
+    "mër",
+    "enj",
+    "pre",
+    "sht"
+   ]
+  },
+  "narrow": {
+   "pattern": "{w}",
+   "w": [
+    "d",
+    "h",
+    "m",
+    "m",
+    "e",
+    "p",
+    "sh"
+   ]
+  }
+ },
+ "ps": {
+  "long long year": {
+   "pattern": "{w} د {y} د {m} {d}",
+   "m": [
+    "جنوري",
+    "فبروري",
+    "مارچ",
+    "اپریل",
+    "مۍ",
+    "جون",
+    "جولای",
+    "اګست",
+    "سېپتمبر",
+    "اکتوبر",
+    "نومبر",
+    "دسمبر"
+   ],
+   "w": [
+    "يونۍ",
+    "دونۍ",
+    "درېنۍ",
+    "څلرنۍ",
+    "پينځنۍ",
+    "جمعه",
+    "اونۍ"
+   ]
+  },
+  "long long": {
+   "pattern": "{w}، {m} {d}",
+   "m": [
+    "جنوري",
+    "فبروري",
+    "مارچ",
+    "اپریل",
+    "مۍ",
+    "جون",
+    "جولای",
+    "اګست",
+    "سېپتمبر",
+    "اکتوبر",
+    "نومبر",
+    "دسمبر"
+   ],
+   "w": [
+    "يونۍ",
+    "دونۍ",
+    "درېنۍ",
+    "څلرنۍ",
+    "پينځنۍ",
+    "جمعه",
+    "اونۍ"
+   ]
+  },
+  "short short": {
+   "pattern": "{w}، {m} {d}",
+   "m": [
+    "جنوري",
+    "فبروري",
+    "مارچ",
+    "اپریل",
+    "مۍ",
+    "جون",
+    "جولای",
+    "اګست",
+    "سېپتمبر",
+    "اکتوبر",
+    "نومبر",
+    "دسمبر"
+   ],
+   "w": [
+    "يونۍ",
+    "دونۍ",
+    "درېنۍ",
+    "څلرنۍ",
+    "پينځنۍ",
+    "جمعه",
+    "اونۍ"
+   ]
+  },
+  "long year": {
+   "pattern": "{y} {m}",
+   "m": [
+    "جنوري",
+    "فبروري",
+    "مارچ",
+    "اپریل",
+    "مۍ",
+    "جون",
+    "جولای",
+    "اګست",
+    "سېپتمبر",
+    "اکتوبر",
+    "نومبر",
+    "دسمبر"
+   ]
+  },
+  "short": {
+   "pattern": "{w}",
+   "w": [
+    "يونۍ",
+    "دونۍ",
+    "درېنۍ",
+    "څلرنۍ",
+    "پينځنۍ",
+    "جمعه",
+    "اونۍ"
+   ]
+  },
+  "narrow": {
+   "pattern": "{w}",
+   "w": [
+    "ي",
+    "د",
+    "د",
+    "څ",
+    "پ",
+    "ج",
+    "ا"
+   ]
+  }
+ },
+ "pa-Arab": {
+  "long long year": {
+   "pattern": "{w}، {d} {m}، {y}",
+   "m": [
+    "جنوری",
+    "فروری",
+    "مارچ",
+    "اپریل",
+    "مئی",
+    "جون",
+    "جولائی",
+    "اگست",
+    "ستمبر",
+    "اکتوبر",
+    "نومبر",
+    "دسمبر"
+   ],
+   "w": [
+    "اتوار",
+    "پیر",
+    "منگل",
+    "بُدھ",
+    "جمعرات",
+    "جمعہ",
+    "ہفتہ"
+   ]
+  },
+  "long long": {
+   "pattern": "{w}، {d} {m}",
+   "m": [
+    "جنوری",
+    "فروری",
+    "مارچ",
+    "اپریل",
+    "مئی",
+    "جون",
+    "جولائی",
+    "اگست",
+    "ستمبر",
+    "اکتوبر",
+    "نومبر",
+    "دسمبر"
+   ],
+   "w": [
+    "اتوار",
+    "پیر",
+    "منگل",
+    "بُدھ",
+    "جمعرات",
+    "جمعہ",
+    "ہفتہ"
+   ]
+  },
+  "short short": {
+   "pattern": "{w}، {d} {m}",
+   "m": [
+    "جنوری",
+    "فروری",
+    "مارچ",
+    "اپریل",
+    "مئی",
+    "جون",
+    "جولائی",
+    "اگست",
+    "ستمبر",
+    "اکتوبر",
+    "نومبر",
+    "دسمبر"
+   ],
+   "w": [
+    "اتوار",
+    "پیر",
+    "منگل",
+    "بُدھ",
+    "جمعرات",
+    "جمعہ",
+    "ہفتہ"
+   ]
+  },
+  "long year": {
+   "pattern": "{m} {y}",
+   "m": [
+    "جنوری",
+    "فروری",
+    "مارچ",
+    "اپریل",
+    "مئی",
+    "جون",
+    "جولائی",
+    "اگست",
+    "ستمبر",
+    "اکتوبر",
+    "نومبر",
+    "دسمبر"
+   ]
+  },
+  "short": {
+   "pattern": "{w}",
+   "w": [
+    "اتوار",
+    "پیر",
+    "منگل",
+    "بُدھ",
+    "جمعرات",
+    "جمعہ",
+    "ہفتہ"
+   ]
+  },
+  "narrow": {
+   "pattern": "{w}",
+   "w": [
+    "اتوار",
+    "پیر",
+    "منگل",
+    "بُدھ",
+    "جمعرات",
+    "جمعہ",
+    "ہفتہ"
+   ]
+  }
+ }
+}

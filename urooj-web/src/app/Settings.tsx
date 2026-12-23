@@ -1,10 +1,11 @@
 import { useState } from 'preact/hooks'
-import type { ComponentChildren } from 'preact'
+import type { ComponentChildren, JSX } from 'preact'
 import {
   type AsrMethod, type CalculationMethodOption, type HighLatitudeOption, type PolarRule, type PrayerKind, type School, type Tradition,
   CustomRanges, HIGH_LATITUDE_OPTIONS, PRAYER_KINDS, ShiaDefaults, chooseSchool, chooseTradition, methodOptions, schoolOptions,
 } from '../core/settings'
 import { chime, notificationsSupported, unlockSound } from '../alerts'
+import { UMM_AL_QURA_RAMADAN_ISHA } from '../core/calculator'
 import { LANGUAGES, nativeName, t, tf } from '../i18n'
 import { ASR_TITLES, HIGH_LATITUDE_TITLES, METHOD_TITLES, POLAR_TITLES, PRAYER_NAMES, SCHOOL_TITLES, TRADITION_TITLES } from '../labels'
 import { update, updateSettings, useStore } from '../store'
@@ -23,7 +24,7 @@ function Section({ title, children }: { title: string; children: ComponentChildr
 function Choice<T extends string>({ name, value, options, onChange }: {
   name: string
   value: T
-  options: [T, string, string?][]
+  options: [T, string, (string | JSX.Element)?][]
   onChange: (v: T) => void
 }) {
   return (
@@ -33,7 +34,7 @@ function Choice<T extends string>({ name, value, options, onChange }: {
           <input type="radio" name={name} checked={v === value} onChange={() => onChange(v)} />
           <span>
             {t(title)}
-            {detail && <small class="muted">{t(detail)}</small>}
+            {detail && <small class="muted">{typeof detail === 'string' ? t(detail) : detail}</small>}
           </span>
         </label>
       ))}
@@ -120,7 +121,7 @@ export function Settings() {
 
       <Section title={t('Method')}>
         <Choice<CalculationMethodOption> name="method" value={s.method}
-          options={methodOptions(s.tradition).map((v) => [v, ...METHOD_TITLES[v]])}
+          options={methodOptions(s.tradition).map((v) => [v, METHOD_TITLES[v][0], v === 'ummAlQura' ? <>{t(METHOD_TITLES[v][1])}<br />{t('Ramadan')}: {tf('%lld min after Maghrib', UMM_AL_QURA_RAMADAN_ISHA)}</> : METHOD_TITLES[v][1]])}
           onChange={(v) => updateSettings({ method: v })} />
         {s.method === 'custom' && (
           <div class="fields">

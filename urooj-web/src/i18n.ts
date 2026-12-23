@@ -53,8 +53,12 @@ export function t(key: string): string {
   return typeof v === 'string' ? v : key
 }
 
+/** Languages whose own names Chrome doesn't carry (it writes them in English). */
+const OWN_NAMES: Record<string, string> = { so: 'Soomaali', ha: 'Hausa', sq: 'Shqip', ps: 'پښتو' }
+
 /** Native name of a language, for the picker ("العربية", "Türkçe"). */
 export function nativeName(code: string): string {
+  if (OWN_NAMES[code]) return OWN_NAMES[code]
   try {
     const name = new Intl.DisplayNames([code], { type: 'language' }).of(code) ?? code
     return name.charAt(0).toLocaleUpperCase(code) + name.slice(1)

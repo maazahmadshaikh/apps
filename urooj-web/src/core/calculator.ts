@@ -6,6 +6,7 @@ import {
   methodParameters, prayerTimes, roundHalfAway, noAdjustments, qiblaDirection, KAABA,
 } from './adhan'
 import { sunDeclination, sunPosition } from './astronomy'
+import { hijriDate } from './hijri'
 import {
   type PrayerKind, type PrayerSettings, type SavedLocation, type IshaEnd, OBLIGATORY,
   ShiaDefaults, ExtraTimes, adjustment, custom, maghribRuleMinutes, effectiveFajrPrecaution, effectiveImsakMinutes,
@@ -240,6 +241,12 @@ function checkedMaghrib(maghrib: number, angle: number, sunset: number, noon: nu
 
 // MARK: Exact schedule
 
+/**
+ * Minutes from Maghrib to Isha in Ramadan by the Umm al-Qura calendar, instead of 90 (Saudi Ministry of Islamic
+ * Affairs: spa.gov.sa/907467, okaz.com.sa/news/local/2064960). Adhan leaves this to the app (its METHODS.md).
+ */
+export const UMM_AL_QURA_RAMADAN_ISHA = 120
+
 /** Times for the local day containing `t`, or null when the sun doesn't rise or set there that day. */
 export function exactSchedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
   const tz = zoneOf(location)
@@ -247,6 +254,7 @@ export function exactSchedule(t: number, location: SavedLocation, settings: Pray
   const comps: DayComponents = { year: w.year, month: w.month, day: w.day }
   const { latitude, longitude } = location
   const params = parameters(settings)
+  if (settings.method === 'ummAlQura' && hijriDate(t, tz, settings.hijriOffset).month === 9) params.ishaInterval = UMM_AL_QURA_RAMADAN_ISHA
   if (settings.highLatitude === 'automatic') {
     // Adhan's own pick compares the signed latitude (> 48), which would treat 52° S like 52° N's south.
     params.highLatitudeRule = Math.abs(latitude) > 48 ? 'seventhOfTheNight' : 'middleOfTheNight'

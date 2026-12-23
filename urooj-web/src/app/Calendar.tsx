@@ -2,7 +2,8 @@ import { useState } from 'preact/hooks'
 import { rows, schedule, zoneOf } from '../core/calculator'
 import { type EventKind, eventsOn, hijriDay, isWhiteDay, upcoming } from '../core/events'
 import { arabicDigits, HIJRI_MONTHS, HIJRI_MONTHS_AR, type HijriDate } from '../core/hijri'
-import { dayKey, fromWallTime, wallTime } from '../core/tz'
+import { addingDays, dayKey, fromWallTime, wallTime } from '../core/tz'
+import { type DateFormat, dateFormat } from '../dates'
 import { hijriText, time } from '../format'
 import { formatNumber, locale, t, tf } from '../i18n'
 import { useNow, useStore } from '../store'
@@ -22,7 +23,7 @@ const EVENT_COLOR: Record<EventKind, string> = {
 const monthName = (h: HijriDate) => t(HIJRI_MONTHS[h.month - 1] ?? '')
 const year = (n: number) => new Intl.NumberFormat(locale(), { useGrouping: false }).format(n)
 /** The grid is a Gregorian month, so its dates are too, also in languages whose own calendar is another (Persian, Pashto). */
-const fmt = (tz: string, options: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(locale(), { calendar: 'gregory', timeZone: tz, ...options })
+const fmt = (tz: string, options: Intl.DateTimeFormatOptions) => dateFormat(tz, { calendar: 'gregory', ...options })
 
 /** First day of the week for the browser's region, 1 = Monday … 7 = Sunday (as Calendar.current.firstWeekday). */
 function firstWeekday(): number {
@@ -127,7 +128,8 @@ export function Calendar() {
                   <strong>{t(item.event.title)}</strong>
                   {/* Disputed Shia dates: "Dates differ between sources". */}
                   {item.event.note && <small class="muted">{t(item.event.note)}</small>}
-                  <small class="muted">{shortDay.format(item.date * 1000)} · {formatNumber(item.hijri.day)} {monthName(item.hijri)}</small>
+                  {/* A night comes before its day: 19 Ramadan's begins at sunset on the 18th. */}
+                  <small class="muted">{shortDay.format(item.date * 1000)}{item.event.kind === 'night' && ` · ${t('At sunset')}`} · {formatNumber(item.hijri.day)} {monthName(item.hijri)}</small>
                 </span>
                 <span class="away">{relative(item.daysAway)}</span>
               </li>
@@ -141,7 +143,7 @@ export function Calendar() {
   )
 }
 
-function DayDetail({ noon, showsWhiteDays, longDay }: { noon: number; showsWhiteDays: boolean; longDay: Intl.DateTimeFormat }) {
+function DayDetail({ noon, showsWhiteDays, longDay }: { noon: number; showsWhiteDays: boolean; longDay: DateFormat }) {
   const { place, settings } = useStore()
   if (!place) return null
   const tz = zoneOf(place)
@@ -157,7 +159,8 @@ function DayDetail({ noon, showsWhiteDays, longDay }: { noon: number; showsWhite
       {events.map((e) => (
         <p key={e.title} class="event">
           <span class="dot" style={{ background: EVENT_COLOR[e.kind] }} />
-          <span><strong>{t(e.title)}</strong>{e.note && <small class="muted">{t(e.note)}</small>}</span>
+          <span><strong>{t(e.title)}</strong>{e.note && <small class="muted">{t(e.note)}</small>}
+            {e.kind === 'night' && <small class="muted">{t('The evening before')} · {longDay.format(addingDays(noon, -1, tz) * 1000)}</small>}</span>
         </p>
       ))}
       {showsWhiteDays && isWhiteDay(hijri) && <p class="small white-day">{t('One of the white days (al-Ayyām al-Bīḍ), recommended for fasting')}</p>}

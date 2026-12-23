@@ -34,7 +34,11 @@ describe('same answers as the Urooj apps', () => {
       const [pi, si, day, ...want] = row
       const p = cases.places[pi]
       const [y, m, d] = (day as string).split('-').map(Number)
-      const got = fields(schedule(fromWallTime(p.timeZoneID, y!, m!, d!, 12), place(pi), settings[si]!))
+      const noon = fromWallTime(p.timeZoneID, y!, m!, d!, 12)
+      const s = settings[si]!
+      const got = fields(schedule(noon, place(pi), s))
+      // Umm al-Qura's Isha in Ramadan is 120 minutes after Maghrib; the Swift app of this sample still had 90.
+      if (s.method === 'ummAlQura' && hijriDate(noon, p.timeZoneID, s.hijriOffset).month === 9) for (const i of [6, 17]) if (want[i] !== null) want[i] += 30 * 60
       if (tzSensitive.has(p.name) && want.length > 1) { got.pop(); want.pop() }
       expect(got, `${p.name} ${cases.settings[si].label} ${day}`).toEqual(want)
     }

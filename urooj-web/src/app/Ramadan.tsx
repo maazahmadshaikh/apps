@@ -3,6 +3,7 @@ import { zoneOf } from '../core/calculator'
 import { hijriDate } from '../core/hijri'
 import { daysBetween, timetable } from '../core/ramadan'
 import { dayKey } from '../core/tz'
+import { dateFormat } from '../dates'
 import { countFasts, effectiveFast, FAST_STATUSES, FAST_TITLES, type FastStatus, fastStatus, owedFasts, setFast, useFasting } from '../fasting'
 import { time } from '../format'
 import { formatNumber, locale, t, tf } from '../i18n'
@@ -18,8 +19,6 @@ const FAST_ICON: Record<FastStatus, string> = {
   excused: `${RING}M9.5 8.5L7 11l2.5 2.5M7 11h6.5a3 3 0 0 1 0 6H11`,
 }
 
-const dayFormat = (tz: string, options: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(locale(), { timeZone: tz, ...options })
-
 /** Suhoor and iftar for every day of the current (or next) Ramadan, with a fasting log (the apps' RamadanView). */
 export function Ramadan() {
   const { place, settings } = useStore()
@@ -34,8 +33,8 @@ export function Ramadan() {
   const todayKey = dayKey(now, tz)
   const first = table[0]
   const last = table[table.length - 1]
-  const longDay = dayFormat(tz, { weekday: 'long', day: 'numeric', month: 'long' })
-  const shortDay = dayFormat(tz, { weekday: 'short', day: 'numeric', month: 'short' })
+  const longDay = dateFormat(tz, { weekday: 'long', day: 'numeric', month: 'long' })
+  const shortDay = dateFormat(tz, { weekday: 'short', day: 'numeric', month: 'short' })
 
   let lead = null
   if (first && last) {

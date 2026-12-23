@@ -1,5 +1,6 @@
 import { schedule, timeOf, zoneOf } from '../core/calculator'
 import { dayKey } from '../core/tz'
+import { dateFormat } from '../dates'
 import { formatNumber, locale, t, tf } from '../i18n'
 import { useNow, useStore } from '../store'
 import {
@@ -41,8 +42,8 @@ export function Tracker() {
   const days = streak(today, log)
   const todaySchedule = schedule(now, place, settings)
   const options = selectableStatuses(settings.school)
-  const weekday = new Intl.DateTimeFormat(locale(), { weekday: 'narrow', timeZone: 'UTC' })
-  const longDay = new Intl.DateTimeFormat(locale(), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' })
+  const weekday = dateFormat('UTC', { weekday: 'narrow' })
+  const longDay = dateFormat('UTC', { weekday: 'long', day: 'numeric', month: 'long' })
   const utcNoon = (key: string) => Date.parse(`${key}T12:00:00Z`)
   // Earlier days, and today's prayers once their time has begun.
   const editable = (key: string, kind: Obligatory) => {

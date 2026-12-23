@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { schedule, timeOf } from '../src/core/calculator'
 import { defaultSettings } from '../src/core/settings'
 import { daysBetween, fastingLabel, ramadanDays, timetable } from '../src/core/ramadan'
 import { dayKey, fromWallTime } from '../src/core/tz'
@@ -44,5 +45,22 @@ describe('Ramadan timetable', () => {
   it('counts whole days', () => {
     expect(daysBetween(at(2027, 2, 7, 23), at(2027, 2, 8, 1), 'America/Edmonton')).toBe(1)
     expect(daysBetween(at(2026, 12, 22), at(2027, 2, 8), 'America/Edmonton')).toBe(48)
+  })
+})
+
+describe('Umm al-Qura Isha', () => {
+  it('is 120 minutes after Maghrib in Ramadan, 90 otherwise', () => {
+    const makkah = { name: 'Makkah', latitude: 21.4225, longitude: 39.8262, timeZoneID: 'Asia/Riyadh' }
+    const s = { ...defaultSettings(), method: 'ummAlQura' as const }
+    const gap = (m: number, d: number, x = s) => {
+      const day = schedule(fromWallTime('Asia/Riyadh', 2027, m, d, 12), makkah, x)!
+      return (timeOf(day, 'isha')! - timeOf(day, 'maghrib')!) / 60
+    }
+    // 1 Ramadan 1448 is 8 Feb, 1 Shawwal 9 Mar 2027.
+    expect([gap(2, 7), gap(2, 8), gap(3, 8), gap(3, 9)]).toEqual([90, 120, 120, 90])
+    // A community a day behind the calendar begins and ends a day later.
+    const later = { ...s, hijriOffset: -1 }
+    expect([gap(2, 8, later), gap(2, 9, later), gap(3, 9, later), gap(3, 10, later)]).toEqual([90, 120, 120, 90])
+    expect(gap(2, 8, { ...s, method: 'qatar' as never })).toBe(90)
   })
 })
