@@ -29,9 +29,13 @@ describe('prayer tracker', () => {
     expect(completionRate([], log)).toBe(0)
   })
   it('imports missed prayers only once', () => {
-    const m = { prayers: {}, fasts: 0, importedMissedThrough: null, updatedAt: 0 }
+    const m = { prayers: {}, fasts: 0, importedMissedThrough: null, imported: [], updatedAt: 0 }
     expect(missedToImport('2026-12-21', log, m)).toEqual({ isha: 1 })
-    expect(missedToImport('2026-12-21', log, { ...m, importedMissedThrough: '2026-12-21' })).toEqual({})
+    const after = { ...m, importedMissedThrough: '2026-12-21', imported: ['2026-12-21.isha'] }
+    expect(missedToImport('2026-12-21', log, after)).toEqual({})
+    // One marked missed later, on a day already imported, is still offered.
+    const later = { ...log, '2026-12-19': { ...log['2026-12-19'], asr: { status: 'missed', updatedAt: 2 } } } as PrayerLog
+    expect(missedToImport('2026-12-21', later, after)).toEqual({ asr: 1 })
   })
   it('offers "no make-up owed" only for the Salafi school', () => {
     expect(selectableStatuses('salafi')).toContain('missedNotOwed')

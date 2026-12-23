@@ -215,7 +215,7 @@ export function Settings() {
       </Section>
 
       <Section title={t('Language')}>
-        <select value={language ?? ''} onChange={(e) => update({ language: (e.target as HTMLSelectElement).value || null })}>
+        <select aria-label={t('Language')} value={language ?? ''} onChange={(e) => update({ language: (e.target as HTMLSelectElement).value || null })}>
           <option value="">{t('Same as device')}</option>
           {LANGUAGES.map((code) => <option key={code} value={code}>{nativeName(code)}</option>)}
         </select>

@@ -43,7 +43,9 @@ export function Today() {
   const h = hijriDate(day, tz, settings.hijriOffset, maghrib)
   const arabicHijri = `${arabicDigits(h.day)} ${HIJRI_MONTHS_AR[h.month - 1] ?? ''} ${arabicDigits(h.year)} هـ`
   const list = s ? rows(s, settings) : []
-  const currentKind = m?.current.dayKey === s?.dayKey ? m?.current.kind : null
+  // Isha without a time of its own (Najaf) begins with Maghrib: that row stays current unless Isha is shown.
+  const kind = m?.current.dayKey === s?.dayKey ? m?.current.kind : null
+  const currentKind = kind === 'isha' && s?.ishaTime === null && !list.some((r) => r.prayer === 'isha') ? 'maghrib' : kind
   const next = m?.next
   // During Ramadan, the next Fajr is the end of suhoor and the next Maghrib is iftar.
   const fasting = next ? fastingLabel(next.kind, next.date, tz, settings.hijriOffset) : null
@@ -67,7 +69,9 @@ export function Today() {
 
       <div class={`pair${m && next ? '' : ' single'}`}>
         {m && next && (
-          <div class="card next" aria-live="polite">
+          <div class="card next">
+            {/* Read out when the next prayer changes, not with every second of the countdown. */}
+            <p class="visually-hidden" aria-live="polite">{`${alertName(next, settings)} ${tf('at %@', time(next.date, tz))}`}</p>
             <p class="label">{fasting ? tf('%@ · Ramadan', t(fasting)) : next.kind === 'sunrise' ? t('Fajr ends at sunrise') : t('Next prayer')}</p>
             <p class="next-name">
               <span class="serif">{alertName(next, settings)}</span>
@@ -82,7 +86,7 @@ export function Today() {
         {s ? (
           <ul class="card times">
             {list.map((r) => (
-              <li key={r.kind} class={`${r.prayer ? 'prayer' : 'extra'}${r.prayer && r.prayer === currentKind ? ' current' : ''}`}>
+              <li key={r.kind} aria-current={r.prayer && r.prayer === currentKind ? 'true' : undefined} class={`${r.prayer ? 'prayer' : 'extra'}${r.prayer && r.prayer === currentKind ? ' current' : ''}`}>
                 <Icon kind={r.kind} />
                 <span class="name">
                   <span class="title">{t(r.title)}</span>

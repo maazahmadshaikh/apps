@@ -219,6 +219,25 @@ export function shadowTime(ratio: number, latitude: number, longitude: number, n
   return (lo + hi) / 2
 }
 
+/**
+ * An angle-based Maghrib, checked against the sun itself. Where the sun only just reaches the angle, or only just
+ * misses it, the library's single correction step can land hours away, even after the next Fajr. Such a time is worked
+ * out again; when the sun never gets that low that night, Maghrib is at sunset, as the library falls back to elsewhere.
+ */
+function checkedMaghrib(maghrib: number, angle: number, sunset: number, noon: number, latitude: number, longitude: number): number {
+  const above = (t: number) => sunPosition(t, latitude, longitude).altitude + angle
+  let lo = sunset
+  let hi = noon + 12 * 3600
+  if (above(hi) > 0) return sunset
+  if (Math.abs(above(maghrib)) < 0.3 || above(lo) <= 0) return maghrib
+  while (hi - lo > 1) {
+    const mid = (lo + hi) / 2
+    if (above(mid) > 0) lo = mid
+    else hi = mid
+  }
+  return roundedMinute(hi)
+}
+
 // MARK: Exact schedule
 
 /** Times for the local day containing `t`, or null when the sun doesn't rise or set there that day. */
@@ -245,7 +264,10 @@ export function exactSchedule(t: number, location: SavedLocation, settings: Pray
   if (shia && maghribMinutes(settings) === null && params.maghribAngle !== null) {
     const unbounded = { ...params, ishaInterval: 20 * 60 }
     const u = lday.times(unbounded)
-    if (u) maghrib = u.maghrib
+    if (u && plain) {
+      const adjust = adjustment(settings, 'maghrib') * 60
+      maghrib = checkedMaghrib(u.maghrib - adjust, params.maghribAngle, plain.maghrib, plain.dhuhr, latitude, longitude) + adjust
+    }
   }
   const minutes = maghribMinutes(settings)
   if (minutes !== null && sunset !== null) {

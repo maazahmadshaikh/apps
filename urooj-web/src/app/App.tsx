@@ -10,6 +10,7 @@ import { Qibla } from './Qibla'
 import { Calendar } from './Calendar'
 import { BackLink, Guides } from './Guides'
 import { More } from './More'
+import { PlaceWatcher } from './PlaceWatcher'
 import { PlayerBar, Quran } from './Quran'
 import { Ramadan } from './Ramadan'
 import { Settings } from './Settings'
@@ -128,6 +129,7 @@ export function App() {
   return (
     <div class="shell">
       {state.alerts && <AlertWatcher />}
+      <PlaceWatcher />
       <nav class="sidebar" aria-label="Urooj">
         <div class="brand"><img src="./icons/icon-192.png" alt="" width="28" height="28" />Urooj</div>
         <div class="list">{MAIN.map(link)}</div>

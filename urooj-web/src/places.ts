@@ -1,5 +1,6 @@
 // Finding the place: the browser's location, or a search of an offline city list (GeoNames, CC BY 4.0). The list is
 // fetched from this site only when someone searches; no location ever leaves the device.
+import { distanceKm } from './core/settings'
 import type { Place } from './store'
 
 export interface City {
@@ -83,24 +84,42 @@ export function placeFromCity(c: City): Place {
   return { name: c.name, latitude: c.latitude, longitude: c.longitude, timeZoneID: c.timeZone, followsDevice: false }
 }
 
-/** The browser's location, in the device's time zone. */
-export function locate(): Promise<Place> {
+function position(): Promise<{ latitude: number; longitude: number }> {
   return new Promise((resolve, reject) => {
     if (!('geolocation' in navigator)) return reject(new Error('unavailable'))
     navigator.geolocation.getCurrentPosition(
-      async (pos) => {
-        const { latitude, longitude } = pos.coords
-        let name = ''
-        try {
-          const near = await nearestCity(latitude, longitude)
-          if (near) name = near.name
-        } catch {
-          // Name it later; the times don't need it.
-        }
-        resolve({ name, latitude, longitude, timeZoneID: deviceTimeZone(), followsDevice: true })
-      },
-      (err) => reject(err),
+      ({ coords: { latitude, longitude } }) => resolve({ latitude, longitude }),
+      reject,
       { enableHighAccuracy: false, maximumAge: 10 * 60_000, timeout: 20_000 },
     )
   })
+}
+
+/** The browser's location, in the device's time zone. */
+export async function locate(at = position()): Promise<Place> {
+  const { latitude, longitude } = await at
+  let name = ''
+  try {
+    name = (await nearestCity(latitude, longitude))?.name ?? ''
+  } catch {
+    // Name it later; the times don't need it.
+  }
+  return { name, latitude, longitude, timeZoneID: deviceTimeZone(), followsDevice: true }
+}
+
+/**
+ * Where the device is now, if `place` follows it and it has moved (over 2 km, or to another time zone); otherwise null.
+ * Never asks: it looks only when the browser already lets Urooj use the location.
+ */
+export async function movedPlace(place: Place): Promise<Place | null> {
+  if (!place.followsDevice) return null
+  try {
+    if ((await navigator.permissions.query({ name: 'geolocation' })).state !== 'granted') return null
+    const here = await position()
+    const near = distanceKm(place, here.latitude, here.longitude) < 2
+    if (near && place.name && place.timeZoneID === deviceTimeZone()) return null
+    return await locate(Promise.resolve(here))
+  } catch {
+    return null
+  }
 }

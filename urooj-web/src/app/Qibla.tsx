@@ -3,10 +3,18 @@ import { cardinal, qiblaBearing, qiblaDistanceKm } from '../core/calculator'
 import { formatNumber, t, tf } from '../i18n'
 import { useStore } from '../store'
 
-/** Compass heading from the device's orientation sensor, where it has one (phones, some tablets). */
+/** iPhone and iPad give the compass only after the person allows it, asked for from a tap. */
+const permission = () =>
+  (globalThis.DeviceOrientationEvent as unknown as { requestPermission?: () => Promise<string> } | undefined)?.requestPermission?.bind(DeviceOrientationEvent)
+
+/** How far the screen is turned from the way the device's sensors count (90 or 270 in landscape). */
+const turned = () => screen.orientation?.angle ?? (window as unknown as { orientation?: number }).orientation ?? 0
+
+/** Compass heading of the top of the screen, from the orientation sensor, where there is one (phones, some tablets). */
 function useHeading(): number | null {
-  const [heading, setHeading] = useState<number | null>(null)
+  const [heading, setReading] = useState<number | null>(null)
   useEffect(() => {
+    const setHeading = (sensor: number) => setReading((sensor + turned() + 360) % 360)
     const onAbsolute = (e: DeviceOrientationEvent) => {
       if (e.alpha !== null) setHeading((360 - e.alpha) % 360)
     }
@@ -26,6 +34,8 @@ function useHeading(): number | null {
 export function Qibla() {
   const { place, settings } = useStore()
   const heading = useHeading()
+  const [asked, setAsked] = useState(false)
+  const request = permission()
   if (!place) return null
   const bearing = qiblaBearing(place, settings.qiblaMethod)
   const km = qiblaDistanceKm(place)
@@ -57,7 +67,12 @@ export function Qibla() {
       <div class="card info">
       <p class="bearing">{tf('%.1f° from true north (%@)', bearing, t(cardinal(bearing)))}</p>
       <p class="muted">{tf('%@ km to Makkah', formatNumber(Math.round(km)))}</p>
-      {heading === null ? (
+      {heading === null && request && !asked ? (
+        <>
+          <p class="muted small">{t('Directions come from the compass; keep away from metal and magnets.')}</p>
+          <button type="button" onClick={() => void request().catch(() => {}).then(() => setAsked(true))}>{t('Start')}</button>
+        </>
+      ) : heading === null ? (
         <p class="muted small">{tf('This device has no compass. Face %lld° from north.', Math.round(bearing))}</p>
       ) : facing ? (
         <p class="ok">{t('You are facing the Qibla')}</p>
