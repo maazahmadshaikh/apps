@@ -1,4 +1,5 @@
 {
+ "Adds the prayers marked missed in your tracker, up to yesterday. Each one is only added once.": "نمازهایی را که تا دیروز در بخش پیگیری با عنوان «ازدست‌رفته» علامت زده‌اید، اضافه می‌کند. هر نماز فقط یک بار اضافه می‌شود.",
  "Daylight": "طول روز",
  "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.": "برای حرکت در طول روز، روی صفحهٔ مدرج بکشید. نقطه‌ها جای هر نماز را روی مسیر خورشید نشان می‌دهند؛ قله، اوج خورشید (عروج) است و ظهر درست پس از آن آغاز می‌شود.",
  "Fajr and Isha never cross the midpoint of the night": "صبح نه پیش از نیمه‌شب، عشا نه پس از آن",
@@ -6,6 +7,7 @@
  "Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.": "نشانگر را روی صفحهٔ مدرج حرکت دهید تا جای خورشید را در هر لحظه ببینید. قله، اوج خورشید (عروج) است؛ ظهر درست پس از آن آغاز می‌شود.",
  "Prayed late (qadaʾ)": "قضا خوانده شد",
  "Support": "پشتیبانی",
+ "Witr is listed for those who make it up; schools differ on whether it is required.": "نماز وتر برای کسانی در فهرست آمده است که قضای آن را به جا می‌آورند؛ مذاهب دربارهٔ واجب بودن قضای آن اختلاف نظر دارند.",
  "Zenith": "اوج خورشید",
  "%@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "‏%@. در عرض جغرافیایی بالاتر از 48°، شفق ممکن است در تابستان تمام شب باقی بماند؛ قاعدهٔ عرض‌های بالا وقت صبح و عشا را معقول نگه می‌دارد.",
  "%lld on time, %lld late, %lld missed": "‏%lld به‌موقع، %lld قضا خوانده‌شده، %lld ازدست‌رفته",
@@ -14,9 +16,13 @@
  "A reminder to read Sūrat al-Kahf today.": "یادآوری خواندن سورهٔ کهف امروز.",
  "Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.": "در عرض‌های جغرافیایی بالاتر از 48°، شفق ممکن است در تابستان تمام شب باقی بماند؛ قاعدهٔ عرض‌های بالا وقت صبح و عشا را معقول نگه می‌دارد.",
  "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.": "برای علامت‌گذاری نماز به‌عنوان خوانده‌شده روی دایره کلیک کنید، یا منوی آن را برای «به جماعت»، «قضا خوانده شد» یا «ازدست‌رفته» باز کنید. Mac سابقهٔ خودش را نگه می‌دارد؛ همگام‌سازی با iPhone به iCloud نیاز دارد که همراه عضویت پولی توسعه‌دهنده ارائه می‌شود.",
+ "Counts the prayers marked as missed in your tracker, up to yesterday. Each is added once.": "نمازهایی را که تا دیروز در بخش پیگیری با عنوان «ازدست‌رفته» علامت زده‌اید، می‌شمارد. هر نماز یک بار اضافه می‌شود.",
  "Fajr began at %1$@. Sunrise is at %2$@.": "وقت صبح ساعت %1$@ آغاز شد. طلوع آفتاب ساعت %2$@ است.",
+ "Fajr sound": "صدای اعلان نماز صبح",
  "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.": "در اردو، urooj (عروج) یعنی اوج خورشید، بالاترین نقطهٔ آن در طول روز. ظهر با زوال آغاز می‌شود، یعنی هنگامی که خورشید از آن اوج می‌گذرد؛ از این رو «عروج و زوال» نام لحظه‌ای است که وقت یک نماز را تعیین می‌کند. این واژه به معنای صعود نیز هست و با معراج هم‌ریشه است؛ همان سفر شبانه‌ای که نمازهای پنج‌گانه در آن واجب شد.",
+ "Jumuʿah and Asr": "نماز جمعه و عصر",
  "Late": "قضا خوانده شد",
+ "Marked %@ as prayed. May Allah accept it.": "نماز %@ به‌عنوان «خوانده‌شده» علامت‌گذاری شد. خداوند بپذیرد.",
  "Najaf, Leva or Tehran methods, Maghrib after the redness, midnight and Imsak": "روش‌های نجف، لوا یا تهران، مغرب پس از زوال سرخی مشرق، نیمه‌شب و امساک",
  "No make-up": "قضا ندارد",
  "Prayed together": "جمع خوانده شد",
@@ -24,5 +30,6 @@
  "Sistani's US office (I.M.A.M.) says those who wish may delay Fajr by about 15 minutes as a precaution.": "دفتر سیستانی در آمریکا (I.M.A.M.) می‌گوید کسانی که بخواهند می‌توانند از روی احتیاط، نماز صبح را حدود 15 دقیقه به تأخیر بیندازند.",
  "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.": "برای علامت‌گذاری نماز روی یک دایره ضربه بزنید؛ برای «به جماعت»، «قضا خوانده شد» یا «ازدست‌رفته» انگشت را نگه دارید. پیگیری نماز با Apple Watch همگام می‌شود.",
  "To make up": "باید قضا شود",
- "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.": "‏Urooj (عروج) یعنی اوج خورشید، بالاترین نقطهٔ آن در طول روز. ظهر با زوال آغاز می‌شود، یعنی هنگامی که خورشید از آن اوج می‌گذرد؛ از این رو «عروج و زوال» نام لحظه‌ای است که وقت یک نماز را تعیین می‌کند. این واژه به معنای صعود نیز هست و با معراج هم‌ریشه است؛ همان سفر شبانه‌ای که نمازهای پنج‌گانه در آن واجب شد."
+ "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.": "‏Urooj (عروج) یعنی اوج خورشید، بالاترین نقطهٔ آن در طول روز. ظهر با زوال آغاز می‌شود، یعنی هنگامی که خورشید از آن اوج می‌گذرد؛ از این رو «عروج و زوال» نام لحظه‌ای است که وقت یک نماز را تعیین می‌کند. این واژه به معنای صعود نیز هست و با معراج هم‌ریشه است؛ همان سفر شبانه‌ای که نمازهای پنج‌گانه در آن واجب شد.",
+ "Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).": "با استفاده از موقعیت فعلی خورشید و زاویهٔ شفقِ %@ درجه‌ایِ روش انتخابی شما محاسبه می‌شود. اوقات امروز بر اساس قاعدهٔ انتخابی شما برای عرض‌های جغرافیایی بالا (%@) محاسبه شده‌اند."
 }
