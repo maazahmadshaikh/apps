@@ -21,7 +21,8 @@ export function dueTimes(after: number, now: number, place: Place, settings: Pra
   const tz = zoneOf(place)
   const from = Math.max(after, now - LATE_LIMIT)
   return schedules(addingDays(now, -1, tz), 2, place, settings)
-    .flatMap((s) => s.times)
+    // With a method that has no Isha time of its own (Najaf), Isha stands at Maghrib: one alert, not two.
+    .flatMap((s) => s.times.filter((e) => e.kind !== 'isha' || s.ishaTime !== null))
     .filter((e) => OBLIGATORY.includes(e.kind) && e.date > from && e.date <= now)
     .sort((a, b) => a.date - b.date)
 }
@@ -40,12 +41,16 @@ export function alertText(p: PrayerTime, place: Place, settings: PrayerSettings)
 
 export const notificationsSupported = () => typeof Notification !== 'undefined'
 
+/** A prayer time that moves by more than this after its alert (a change of school or method) gets another alert. */
+const MOVED = 10 * 60
+
 /** One tab rings for a prayer: the first to claim it in localStorage. */
 function claim(p: PrayerTime): boolean {
   const key = `urooj.web.alerted.${p.dayKey}.${p.kind}`
   try {
-    if (localStorage.getItem(key)) return false
-    localStorage.setItem(key, '1')
+    const claimed = localStorage.getItem(key)
+    if (claimed && !(Number(claimed) > 1 && Math.abs(p.date - Number(claimed)) > MOVED)) return false
+    localStorage.setItem(key, String(p.date))
     // Forget claims more than three days old.
     const prefix = 'urooj.web.alerted.'
     for (let i = localStorage.length - 1; i >= 0; i--) {

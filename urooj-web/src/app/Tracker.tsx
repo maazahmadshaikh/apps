@@ -4,7 +4,7 @@ import { formatNumber, locale, t, tf } from '../i18n'
 import { useNow, useStore } from '../store'
 import {
   addDays, completionRate, countStatus, dayKeys, effectiveStatus, importMissed, MAKE_UP_PRAYERS, makeUpCount, type MakeUpPrayer,
-  missedToImportCount, type Obligatory, OBLIGATORY, type PrayerStatus, selectableStatuses, setMakeUp, setStatus, STATUS_TITLES,
+  missedToImportCount, type Obligatory, OBLIGATORY, type PrayerStatus, selectableStatuses, changeMakeUp, setStatus, STATUS_TITLES,
   streak, totalMakeUpPrayers, useTracker,
 } from '../tracker'
 
@@ -139,15 +139,15 @@ function MakeUp({ today, total, fasts, missed }: { today: string; total: number;
   const row = (title: string, target: MakeUpPrayer | 'fasts', count: number) => (
     <li key={target} class="counter">
       <span>{title}</span>
-      <button type="button" class="round" aria-label={`${t('Remove one')}: ${title}`} disabled={count === 0} onClick={() => setMakeUp(target, count - 1)}>−</button>
+      <button type="button" class="round" aria-label={`${t('Remove one')}: ${title}`} disabled={count === 0} onClick={() => changeMakeUp(target, (c) => c - 1)}>−</button>
       <input type="text" inputMode="numeric" aria-label={`${title}: ${t('Type a number')}`} value={formatNumber(count)}
         onChange={(e) => {
           const el = e.target as HTMLInputElement
           const n = parseDigits(el.value)
           if (n === null) el.value = formatNumber(count)
-          else setMakeUp(target, n)
+          else changeMakeUp(target, () => n)
         }} />
-      <button type="button" class="round" aria-label={`${t('Add one')}: ${title}`} onClick={() => setMakeUp(target, count + 1)}>+</button>
+      <button type="button" class="round" aria-label={`${t('Add one')}: ${title}`} onClick={() => changeMakeUp(target, (c) => c + 1)}>+</button>
     </li>
   )
   return (

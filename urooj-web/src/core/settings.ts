@@ -117,6 +117,38 @@ export function defaultSettings(): PrayerSettings {
   }
 }
 
+/** Saved settings with every missing, unknown or damaged field replaced by its default. */
+export function cleanSettings(saved: unknown): PrayerSettings {
+  const object = (v: unknown) => (typeof v === 'object' && v !== null ? (v as Record<string, unknown>) : {})
+  const isNumber = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v)
+  const s = object(saved)
+  const out = defaultSettings()
+  const any = out as unknown as Record<string, unknown>
+  for (const [key, base] of Object.entries(out)) {
+    if (typeof base === 'boolean' && typeof s[key] === 'boolean') any[key] = s[key]
+    if (typeof base === 'number' && isNumber(s[key])) any[key] = s[key]
+  }
+  const choices: [string, readonly string[]][] = [
+    ['method', CALCULATION_METHODS],
+    ['asrMethod', ['standard', 'hanafi']],
+    ['highLatitude', HIGH_LATITUDE_OPTIONS],
+    ['tradition', ['sunni', 'shia']],
+    ['school', ['unspecified', 'hanafi', 'maliki', 'shafii', 'hanbali', 'salafi', 'jafari']],
+    ['qiblaMethod', ['greatCircle', 'rhumbLine']],
+    ['polarRule', ['nearestPlace', 'nearestDay', 'none']],
+  ]
+  for (const [key, values] of choices) if (values.includes(s[key] as string)) any[key] = s[key]
+  const adjustments = object(s.adjustments)
+  for (const k of PRAYER_KINDS) if (isNumber(adjustments[k])) out.adjustments[k] = adjustments[k]
+  const rule = object(s.maghribRule)
+  if (rule.rule === 'minutesAfterSunset' && isNumber(rule.minutes)) out.maghribRule = { rule: 'minutesAfterSunset', minutes: rule.minutes }
+  const c = object(s.customMethod)
+  if (isNumber(c.fajrAngle)) out.customMethod.fajrAngle = c.fajrAngle
+  if (isNumber(c.ishaAngle)) out.customMethod.ishaAngle = c.ishaAngle
+  for (const k of ['ishaMinutes', 'maghribAngle', 'maghribMinutes'] as const) if (isNumber(c[k])) out.customMethod[k] = c[k]
+  return out
+}
+
 export const clampInt = (v: number, lo: number, hi: number) => Math.min(Math.max(v, lo), hi)
 export const clampDouble = (v: number, [lo, hi]: readonly [number, number]) => (Number.isNaN(v) ? lo : Math.min(Math.max(v, lo), hi))
 

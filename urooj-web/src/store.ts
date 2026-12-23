@@ -1,6 +1,7 @@
 // Everything Urooj remembers, kept in this browser only (localStorage). Nothing is sent anywhere.
 import { useEffect, useState } from 'preact/hooks'
-import { defaultSettings, type PrayerSettings, type SavedLocation } from './core/settings'
+import { cleanSettings, type PrayerSettings, type SavedLocation } from './core/settings'
+import { fields, Stored } from './stored'
 
 export interface Place extends SavedLocation {
   /** Times follow the device's location and time zone (set from "Use my location"). */
@@ -24,37 +25,39 @@ export interface State {
 
 const KEY = 'urooj.web.v1'
 
-function load(): State {
-  const base: State = { settings: defaultSettings(), place: null, language: null, onboarded: false, alerts: false, alertSound: true, guidesOther: false }
-  try {
-    const raw = localStorage.getItem(KEY)
-    if (!raw) return base
-    const saved = JSON.parse(raw)
-    // Tolerant, like the apps: unknown or missing fields fall back to defaults.
-    return {
-      ...base,
-      ...saved,
-      settings: { ...base.settings, ...saved.settings, customMethod: { ...base.settings.customMethod, ...saved.settings?.customMethod } },
-    }
-  } catch {
-    return base
+function cleanPlace(v: unknown): Place | null {
+  const p = fields(v)
+  const { latitude, longitude } = p
+  if (typeof latitude !== 'number' || typeof longitude !== 'number' || !(Math.abs(latitude) <= 90) || !(Math.abs(longitude) <= 180)) return null
+  return {
+    name: typeof p.name === 'string' ? p.name : '',
+    latitude, longitude,
+    timeZoneID: typeof p.timeZoneID === 'string' ? p.timeZoneID : '',
+    followsDevice: p.followsDevice === true,
   }
 }
 
-let state = load()
-const listeners = new Set<() => void>()
+/** Tolerant, like the apps: missing, unknown or damaged fields fall back to the defaults, and the rest is kept. */
+export function parseState(saved: unknown): State {
+  const s = fields(saved)
+  const on = (key: string, base: boolean) => (typeof s[key] === 'boolean' ? (s[key] as boolean) : base)
+  return {
+    settings: cleanSettings(s.settings),
+    place: cleanPlace(s.place),
+    language: typeof s.language === 'string' ? s.language : null,
+    onboarded: on('onboarded', false),
+    alerts: on('alerts', false),
+    alertSound: on('alertSound', true),
+    guidesOther: on('guidesOther', false),
+  }
+}
 
-export const getState = () => state
+const store = new Stored<State>(KEY, parseState)
+
+export const getState = () => store.value
 
 export function update(change: Partial<State> | ((s: State) => Partial<State>)) {
-  const patch = typeof change === 'function' ? change(state) : change
-  state = { ...state, ...patch }
-  try {
-    localStorage.setItem(KEY, JSON.stringify(state))
-  } catch {
-    // Private windows can refuse storage; the app still works for this visit.
-  }
-  listeners.forEach((l) => l())
+  store.update((s) => ({ ...s, ...(typeof change === 'function' ? change(s) : change) }))
 }
 
 export function updateSettings(change: Partial<PrayerSettings> | ((s: PrayerSettings) => PrayerSettings)) {
@@ -63,12 +66,8 @@ export function updateSettings(change: Partial<PrayerSettings> | ((s: PrayerSett
 
 export function useStore(): State {
   const [, setTick] = useState(0)
-  useEffect(() => {
-    const l = () => setTick((n) => n + 1)
-    listeners.add(l)
-    return () => void listeners.delete(l)
-  }, [])
-  return state
+  useEffect(() => store.subscribe(() => setTick((n) => n + 1)), [])
+  return store.value
 }
 
 /** Re-renders every `ms` milliseconds (the clock, countdowns). */

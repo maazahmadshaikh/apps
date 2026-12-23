@@ -21,7 +21,8 @@ const EVENT_COLOR: Record<EventKind, string> = {
 
 const monthName = (h: HijriDate) => t(HIJRI_MONTHS[h.month - 1] ?? '')
 const year = (n: number) => new Intl.NumberFormat(locale(), { useGrouping: false }).format(n)
-const fmt = (tz: string, options: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(locale(), { timeZone: tz, ...options })
+/** The grid is a Gregorian month, so its dates are too, also in languages whose own calendar is another (Persian, Pashto). */
+const fmt = (tz: string, options: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(locale(), { calendar: 'gregory', timeZone: tz, ...options })
 
 /** First day of the week for the browser's region, 1 = Monday … 7 = Sunday (as Calendar.current.firstWeekday). */
 function firstWeekday(): number {

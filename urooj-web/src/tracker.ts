@@ -2,6 +2,7 @@
 // kept in this browser only (localStorage). Nothing is sent anywhere.
 import { useEffect, useState } from 'preact/hooks'
 import type { PrayerKind, School } from './core/settings'
+import { fields, Stored } from './stored'
 
 export type PrayerStatus = 'none' | 'onTime' | 'congregation' | 'late' | 'missed' | 'excused' | 'missedNotOwed'
 export type Obligatory = Exclude<PrayerKind, 'sunrise'>
@@ -45,6 +46,8 @@ export interface MakeUpLog {
   fasts: number
   /** Missed prayers from the tracker have been added up to and including this day. */
   importedMissedThrough: string | null
+  /** The missed prayers already added, as "2026-12-19.asr", so one marked missed after an import can still be added. */
+  imported: string[]
   updatedAt: number
 }
 
@@ -56,67 +59,54 @@ const LOG_KEY = 'urooj.web.prayers'
 const MAKE_UP_KEY = 'urooj.web.makeup'
 const DAY = /^\d{4}-\d{2}-\d{2}$/
 
-function loadLog(): PrayerLog {
-  try {
-    const saved = JSON.parse(localStorage.getItem(LOG_KEY) ?? '{}') ?? {}
-    const out: PrayerLog = {}
-    for (const [day, entries] of Object.entries(saved)) {
-      if (!DAY.test(day) || typeof entries !== 'object' || !entries) continue
-      for (const kind of OBLIGATORY) {
-        const e = (entries as Record<string, Partial<Entry>>)[kind]
-        // Unknown values (from a newer version) read as not logged, as in the apps.
-        if (e && STATUSES.includes(e.status as PrayerStatus)) (out[day] ??= {})[kind] = { status: e.status as PrayerStatus, updatedAt: Number(e.updatedAt) || 0 }
-      }
+function parseLog(saved: unknown): PrayerLog {
+  const out: PrayerLog = {}
+  for (const [day, entries] of Object.entries(fields(saved))) {
+    if (!DAY.test(day)) continue
+    for (const kind of OBLIGATORY) {
+      const e = fields(fields(entries)[kind])
+      // Unknown values (from a newer version) read as not logged, as in the apps.
+      if (STATUSES.includes(e.status as PrayerStatus)) (out[day] ??= {})[kind] = { status: e.status as PrayerStatus, updatedAt: Number(e.updatedAt) || 0 }
     }
-    return out
-  } catch {
-    return {}
   }
+  return out
 }
 
-function loadMakeUp(): MakeUpLog {
-  try {
-    const s = JSON.parse(localStorage.getItem(MAKE_UP_KEY) ?? '{}') ?? {}
-    const prayers: MakeUpLog['prayers'] = {}
-    for (const p of MAKE_UP_PRAYERS) {
-      const n = clampCount(s.prayers?.[p])
-      if (n > 0) prayers[p] = n
-    }
-    return { prayers, fasts: clampCount(s.fasts), importedMissedThrough: DAY.test(s.importedMissedThrough) ? s.importedMissedThrough : null, updatedAt: Number(s.updatedAt) || 0 }
-  } catch {
-    return { prayers: {}, fasts: 0, importedMissedThrough: null, updatedAt: 0 }
+const logStore = new Stored<PrayerLog>(LOG_KEY, parseLog)
+
+function parseMakeUp(saved: unknown): MakeUpLog {
+  const s = fields(saved)
+  const prayers: MakeUpLog['prayers'] = {}
+  for (const p of MAKE_UP_PRAYERS) {
+    const n = clampCount(fields(s.prayers)[p] as number)
+    if (n > 0) prayers[p] = n
   }
+  const through = typeof s.importedMissedThrough === 'string' && DAY.test(s.importedMissedThrough) ? s.importedMissedThrough : null
+  const updatedAt = Number(s.updatedAt) || 0
+  // Counts saved before `imported` was kept: what was already marked missed when they were last changed has been added.
+  const imported = Array.isArray(s.imported)
+    ? s.imported.filter((x): x is string => typeof x === 'string')
+    : through === null ? [] : missedPrayers(through, logStore.value).filter((x) => x.updatedAt <= updatedAt).map((x) => x.id)
+  return { prayers, fasts: clampCount(s.fasts as number), importedMissedThrough: through, imported, updatedAt }
 }
 
-let log = loadLog()
-let makeUp = loadMakeUp()
-const listeners = new Set<() => void>()
+const makeUpStore = new Stored<MakeUpLog>(MAKE_UP_KEY, parseMakeUp)
 
-function save(key: string, value: unknown) {
-  try {
-    localStorage.setItem(key, JSON.stringify(value))
-  } catch {
-    // Private windows can refuse storage; the change still shows for this visit.
-  }
-  listeners.forEach((f) => f())
-}
-
-export const status = (day: string, kind: Obligatory, l: PrayerLog = log): PrayerStatus => l[day]?.[kind]?.status ?? 'none'
+export const status = (day: string, kind: Obligatory, l: PrayerLog = logStore.value): PrayerStatus => l[day]?.[kind]?.status ?? 'none'
 
 /** The stored status if one is logged; otherwise `excused` on an excused day (none are kept on the web yet). */
-export function effectiveStatus(day: string, kind: Obligatory, l: PrayerLog = log, excused: (day: string) => boolean = () => false): PrayerStatus {
+export function effectiveStatus(day: string, kind: Obligatory, l: PrayerLog = logStore.value, excused: (day: string) => boolean = () => false): PrayerStatus {
   const stored = status(day, kind, l)
   if (stored !== 'none') return stored
   return excused(day) ? 'excused' : 'none'
 }
 
 export function setStatus(s: PrayerStatus, day: string, kind: Obligatory) {
-  log = { ...log, [day]: { ...log[day], [kind]: { status: s, updatedAt: Date.now() / 1000 } } }
-  save(LOG_KEY, log)
+  logStore.update((log) => ({ ...log, [day]: { ...log[day], [kind]: { status: s, updatedAt: Date.now() / 1000 } } }))
 }
 
 /** True when every obligatory prayer of the day is prayed or excused. */
-export const isComplete = (day: string, l: PrayerLog = log) =>
+export const isComplete = (day: string, l: PrayerLog = logStore.value) =>
   OBLIGATORY.every((k) => {
     const s = effectiveStatus(day, k, l)
     return countsAsPrayed(s) || s === 'excused'
@@ -135,7 +125,7 @@ export const dayKeys = (today: string, count: number) => Array.from({ length: co
  * Consecutive complete days ending today (or yesterday, if today is not complete yet). Excused days count as
  * complete, so the streak carries on through them.
  */
-export function streak(today: string, l: PrayerLog = log): number {
+export function streak(today: string, l: PrayerLog = logStore.value): number {
   let day = isComplete(today, l) ? today : addDays(today, -1)
   let count = 0
   while (isComplete(day, l)) {
@@ -146,7 +136,7 @@ export function streak(today: string, l: PrayerLog = log): number {
 }
 
 /** Share of prayers logged as prayed over the given days, 0…1, leaving out excused ones; 0 when nothing is left. */
-export function completionRate(days: string[], l: PrayerLog = log, kinds: Obligatory[] = OBLIGATORY): number {
+export function completionRate(days: string[], l: PrayerLog = logStore.value, kinds: Obligatory[] = OBLIGATORY): number {
   let prayed = 0
   let counted = 0
   for (const day of days) {
@@ -161,50 +151,65 @@ export function completionRate(days: string[], l: PrayerLog = log, kinds: Obliga
 }
 
 /** Number of obligatory prayers with this (effective) status over the given days. */
-export const countStatus = (s: PrayerStatus, days: string[], l: PrayerLog = log) =>
+export const countStatus = (s: PrayerStatus, days: string[], l: PrayerLog = logStore.value) =>
   days.reduce((n, day) => n + OBLIGATORY.filter((k) => effectiveStatus(day, k, l) === s).length, 0)
 
 // MARK: Make-up prayers
 
-export const makeUpCount = (p: MakeUpPrayer, m: MakeUpLog = makeUp) => m.prayers[p] ?? 0
-export const totalMakeUpPrayers = (m: MakeUpLog = makeUp) => MAKE_UP_PRAYERS.reduce((n, p) => n + makeUpCount(p, m), 0)
+export const makeUpCount = (p: MakeUpPrayer, m: MakeUpLog = makeUpStore.value) => m.prayers[p] ?? 0
+export const totalMakeUpPrayers = (m: MakeUpLog = makeUpStore.value) => MAKE_UP_PRAYERS.reduce((n, p) => n + makeUpCount(p, m), 0)
 
-export function setMakeUp(target: MakeUpPrayer | 'fasts', value: number) {
-  const n = clampCount(value)
-  makeUp = target === 'fasts'
-    ? { ...makeUp, fasts: n, updatedAt: Date.now() / 1000 }
-    : { ...makeUp, prayers: { ...makeUp.prayers, [target]: n || undefined }, updatedAt: Date.now() / 1000 }
-  save(MAKE_UP_KEY, makeUp)
+/** Changes one count from what it is now, so two open tabs add up instead of one undoing the other. */
+export function changeMakeUp(target: MakeUpPrayer | 'fasts', change: (count: number) => number) {
+  makeUpStore.update((m) => {
+    const n = clampCount(change(target === 'fasts' ? m.fasts : makeUpCount(target, m)))
+    return target === 'fasts'
+      ? { ...m, fasts: n, updatedAt: Date.now() / 1000 }
+      : { ...m, prayers: { ...m.prayers, [target]: n || undefined }, updatedAt: Date.now() / 1000 }
+  })
 }
 
-/** Prayers marked missed (not "no make-up owed") after the last import, up to and including `through`. */
-export function missedToImport(through: string, l: PrayerLog = log, m: MakeUpLog = makeUp): Partial<Record<MakeUpPrayer, number>> {
-  const out: Partial<Record<MakeUpPrayer, number>> = {}
+/** Prayers marked missed (not "no make-up owed") up to and including `through`. */
+function missedPrayers(through: string, l: PrayerLog) {
+  const out: { id: string; kind: Obligatory; updatedAt: number }[] = []
   for (const day of Object.keys(l)) {
-    if (day > through || (m.importedMissedThrough !== null && day <= m.importedMissedThrough)) continue
-    for (const k of OBLIGATORY) if (effectiveStatus(day, k, l) === 'missed') out[k] = (out[k] ?? 0) + 1
+    if (day > through) continue
+    for (const kind of OBLIGATORY) {
+      const entry = l[day]?.[kind]
+      if (entry?.status === 'missed') out.push({ id: `${day}.${kind}`, kind, updatedAt: entry.updatedAt })
+    }
   }
   return out
 }
 
-export const missedToImportCount = (through: string, l: PrayerLog = log, m: MakeUpLog = makeUp) =>
+/** The missed prayers up to `through` that haven't been added to the make-up counts yet, by prayer. */
+export function missedToImport(through: string, l: PrayerLog = logStore.value, m: MakeUpLog = makeUpStore.value): Partial<Record<MakeUpPrayer, number>> {
+  const done = new Set(m.imported)
+  const out: Partial<Record<MakeUpPrayer, number>> = {}
+  for (const { id, kind } of missedPrayers(through, l)) if (!done.has(id)) out[kind] = (out[kind] ?? 0) + 1
+  return out
+}
+
+export const missedToImportCount = (through: string, l: PrayerLog = logStore.value, m: MakeUpLog = makeUpStore.value) =>
   Object.values(missedToImport(through, l, m)).reduce((a, b) => a + (b ?? 0), 0)
 
 /**
- * Adds the tracker's missed prayers after the last import up to `through` and moves the marker there, so nothing is
+ * Adds the tracker's missed prayers up to `through` that weren't added before, and remembers them, so nothing is
  * counted twice. Pass yesterday's key so today's prayers can still change.
  */
 export function importMissed(through: string): number {
-  if (makeUp.importedMissedThrough !== null && through <= makeUp.importedMissedThrough) return 0
-  const found = missedToImport(through)
-  const prayers = { ...makeUp.prayers }
+  logStore.refresh()
   let added = 0
-  for (const [p, n] of Object.entries(found) as [MakeUpPrayer, number][]) {
-    prayers[p] = clampCount((prayers[p] ?? 0) + n)
-    added += n
-  }
-  makeUp = { ...makeUp, prayers, importedMissedThrough: through, updatedAt: Date.now() / 1000 }
-  save(MAKE_UP_KEY, makeUp)
+  makeUpStore.update((m) => {
+    const prayers = { ...m.prayers }
+    for (const [p, n] of Object.entries(missedToImport(through, logStore.value, m)) as [MakeUpPrayer, number][]) {
+      prayers[p] = clampCount((prayers[p] ?? 0) + n)
+      added += n
+    }
+    const imported = [...new Set([...m.imported, ...missedPrayers(through, logStore.value).map((x) => x.id)])]
+    const last = m.importedMissedThrough !== null && m.importedMissedThrough > through ? m.importedMissedThrough : through
+    return { ...m, prayers, imported, importedMissedThrough: last, updatedAt: Date.now() / 1000 }
+  })
   return added
 }
 
@@ -213,18 +218,8 @@ export function useTracker(): { log: PrayerLog; makeUp: MakeUpLog } {
   const [, setTick] = useState(0)
   useEffect(() => {
     const f = () => setTick((n) => n + 1)
-    listeners.add(f)
-    const onStorage = (e: StorageEvent) => {
-      if (e.key === LOG_KEY) log = loadLog()
-      else if (e.key === MAKE_UP_KEY) makeUp = loadMakeUp()
-      else return
-      f()
-    }
-    addEventListener('storage', onStorage)
-    return () => {
-      listeners.delete(f)
-      removeEventListener('storage', onStorage)
-    }
+    const stop = [logStore.subscribe(f), makeUpStore.subscribe(f)]
+    return () => stop.forEach((s) => s())
   }, [])
-  return { log, makeUp }
+  return { log: logStore.value, makeUp: makeUpStore.value }
 }

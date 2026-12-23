@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { alertText, dueTimes, LATE_LIMIT } from '../src/alerts'
 import { schedule } from '../src/core/calculator'
-import { defaultSettings } from '../src/core/settings'
+import { chooseTradition, defaultSettings } from '../src/core/settings'
 import type { Place } from '../src/store'
 
 const edmonton: Place = { name: 'Edmonton', latitude: 53.5461, longitude: -113.4938, timeZoneID: 'America/Edmonton', followsDevice: false }
@@ -24,6 +24,11 @@ describe('alerts', () => {
     const asr = at('asr')
     expect(dueTimes(asr - 3600, asr + LATE_LIMIT + 1, edmonton, settings)).toEqual([])
     expect(dueTimes(asr - 3600, asr + LATE_LIMIT - 1, edmonton, settings).map((p) => p.kind)).toEqual(['asr'])
+  })
+  it('rings once at Maghrib where Isha has no time of its own (Najaf)', () => {
+    const najaf = chooseTradition(settings, 'shia')
+    const maghrib = schedule(friday, edmonton, najaf)!.times.find((x) => x.kind === 'maghrib')!.date
+    expect(dueTimes(maghrib - 5, maghrib + 1, edmonton, najaf).map((p) => p.kind)).toEqual(['maghrib'])
   })
   it("words alerts as the apps do, with Jumu'ah on Fridays", () => {
     const dhuhr = day.times.find((x) => x.kind === 'dhuhr')!
