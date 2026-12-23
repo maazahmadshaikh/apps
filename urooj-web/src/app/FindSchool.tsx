@@ -19,7 +19,7 @@ export function FindSchool({ onChoose, onSeeAll, onSkip }: { onChoose: (school: 
   if (question) {
     return (
       <div class="finder">
-        {index === 0 && <p class="muted small">{t('Think of the people you learnt to pray from. If you have seen different ways or cannot remember, choose “Not sure”.')}</p>}
+        {index === 0 && <p class="muted small">{t("Think of the people you learnt to pray from. If they prayed in different ways or you can't remember, choose “Not sure”.")}</p>}
         <p class="muted small count" dir="ltr">{index + 1} / {FINDER_QUESTIONS.length}</p>
         <h2 ref={heading} tabIndex={-1}>{t(question.title)}</h2>
         <div class="stack">
@@ -31,7 +31,7 @@ export function FindSchool({ onChoose, onSeeAll, onSkip }: { onChoose: (school: 
           ))}
         </div>
         {previous}
-        <p class="muted small">{t('Your answers stay on this device and are not saved.')}</p>
+        <p class="muted small">{t('Your answers never leave this device and are not saved.')}</p>
       </div>
     )
   }
@@ -44,7 +44,7 @@ export function FindSchool({ onChoose, onSeeAll, onSkip }: { onChoose: (school: 
         {found.map((s) => <button key={s} type="button" class="big primary" onClick={() => onChoose(s)}>{t(SCHOOL_TITLES[s])}</button>)}
       </div>
       <p>{t(found.length
-        ? 'Muslims of other schools may pray this way too, so take this only as a suggestion. An imam or teacher you trust can confirm it.'
+        ? 'Muslims of other schools may pray this way too. This is only a suggestion, and an imam or teacher you trust can help you check.'
         : 'Your answers do not point to one school, and that is common. You can continue without choosing, or ask an imam or teacher you trust.')}</p>
       {found.includes('hanafi') && <AsrTimes />}
       {found.length > 0 && <p class="muted small">{t("The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.")}</p>}
