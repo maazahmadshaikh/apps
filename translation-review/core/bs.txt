@@ -326,7 +326,7 @@
 [622] Fajr ends
   = Kraj sabaha
 [623] Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.
-  = Sabah završava izlaskom sunca. Podne završava kada nastupi ikindija, ikindija s akšamom, a jacija na polovini noći (kod sunnija) ili kako je određeno vašom tradicijom.
+  = Sabah završava izlaskom sunca. Podne završava kada nastupi ikindija, ikindija s akšamom, a jacija na polovini noći (kod sunija) ili kako je određeno vašom tradicijom.
 [624] Fajr sound
   = Zvuk za sabah
 [625] Fajr time has ended.
@@ -394,7 +394,7 @@
 [743] Maghrib and Isha
   = Akšam i jacija
 [746] Many prayer apps pay for themselves with ads or by collecting data. Urooj has neither: it is free, needs no account, and keeps your prayer times and tracker on your device. It serves Sunni and Shia Muslims, is available in 32 languages, and its guides cite their sources. Supporters keep it going.
-  = Mnoge aplikacije za namaz isplate se reklamama ili prikupljanjem podataka. Urooj nema ni jedno ni drugo: besplatan je, ne traži račun i čuva vaša namaska vremena i podatke praćenja na vašem uređaju. Namijenjen je muslimanima sunnijama i šiijama, dostupan je na 32 jezika, a njegovi vodiči navode svoje izvore. Održavaju ga podržavaoci.
+  = Mnoge aplikacije za namaz isplate se reklamama ili prikupljanjem podataka. Urooj nema ni jedno ni drugo: besplatan je, ne traži račun i čuva vaša namaska vremena i podatke praćenja na vašem uređaju. Namijenjen je muslimanima sunijama i šiijama, dostupan je na 32 jezika, a njegovi vodiči navode svoje izvore. Održavaju ga podržavaoci.
 [755] Marked %@ as prayed. May Allah accept it.
   = Označeno kao klanjano: %@. Neka Allah primi.
 [763] May Allah reward you with good

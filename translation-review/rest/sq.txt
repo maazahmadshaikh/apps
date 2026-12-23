@@ -1434,7 +1434,7 @@
 [949] Sky
   = Qielli
 [950] Sky, Minimal and Calligraphic designs for the widgets.
-  = Dizajnet Qielli, Minimaliste dhe Kaligrafik për widget-et.
+  = Dizajnet Qielli, Minimalist dhe Kaligrafik për widget-et.
 [951] Smaller Arabic text
   = Zvogëlo tekstin arab
 [952] Snooze 5 min
@@ -1656,7 +1656,7 @@
 [1091] Tomorrow, %@
   = Nesër, %@
 [1093] Tonight's moon and how much of it is lit.
-  = Hëna e sonte dhe sa prej saj është e ndriçuar.
+  = Hëna e sontme dhe sa prej saj është e ndriçuar.
 [1094] Top: adhan · bottom: iqamah.
   = Lart: ezani · poshtë: ikameti.
 [1095] Total

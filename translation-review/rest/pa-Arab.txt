@@ -239,7 +239,7 @@
 [177] Maliki
   = مالکی
 [178] Mark %@ as prayed
-  = ‏%@ پڑھی ہوئی نشان لاؤ
+  = ‏%@ پڑھی ہوئی دا نشان لاؤ
 [179] Martyrdom of Fāṭima al-Zahrāʾ
   = حضرت فاطمہ زہرا دی شہادت
 [180] Martyrdom of Imam Jaʿfar al-Ṣādiq
@@ -1100,21 +1100,21 @@
 [745] Manage subscription
   = سبسکرپشن سنبھالو
 [747] Mark Current Prayer as Prayed
-  = موجودہ نماز پڑھی ہوئی نشان لاؤ
+  = موجودہ نماز تے پڑھی ہوئی دا نشان لاؤ
 [748] Mark Prayed
-  = پڑھی ہوئی نشان لاؤ
+  = پڑھی ہوئی دا نشان لاؤ
 [749] Mark Prayer as Prayed
-  = نماز پڑھی ہوئی نشان لاؤ
+  = نماز تے پڑھی ہوئی دا نشان لاؤ
 [750] Mark as prayed
-  = پڑھی ہوئی نشان لاؤ
+  = پڑھی ہوئی دا نشان لاؤ
 [751] Mark prayed
-  = پڑھی ہوئی نشان لاؤ
+  = پڑھی ہوئی دا نشان لاؤ
 [752] Mark your prayers in the tracker and your statistics will appear here.
   = ٹریکر وچ اپنیاں نمازاں تے نشان لاؤ، تہاڈے انکڑے ایتھے دسن گے۔
 [753] Mark your prayers on Today or in the tracker, and your statistics will appear here.
   = “اج” تے یا ٹریکر وچ اپنیاں نمازاں تے نشان لاؤ، تہاڈے انکڑے ایتھے دسن گے۔
 [754] Marked %@ as prayed.
-  = ‏%@ پڑھی ہوئی نشان لگ گئی۔
+  = ‏%@ تے پڑھی ہوئی دا نشان لگ گیا۔
 [756] Masjid
   = مسیت
 [757] Masjid calendar link
@@ -1124,7 +1124,7 @@
 [759] Masjid locations come from Apple Maps. Add each masjid's times by scanning its timetable or subscribing to its calendar link.
   = مسیتاں دیاں تھاواں Apple Maps توں آندیاں نیں۔ ہر مسیت دے ویلے اوہدا ٹائم ٹیبل سکین کر کے یاں اوہدا کیلنڈر لنک سبسکرائب کر کے جوڑو۔
 [760] Masjid locations come from Apple Maps. Times come from the masjid's timetable or calendar link, or from other Urooj users who shared them.
-  = مسیتاں دیاں تھاواں Apple Maps توں آندیاں نیں۔ ویلے مسیت دے ٹائم ٹیبل یاں کیلنڈر لنک توں آندے نیں، یاں Urooj دے اوہناں دوجے ورتن والیاں توں جنہاں نے ایہہ شیئر کیتے۔
+  = مسیتاں دیاں تھاواں Apple Maps توں آندیاں نیں۔ ویلے مسیت دے ٹائم ٹیبل یاں کیلنڈر لنک توں آندے نیں، یاں Urooj دے اوہناں دوجے ورتن والیاں توں جنہاں نے ایہہ شیئر کیتے نیں۔
 [761] Masjid name or city
   = مسیت دا ناں یاں شہر
 [762] Masjids

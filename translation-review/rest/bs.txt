@@ -200,7 +200,7 @@
 [144] Include Shia guides
   = Uključi šiijske vodiče
 [145] Include Sunni guides
-  = Uključi sunnijske vodiče
+  = Uključi sunijske vodiče
 [149] Islamic New Year
   = Nova hidžretska godina
 [151] It is time for %1$@ (%2$@).
@@ -438,9 +438,9 @@
 [308] Sunnah of Prayer
   = Sunneti namaza
 [309] Sunni
-  = Sunnijska
+  = Sunijska
 [310] Sunni guides
-  = Sunnijski vodiči
+  = Sunijski vodiči
 [313] Support  (where it is used: in the apps a tab with a heart where people can support the app; on the web the help page. The web already uses its own word: leave this one)
   = Podržite
 [314] Surahs
@@ -780,7 +780,7 @@
 [529] Calligraphy
   = Kaligrafija
 [530] Camera access is off. Allow it for Urooj in Settings › Privacy & Security › Camera.
-  = Pristup kameri je isključen. Dozvolite ga za Urooj u Postavke › Privatnost i sigurnost › Kamera.
+  = Pristup kameri je isključen. Dozvolite ga za Urooj u Postavkama › Privatnost i sigurnost › Kamera.
 [531] Camera tracking isn't available
   = Praćenje kamerom nije dostupno
 [532] Certainly, the prayer has been established.
@@ -1240,7 +1240,7 @@
 [824] Notifications are off for Urooj. Open Settings
   = Obavještenja za Urooj su isključena. Otvorite Postavke
 [825] Notifications are off for Urooj. Turn them on in System Settings › Notifications › Urooj.
-  = Obavještenja za Urooj su isključena. Uključite ih u Postavke sistema › Obavještenja › Urooj.
+  = Obavještenja za Urooj su isključena. Uključite ih u Postavkama sistema › Obavještenja › Urooj.
 [826] Now
   = Sada
 [827] Number
@@ -1748,7 +1748,7 @@
 [1146] Year overview
   = Pregled godine
 [1147] You can choose your own adhan recording in Settings › Notifications.
-  = Vlastiti snimak ezana možete odabrati u Postavke › Obavještenja.
+  = Vlastiti snimak ezana možete odabrati u Postavkama › Obavještenja.
 [1148] You can mark this after %@  (note: Shown briefly when the dimmed circle of a prayer that hasn't begun is tapped. %@ is the prayer's start time, e.g. 6:12 AM.)
   = Ovaj namaz moći ćete označiti nakon %@
 [1149] You can suggest it as a topic for a future update.

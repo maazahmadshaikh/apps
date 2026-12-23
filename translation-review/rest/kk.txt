@@ -1106,7 +1106,7 @@
 [750] Mark as prayed
   = Оқылды деп белгілеу
 [751] Mark prayed
-  = Белгілеу
+  = Оқылды деп белгілеу
 [752] Mark your prayers in the tracker and your statistics will appear here.
   = Трекерде намаздарыңызды белгілеңіз, статистикаңыз осында шығады.
 [753] Mark your prayers on Today or in the tracker, and your statistics will appear here.

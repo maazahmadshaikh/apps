@@ -358,7 +358,7 @@
 [675] I testify that ʿAli is the Commander of the Faithful and the vicegerent of Allah.
   = Guvohlik beramanki, Ali moʻminlar amiri va Allohning noibidir.
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
-  = Ibn Taymiya, Ibn Boz va Ibn Usaymin vaqti chiqquncha qasddan tark etilgan namoz qazo qilinmaydi, deb hisoblaganlar: inson tavba qiladi va ko‘proq nafl namoz o‘qiydi. Uyqu yoki unutish sababli qoldirilgan namoz qazo qilinadi. Faqat o‘zingiz amal qiladigan qarashga ko‘ra qazo qilishingiz shart bo‘lgan namozlarni hisoblang.
+  = Ibn Taymiya, Ibn Boz va Ibn Usaymin vaqti chiqquncha qasddan tark etilgan namoz qazo qilinmaydi, deb hisoblaganlar: inson tavba qiladi va koʻproq nafl namoz oʻqiydi. Uyqu yoki unutish sababli qoldirilgan namoz qazo qilinadi. Faqat oʻzingiz amal qiladigan qarashga koʻra qazo qilishingiz shart boʻlgan namozlarni hisoblang.
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
   = Urdu tilida urooj zenitni, yaʼni quyoshning eng yuqori nuqtasini anglatadi. Peshin quyosh bu nuqtadan oʻtadigan zavol paytida boshlanadi, shuning uchun urooj-o-zawāl namoz vaqtini belgilaydigan lahzaning nomidir. Bu soʻz yuksalish maʼnosini ham bildiradi va besh vaqt namoz farz qilingan tungi sayohat — Meʼroj bilan bir oʻzakdan.
 [695] Isha begins after Maghrib, which today is at %@.
@@ -546,13 +546,13 @@
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
   = Urooj — zenit, yaʼni quyoshning eng yuqori nuqtasi. Peshin quyosh bu nuqtadan oʻtadigan zavol paytida boshlanadi, shuning uchun urooj-o-zawāl namoz vaqtini belgilaydigan lahzaning nomidir. Bu soʻz yuksalish maʼnosini ham bildiradi va besh vaqt namoz farz qilingan tungi sayohat — Meʼroj bilan bir oʻzakdan.
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
-  = Urooj ushbu masjidning vaqtlar jadvalida ko‘rsatilgan azon vaqtlaridan foydalanadi, qolgan vaqtlarni hisoblaydi. Jadvalda ko‘rsatilgan vaqt hisoblangan vaqtdan ancha farq qilsa, u ishlatilmaydi.
+  = Urooj ushbu masjidning vaqtlar jadvalida koʻrsatilgan azon vaqtlaridan foydalanadi, qolgan vaqtlarni hisoblaydi. Jadvalda koʻrsatilgan vaqt hisoblangan vaqtdan ancha farq qilsa, u ishlatilmaydi.
 [1113] Urooj · zawāl %@
   = Urooj · zavol %@
 [1120] Used for Fajr when Fajr is set to "My adhan recording". If you don't import one, the general recording is used.
   = Bomdod uchun «Mening azon yozuvim» tanlanganda Bomdod vaqtida ishlatiladi. Agar yozuv import qilmasangiz, umumiy yozuv ishlatiladi.
 [1123] Using the nearest place is the view of the Saudi Council of Senior Scholars, AMJA and Sayyid al-Sistani, among others. The high-latitude guide lists who holds each method.
-  = Eng yaqin joyning namoz vaqtlaridan foydalanish usulini Saudiya Arabistonining Katta ulamolar kengashi, AMJA, sayyid Sistoniy va boshqalar ma’qullaydi. Yuqori geografik kengliklar bo‘yicha qo‘llanmada har bir usulni kim qo‘llab-quvvatlashi ko‘rsatilgan.
+  = Eng yaqin joyning namoz vaqtlaridan foydalanish usulini Saudiya Arabistonining Katta ulamolar kengashi, AMJA, sayyid Sistoniy va boshqalar ma’qullaydi. Yuqori geografik kengliklar boʻyicha qoʻllanmada har bir usulni kim qoʻllab-quvvatlashi koʻrsatilgan.
 [1141] Worked out live from the sun's position with your method's twilight angle of %@°. Times for today use your high-latitude rule (%@).
   = Quyosh holatidan usulingizning %@° shafaq burchagi bilan jonli hisoblandi. Bugungi vaqtlar yuqori kenglik qoidangizga (%@) asoslanadi.
 [1142] Written, but not pronounced when you read on.

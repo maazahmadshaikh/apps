@@ -338,7 +338,7 @@
 [245] Prayers
   = Swala
 [246] Preview
-  = Hakiki
+  = Onyesho la kukagua
 [247] Previous
   = Iliyotangulia
 [248] Previous surah
@@ -632,7 +632,7 @@
 [440] A free trial becomes a paid subscription unless you cancel at least 24 hours before it ends.
   = Kipindi cha majaribio bila malipo hugeuka kuwa usajili unaolipiwa usipoughairi angalau saa 24 kabla hakijaisha.
 [441] A nasal sound held for 2 counts.
-  = Sauti ya puani inayovutwa kwa haraka 2.
+  = Sauti ya puani inayovutwa kwa harakati 2.
 [442] A note of thanks after you support, and a small Supporter mark in Settings.
   = Ujumbe wa shukrani baada ya kufadhili, na alama ndogo ya Mfadhili katika Mipangilio.
 [446] A reminder to read Sūrat al-Kahf today.
@@ -978,7 +978,7 @@
 [663] Hasten to the prayer.
   = Njooni kwenye swala.
 [664] Held for 2 counts.
-  = Huvutwa kwa haraka 2.
+  = Huvutwa kwa harakati 2.
 [665] Hijri Date
   = Tarehe ya Hijria
 [666] History

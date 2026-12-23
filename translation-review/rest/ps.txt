@@ -302,7 +302,7 @@
 [215] Next prayer
   = راتلونکی لمونځ
 [216] Next surah
-  = بله سورت
+  = بل سورت
 [222] Not in this recitation
   = په دې تلاوت کې نشته
 [223] Not logged
@@ -344,7 +344,7 @@
 [247] Previous
   = مخکنی
 [248] Previous surah
-  = مخکنۍ سورت
+  = مخکنی سورت
 [249] Privacy Policy
   = د محرمیت تګلاره
 [250] Qatar
@@ -1188,7 +1188,7 @@
 [798] Next Prayer
   = راتلونکی لمونځ
 [799] Next iqamah
-  = راتلونکې اقامت
+  = راتلونکی اقامت
 [800] Next page
   = بل مخ
 [801] Next phrase
@@ -1566,7 +1566,7 @@
 [1037] The middle of the night is at %@.
   = د شپې نیمایي په %@ ده.
 [1038] The next iqamah at your masjid, from Masjidbox.
-  = ستاسو په جومات کې راتلونکې اقامت، له Masjidbox څخه.
+  = ستاسو په جومات کې راتلونکی اقامت، له Masjidbox څخه.
 [1039] The next prayer with a live countdown.
   = راتلونکی لمونځ له ژوندۍ شمېرنې سره.
 [1040] The purchase couldn't be completed. Please try again.
@@ -1592,7 +1592,7 @@
 [1055] They're right
   = سم دي
 [1056] Third testimony
-  = درېیمه شهادت
+  = درېیم شهادت
 [1057] This changes the calculation method and which times are shown. Your minute adjustments are kept.
   = دا د محاسبې طریقه او ښودل شوي وختونه بدلوي. ستاسو د دقیقو سمونې پاتې کېږي.
 [1058] This changes the calculation method and which times are shown. Your time adjustments are kept.

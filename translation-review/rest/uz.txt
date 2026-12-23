@@ -214,7 +214,7 @@
 [158] Karachi (Islamic Sciences)
   = Karachi (Islomiy fanlar)
 [160] Kuwait
-  = Kuwait
+  = Quvayt
 [161] Language
   = Til
 [162] Last 30 days
@@ -414,7 +414,7 @@
 [296] Show fewer
   = Kamroq koʻrsatish
 [297] Show no times
-  = Vaqtlarni ko‘rsatmaslik
+  = Vaqtlarni koʻrsatmaslik
 [298] Singapore (MUIS)
   = Singapore (MUIS)
 [299] Standard
@@ -1650,7 +1650,7 @@
 [1091] Tomorrow, %@
   = Ertaga, %@
 [1093] Tonight's moon and how much of it is lit.
-  = Bu kechagi oy va uning qancha qismi yoritilgani.
+  = Bu oqshomgi oy va uning qancha qismi yoritilgani.
 [1094] Top: adhan · bottom: iqamah.
   = Yuqorida: azon · pastda: iqomat.
 [1095] Total

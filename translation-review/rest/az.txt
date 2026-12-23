@@ -1086,7 +1086,7 @@
 [738] Madd before a hamza
   = Həmzədən əvvəlki mədd
 [739] Madd before a stop
-  = Dayanmadan əvvəlki mədd
+  = Dayanmaqdan əvvəlki mədd
 [740] Madd with a small letter
   = Kiçik hərflə mədd
 [741] Made by Maaz Ahmad Shaikh, Edmonton, Canada.
@@ -1518,7 +1518,7 @@
 [1008] Tells you the next prayer and how long until it.
   = Növbəti namazı və ona nə qədər qaldığını bildirir.
 [1009] Tells you today's time for a prayer.
-  = Namazın bu günkü vaxtını bildirir.
+  = Namazın bugünkü vaxtını bildirir.
 [1010] Terms of Use
   = İstifadə şərtləri
 [1011] Text size
