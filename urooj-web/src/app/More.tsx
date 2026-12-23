@@ -14,6 +14,7 @@ import { formatNumber, language, locale, t, tf } from '../i18n'
 import { useNow, useStore } from '../store'
 import { effectiveStatus, type Obligatory, OBLIGATORY, selectableStatuses, setStatus, useTracker } from '../tracker'
 import { GuideTiles } from './Guides'
+import { MaroofNote } from './Maroof'
 import { NAMES, StatusPick } from './Tracker'
 
 const DISPUTED = 'Dates differ between sources'
@@ -66,6 +67,7 @@ export function More() {
           <GuideTiles files={other} />
         </>
       )}
+      <MaroofNote />
     </section>
   )
 }

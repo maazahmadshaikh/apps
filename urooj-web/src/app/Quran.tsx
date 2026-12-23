@@ -15,6 +15,7 @@ import {
   type TranslationInfo, DOWNLOADABLE, ENGLISH, availableList, cancel, checkForUpdates, download, downloadableFor, isInstalled,
   isRightToLeftTranslation, loadTranslation, remove, select, selectedInfo, statusOf, updateOf, useTranslations,
 } from '../quran/translations'
+import { MaroofNote } from './Maroof'
 
 const surahHref = (s: number, a?: number) => `#quran/${s}${a ? `/${a}` : ''}`
 const reciterLabel = (r: Reciter) => `${r.name}${r.taraweeh ? ` · ${t('Taraweeh')}${r.year ? ` ${r.year}` : ''}` : ''}`
@@ -182,6 +183,7 @@ function Home({ quran }: { quran: QuranData }) {
             ) : <p class="muted">{t("Click or tap an ayah's number to bookmark it.")}</p>
           )}
           <ul class="card links translations-link"><li><a href="#quran/translations"><strong>{t('Translations')}</strong><span class="muted small">{tr.info.title}</span></a></li></ul>
+          <MaroofNote />
           <Credits />
         </>
       )}
