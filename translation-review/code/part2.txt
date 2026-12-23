@@ -1,4 +1,4 @@
-CODE REVIEW of Urooj on the web (part 2 of 3), commit ccd083b of github.com/maazahmadshaikh/apps, folder urooj-web/
+CODE REVIEW of Urooj on the web (part 2 of 3), commit 6458e0d of github.com/maazahmadshaikh/apps, folder urooj-web/
 
 Urooj is a free prayer-time app. This web version (Preact, TypeScript, no server, everything stays on the device) is a port of the Swift app. People plan their prayers and fasts by it, so a wrong time or a lost record matters most.
 
