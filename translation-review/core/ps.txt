@@ -30,7 +30,7 @@
 [82] Differences between schools
   = د مذهبونو ترمنځ توپیرونه
 [86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
-  = د ورځې د تېرولو لپاره پر ډایل کش کړئ. ټکي هر لمونځ د لمر پر لاره په خپل ځای ښيي؛ څوکه یې د لمر تر ټولو لوړه نقطه (عروج) ده، او ماسپښین سمدستي له هغې وروسته پیلېږي.
+  = د ورځې په اوږدو کې د حرکت لپاره پر ډایل کش کړئ. ټکي هر لمونځ د لمر پر لاره په خپل ځای ښيي؛ څوکه یې د لمر تر ټولو لوړه نقطه (عروج) ده، او ماسپښین سمدستي له هغې وروسته پیلېږي.
 [96] Excused (to make up)
   = عذر (قضا راوړل پکار دي)
 [97] Fajr
@@ -361,7 +361,7 @@
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
   = ابن تیمیه، ابن باز او ابن عثیمین په دې نظر وو چې هغه لمونځ چې په قصد پرېښودل شي تر څو یې وخت ووځي، قضا نه کېږي: انسان توبه باسي او لا ډېر نفلي لمونځونه کوي. هغه لمونځ چې د خوب یا هېرولو له امله پاتې شي، قضا کېږي. یوازې هغه لمونځونه وشمېرئ چې د هغه نظر له مخې یې قضا درباندې لازمه ده چې تاسو یې پیروي کوئ.
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = په اردو کې عروج د لمر تر ټولو لوړې نقطې ته وايي. ماسپښین په زوال پیلېږي، کله چې لمر له هغې لوړې نقطې تېر شي، نو «عروج و زوال» هغې شېبې ته ویل کېږي چې د لمانځه یو وخت ټاکي. دا کلمه د پورته تګ مانا هم لري، او له معراج سره یوه رېښه لري، هغه د شپې سفر چې پکې پنځه ورځني لمونځونه فرض شول.
+  = په اردو کې عروج د لمر تر ټولو لوړې نقطې ته وايي. ماسپښین په زوال پیلېږي، کله چې لمر له هغې لوړې نقطې تېر شي، نو «عروج و زوال» هغې شېبې ته ویل کېږي چې د لمانځه یو وخت ټاکي. دا کلمه د پورته تګ مانا هم لري، او له معراج سره یوه رېښه لري، هغه د شپې سفر چې پکې پنځه وخته لمونځونه فرض شول.
 [695] Isha begins after Maghrib, which today is at %@.
   = ماسخوتن له ماښام وروسته پیلېږي، او نن ماښام په %@ دی.
 [696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
@@ -511,7 +511,7 @@
 [1034] The green line is the shortest path over the globe, which is why it curves on a flat map. Your Mac has no compass, so use this bearing with a compass or the Urooj Qibla screen on your iPhone or watch.
   = شنه کرښه د ځمکې پر کره تر ټولو لنډه لاره ده، له همدې امله پر هواره نقشه کږه ښکاري. ستاسو Mac قطب نما نه لري، نو دا سمت له قطب نما سره یا په خپل iPhone یا ساعت کې د Urooj د قبلې له پردې سره وکاروئ.
 [1035] The guides show your school's view first, with the others below it. Hanafi also sets the later Asr time. You can change this any time in Settings.
-  = لارښودونه لومړی ستاسې د مذهب نظر ښيي او نور نظرونه یې لاندې راځي. د حنفي مذهب په ټاکلو سره د مازدیګر وروسته وخت هم ټاکل کېږي. تاسې کولی شئ دا هر وخت په تنظیماتو کې بدل کړئ.
+  = لارښودونه لومړی ستاسې د مذهب نظر ښيي او نور نظرونه یې لاندې راځي. د حنفي مذهب په ټاکلو سره د مازدیګر وخت هم وروسته ټاکل کېږي. تاسې کولی شئ دا هر وخت په تنظیماتو کې بدل کړئ.
 [1036] The last third of the night has begun.
   = د شپې وروستۍ دریمه برخه پیل شوه.
 [1043] The tajweed colours come from quran-tajweed (CC BY 4.0), fitted to this text by Urooj with a few corrections.
@@ -545,7 +545,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = ‏Urooj وړیا دی او هېڅکله اعلانونه نه لري. د لمانځه لپاره هر هغه څه چې تاسې ته اړین دي، د بشپړو لارښودونو او قرآن په ګډون، د ټولو لپاره وړیا پاتې کېږي. که درته ګټور وي، کولای شئ د هغه له پراختیا ملاتړ وکړئ او د مننې په توګه یو څو اضافي شیان ترلاسه کړئ.
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = عروج د لمر تر ټولو لوړه نقطه ده. ماسپښین په زوال پیلېږي، کله چې لمر له هغې لوړې نقطې تېر شي، نو «عروج و زوال» هغې شېبې ته ویل کېږي چې د لمانځه یو وخت ټاکي. دا کلمه د پورته تګ مانا هم لري، او له معراج سره یوه رېښه لري، هغه د شپې سفر چې پکې پنځه ورځني لمونځونه فرض شول.
+  = عروج د لمر تر ټولو لوړه نقطه ده. ماسپښین په زوال پیلېږي، کله چې لمر له هغې لوړې نقطې تېر شي، نو «عروج و زوال» هغې شېبې ته ویل کېږي چې د لمانځه یو وخت ټاکي. دا کلمه د پورته تګ مانا هم لري، او له معراج سره یوه رېښه لري، هغه د شپې سفر چې پکې پنځه وخته لمونځونه فرض شول.
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
   = ‏Urooj د دې جومات په مهالوېش کې ورکړل شوي د اذان وختونه کاروي او پاتې وختونه محاسبه کوي. که په مهالوېش کې ورکړل شوی وخت له محاسبه شوي وخت سره ډېر توپیر ولري، نه کارول کېږي.
 [1113] Urooj · zawāl %@

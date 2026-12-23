@@ -108,7 +108,7 @@
 [65] Choose a city
   = শহর বেছে নিন
 [66] Choose a city instead
-  = বরং একটি শহর বেছে নিন
+  = এর বদলে একটি শহর বেছে নিন
 [67] Close
   = বন্ধ করুন
 [68] Continue reading
@@ -1072,7 +1072,7 @@
 [729] Locating…
   = অবস্থান খোঁজা হচ্ছে…
 [730] Location access is off. You can turn it on in Settings, or choose a city instead.
-  = লোকেশন অ্যাক্সেস বন্ধ আছে। আপনি সেটিংসে এটি চালু করতে পারেন, অথবা বরং একটি শহর বেছে নিন।
+  = লোকেশন অ্যাক্সেস বন্ধ আছে। আপনি সেটিংসে এটি চালু করতে পারেন, অথবা এর বদলে একটি শহর বেছে নিতে পারেন।
 [731] Lock Screen countdown
   = লক স্ক্রিন কাউন্টডাউন
 [732] Log prayer

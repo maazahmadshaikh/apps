@@ -64,7 +64,7 @@
 [111] Fajr 20°, Isha 18°
   = Subuh 20°, Isyak 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Subuh tidak sebelum pertengahan malam, Isyak tidak selepasnya
+  = Subuh tidak lebih awal daripada pertengahan malam, Isyak tidak lebih lewat daripadanya
 [113] Fajr angle
   = Sudut Subuh
 [114] Fajr ends at sunrise
@@ -360,7 +360,7 @@
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
   = Ibnu Taimiyah, Ibnu Baz dan Ibnu Uthaimin berpandangan bahawa solat yang ditinggalkan dengan sengaja sehingga habis waktunya tidak diqada: seseorang bertaubat dan memperbanyakkan solat sunat. Solat yang tertinggal kerana tertidur atau terlupa diqada. Ambil kira hanya solat yang wajib anda qada menurut pandangan yang anda ikuti.
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = Dalam bahasa Urdu, urooj bermaksud titik tertinggi matahari pada hari itu. Zohor bermula pada zawal, ketika matahari melepasi puncak itu, maka urooj-o-zawāl menamakan saat yang menentukan sesuatu waktu solat. Perkataan urooj juga bermaksud naik, berkongsi akar kata dengan Mikraj, perjalanan malam ketika solat lima waktu difardukan.
+  = Dalam bahasa Urdu, urooj bermaksud titik tertinggi matahari setiap hari. Zohor bermula pada zawal, ketika matahari melepasi puncak itu, maka urooj-o-zawāl merujuk kepada saat yang menentukan sesuatu waktu solat. Perkataan urooj juga bermaksud kenaikan, berkongsi akar kata dengan Mikraj, perjalanan malam ketika solat lima waktu difardukan.
 [695] Isha begins after Maghrib, which today is at %@.
   = Isyak bermula selepas Maghrib, yang hari ini pada pukul %@.
 [696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
@@ -544,7 +544,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = Urooj percuma dan tanpa iklan, selama-lamanya. Semua yang anda perlukan untuk bersolat, termasuk panduan penuh dan Al-Quran, kekal percuma untuk semua. Jika aplikasi ini bermanfaat kepada anda, anda boleh menyokong pembangunannya dan mendapat beberapa ciri tambahan sebagai tanda terima kasih.
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = Urooj ialah titik tertinggi matahari pada hari itu. Zohor bermula pada zawal, ketika matahari melepasi puncak itu, maka urooj-o-zawāl menamakan saat yang menentukan sesuatu waktu solat. Perkataan urooj juga bermaksud naik, berkongsi akar kata dengan Mikraj, perjalanan malam ketika solat lima waktu difardukan.
+  = Urooj ialah titik tertinggi matahari setiap hari. Zohor bermula pada zawal, ketika matahari melepasi puncak itu, maka urooj-o-zawāl merujuk kepada saat yang menentukan sesuatu waktu solat. Perkataan urooj juga bermaksud kenaikan, berkongsi akar kata dengan Mikraj, perjalanan malam ketika solat lima waktu difardukan.
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
   = Urooj menggunakan waktu azan masjid ini jika jadualnya menyenaraikannya, dan mengira selebihnya. Waktu tersenarai yang jauh daripada waktu kiraan tidak digunakan.
 [1113] Urooj · zawāl %@

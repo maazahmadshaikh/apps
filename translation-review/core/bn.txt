@@ -170,7 +170,7 @@
 [277] School (madhhab)
   = মাজহাব
 [285] Shadow = 2× object (later Asr)
-  = ছায়া = বস্তুর ২× (দেরির আসর)
+  = ছায়া = বস্তুর ২× (পরের আসর)
 [287] Shafiʿi, Maliki, Hanbali: shadow = 1× object
   = শাফেয়ি, মালিকি, হাম্বলি: ছায়া = বস্তুর ১×
 [293] Show Asr (prime time)
@@ -228,7 +228,7 @@
 [390] %@ before Fajr
   = ফজরের %@ আগে
 [400] %@. Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = %@। ৪৮° অক্ষাংশের ওপরে গ্রীষ্মকালে ফজর ও এশার সময়ের আলামত আকাশে না-ও দেখা যেতে পারে; উচ্চ অক্ষাংশের নিয়ম এই সময়গুলোকে যুক্তিসংগত রাখে।
+  = %@। ৪৮° অক্ষাংশের ওপরে গ্রীষ্মকালে ফজর ও এশার সময়ের আলামত আকাশে দেখা না-ও যেতে পারে; উচ্চ অক্ষাংশের নিয়ম এই সময়গুলোকে যুক্তিসংগত রাখে।
 [402] %@: %@ (Fajr %@, sunrise %@)
   = %@: %@ (ফজর %@, সূর্যোদয় %@)
 [413] %lld min after Fajr begins
@@ -258,7 +258,7 @@
 [449] About %@ km from home. Whether and how to shorten or combine prayers while travelling differs between schools of thought; follow your own madhhab or ask your imam.
   = বাড়ি থেকে প্রায় %@ কিমি। সফরে নামাজ কসর করা বা একত্রে পড়া হবে কি না এবং কীভাবে, তা নিয়ে মাজহাবগুলোর মধ্যে মতভেদ আছে; নিজের মাজহাব অনুসরণ করুন বা আপনার ইমামকে জিজ্ঞেস করুন।
 [451] Above 48° latitude, Fajr and Isha twilight can disappear in summer; the high-latitude rule keeps those times reasonable.
-  = ৪৮° অক্ষাংশের ওপরে গ্রীষ্মকালে ফজর ও এশার সময়ের আলামত আকাশে না-ও দেখা যেতে পারে; উচ্চ অক্ষাংশের নিয়ম এই সময়গুলোকে যুক্তিসংগত রাখে।
+  = ৪৮° অক্ষাংশের ওপরে গ্রীষ্মকালে ফজর ও এশার সময়ের আলামত আকাশে দেখা না-ও যেতে পারে; উচ্চ অক্ষাংশের নিয়ম এই সময়গুলোকে যুক্তিসংগত রাখে।
 [453] Accurate prayer times, Qibla and a prayer tracker for iPhone and Apple Watch, calculated on your device.
   = iPhone ও Apple Watch-এর জন্য সঠিক নামাজের সময়, কিবলা ও নামাজ ট্র্যাকার, যা আপনার ডিভাইসেই হিসাব করা হয়।
 [457] Add a Jumuʿah time

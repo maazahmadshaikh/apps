@@ -30,7 +30,7 @@
 [82] Differences between schools
   = مکاتبِ فکر میں اختلاف
 [86] Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.
-  = دن بھر میں آگے پیچھے جانے کے لیے ڈائل پر انگلی پھیریں۔ نقطے سورج کے راستے پر ہر نماز کا مقام دکھاتے ہیں؛ چوٹی نصف النہار (عروج) ہے، اور ظہر اس کے فوراً بعد شروع ہوتی ہے۔
+  = دن بھر میں آگے پیچھے جانے کے لیے ڈائل پر انگلی پھیریں۔ نقطے سورج کے راستے پر ہر نماز کا مقام دکھاتے ہیں؛ چوٹی استوائے شمس (عروج) ہے، اور ظہر اس کے فوراً بعد شروع ہوتی ہے۔
 [96] Excused (to make up)
   = عذر (قضا کرنی ہے)
 [97] Fajr
@@ -126,7 +126,7 @@
 [198] Missed, no make-up owed
   = چھوٹ گئی، قضا لازم نہیں
 [203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
-  = کسی بھی لمحے سورج کا مقام دیکھنے کے لیے پوائنٹر کو ڈائل پر پھیریں۔ چوٹی نصف النہار (عروج) ہے؛ ظہر اس کے فوراً بعد شروع ہوتی ہے۔
+  = کسی بھی لمحے سورج کا مقام دیکھنے کے لیے پوائنٹر کو ڈائل پر پھیریں۔ چوٹی استوائے شمس (عروج) ہے؛ ظہر اس کے فوراً بعد شروع ہوتی ہے۔
 [211] Nearest day with a sunrise and sunset
   = طلوع اور غروب والا قریب ترین دن
 [217] Night portion derived from the twilight angle (angle ÷ 60)
@@ -182,7 +182,7 @@
 [301] Suhoor ends at Fajr and iftar is at Maghrib, using your calculation settings. The start and end of Ramadan follow the Hijri calendar; adjust it in Settings to match your community's moon sighting.
   = آپ کی حساب کی ترتیبات کے مطابق سحری فجر پر ختم ہوتی ہے اور افطار مغرب پر ہوتا ہے۔ رمضان کا آغاز اور اختتام ہجری کیلنڈر کے مطابق ہے؛ اپنے علاقے کی رؤیتِ ہلال سے ملانے کے لیے ترتیبات میں اس میں ترمیم کریں۔
 [305] Sun at its zenith (zawāl)
-  = سورج نصف النہار پر (زوال)
+  = استوائے شمس (زوال)
 [311] Sunrise
   = طلوعِ آفتاب
 [312] Sunset
@@ -222,7 +222,7 @@
 [370] Your school
   = آپ کا مسلک
 [371] Zenith
-  = نصف النہار
+  = استوائے شمس
 [389] %@ after sunrise
   = طلوعِ آفتاب کے %@ بعد
 [390] %@ before Fajr
@@ -244,7 +244,7 @@
 [418] %lld min before sunrise
   = طلوعِ آفتاب سے %lld منٹ پہلے
 [422] %lld on time, %lld late, %lld missed
-  = ‏%lld وقت پر، %lld قضا ادا کیں، %lld چھوٹ گئیں
+  = وقت پر: %lld، قضا ادا کی: %lld، چھوٹ گئی: %lld
 [429] (estimated: twilight lasts all night)
   = (تخمینہ: شفق پوری رات رہتی ہے)
 [443] A precaution before dawn for fasting, not a ruling.
@@ -360,7 +360,7 @@
 [676] Ibn Taymiyyah, Ibn Baz and Ibn ʿUthaymin held that a prayer left on purpose until its time ended is not made up: one repents and prays more voluntary prayers. A prayer missed through sleep or forgetting is made up. Count only what you owe by the view you follow.
   = ابن تیمیہ، ابن باز اور ابن عثیمین کی رائے تھی کہ اگر نماز جان بوجھ کر چھوڑ دی جائے یہاں تک کہ اس کا وقت نکل جائے، تو اس کی قضا نہیں: آدمی توبہ کرے اور نفل نمازیں زیادہ پڑھے۔ نیند یا بھول سے چھوٹی ہوئی نماز کی قضا کی جاتی ہے۔ صرف وہی نمازیں شمار کریں جن کی قضا آپ کے ذمے اس رائے کے مطابق ہے جس پر آپ عمل کرتے ہیں۔
 [684] In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = اردو میں عروج سے مراد نصف النہار ہے، یعنی دن میں سورج کا سب سے بلند مقام۔ ظہر زوال پر شروع ہوتی ہے، جب سورج اس چوٹی سے گزر جاتا ہے، اسی لیے “عروج و زوال” اس لمحے کا نام ہے جو ایک نماز کا وقت متعین کرتا ہے۔ اس لفظ کے معنی بلندی کی طرف چڑھنا بھی ہیں، اور اس کا مادہ معراج سے مشترک ہے، وہ رات کا سفر جس میں پانچ وقت کی نمازیں فرض کی گئیں۔
+  = اردو میں عروج سے مراد انتہائے بلندی ہے، یعنی دن میں سورج کا سب سے بلند مقام (استوائے شمس)۔ ظہر زوال پر شروع ہوتی ہے، جب سورج اس چوٹی سے گزر جاتا ہے، اسی لیے “عروج و زوال” اس لمحے کا نام ہے جو ایک نماز کا وقت متعین کرتا ہے۔ اس لفظ کے معنی بلندی کی طرف چڑھنا بھی ہیں، اور اس کا مادہ معراج سے مشترک ہے، وہ رات کا سفر جس میں پانچ وقت کی نمازیں فرض کی گئیں۔
 [695] Isha begins after Maghrib, which today is at %@.
   = عشاء کا وقت مغرب کے بعد شروع ہوتا ہے، اور آج مغرب کا وقت %@ ہے۔
 [696] Isha begins after Maghrib, which today is at %@. Iqamah at %@ is at %@.
@@ -544,7 +544,7 @@
 [1109] Urooj is free, with no ads, ever. Everything you need to pray, including the full guides and the Quran, stays free for everyone. If it helps you, you can support its development and get a few extras as thanks.
   = ‏Urooj مفت ہے، اس میں کبھی کوئی اشتہار نہیں ہوگا۔ نماز کے لیے درکار ہر چیز، مکمل رہنمائی اور قرآن سمیت، سب کے لیے مفت ہی رہے گی۔ اگر یہ آپ کے کام آتا ہے تو آپ اس کی تیاری میں تعاون کر سکتے ہیں اور شکریے کے طور پر چند اضافی چیزیں پا سکتے ہیں۔
 [1110] Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.
-  = ‏Urooj (عروج) نصف النہار ہے، یعنی دن میں سورج کا سب سے بلند مقام۔ ظہر زوال پر شروع ہوتی ہے، جب سورج اس چوٹی سے گزر جاتا ہے، اسی لیے “عروج و زوال” اس لمحے کا نام ہے جو ایک نماز کا وقت متعین کرتا ہے۔ اس لفظ کے معنی بلندی کی طرف چڑھنا بھی ہیں، اور اس کا مادہ معراج سے مشترک ہے، وہ رات کا سفر جس میں پانچ وقت کی نمازیں فرض کی گئیں۔
+  = ‏Urooj (عروج) انتہائے بلندی ہے، یعنی دن میں سورج کا سب سے بلند مقام (استوائے شمس)۔ ظہر زوال پر شروع ہوتی ہے، جب سورج اس چوٹی سے گزر جاتا ہے، اسی لیے “عروج و زوال” اس لمحے کا نام ہے جو ایک نماز کا وقت متعین کرتا ہے۔ اس لفظ کے معنی بلندی کی طرف چڑھنا بھی ہیں، اور اس کا مادہ معراج سے مشترک ہے، وہ رات کا سفر جس میں پانچ وقت کی نمازیں فرض کی گئیں۔
 [1112] Urooj uses this masjid's adhan times where its timetable lists them, and calculates the rest. A listed time far from the calculated one is not used.  (note: Following a masjid's adhan times (11 Dec 2026). Draft translations: review.)
   = ‏Urooj اس مسجد کے نظام الاوقات میں درج اذان کے اوقات استعمال کرتا ہے اور باقی اوقات حساب سے نکالتا ہے۔ اگر نظام الاوقات میں درج کوئی وقت حساب شدہ وقت سے بہت مختلف ہو تو اسے استعمال نہیں کیا جاتا۔
 [1113] Urooj · zawāl %@

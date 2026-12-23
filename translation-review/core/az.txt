@@ -64,7 +64,7 @@
 [111] Fajr 20°, Isha 18°
   = Sübh 20°, İşa 18°
 [112] Fajr and Isha never cross the midpoint of the night
-  = Sübh gecənin ortasından əvvəl deyil, İşa ondan sonra deyil
+  = Sübh heç vaxt gecənin ortasından əvvəl olmur, İşa isə ondan sonra olmur
 [113] Fajr angle
   = Sübh bucağı
 [114] Fajr ends at sunrise

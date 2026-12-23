@@ -400,9 +400,9 @@
 [767] Methods differ in the angles used for Fajr and Maghrib. Follow your marjaʿ or your local centre.
   = ફજર અને મગરિબ માટે વપરાતા ખૂણા પદ્ધતિ પ્રમાણે જુદા હોય છે. તમારા મરજા અથવા તમારા સ્થાનિક કેન્દ્રને અનુસરો.
 [781] Moved to 5 minutes before sunrise
-  = સૂર્યોદયની 5 મિનિટ પહેલાંના સમય પર ખસેડ્યો
+  = સૂર્યોદયની 5 મિનિટ પહેલાંના સમય પર ખસેડાયો
 [782] Moved to 5 minutes before sunrise.
-  = સૂર્યોદયની 5 મિનિટ પહેલાંના સમય પર ખસેડ્યો.
+  = સૂર્યોદયની 5 મિનિટ પહેલાંના સમય પર ખસેડાયો.
 [783] Moved to the start of Fajr.
   = ફજરની શરૂઆત પર ખસેડ્યો.
 [784] Moved to when Fajr begins

@@ -124,7 +124,7 @@
 [197] Missed
   = Qoldirilgan
 [198] Missed, no make-up owed
-  = Qoldirilgan, qazo qilish shart emas
+  = Qoldirilgan, qazosini oʻqish shart emas
 [203] Move the pointer across the dial to see where the sun is at any moment. The peak is the zenith (urooj); Dhuhr begins just after it.
   = Quyosh istalgan paytda qayerda ekanini koʻrish uchun koʻrsatkichni siferblat boʻylab yurgizing. Eng yuqori nuqta — zenit (urooj); Peshin undan soʻng darhol boshlanadi.
 [211] Nearest day with a sunrise and sunset
@@ -450,7 +450,7 @@
 [880] Prayer times, the sun's path and the Qibla, calculated on your Mac.
   = Namoz vaqtlari, quyosh yoʻli va qibla; Mac qurilmangizda hisoblanadi.
 [881] Prayers marked “Missed, no make-up owed” in your tracker are not added here.
-  = Kuzatuvchida “Qoldirilgan, qazo qilish shart emas” deb belgilangan namozlar bu yerga qoʻshilmaydi.
+  = Kuzatuvchida “Qoldirilgan, qazosini oʻqish shart emas” deb belgilangan namozlar bu yerga qoʻshilmaydi.
 [882] Prayers on these days are not counted as missed.
   = Bu kunlardagi namozlar qoldirilgan hisoblanmaydi.
 [891] Qibla · Makkah
