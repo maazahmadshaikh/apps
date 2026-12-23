@@ -1,0 +1,347 @@
+Traditional Chinese (Taiwan) texts of a prayer-time app's guides. In these entries we replaced 並禮 with 合併禮拜 (joining two prayers) and 短禮 with 縮短禮拜 / 縮短的拜 (shortening a prayer), words that a reader in Taiwan understands. The guides describe what each Muslim school holds; the strength of each ruling and who holds it must stay exactly as in the English.
+
+Check every entry against the English. Report only real faults: broken grammar after the replacement, a changed meaning or strength, a mainland-only word that readers in Taiwan would not use. Do not report matters of taste. Answer with one JSON array in a code block, rows [number, "the complete corrected Chinese text", "reason in English, at most 15 words", "sure" or "probably"]. If there is nothing, answer [].
+
+[1] high_latitude_guide
+EN: Combining to remove hardship
+ZH: 為消除困難而合併禮拜
+
+[2] high_latitude_guide
+EN: The councils and scholars cited here that allow combining tie it to real hardship, and the European Council for Fatwa and Research also warns against making it a constant habit. An article in Alukah reports the view of the majority, the Saudi Council of Senior Scholars and the Permanent Committee that combining requires a legitimate excuse, and IslamQA, quoting Ibn Baz, holds that the hadith of Ibn ʿAbbas does not allow combining without an excuse.
+ZH: 此處引用的允許合併禮拜的委員會和學者，都將其與真正的困難掛鉤，歐洲教法裁決與研究委員會還告誡不要將其變成一貫的習慣。Alukah 上的一篇文章記載了多數學者、沙烏地資深學者委員會和常設委員會的觀點，即合併禮拜需要正當的理由；IslamQA 引用伊本·巴茲的話，認為伊本·阿巴斯的聖訓不允許在沒有理由的情況下合併禮拜。
+
+[3] high_latitude_guide
+EN: Citing the hadith of Ibn ʿAbbas, al-Qaradawi permits combining Maghrib and Isha in Europe in summer, when Isha is delayed until midnight or later and people must go to work early in the morning. He adds that combining is also permitted there in winter, because the day is very short and working people find it hard to pray each prayer in its time without hardship.
+ZH: 格爾達維援引伊本·阿巴斯的聖訓，允許在歐洲夏季宵禮推遲到午夜或更晚、而人們又必須清早上班時，合併昏禮與宵禮。他補充說，在那裡冬季也允許合併禮拜，因為白晝很短，上班族難以在沒有困難的情況下按時禮每番禮拜。
+
+[4] high_latitude_guide
+EN: In a decision quoted by IslamOnline, the Council permits combining Dhuhr and Asr in European countries in winter, when the day is very short and employees find it hard to pray each prayer in its time. It warns against combining without real need and against making it a constant habit.
+ZH: 在 IslamOnline 所引用的一項決定中，該委員會允許在歐洲國家冬季白晝很短、僱員難以按時禮每番禮拜時合併晌禮與晡禮。它告誡不要在沒有真正需要時合併禮拜，也不要將其變成一貫的習慣。
+
+[5] high_latitude_guide
+EN: Answering a questioner in Britain whose mosque combined Maghrib and Isha because the time between Isha and Fajr left too little rest, IslamQA held that the hadith of Ibn ʿAbbas does not allow combining without an excuse such as illness, travel or rain, quoting Ibn Baz's explanation that the Prophet ﷺ combined because of a particular difficulty on that day, such as widespread illness, severe cold or mud. In another answer (89695) it allows combining Isha with Maghrib when Isha is very late and Fajr early, so that praying Isha on time would cause hardship.
+ZH: 一位在英國的提問者所在的清真寺，因宵禮與晨禮之間的時間太短、休息不足而合併昏禮與宵禮；IslamQA 在答覆時認為，伊本·阿巴斯的聖訓不允許在沒有疾病、旅行或下雨等理由的情況下合併禮拜，並引用伊本·巴茲的解釋：先知ﷺ合併禮拜是因為當天的特殊困難，例如疾病流行、嚴寒或泥濘。在另一份解答（第 89695 號）中，它允許在宵禮很晚、晨禮很早，以致按時禮宵禮會造成困難時，將宵禮與昏禮合併禮。
+
+[6] high_latitude_guide
+EN: A resolution of the Council states that where day and night are distinct and total 24 hours, people fast from dawn to sunset in their own land, and may eat only in their night even if it is short. An Alukah article reports that the Council, with the Saudi bodies, holds that each prayer is prayed in its time and combining needs a valid excuse.
+ZH: 該委員會的一項決議指出，在晝夜分明且合計 24 小時的地方，人們在本地從黎明到日落封齋，並且只能在他們的夜間進食，即使夜很短。Alukah 上的一篇文章稱，該委員會與沙烏地各機構一樣，認為每番禮拜都應在其時間內禮，合併禮拜需要正當的理由。
+
+[7] high_latitude_guide
+EN: The Council clarified that proportional estimation applies when the signs are absent. Where the signs appear but Isha comes very late, Isha is prayed in its time, and those for whom waiting is a hardship, such as students, employees and workers on their working days, may combine, without combining becoming the rule for everyone.
+ZH: 該委員會澄清，按比例估算適用於標誌不出現的情況。在標誌出現但宵禮來得很晚的地方，宵禮按其時間禮；對於等待有困難的人，如學生、僱員和工人在工作日，可以合併禮拜，但合併禮拜並不因此成為所有人的通則。
+
+[8] high_latitude_guide
+EN: Fatwa no. 2259 (2012) holds that prayer is in principle at its time, and that combining is permitted when this causes hardship, including in congregation at mosques. Once the hardship ends, for example when the signs become regular again, the normal rule of praying each prayer in its time returns.
+ZH: 第 2259 號教法裁決（2012 年）認為，禮拜原則上應按其時間禮，而在這樣做造成困難時允許合併禮拜，包括在清真寺集體禮拜時。一旦困難消除，例如標誌重新變得規律時，便恢復每番禮拜按其時間禮的通常規定。
+
+[9] shia_travel_guide
+EN: In Jaʿfari fiqh, shortening the prayer on a journey is an obligation, not a concession the traveller may set aside. It rests on a verse of the Qur'an as explained by the Imams of the Ahl al-Bayt.
+ZH: 在賈法里派教法中，旅途中縮短禮拜是一項義務，而不是旅行者可以放棄的寬免。它以《古蘭經》的一節經文為依據，即聖裔伊瑪目們所解釋的那節經文。
+
+[10] shia_travel_guide
+EN: Shaykh al-Saduq's Man Lā Yaḥḍuruh al-Faqīh reports that Zurarah ibn Aʿyan and Muhammad ibn Muslim asked Imam al-Baqir how a traveller prays. The Imam recited this verse and said that shortening is obligatory on a journey just as praying in full is obligatory at home. When they pointed out that the verse only says "no blame", he compared it with the verse on Safa and Marwah, which also says "no blame" although walking between them is obligatory, because Allah mentioned it and the Prophet ﷺ did it.
+ZH: 謝赫薩杜格的《Man Lā Yaḥḍuruh al-Faqīh》記載，祖拉拉·本·艾耶尼和穆罕默德·本·穆斯林問伊瑪目巴基爾旅行者如何禮拜。伊瑪目誦讀了這節經文，並說，正如在家時禮全拜是必須的，在旅途中縮短禮拜也是必須的。當他們指出這節經文只說「無罪」時，他把它與關於薩法和麥爾瓦的經文相比：那節經文也說「無罪」，但在兩山之間奔走卻是必須的，因為真主提到了它，而先知ﷺ做了它。
+
+[11] shia_travel_guide
+EN: Shortening is obligatory
+ZH: 縮短禮拜是必須的
+
+[12] shia_travel_guide
+EN: In the rulings of Sayyid al-Sistani, a traveller who meets the conditions must pray Dhuhr, Asr and Isha as two rak'ahs, like Fajr; Fajr and Maghrib are not shortened. Someone who knows this and still prays in full on purpose, outside the four places described below, has an invalid prayer. Sayyid Sharaf al-Din writes that the Imamis, following their Imams, hold shortening to be a fixed obligation.
+ZH: 按照賽義德·西斯塔尼的裁定，符合條件的旅行者必須像晨禮一樣，把晌禮、晡禮和宵禮禮成兩拜；晨禮和昏禮不縮短。知道這一點卻仍然在下文所述的四個地方之外故意禮全拜的人，其禮拜無效。賽義德·謝拉夫丁寫道，伊瑪目派遵循他們的伊瑪目，認為縮短禮拜是一項確定的義務。
+
+[13] shia_travel_guide
+EN: Sayyid al-Sistani lists eight conditions for shortening. If one of them is missing, the traveller prays in full and, in most cases, fasts.
+ZH: 賽義德·西斯塔尼列出了縮短禮拜的八個條件。只要缺少其中一個，旅行者就禮全拜，並且在多數情況下要封齋。
+
+[14] shia_travel_guide
+EN: Islamic Laws gives a farsakh as approximately 5.5 km (3.4 miles). I.M.A.M. advises that when a trip is just short of the distance, one should, as a precaution, pray both shortened and in full, because converting a farsakh into kilometres or miles involves slight differences.
+ZH: 《Islamic Laws》給出的一法爾薩赫約為 5.5 公里（3.4 英里）。I.M.A.M. 建議，當旅程略少於這一距離時，出於謹慎，應既禮縮短的拜又禮全拜，因為把法爾薩赫換算成公里或英里會有細微差異。
+
+[15] shia_travel_guide
+EN: The traveller must know, when he sets out, that he will cover eight farsakh. Someone who travels a shorter distance and then decides to go further prays in full, unless the journey from that point, on its own or there and back, is eight farsakh; someone searching for a lost person without knowing how far he will go prays in full on the way out. If he gives up the journey or becomes unsure before covering four farsakh, and what he has covered together with the way back is less than eight farsakh, he prays in full. The Minhaj adds that prayers he already shortened before giving up or doubting the journey are repeated within their time, or made up after it, as an obligatory precaution.
+ZH: 旅行者出發時必須知道自己將走八法爾薩赫。先走了較短的距離、然後決定再往前走的人要禮全拜，除非從那一點開始的旅程本身或往返達到八法爾薩赫；尋找走失者、不知道自己要走多遠的人，在去程中禮全拜。如果他在走完四法爾薩赫之前放棄旅行或變得猶豫不決，而他已走的路程加上回程不足八法爾薩赫，他就禮全拜。《Minhaj》補充說，在放棄旅行或產生猶豫之前已經禮過的縮短之拜，按照義務性謹慎，要在其時間內重禮，或在時間過後補禮。
+
+[16] shia_travel_guide
+EN: A journey made for an unlawful purpose, such as theft, or one that is itself unlawful, is prayed in full; Sayyid al-Sistani's examples include a non-obligatory journey that distresses one's parents out of their concern for their child. Committing a sin during an otherwise lawful journey, such as backbiting, does not affect shortening, and travel for recreation and leisure is lawful, so the traveller shortens. Hunting for amusement is prayed in full on the way out. He shortens on the way back from a sinful journey, unless the return itself is sinful, whether or not he has repented and even if the return on its own is less than eight farsakh.
+ZH: 為了非法目的（例如偷竊）的旅程，或本身就是非法的旅程，要禮全拜；賽義德·西斯塔尼所舉的例子包括因父母擔心孩子而使他們痛苦的非必須旅程。在本來合法的旅程中犯罪，例如背談，不影響縮短禮拜；為娛樂和休閒而旅行是合法的，所以旅行者要縮短禮拜。為消遣而打獵，去程中禮全拜。從犯罪的旅程返回時，他要縮短禮拜，除非返回本身就是犯罪；無論他是否已經悔過，即使回程本身不足八法爾薩赫也是如此。
+
+[17] shia_travel_guide
+EN: Someone whose profession is travelling, such as a driver, ship's captain, delivery person or shepherd, prays in full and fasts on his journeys, from the first journey once he can be called a driver or the like. If he travels for something unrelated to his work, such as ziyarah or hajj, he shortens, unless he travels so often that he counts as a frequent traveller; and if a work journey causes him unusual hardship and exhaustion, he shortens. I.M.A.M. gives pilots and navigators as examples of people whose work involves travel.
+ZH: 以旅行為職業的人，例如司機、船長、送貨員或牧羊人，在旅途中禮全拜並封齋，從他能被稱為司機等的第一次旅行起就是如此。如果他為與工作無關的事情旅行，例如齊亞拉（朝拜聖陵）或朝覲，他就縮短禮拜，除非他旅行頻繁到足以算作經常旅行的人；如果一次工作旅行給他帶來異常的困難和疲憊，他也縮短禮拜。I.M.A.M. 舉了飛行員和領航員作為工作涉及旅行的人的例子。
+
+[18] shia_travel_guide
+EN: Someone who travels often when his work does not require it, for example for leisure, treatment or ziyarah, is also a frequent traveller who prays in full. Sayyid al-Sistani sets the threshold at travelling at least ten times a month on ten days, or spending ten days a month travelling even on two or three trips, with the intention of keeping this up for six months of one year, or three months a year for two or more years; in the first two weeks one prays both shortened and in full as an obligatory precaution. At eight or nine such days a month one prays both ways as an obligatory precaution, and below that one shortens.
+ZH: 在工作並不需要的情況下經常旅行的人，例如為休閒、治療或齊亞拉而旅行，也是禮全拜的經常旅行者。賽義德·西斯塔尼規定的標準是：一個月至少旅行十次、分布在十天裡，或者即使只有兩三次旅行，一個月也有十天在旅途中，並打算在一年中的六個月裡，或在兩年或更多年裡每年三個月這樣持續下去；在最初兩週，按照義務性謹慎，既禮縮短的拜又禮全拜。如果一個月有八九天這樣的日子，按照義務性謹慎兩種方式都禮；少於此數則縮短禮拜。
+
+[19] shia_travel_guide
+EN: The Minhaj counts as a frequent traveller someone who lives in one place and travels, for example every day, to another to practise his work, such as medicine, trade or teaching, once he reaches the same ten-trips or ten-days threshold. I.M.A.M. told someone starting a four-month contract with a daily commute of that distance that he must shorten, and set out the rule that the pattern must be intended for six months of one year or three months a year over two or more years. An I.M.A.M. note on university students says that a student who travels daily to a university more than 44 km (27 miles) from his family home, where the university is not his base, prays in full in term time but shortens on all his journeys in the summer break.
+ZH: 《Minhaj》把住在一個地方、為從事自己的工作（例如醫療、貿易或教學）而例如每天前往另一個地方的人，在其達到同樣的十次或十天標準時，視為經常旅行的人。I.M.A.M. 告訴一位開始一份為期四個月、每天通勤這一距離的合同的人，他必須縮短禮拜，並闡明瞭規則：這種模式必須是打算在一年中的六個月裡，或在兩年或更多年裡每年三個月持續的。I.M.A.M. 一篇關於大學生的說明說，每天前往距離家庭住所 44 公里（27 英里）以上的大學、而該大學並非其駐地的學生，在學期中禮全拜，但在暑假的所有旅途中都縮短禮拜。
+
+[20] shia_travel_guide
+EN: When setting out from his home town, the traveller begins shortening only after passing the ḥadd al-tarakhkhuṣ: the point where he can no longer see the people of the town and its outskirts, judged by normal eyesight without binoculars or similar devices. I.M.A.M. estimates this at about 3 to 4 km (about 2 to 2.5 miles), although in Sayyid al-Sistani's rulings the test is whether the people of the town can still be seen, not a fixed distance. When setting out from a place that is not his home town, such as a ten-day stop, he shortens as soon as he sets out; if he is unsure whether he has passed the limit, he prays in full. When leaving a ten-day or thirty-day place, the Minhaj adds a recommended precaution of praying both shortened and in full until he passes the limit.
+ZH: 從故鄉出發時，旅行者只有在越過寬免界限（哈德·塔拉胡斯）之後才開始縮短禮拜：這是他再也看不見城鎮及其郊外的人的那個點，以不借助望遠鏡或類似器具的正常視力來判斷。I.M.A.M. 估計這約為 3 至 4 公里（約 2 至 2.5 英里），不過按照賽義德·西斯塔尼的裁定，標準是是否仍能看見城鎮的人，而不是一個固定的距離。從並非故鄉的地方（例如住十天的地方）出發時，他一出發就縮短禮拜；如果不確定自己是否已越過界限，就禮全拜。離開住了十天或三十天的地方時，《Minhaj》補充了一項可嘉性謹慎：在越過界限之前既禮縮短的拜又禮全拜。
+
+[21] shia_travel_guide
+EN: When Shortening Ends
+ZH: 縮短禮拜何時終止
+
+[22] shia_travel_guide
+EN: Three things end the traveller's shortening: reaching his home town, intending to stay ten days in one place, and staying thirty days in one place while undecided. After any of them he prays in full until he sets out on a new journey of the required distance.
+ZH: 有三件事會終止旅行者的縮短禮拜：到達自己的故鄉；打算在一個地方住十天；以及猶豫不決地在一個地方停留三十天。發生其中任何一件之後，他都禮全拜，直到他踏上一次達到規定距離的新旅程。
+
+[23] shia_travel_guide
+EN: The traveller keeps shortening until he enters his home town on the way back, and prays in full while he stays there. If he passes through his home town during a journey and stays there, he prays in full; if he does not stay, he prays both shortened and in full as an obligatory precaution. A home town (waṭan) is the place one has adopted as one's residence, whether or not one was born there, and a person may have two or more, such as someone who lives six months in each of two towns. A former home town that one has given up no longer counts, even if one has not yet adopted another.
+ZH: 旅行者在返程中進入自己的故鄉之前一直縮短禮拜，在那裡停留期間則禮全拜。如果他在旅途中經過自己的故鄉並在那裡停留，就禮全拜；如果不停留，按照義務性謹慎，既禮縮短的拜又禮全拜。故鄉（瓦坦）是一個人選定為住所的地方，無論他是否出生在那裡；一個人可以有兩個或更多故鄉，例如在兩座城鎮各住六個月的人。已經放棄的舊故鄉不再算數，即使他還沒有選定另一個故鄉。
+
+[24] shia_travel_guide
+EN: A traveller who intends to stay ten consecutive days in one place, or knows he will have to, prays in full and keeps obligatory fasts there, and may pray the nafilahs of Dhuhr, Asr and Isha. The ten days must be in one place, so ten days split between two cities do not count. A trip of less than four farsakh planned from the start does not break the stay if it is brief, such as half a day out and back (even returning after sunset), but one planned to last a whole day or a whole night does, and he shortens. If he changes his mind or becomes unsure before praying one four-rak'ah prayer in full there within its time, he returns to shortening; if after, he keeps praying in full for as long as he stays.
+ZH: 打算在一個地方連續住十天，或知道自己不得不住十天的旅行者，在那裡禮全拜並履行必須的齋戒，並且可以禮晌禮、晡禮和宵禮的副功拜。這十天必須在一個地方，因此分在兩座城市的十天不算。從一開始就計劃好的、不足四法爾薩赫的短途外出，如果時間短暫，例如半天往返（即使在日落後返回），不會打斷居留；但計劃持續一整天或一整夜的外出則會打斷居留，他就要縮短禮拜。如果他在那裡於某番四拜禮拜的時間內禮完一番全拜之前改變主意或變得猶豫不決，就恢復縮短禮拜；如果是在那之後，則只要他還住在那裡，就一直禮全拜。
+
+[25] shia_travel_guide
+EN: A traveller may choose between shortening and praying in full in four places: Makkah, Madinah, Kufah, and the shrine of Imam al-Husayn within about 11.5 metres of the grave. In the Minhaj, Sayyid al-Sistani describes praying in full there as better, while shortening is a recommended precaution, and he extends the choice to the whole of the three cities rather than only their mosques, although he says it is better to observe precaution on that point. The choice applies only to prayers prayed on time, not to make-up prayers, and not to other mosques and shrines; one may switch from the shortened to the full intention, or the reverse, during the prayer.
+ZH: 旅行者在四個地方可以在縮短禮拜和禮全拜之間選擇：麥加、麥地那、庫法，以及伊瑪目侯賽因的聖陵中距墳墓約 11.5 米以內的範圍。在《Minhaj》中，賽義德·西斯塔尼說在那裡禮全拜更好，而縮短禮拜是可嘉性謹慎；他把這一選擇擴展到這三座城市的全城，而不僅限於其清真寺，不過他說在這一點上最好遵守謹慎。這一選擇只適用於按時禮的拜，不適用於補禮，也不適用於其他清真寺和聖陵；在禮拜過程中可以從縮短禮拜的舉意改為全拜的舉意，反之亦然。
+
+[26] shia_travel_guide
+EN: A traveller who did not know at all that travellers shorten, and prayed in full, has a valid prayer. One who knew that but not a particular detail, for example that the outward and return legs add up, repeats the prayer if he learns within its time, as an obligatory precaution, but need not make it up if he learns only after the time has passed. Someone who forgot he was travelling, or forgot the rule, repeats the prayer shortened if he remembers within its time, and need not make it up after the time. Praying shortened when one's duty is to pray in full is invalid in every case and must be repeated or made up.
+ZH: 完全不知道旅行者要縮短禮拜而禮了全拜的旅行者，其禮拜有效。知道這一點但不知道某個具體細節（例如去程和回程要合併計算）的人，如果在禮拜時間內得知，按照義務性謹慎要重禮，但如果在時間過後才得知，則不必補禮。忘記自己在旅行或忘記了這條規定的人，如果在禮拜時間內想起，要以縮短的拜數重禮，時間過後則不必補禮。在義務是禮全拜時卻禮了縮短的拜，在任何情況下都無效，必須重禮或補禮。
+
+[27] shia_travel_guide
+EN: Sayyid Sharaf al-Din quotes Imam al-Baqir as saying that someone who prays four rak'ahs on a journey after the verse of shortening has been recited and explained to him repeats the prayer, while someone who was never told and did not know does not.
+ZH: 賽義德·謝拉夫丁引述伊瑪目巴基爾的話說，在縮短禮拜的經文已經向他誦讀並解釋之後仍在旅途中禮四拜的人，要重禮；而從未被告知、也不知道的人則不必重禮。
+
+[28] shia_travel_guide
+EN: What counts is when the prayer is prayed, not when its time began: someone who sets out after the time of a prayer has begun, without having prayed it, prays it shortened on the journey, and a traveller who reaches home or a ten-day stop before praying prays it in full, both by obligatory precaution. A missed shortened prayer is made up as two rak'ahs even at home, and a missed full prayer as four even on a journey. The office warns that letting a prayer pass its time because of a journey is a sin.
+ZH: 重要的是什麼時候禮拜，而不是禮拜時間什麼時候開始：在某番禮拜的時間開始後、尚未禮拜就出發的人，在旅途中以縮短的拜數禮它；在禮拜之前已到達故鄉或住十天之處的旅行者，則以全拜禮它，兩者都依據義務性謹慎。錯過的縮短之拜即使在家也補禮兩拜，錯過的全拜即使在旅途中也補禮四拜。辦公室警告說，因旅行而讓禮拜錯過其時間是一種罪過。
+
+[29] shia_travel_guide
+EN: Glorification after a shortened prayer
+ZH: 縮短禮拜之後的贊念
+
+[30] shia_travel_guide
+EN: It is recommended for a traveller to say these words thirty times after each shortened prayer. Sayyid al-Sistani notes that, although they are recommended after every obligatory prayer, they are recommended even more for the traveller, and that it is better to say them sixty times after Dhuhr, Asr and Isha.
+ZH: 提倡旅行者在每次縮短禮拜之後念這些詞句三十遍。賽義德·西斯塔尼指出，雖然在每次主命拜之後都提倡念，但對旅行者來說更受提倡，並且在晌禮、晡禮和宵禮之後念六十遍更好。
+
+[31] shia_travel_guide
+EN: After each shortened prayer
+ZH: 每次縮短禮拜之後
+
+[32] shia_travel_guide
+EN: Combining Prayers
+ZH: 合併禮拜
+
+[33] shia_travel_guide
+EN: In Jaʿfari fiqh, shortening the prayer and not fasting go together: a traveller who shortens does not fast, and one who prays in full does.
+ZH: 在賈法里派教法中，縮短禮拜和不封齋是一致的：縮短禮拜的旅行者不封齋，禮全拜的旅行者則封齋。
+
+[34] shia_travel_guide
+EN: The link between shortening and fasting
+ZH: 縮短禮拜與齋戒的聯繫
+
+[35] shia_travel_guide
+EN: Allah says that whoever is ill or on a journey fasts an equal number of other days. In the rulings of Sayyid al-Sistani, a traveller whose duty is to shorten must not fast, while one who prays in full, such as someone whose work is travelling or whose journey is sinful, must fast. Sayyid Sharaf al-Din writes that the Imamis agree that breaking the fast on a journey is compulsory.
+ZH: 真主說，誰患病或在旅途中，就當按所缺日數在其他日子補齋。按照賽義德·西斯塔尼的裁定，義務是縮短禮拜的旅行者不得封齋，而禮全拜的人，例如以旅行為工作的人或旅程是犯罪的人，則必須封齋。賽義德·謝拉夫丁寫道，伊瑪目派一致認為在旅途中開齋是必須的。
+
+[36] shia_travel_guide
+EN: Sayyid al-Sistani permits following an imam whose prayer differs from one's own in being shortened or full, although he lists it among disliked (makrūh) things for someone praying in full to follow someone praying shortened, and the reverse. If the imam finishes after two rak'ahs because he is a traveller, those praying in full may put forward another imam to complete their prayer with.
+ZH: 賽義德·西斯塔尼允許跟隨一位在縮短禮拜或全拜方面與自己不同的伊瑪目禮拜，不過他把禮全拜的人跟隨禮縮短的拜的人，以及相反的情況，列為可憎的（馬克魯哈）事項。如果伊瑪目因為是旅行者而在兩拜之後結束，禮全拜的人可以推舉另一位伊瑪目，與他一起完成他們的禮拜。
+
+[37] travel_guide
+EN: This guide summarises the Qur'an, authentic hadith and the positions of the schools of Islamic law (madhhabs) on prayer while travelling, for general learning. The schools and scholars differ on many details, such as the distance of a journey, the length of a stay and combining prayers; the main positions are described without choosing between them. Modern kilometre equivalents of classical distances are approximate and differ between sources. It is not a fatwa: for rulings that apply to you, please consult a qualified scholar or your local imam.
+ZH: 本指南概述《古蘭經》、可靠聖訓以及各伊斯蘭教法學派（麥茲海布）關於旅行中禮拜的觀點，供一般學習之用。各學派和學者在許多細節上存在分歧，例如旅程的距離、停留的時長以及合併禮拜；本指南介紹主要觀點，而不在其間作出取捨。古典距離單位換算成的現代公里數是近似值，且各來源不盡相同。本指南並非教法裁決（法特瓦）：涉及你個人的教法判斷，請向合格的學者或當地教長請教。
+
+[38] travel_guide
+EN: Shortening the Prayer (Qasr)
+ZH: 縮短禮拜（格斯爾）
+
+[39] travel_guide
+EN: Only the four-rak'ah prayers (Dhuhr, Asr and Isha) are shortened to two rak'ahs; Fajr and Maghrib are prayed in full. The schools differ on the ruling of shortening, on the distance that counts as a journey and on where it begins.
+ZH: 只有四拜的禮拜（晌禮、晡禮和宵禮）縮短為兩拜；晨禮和昏禮照常禮全拜。各學派對縮短禮拜的教法判斷、構成旅行的距離以及縮短禮拜從何處開始存在分歧。
+
+[40] travel_guide
+EN: Is shortening obligatory or recommended?
+ZH: 縮短禮拜是必須的還是受提倡的？
+
+[41] travel_guide
+EN: All the schools accept shortening on a journey. They differ on whether it is required, or a sunnah that is better to keep but from which the traveller may depart by praying in full.
+ZH: 所有學派都承認旅行時可以縮短禮拜。分歧在於縮短禮拜是必須的，還是一項最好堅守、但旅行者可以通過禮全拜而不採用的聖行。
+
+[42] travel_guide
+EN: Shortening is necessary (wajib): the four-rak'ah prayers are prayed as two, unless the traveller is following an imam who prays in full. Hanafi texts describe praying them in full as disliked and contrary to the Sunnah; Abu Hanifah is reported to have said that whoever prays in full has done wrong and gone against the Sunnah.
+ZH: 縮短禮拜是瓦直卜（必須）：四拜的禮拜禮為兩拜，除非旅行者跟隨一位禮全拜的伊瑪目。哈乃斐學派的典籍將禮全拜描述為可憎的，並且違背聖行；據傳艾布·哈尼法曾說，禮全拜的人做錯了，違背了聖行。
+
+[43] travel_guide
+EN: Shortening is a sunnah, as stated in Ibn Abi Zayd al-Qayrawani's Risala. A contemporary Maliki teacher describes it as a strong sunnah in the school.
+ZH: 縮短禮拜是聖行，伊本·艾比·宰德·蓋拉瓦尼的《里薩拉》（al-Risala）即如此表述。一位當代馬立克學派教師稱其在該學派中屬於著重聖行。
+
+[44] travel_guide
+EN: Shortening is permitted rather than obligatory, so the traveller may pray in full. A Shafiʿi fatwa states that shortening is preferable on a journey of three marhalahs or more, while praying in full is preferable on a shorter journey.
+ZH: 縮短禮拜是被允許的，而非必須的，因此旅行者可以禮全拜。一項沙斐儀學派的教法裁決指出，在三程（麥爾哈萊）或以上的旅程中，縮短禮拜更為可取；而在較短的旅程中，禮全拜更為可取。
+
+[45] travel_guide
+EN: Shortening is a sunnah and preferable, not obligatory. Imam Ahmad said of praying in full on a journey, "I do not like it", and Ibn ʿUthaymin described it as disliked but not sinful.
+ZH: 縮短禮拜是聖行，且更為可取，但並非必須。艾哈邁德伊瑪目談到旅行時禮全拜時說：「我不喜歡這樣。」伊本·歐賽敏則稱其為可憎的，但不構成罪過。
+
+[46] travel_guide
+EN: Anas reported that once the Prophet ﷺ had covered three miles or three farsakh he prayed two rak'ahs; the narrator Shuʿbah was unsure which of the two was said. Some scholars set no fixed distance at all and hold that any journey people customarily call travel allows shortening.
+ZH: 艾奈斯傳述，先知ﷺ走完三米勒或三法爾薩赫後便禮兩拜；傳述者舒爾拜不確定說的是兩者中的哪一個。一些學者根本不規定固定距離，認為凡人們按習俗稱為旅行的旅程，都允許縮短禮拜。
+
+[47] travel_guide
+EN: Shortening is valid on short journeys as well as long ones; Ibn Hazm set the minimum at one mile. Some Hanbalis hold that there is no fixed limit.
+ZH: 無論短途還是長途旅行，縮短禮拜都是有效的；伊本·哈茲姆將最短距離定為一米勒。一些罕百里學派學者認為沒有固定界限。
+
+[48] travel_guide
+EN: Fatwa no. 8831 (2025) ties shortening to the distance of the journey rather than to its hardship, because distance can be fixed while hardship differs between people and situations. It adopts forty-eight miles, which it calculates as about 80.64 km.
+ZH: 第 8831 號教法裁決（2025 年）將縮短禮拜與旅程的距離掛鉤，而不是與旅程的艱辛掛鉤，因為距離可以確定，而艱辛則因人因情況而異。它採用四十八米勒，並將其計算為約 80.64 公里。
+
+[49] travel_guide
+EN: When shortening begins and ends
+ZH: 縮短禮拜何時開始、何時結束
+
+[50] travel_guide
+EN: Shortening begins once the traveller has left the residential area of his own town, not while still at home; an airport inside the city limits does not yet count. Anas reported that he prayed Dhuhr as four rak'ahs with the Prophet ﷺ in Madinah and Asr as two rak'ahs at Dhul-Hulayfah after setting out.
+ZH: 旅行者離開本城的居民區後才開始縮短禮拜，而不是仍在家中時；位於城市範圍內的機場尚不算數。艾奈斯傳述，他在麥地那與先知ﷺ一起禮晌禮四拜，出發後在祖勒胡萊法禮晡禮兩拜。
+
+[51] travel_guide
+EN: Shortening is not permitted until one has passed beyond the houses of the town.
+ZH: 在越過城鎮的房屋之前，不允許縮短禮拜。
+
+[52] travel_guide
+EN: How long the Prophet ﷺ shortened while staying
+ZH: 先知ﷺ停留期間縮短禮拜多久
+
+[53] travel_guide
+EN: Ibn Abbas reported that the Prophet ﷺ stayed nineteen days and shortened the prayer, and Ibn Abbas said that when they stayed nineteen days on a journey they shortened the prayer, and when they stayed longer they prayed in full. Anas reported that on a journey from Madinah to Makkah, during which they stayed ten days in Makkah, the Prophet ﷺ prayed two rak'ahs until they returned to Madinah.
+ZH: 伊本·阿巴斯傳述，先知ﷺ停留了十九天並縮短禮拜；伊本·阿巴斯說，他們在旅途中停留十九天時就縮短禮拜，停留更久時就禮全拜。艾奈斯傳述，在從麥地那前往麥加的一次旅行中，他們在麥加停留了十天，先知ﷺ一直禮兩拜，直到他們返回麥地那。
+
+[54] travel_guide
+EN: There is no fixed time limit: the traveller keeps shortening unless he intends to take up residence or settle. This is the view of Ibn Taymiyyah, Ibn al-Qayyim, Ibn Saʿdi and Ibn ʿUthaymin.
+ZH: 沒有固定的時間界限：旅行者一直縮短禮拜，除非他打算定居或安頓下來。這是伊本·泰米葉、伊本·蓋伊姆、伊本·賽阿迪和伊本·歐賽敏的觀點。
+
+[55] travel_guide
+EN: An AMJA answer (2007) holds the most correct view to be that one may shorten as long as one does not intend to take up residence, which it describes as the view chosen by Ibn Taymiyyah. In another AMJA answer (2011), Dr Main al-Qudah adopts a four-day limit for a known stay, not counting the days of arrival and departure, describing it as the Shafiʿi approach and the most cautious.
+ZH: AMJA 的一份解答（2007 年）認為，最正確的觀點是：只要不打算定居，就可以縮短禮拜，並稱這是伊本·泰米葉所選擇的觀點。在 AMJA 的另一份解答（2011 年）中，馬因·古達博士對已知時長的停留採用四天的界限，不計到達日和離開日，並稱這是沙斐儀學派的做法，也是最謹慎的做法。
+
+[56] travel_guide
+EN: If the need might be met at any moment, the traveller may keep shortening and combining for up to eighteen days, not counting the days of arrival and departure. If he knows the need will take more than four days, he is no longer a traveller.
+ZH: 如果所需之事隨時可能辦完，旅行者最多可在十八天內繼續縮短禮拜和合併禮拜，不計到達日和離開日。如果他知道所需之事要超過四天，他就不再是旅行者。
+
+[57] travel_guide
+EN: One fiqh encyclopedia reports that the four schools agree that someone waiting for a need, without intending to reside, may shorten however long he stays; the Shafiʿi sources consulted, however, set the eighteen-day limit described above.
+ZH: 一部教法百科全書稱，四大學派一致認為，為等待所需之事而停留、並不打算定居的人，無論停留多久都可以縮短禮拜；然而，所參考的沙斐儀學派來源規定了上述十八天的界限。
+
+[58] travel_guide
+EN: Combining Prayers (Jamʿ)
+ZH: 合併禮拜（哲姆爾）
+
+[59] travel_guide
+EN: Combining means praying Dhuhr with Asr, or Maghrib with Isha, in the time of one of them: early (taqdim) in the time of the first, or late (ta'khir) in the time of the second. Fajr is not combined with any prayer, nor Asr with Maghrib.
+ZH: 合併禮拜是指在其中一番禮拜的時間內，將晌禮與晡禮、或昏禮與宵禮合併禮：提前合併禮拜（台格迪姆）是在前一番禮拜的時間內禮，推遲合併禮拜（台艾希爾）是在後一番禮拜的時間內禮。晨禮不與任何禮拜合併，晡禮也不與昏禮合併。
+
+[60] travel_guide
+EN: The Prophet ﷺ combining on journeys
+ZH: 先知ﷺ在旅途中合併禮拜
+
+[61] travel_guide
+EN: Who may combine
+ZH: 誰可以合併禮拜
+
+[62] travel_guide
+EN: The schools range from permitting combining only during Hajj to permitting it at any time. The Maliki, Shafiʿi and Hanbali schools permit it on a journey, while holding that not combining is better.
+ZH: 各學派的觀點從只允許在朝覲期間合併禮拜，到允許在任何時候合併禮拜不等。馬立克、沙斐儀和罕百里學派允許在旅途中合併禮拜，同時認為不合併禮拜更好。
+
+[63] travel_guide
+EN: Two prayers may not be combined in the time of one, except Dhuhr and Asr at ʿArafah and Maghrib and Isha at Muzdalifah during Hajj. The hadith of combining are understood as apparent combining (jamʿ suri): the first prayer at the end of its time and the second at the start of its own.
+ZH: 不得在一番禮拜的時間內合併兩番禮拜，唯朝覲期間在阿拉法特合併晌禮與晡禮、在穆茲德里法合併昏禮與宵禮除外。關於合併禮拜的聖訓被理解為形式上的合併禮拜（哲姆爾·蘇里）：前一番禮拜在其時間的末尾禮，後一番在其自身時間的開始禮。
+
+[64] travel_guide
+EN: Combining is a permitted dispensation while travelling. A Maliki answer adds that the journey need not reach the shortening distance; it is enough to be outside one's city limits on a lawful journey.
+ZH: 旅行時合併禮拜是一項被允許的寬免。一份馬立克學派的解答補充說，旅程不必達到縮短禮拜的距離；只要是在合法的旅途中、已離開自己的城市範圍即可。
+
+[65] travel_guide
+EN: Early or late combining is permitted on a journey. Late combining is preferred if one is travelling at the time of the first prayer, and early combining if one is resting then and travelling in the second.
+ZH: 旅途中允許提前或推遲合併禮拜。如果在前一番禮拜的時間裡正在趕路，推遲合併禮拜更為可取；如果在那時正在休息、而在後一番禮拜的時間裡趕路，則提前合併禮拜更為可取。
+
+[66] travel_guide
+EN: Combining is permitted on a journey, and the traveller chooses whichever timing is easier: early if he has stopped during the first prayer's time, late if he is on the move.
+ZH: 旅途中允許合併禮拜，旅行者可選擇較為方便的時間：如果在前一番禮拜的時間內已經停下，就提前合併禮拜；如果正在行進途中，就推遲合併禮拜。
+
+[67] travel_guide
+EN: Ibn Abbas reported that the Prophet ﷺ prayed Dhuhr with Asr and Maghrib with Isha "without being in a state of fear or in a state of journey". IslamQA's view is that combining on a journey is permitted and becomes recommended when there is difficulty.
+ZH: 伊本·阿巴斯傳述，先知ﷺ將晌禮與晡禮、昏禮與宵禮合併禮，「當時既不處於恐懼之中，也不處於旅途之中」。IslamQA 的觀點是，旅途中合併禮拜是被允許的，在有困難時則成為受提倡的。
+
+[68] travel_guide
+EN: Combining at home for a need
+ZH: 居家時因需要而合併禮拜
+
+[69] travel_guide
+EN: Ibn Abbas reported that the Prophet ﷺ combined Dhuhr with Asr and Maghrib with Isha in Madinah when there was neither fear nor rain, and when asked why, said it was so that there would be no hardship on his Ummah. Jurists differ over whether a resident may combine for a need on this basis.
+ZH: 伊本·阿巴斯傳述，先知ﷺ在麥地那既無恐懼也無下雨時，將晌禮與晡禮、昏禮與宵禮合併禮；有人問起原因時，他說，這是為了不使他的穩麥遭受困難。法學家們對居民是否可以據此因需要而合併禮拜存在分歧。
+
+[70] travel_guide
+EN: The Hanafi reading of such reports as apparent combining is described under "Who may combine" above.
+ZH: 哈乃斐學派將這類傳述理解為形式上的合併禮拜的觀點，見上文「誰可以合併禮拜」。
+
+[71] travel_guide
+EN: Al-Nawawi reports that the Shafiʿi school, Abu Hanifah, Malik, Ahmad and the majority do not permit combining at home without fear, travel or illness. Asna al-Matalib, quoted by Dar al-Ifta al-Misriyyah, reports that al-Shafiʿi, like Malik, understood the hadith of Ibn Abbas as referring to rain.
+ZH: 奈瓦維記載，沙斐儀學派、艾布·哈尼法、馬立克、艾哈邁德以及多數學者，不允許在沒有恐懼、旅行或疾病的情況下居家合併禮拜。埃及教法裁決院所引用的《Asna al-Matalib》記載，沙斐儀伊瑪目與馬立克伊瑪目一樣，將伊本·阿巴斯的這段聖訓理解為指下雨的情況。
+
+[72] travel_guide
+EN: Hanbali texts permit combining for illness and for someone whose work or excuse would allow him to miss Friday and congregational prayer, such as harm to a livelihood he depends on; Ibn Qasim calls Ahmad's school the broadest on this question. Ibn Taymiyyah chose to permit it for cooks, bakers and others who fear the loss of their own or others' property.
+ZH: 罕百里學派的典籍允許因疾病而合併禮拜，也允許其工作或理由足以使他可以不參加主麻和集體禮拜的人合併禮拜，例如他賴以為生的生計將受到損害；伊本·加西姆稱艾哈邁德的學派在這一問題上最為寬鬆。伊本·泰米葉選擇允許廚師、麵包師以及其他擔心自己或他人財產受損的人合併禮拜。
+
+[73] travel_guide
+EN: Ibn Hajar reports that a group of scholars, among them Ibn Sirin, Rabiʿah, Ashhab, Ibn al-Mundhir and al-Qaffal al-Kabir, took the hadith at face value and allowed combining at home for a need, on condition that it is not made a habit.
+ZH: 伊本·哈傑爾記載，一些學者，其中包括伊本·西林、賴比阿、艾什哈卜、伊本·蒙齊爾和蓋法勒·凱比爾，按這段聖訓的字面意思理解，允許居家時因需要而合併禮拜，條件是不將其養成習慣。
+
+[74] travel_guide
+EN: Contemporary scholars on combining for a need
+ZH: 當代學者論因需要而合併禮拜
+
+[75] travel_guide
+EN: Several contemporary scholars and fatwa bodies allow a resident to combine occasionally for a genuine need, such as a surgeon in an operation, a worker who cannot leave his post or very short winter days, while warning against making it a habit. Others restrict combining at home to recognised excuses such as illness or rain.
+ZH: 一些當代學者和教法裁決機構允許居民因確實的需要而偶爾合併禮拜，例如正在做手術的外科醫生、無法離開崗位的工人，或冬季白晝極短的情況，同時告誡不要將其養成習慣。另一些則將居家合併禮拜限於疾病或下雨等公認的理由。
+
+[76] travel_guide
+EN: Fatwa no. 4775 (2008) holds that a resident may never shorten, but may combine in necessity and in a need treated like it, and that there is no objection to following the scholars who allow wider reasons when needed. Fatwa no. 7904 (2019) answers a baker who works from before Dhuhr until after Asr by citing the scholars who allow combining at home for a need and the Hanbali permission for those in arduous work, such as bakers.
+ZH: 第 4775 號教法裁決（2008 年）認為，居民絕不可縮短禮拜，但在必要情況下以及在被視同必要的需要下可以合併禮拜；在有需要時，遵循那些允許更寬泛理由的學者並無不可。第 7904 號教法裁決（2019 年）在答覆一位從晌禮之前工作到晡禮之後的麵包師時，援引了允許居家因需要而合併禮拜的學者，以及罕百里學派對從事繁重工作者（如麵包師）的允許。
+
+[77] travel_guide
+EN: Combining is possible when, at times, praying each prayer in its time causes hardship, but only in rare cases; one must not make it a habit, such as combining every two or three days or whenever one goes to an event. His examples are a traffic officer on duty from before Maghrib until after Isha and a surgeon who cannot leave an operation; he did not see attending a celebration as a reason when one can pray there.
+ZH: 當有時按時禮每番禮拜會造成困難時，可以合併禮拜，但僅限於極少數情況；不得將其養成習慣，例如每隔兩三天就合併禮拜一次，或每逢參加活動就合併禮拜。他舉的例子是從昏禮之前執勤到宵禮之後的交通警察，以及無法離開手術的外科醫生；如果在慶典場合能夠禮拜，他不認為參加慶典是合併禮拜的理由。
+
+[78] travel_guide
+EN: In a decision quoted by IslamOnline, the Council permits combining Dhuhr and Asr in Europe in winter, when the day is very short and employees find it hard to pray each prayer in its time. It warns against combining without real need and against making it a constant habit.
+ZH: 在 IslamOnline 所引用的一項決定中，該委員會允許在歐洲冬季白晝很短、僱員難以按時禮每番禮拜時合併晌禮與晡禮。它告誡不要在沒有真正需要時合併禮拜，也不要將其變成一貫的習慣。
+
+[79] travel_guide
+EN: Dr Hatem al-Haj (2007) told a hospital worker that combining to remove a great difficulty is hopefully acceptable as long as it never becomes a habit, while urging her to strive to pray on time. Other AMJA answers are stricter: one tells a busy student that a resident never shortens and may combine with a legitimate excuse such as rain, fear or illness, and another tells a night-shift worker to arrange to pray on time, suggesting combining only as a possible temporary measure.
+ZH: 哈特姆·哈吉博士（2007 年）告訴一位醫院工作人員，為消除重大困難而合併禮拜，只要永遠不成為習慣，但願是可以接受的，同時敦促她努力按時禮拜。AMJA 的其他解答則更為嚴格：一份解答告訴一位忙碌的學生，居民絕不縮短禮拜，在有下雨、恐懼或疾病等正當理由時可以合併禮拜；另一份解答則告訴一位上夜班的工人要設法按時禮拜，只將合併禮拜作為一種可能的臨時措施提出。
+
+[80] travel_guide
+EN: Answering a reader who travels for work every week, Dr Yasir Qadhi said in 2011 that combining at the airport before the flight was permissible and better than praying seated on the plane, and that this would be combining out of necessity, not because of travel. In a 2020 lecture he said that combining, unlike shortening, is not the sunnah of travel but is done for a need: on the road it is understandable, but once settled in a city for a few days the traveller should pray each prayer in its time, and combining then goes against what is better. He was very hesitant about combining at home without an excuse, allowing it for a genuine need such as a long surgery but not for shopping or a football match.
+ZH: 在答覆一位每週因工作出行的讀者時，亞西爾·卡迪博士於 2011 年說，在登機前於機場合併禮拜是允許的，並且比在飛機上坐著禮拜更好；這屬於出於必要而合併禮拜，而不是因為旅行。在 2020 年的一次講座中，他說，合併禮拜與縮短禮拜不同，並不是旅行的聖行，而是因需要而為之：在旅途中這是可以理解的，但一旦在某個城市安頓下來住上幾天，旅行者就應當在各自的時間禮每一番拜，此時合併禮拜就違背了更好的做法。對於在家中無故合併禮拜，他非常猶豫，只允許在確有需要時合併禮拜，例如進行長時間的手術，而不允許為了購物或足球比賽而合併禮拜。
+
+[81] travel_guide
+EN: Ibn Baz explained the hadith of Ibn Abbas as combining because of a particular difficulty on that day, such as widespread illness, severe cold or mud. IslamQA concludes that each prayer must be prayed in its own time unless there is an excuse such as illness, rain or travel, and that combining without an excuse is not permissible.
+ZH: 伊本·巴茲將伊本·阿巴斯的聖訓解釋為因當天的特殊困難而合併禮拜，例如疾病流行、嚴寒或泥濘。IslamQA 的結論是，除非有疾病、下雨或旅行等理由，每番禮拜都必須在其自身的時間內禮，沒有理由而合併禮拜是不允許的。
+
+[82] travel_guide
+EN: Conditions of early and late combining
+ZH: 提前合併禮拜和推遲合併禮拜的條件
+
+[83] travel_guide
+EN: For early combining, the four schools agree the first prayer is prayed first, and the Maliki, Shafiʿi and Hanbali schools require the two prayers to follow each other without a long gap. For late combining, the Shafiʿi and Hanbali schools require intending, within the first prayer's time, to delay it to the second.
+ZH: 關於提前合併禮拜，四大學派一致認為先禮前一番禮拜，馬立克、沙斐儀和罕百里學派還要求兩番禮拜接連進行，中間沒有長時間的間隔。關於推遲合併禮拜，沙斐儀和罕百里學派要求在前一番禮拜的時間內舉意將其推遲到後一番禮拜的時間。
+
+[84] travel_guide
+EN: The Hanafi school (which permits early combining only at ʿArafah), one Maliki position, some Shafiʿis and one Hanbali position do not require an intention to combine early. The Hanbali school, one Shafiʿi position, Ibn Baz and Ibn ʿUthaymin hold that Asr may not be combined with the Friday prayer.
+ZH: 哈乃斐學派（僅允許在阿拉法特提前合併禮拜）、馬立克學派的一種觀點、一些沙斐儀學派學者以及罕百里學派的一種觀點，不要求提前合併禮拜時有合併禮拜的舉意。罕百里學派、沙斐儀學派的一種觀點、伊本·巴茲和伊本·歐賽敏認為，晡禮不得與主麻合併。
+
+[85] wudu_guide
+EN: In the school's relied-upon position, one tayammum may be used, until the prayer's time ends, for the current obligatory prayer, missed prayers, a prayer joined to it and voluntary prayers; once the time ends it is void and a new one is needed. A narration from Imam Ahmad, which Ibn Taymiyyah preferred, treats it like wudu, lasting until it is broken.
+ZH: 按照該學派所依據的觀點，一次土淨在禮拜時間結束之前，可以用於當時的主命拜、所欠的拜、與之合併的拜以及自願拜；時間一過，它就失效，需要重新做。艾哈邁德伊瑪目的一種傳述（伊本·泰米葉傾向於此）將它視同小淨，持續有效直到被破壞。
+
+[86] wudu_guide
+EN: If wudu is impossible or difficult on board, the passenger performs tayammum on the seats if there is dust on them, and if there is none, prays as he is. If the plane will land before the end of the time of the second of two prayers that may be combined, he delays and combines them after landing.
+ZH: 如果在飛機上無法做小淨或做小淨有困難，乘客就在座椅上做土淨（如果座椅上有塵土）；如果沒有塵土，就以現有的狀態禮拜。如果飛機將在兩番可合併的拜中第二番拜的時間結束之前降落，他就推遲，降落後再合併禮拜。
