@@ -5,6 +5,7 @@ import {
 } from '../guides'
 import { isRightToLeft, t, tf } from '../i18n'
 import { update, useStore } from '../store'
+import { MaroofNote } from './Maroof'
 
 const RAKAH_NAMES: Record<string, string> = {
   fajr: 'Fajr', dhuhr: 'Dhuhr', asr: 'Asr', maghrib: 'Maghrib', isha: 'Isha', jumuah: 'Jumuʿah', witr: 'Witr',
@@ -129,6 +130,7 @@ function GuideList() {
             <span>{t(shia ? 'Include Sunni guides' : 'Include Shia guides')}</span>
             <input type="checkbox" role="switch" checked={guidesOther} onChange={(e) => update({ guidesOther: (e.target as HTMLInputElement).checked })} />
           </label>
+          <MaroofNote />
         </>
       )}
     </section>
