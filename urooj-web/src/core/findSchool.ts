@@ -34,7 +34,7 @@ export const FINDER_QUESTIONS: FinderQuestion[] = [
   },
   {
     id: 'qunut',
-    title: 'In the second rakʿah of Fajr, do they stop for an extra supplication (qunut)?',
+    title: 'In the second rakʿah of Fajr, do they usually make an extra supplication (qunut)?',
     answers: [
       { id: 'beforeBowing', title: 'Yes, before bowing', weights: { maliki: 3 } },
       { id: 'afterBowing', title: 'Yes, after standing up from bowing', weights: { shafii: 3 } },
@@ -45,7 +45,7 @@ export const FINDER_QUESTIONS: FinderQuestion[] = [
   },
   {
     id: 'basmala',
-    title: 'When the imam recites aloud, do you hear “Bismillah” before al-Fatihah?',
+    title: 'When the imam recites aloud, do you usually hear “Bismillah” before “Alhamdu lillah”?',
     answers: [
       { id: 'yes', title: 'Yes', weights: { shafii: 2 } },
       { id: 'no', title: 'No', weights: { shafii: -1 } },
@@ -54,10 +54,11 @@ export const FINDER_QUESTIONS: FinderQuestion[] = [
   },
   {
     id: 'witr',
-    title: 'How do they pray Witr, the odd-numbered prayer after Isha?',
+    title: 'How do they pray Witr, the prayer after Isha with an odd number of rakʿahs?',
     answers: [
       { id: 'three', title: 'Three rakʿahs together, sitting after the second as in Maghrib', weights: { hanafi: 3 } },
-      { id: 'twoAndOne', title: 'Two rakʿahs with a salam, then one on its own', weights: { maliki: 1, shafii: 1, hanbali: 1 } },
+      { id: 'twoAndOne', title: 'Two rakʿahs ending with salam, then one separately', weights: { maliki: 1, shafii: 1, hanbali: 1 } },
+      { id: 'other', title: 'Another way', weights: {} },
       NOT_SURE,
     ],
   },
