@@ -1,6 +1,6 @@
 import { Fragment } from 'preact'
 import { useRef } from 'preact/hooks'
-import { schedule, timeOf, zoneOf } from '../core/calculator'
+import { hijriNow, markableFrom, schedule, timeOf, zoneOf } from '../core/calculator'
 import { HORIZON, sunCrossings, sunPath, sunPosition } from '../core/astronomy'
 import { type UpcomingEvent, upcoming } from '../core/events'
 import { hijriDate, HIJRI_MONTHS } from '../core/hijri'
@@ -91,11 +91,11 @@ function TrackerCard() {
   const s = beforeFajr ? schedule(day, place, settings) : today
   const options = selectableStatuses(settings.school)
   const prayers = OBLIGATORY.map((kind) => {
-    const start = s ? timeOf(s, kind) : null
-    return { kind, status: effectiveStatus(key, kind, log), begun: start !== null && start <= now }
+    const reached = (at: number | null) => at !== null && at <= now
+    return { kind, status: effectiveStatus(key, kind, log), begun: s !== null && reached(markableFrom(s, kind)), due: s !== null && reached(timeOf(s, kind)) }
   })
   // The prayer whose time it is, while it isn't marked, invites a tap.
-  const current = prayers.filter((p) => p.begun).pop()
+  const current = prayers.filter((p) => p.due).pop()
   const circles = useRef<HTMLDivElement>(null)
   const mark = (kind: Obligatory) => {
     setStatus('onTime', key, kind)
@@ -127,9 +127,7 @@ function CalendarCard() {
   const now = useNow(60_000)
   if (!place) return null
   const tz = zoneOf(place)
-  const s = settings.hijriAdvancesAtMaghrib ? schedule(now, place, settings) : null
-  const maghrib = s ? timeOf(s, 'maghrib') : null
-  const h = hijriDate(now, tz, settings.hijriOffset, maghrib)
+  const h = hijriNow(now, place, settings)
   const year = new Intl.NumberFormat(locale(), { useGrouping: false }).format(h.year)
   const month = t(HIJRI_MONTHS[h.month - 1] ?? '')
   const events = nextEvents(dayKey(now, tz), now, tz, settings.hijriOffset, settings.tradition)
@@ -137,7 +135,7 @@ function CalendarCard() {
   // The Ramadan card beside this one already counts down to 1 Ramadan.
   const shown = first && !(first.hijri.month === 9 && first.hijri.day === 1) ? events : []
   // Once the Hijri date has moved on at Maghrib, "Tomorrow" would contradict it; give the everyday day instead.
-  const evening = maghrib !== null && now >= maghrib
+  const evening = h.day !== hijriDate(now, tz, settings.hijriOffset).day
   const when = (e: UpcomingEvent) =>
     evening && e.daysAway < 2 ? dateFormat(tz, { weekday: 'long', day: 'numeric', month: 'long' }).format(e.date * 1000)
       : e.daysAway === 0 ? t('Today') : e.daysAway === 1 ? t('Tomorrow') : tf('in %lld days', e.daysAway)
@@ -179,18 +177,15 @@ function RamadanCard() {
   const tomorrow = maghrib !== null && now >= maghrib ? dayKey(addingDays(now, 1, tz), tz) : null
   const fast = days.find((d) => dayKey(d, tz) === tomorrow) ?? days.find((d) => dayKey(d, tz) === today)
   const f = fast !== undefined ? schedule(fast, place, settings) : null
-  const at = (kind: 'fajr' | 'maghrib') => {
-    const date = f ? timeOf(f, kind) : null
-    return date !== null ? time(date, tz) : '—'
-  }
+  const at = (date: number | null) => (date !== null ? time(date, tz) : '—')
   const left = first !== undefined ? daysBetween(now, first, tz) : 0
   return (
     <a class="card preview" data-sky="fajr" href="#ramadan">
       <h2>{t('Ramadan')}<Chevron /></h2>
       {fast !== undefined ? (
         <dl class="fast-times">
-          <div><dt>{t('Suhoor ends')}</dt><dd><bdi>{at('fajr')}</bdi></dd></div>
-          <div><dt>{t('Iftar')}</dt><dd><bdi>{at('maghrib')}</bdi></dd></div>
+          <div><dt>{t('Suhoor ends')}</dt><dd><bdi>{at(f && f.dawn)}</bdi></dd></div>
+          <div><dt>{t('Iftar')}</dt><dd><bdi>{at(f && timeOf(f, 'maghrib'))}</bdi></dd></div>
         </dl>
       ) : (
         <>

@@ -2,7 +2,7 @@
  "Choose a city instead": "Pilih bandar sebagai ganti",
  "Drag across the dial to move through the day. Dots mark each prayer where it falls on the sun's path; the peak is the zenith (urooj), and Dhuhr begins just after it.": "Seret merentasi dail untuk bergerak sepanjang hari. Titik menandakan kedudukan setiap solat pada laluan matahari; puncaknya ialah titik tertinggi matahari (urooj), dan Zohor bermula sejurus selepasnya.",
  "Excused (to make up)": "Uzur (perlu diqada)",
- "Fajr and Isha never cross the midpoint of the night": "Subuh tidak sebelum pertengahan malam, Isyak tidak selepasnya",
+ "Fajr and Isha never cross the midpoint of the night": "Subuh tidak lebih awal daripada pertengahan malam, Isyak tidak lebih lewat daripadanya",
  "Fajr no earlier than the last seventh; Isha no later than the first seventh": "Subuh tidak lebih awal daripada satu pertujuh malam terakhir; Isyak tidak lebih lewat daripada satu pertujuh malam pertama",
  "Fasts to make up": "Puasa yang perlu diqada",
  "Mark %@ as prayed": "Tandakan %@ sudah ditunaikan",
@@ -19,7 +19,7 @@
  "Click a circle to mark a prayer as prayed, or open its menu for congregation, late or missed. The Mac keeps its own log; syncing with your iPhone needs iCloud, which comes with the paid developer membership.": "Klik bulatan untuk menanda solat sebagai sudah ditunaikan, atau buka menunya untuk berjemaah, diqada atau tertinggal. Mac menyimpan rekodnya sendiri; penyegerakan dengan iPhone anda memerlukan iCloud, yang disediakan bersama keahlian pembangun berbayar.",
  "Fajr ends at sunrise. Dhuhr ends when Asr begins, Asr at Maghrib and Isha at the middle of the night (Sunni), or as set by your tradition.": "Subuh tamat ketika Syuruk. Zohor tamat apabila masuk Asar, Asar ketika Maghrib dan Isyak pada pertengahan malam (Sunni), atau seperti yang ditetapkan oleh tradisi anda.",
  "Fasts to make up: %lld": "Puasa yang perlu diqada: %lld",
- "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.": "Dalam bahasa Urdu, urooj bermaksud titik tertinggi matahari pada hari itu. Zohor bermula pada zawal, ketika matahari melepasi puncak itu, maka urooj-o-zawāl menamakan saat yang menentukan sesuatu waktu solat. Perkataan urooj juga bermaksud naik, berkongsi akar kata dengan Mikraj, perjalanan malam ketika solat lima waktu difardukan.",
+ "In Urdu, urooj means the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.": "Dalam bahasa Urdu, urooj bermaksud titik tertinggi matahari setiap hari. Zohor bermula pada zawal, ketika matahari melepasi puncak itu, maka urooj-o-zawāl merujuk kepada saat yang menentukan sesuatu waktu solat. Perkataan urooj juga bermaksud kenaikan, berkongsi akar kata dengan Mikraj, perjalanan malam ketika solat lima waktu difardukan.",
  "Late": "Diqada",
  "Mark Current Prayer as Prayed": "Tandakan Solat Semasa Sudah Ditunaikan",
  "Mark Prayed": "Tandakan Sudah Solat",
@@ -36,6 +36,6 @@
  "Sun up": "Matahari sudah terbit",
  "Tap a circle to mark a prayer; press and hold for congregation, late or missed. The tracker syncs with your Apple Watch.": "Ketik bulatan untuk menanda solat; tekan dan tahan untuk berjemaah, diqada atau tertinggal. Penjejak disegerakkan dengan Apple Watch anda.",
  "To make up": "Perlu diqada",
- "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.": "Urooj ialah titik tertinggi matahari pada hari itu. Zohor bermula pada zawal, ketika matahari melepasi puncak itu, maka urooj-o-zawāl menamakan saat yang menentukan sesuatu waktu solat. Perkataan urooj juga bermaksud naik, berkongsi akar kata dengan Mikraj, perjalanan malam ketika solat lima waktu difardukan.",
+ "Urooj is the zenith, the sun's highest point. Dhuhr begins at zawāl, when the sun passes that peak, so urooj-o-zawāl names the moment that defines a prayer time. The word also means ascent, sharing its root with the Miʿrāj, the night journey during which the five daily prayers were prescribed.": "Urooj ialah titik tertinggi matahari setiap hari. Zohor bermula pada zawal, ketika matahari melepasi puncak itu, maka urooj-o-zawāl merujuk kepada saat yang menentukan sesuatu waktu solat. Perkataan urooj juga bermaksud kenaikan, berkongsi akar kata dengan Mikraj, perjalanan malam ketika solat lima waktu difardukan.",
  "Zenith today %.0f°": "Titik tertinggi hari ini %.0f°"
 }

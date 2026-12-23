@@ -1,7 +1,7 @@
 // The fasting log, as PrayerCore's `FastingLog` (Community.swift): one status per Ramadan day, kept in this browser
 // only (localStorage). Nothing is sent anywhere.
 import { useEffect, useState } from 'preact/hooks'
-import { fields, Stored } from './stored'
+import { fields, number, Stored } from './stored'
 
 export type FastStatus = 'none' | 'fasted' | 'notFasted' | 'excused'
 
@@ -31,7 +31,7 @@ function parse(saved: unknown): FastingLog {
   for (const [day, e] of Object.entries(fields(saved))) {
     const entry = fields(e) as Partial<Entry>
     if (/^\d{4}-\d{2}-\d{2}$/.test(day) && FAST_STATUSES.includes(entry.status as FastStatus)) {
-      out[day] = { status: entry.status as FastStatus, updatedAt: Number(entry.updatedAt) || 0 }
+      out[day] = { status: entry.status as FastStatus, updatedAt: number(entry.updatedAt) }
     }
   }
   return out

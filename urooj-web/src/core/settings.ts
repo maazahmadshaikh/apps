@@ -139,7 +139,8 @@ export function cleanSettings(saved: unknown): PrayerSettings {
   ]
   for (const [key, values] of choices) if (values.includes(s[key] as string)) any[key] = s[key]
   const adjustments = object(s.adjustments)
-  for (const k of PRAYER_KINDS) if (isNumber(adjustments[k])) out.adjustments[k] = adjustments[k]
+  for (const k of PRAYER_KINDS) if (isNumber(adjustments[k])) out.adjustments[k] = clampInt(Math.round(adjustments[k]), -60, 60)
+  out.hijriOffset = clampInt(Math.round(out.hijriOffset), -2, 2)
   const rule = object(s.maghribRule)
   if (rule.rule === 'minutesAfterSunset' && isNumber(rule.minutes)) out.maghribRule = { rule: 'minutesAfterSunset', minutes: rule.minutes }
   const c = object(s.customMethod)

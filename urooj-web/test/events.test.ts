@@ -38,7 +38,8 @@ describe('Islamic events', () => {
     const qadr = list.find((e) => e.event.title === 'First Night of Qadr')!
     expect(dayKey(qadr.date, tz)).toBe('2027-02-25')
     expect(qadr.hijri).toMatchObject({ day: 19, month: 9 })
-    expect(eventsOn(at(2027, 2, 26), tz, 0, 'shia').map((e) => e.title)).toEqual(['First Night of Qadr'])
+    expect(eventsOn(at(2027, 2, 25), tz, 0, 'shia').map((e) => e.title)).toEqual(['First Night of Qadr'])
+    expect(eventsOn(at(2027, 2, 26), tz, 0, 'shia')).toEqual([])
     const ten = upcoming(at(2026, 12, 22), tz, 0, 'sunni', 380).find((e) => e.event.title === 'Last ten nights')!
     expect(dayKey(ten.date, tz)).toBe('2027-02-27')
     // Still listed on the evening it begins, gone the next day.

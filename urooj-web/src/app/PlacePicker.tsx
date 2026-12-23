@@ -9,6 +9,9 @@ export function PlacePicker({ onPick }: { onPick: (p: Place) => void }) {
   const [busy, setBusy] = useState(false)
   const [failed, setFailed] = useState(false)
   const seq = useRef(0)
+  // Raised when a city is chosen or the picker closes: a location that arrives later must not replace that choice.
+  const asked = useRef(0)
+  useEffect(() => () => void asked.current++, [])
 
   useEffect(() => {
     const n = ++seq.current
@@ -20,15 +23,14 @@ export function PlacePicker({ onPick }: { onPick: (p: Place) => void }) {
   }, [query])
 
   const useMine = async () => {
+    const n = ++asked.current
     setBusy(true)
     setFailed(false)
-    try {
-      onPick(await locate())
-    } catch {
-      setFailed(true)
-    } finally {
-      setBusy(false)
-    }
+    const found = await locate().catch(() => null)
+    if (n !== asked.current) return
+    setBusy(false)
+    if (found) onPick(found)
+    else setFailed(true)
   }
 
   return (
@@ -43,7 +45,7 @@ export function PlacePicker({ onPick }: { onPick: (p: Place) => void }) {
         <ul class="card results">
           {results.map((c) => (
             <li key={`${c.name}|${c.latitude}|${c.longitude}`}>
-              <button type="button" onClick={() => onPick(placeFromCity(c))}>
+              <button type="button" onClick={() => { asked.current++; setBusy(false); onPick(placeFromCity(c)) }}>
                 <strong>{c.name}</strong>
                 <span class="muted small">{[c.region, c.country].filter(Boolean).join(', ')}</span>
               </button>

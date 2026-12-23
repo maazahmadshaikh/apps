@@ -6,7 +6,7 @@ import {
   methodParameters, prayerTimes, roundHalfAway, noAdjustments, qiblaDirection, KAABA,
 } from './adhan'
 import { sunDeclination, sunPosition } from './astronomy'
-import { hijriDate } from './hijri'
+import { hijriDate, type HijriDate } from './hijri'
 import {
   type PrayerKind, type PrayerSettings, type SavedLocation, type IshaEnd, OBLIGATORY,
   ShiaDefaults, ExtraTimes, adjustment, custom, maghribRuleMinutes, effectiveFajrPrecaution, effectiveImsakMinutes,
@@ -32,6 +32,8 @@ export interface DaySchedule {
   firstThirdOfTheNight: number | null
   islamicMidnight: number | null
   imsak: number | null
+  /** Fajr as calculated: the fast begins here. The Fajr shown can be later (the Shia precaution, for the prayer only). */
+  dawn: number
   duha: number | null
   duhaPreferred: number | null
   duhaEnd: number | null
@@ -42,8 +44,17 @@ export interface DaySchedule {
   nextFajr: number | null
   tradition: PrayerSettings['tradition']
   estimate: PolarEstimate | null
+  /** The sun doesn't get down to the Shia Maghrib angle this night, so sunset stands in for it. */
+  maghribAtSunset: boolean
   solarNoon: number | null
 }
+
+/**
+ * When a prayer can first be marked in the tracker: its time, except that Asr shares Dhuhr's time and Isha shares
+ * Maghrib's in the Shia tradition (the times shown there are the preferred or conventional ones).
+ */
+export const markableFrom = (s: DaySchedule, k: PrayerKind): number | null =>
+  timeOf(s, s.tradition === 'shia' ? (k === 'asr' ? 'dhuhr' : k === 'isha' ? 'maghrib' : k) : k)
 
 export const timeOf = (s: DaySchedule, k: PrayerKind): number | null => s.times.find((t) => t.kind === k)?.date ?? null
 
@@ -223,13 +234,13 @@ export function shadowTime(ratio: number, latitude: number, longitude: number, n
 /**
  * An angle-based Maghrib, checked against the sun itself. Where the sun only just reaches the angle, or only just
  * misses it, the library's single correction step can land hours away, even after the next Fajr. Such a time is worked
- * out again; when the sun never gets that low that night, Maghrib is at sunset, as the library falls back to elsewhere.
+ * out again; null when the sun never gets that low that night.
  */
-function checkedMaghrib(maghrib: number, angle: number, sunset: number, noon: number, latitude: number, longitude: number): number {
+function checkedMaghrib(maghrib: number, angle: number, sunset: number, noon: number, latitude: number, longitude: number): number | null {
   const above = (t: number) => sunPosition(t, latitude, longitude).altitude + angle
   let lo = sunset
   let hi = noon + 12 * 3600
-  if (above(hi) > 0) return sunset
+  if (above(hi) > 0) return null
   if (Math.abs(above(maghrib)) < 0.3 || above(lo) <= 0) return maghrib
   while (hi - lo > 1) {
     const mid = (lo + hi) / 2
@@ -247,14 +258,24 @@ function checkedMaghrib(maghrib: number, angle: number, sunset: number, noon: nu
  */
 export const UMM_AL_QURA_RAMADAN_ISHA = 120
 
-/** Times for the local day containing `t`, or null when the sun doesn't rise or set there that day. */
-export function exactSchedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
+/** The thirds and the middle of the night from sunset to the next day's calculated Fajr, in both traditions. */
+function nightFrom(start: number, nextFajr: number | null) {
+  const at = (part: number) => (nextFajr === null || !(nextFajr > start) ? null : roundedMinute(start + (nextFajr - start) * part))
+  const middle = at(1 / 2)
+  return { firstThirdOfTheNight: at(1 / 3), middleOfTheNight: middle, islamicMidnight: middle, lastThirdOfTheNight: at(2 / 3) }
+}
+
+/**
+ * Times for the local day containing `t`, or null when the sun doesn't rise or set there that day. When the day stands
+ * in for another (nearest-day estimates), `forDay` is a moment of that other day, which decides whether it is Ramadan.
+ */
+export function exactSchedule(t: number, location: SavedLocation, settings: PrayerSettings, forDay = t): DaySchedule | null {
   const tz = zoneOf(location)
   const w = wallTime(t, tz)
   const comps: DayComponents = { year: w.year, month: w.month, day: w.day }
   const { latitude, longitude } = location
   const params = parameters(settings)
-  if (settings.method === 'ummAlQura' && hijriDate(t, tz, settings.hijriOffset).month === 9) params.ishaInterval = UMM_AL_QURA_RAMADAN_ISHA
+  if (settings.method === 'ummAlQura' && hijriDate(forDay, tz, settings.hijriOffset).month === 9) params.ishaInterval = UMM_AL_QURA_RAMADAN_ISHA
   if (settings.highLatitude === 'automatic') {
     // Adhan's own pick compares the signed latitude (> 48), which would treat 52° S like 52° N's south.
     params.highLatitudeRule = Math.abs(latitude) > 48 ? 'seventhOfTheNight' : 'middleOfTheNight'
@@ -269,12 +290,16 @@ export function exactSchedule(t: number, location: SavedLocation, settings: Pray
   const sunset = plain?.maghrib ?? null
   let maghrib = times.maghrib
   let isha = times.isha
+  let maghribAtSunset = false
   if (shia && maghribMinutes(settings) === null && params.maghribAngle !== null) {
     const unbounded = { ...params, ishaInterval: 20 * 60 }
     const u = lday.times(unbounded)
     if (u && plain) {
       const adjust = adjustment(settings, 'maghrib') * 60
-      maghrib = checkedMaghrib(u.maghrib - adjust, params.maghribAngle, plain.maghrib, plain.dhuhr, latitude, longitude) + adjust
+      const checked = checkedMaghrib(u.maghrib - adjust, params.maghribAngle, plain.maghrib, plain.dhuhr, latitude, longitude)
+      // Sunset is where the library falls back to as well.
+      maghribAtSunset = checked === null
+      maghrib = (checked ?? plain.maghrib) + adjust
     }
   }
   const minutes = maghribMinutes(settings)
@@ -321,19 +346,8 @@ export function exactSchedule(t: number, location: SavedLocation, settings: Pray
     { kind: 'isha', date: isha, dayKey: key },
   ]
 
-  // The night runs from sunset to the next day's (computed) Fajr, in both traditions.
   const nextComps = utcComponents(utcSeconds(comps.year, comps.month, comps.day) + 86_400)
   const nextFajr = libraryDay(nextComps, latitude, longitude, params, tz).times(params)?.fajr ?? null
-  let first: number | null = null
-  let middle: number | null = null
-  let lastThird: number | null = null
-  if (nextFajr !== null) {
-    const start = sunset ?? maghrib
-    const night = nextFajr - start
-    first = roundedMinute(start + night / 3)
-    middle = roundedMinute(start + night / 2)
-    lastThird = roundedMinute(start + night * (2 / 3))
-  }
 
   let duha: number | null = null
   let duhaPreferred: number | null = null
@@ -353,11 +367,9 @@ export function exactSchedule(t: number, location: SavedLocation, settings: Pray
     dayKey: key,
     referenceDate: fromWallTime(tz, comps.year, comps.month, comps.day, 12),
     times: list,
-    middleOfTheNight: middle,
-    lastThirdOfTheNight: lastThird,
     sunset,
-    firstThirdOfTheNight: first,
-    islamicMidnight: middle,
+    ...nightFrom(sunset ?? maghrib, nextFajr),
+    dawn: times.fajr,
     imsak: times.fajr - effectiveImsakMinutes(settings) * 60,
     duha,
     duhaPreferred,
@@ -368,6 +380,7 @@ export function exactSchedule(t: number, location: SavedLocation, settings: Pray
     nextFajr,
     tradition: settings.tradition,
     estimate: null,
+    maghribAtSunset,
     solarNoon: plain?.dhuhr ?? null,
   }
 }
@@ -392,28 +405,45 @@ export function isInOrder(s: DaySchedule, settings: PrayerSettings): boolean {
   return ishaMayBeMaghrib ? isha >= maghrib : isha > maghrib
 }
 
+/** The user's own corrections move single times; they say nothing about whether the sun's day can be worked out. */
+const uncorrected = (settings: PrayerSettings): PrayerSettings =>
+  Object.values(settings.adjustments).some((n) => n) ? { ...settings, adjustments: {} } : settings
+
+/**
+ * Whether Isha comes before the next Fajr. A fixed interval after Maghrib (Umm al-Qura, Qatar) can pass it, by more than
+ * an hour, where the night is shorter than the interval. By angle, the two may meet where the night is halved between
+ * them, a few minutes either way as one night differs from the next.
+ */
+function ishaBeforeFajr(s: DaySchedule, settings: PrayerSettings, margin = 0): boolean {
+  if (s.ishaTime === null || s.nextFajr === null) return true
+  return s.ishaTime - s.nextFajr < (parameters(settings).ishaInterval > 0 ? -margin * 60 : 10 * 60)
+}
+/** Minutes left between a stand-in's Isha and Fajr: the next day's stand-in is another place or day, with another Fajr. */
+const STAND_IN_MARGIN = 30
+
 function nearestPlaceSchedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
   const sign = location.latitude < 0 ? -1 : 1
-  const at = (absLatitude: number): DaySchedule | null => {
-    const place = { ...location, latitude: sign * absLatitude }
-    const s = exactSchedule(t, place, settings)
-    return s && isInOrder(s, settings) ? s : null
+  const place = (absLatitude: number) => ({ ...location, latitude: sign * absLatitude })
+  const plain = uncorrected(settings)
+  const works = (absLatitude: number): boolean => {
+    const s = exactSchedule(t, place(absLatitude), plain)
+    // The place must have a next Fajr too: the last day before its own polar day or night would be a poor stand-in.
+    return s !== null && s.nextFajr !== null && isInOrder(s, settings) && ishaBeforeFajr(s, plain, STAND_IN_MARGIN)
   }
   let lo = 60.0
   let hi = Math.abs(location.latitude)
   if (!(hi > lo)) return null
   while (hi - lo > 0.01) {
     const mid = (lo + hi) / 2
-    if (at(mid) !== null) lo = mid
+    if (works(mid)) lo = mid
     else hi = mid
   }
-  let result = at(lo)
-  while (result === null) {
+  while (!works(lo)) {
     lo -= 1
     if (lo < 50) return null
-    result = at(lo)
   }
-  result.estimate = { kind: 'nearestPlace', latitude: sign * lo }
+  const result = exactSchedule(t, place(lo), settings)
+  if (result) result.estimate = { kind: 'nearestPlace', latitude: sign * lo }
   return result
 }
 
@@ -432,6 +462,7 @@ function moved(s: DaySchedule, t: number, tz: string, source: number): DaySchedu
     firstThirdOfTheNight: m(s.firstThirdOfTheNight),
     islamicMidnight: m(s.islamicMidnight),
     imsak: m(s.imsak),
+    dawn: s.dawn + delta,
     duha: m(s.duha),
     duhaPreferred: m(s.duhaPreferred),
     duhaEnd: m(s.duhaEnd),
@@ -441,6 +472,7 @@ function moved(s: DaySchedule, t: number, tz: string, source: number): DaySchedu
     nextFajr: m(s.nextFajr),
     tradition: s.tradition,
     estimate: { kind: 'nearestDay', dayKey: s.dayKey },
+    maghribAtSunset: s.maghribAtSunset,
     solarNoon: m(s.solarNoon),
   }
 }
@@ -448,26 +480,67 @@ function moved(s: DaySchedule, t: number, tz: string, source: number): DaySchedu
 function nearestDaySchedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
   const tz = zoneOf(location)
   const start = startOfDay(t, tz)
+  const plain = uncorrected(settings)
   for (let offset = 1; offset <= 200; offset++) {
     for (const sign of [-1, 1]) {
       const other = addingDays(start, sign * offset, tz)
-      const source = exactSchedule(other + 12 * 3600, location, settings)
-      if (!source || !isInOrder(source, settings)) continue
-      return moved(source, t, tz, other)
+      const noon = other + 12 * 3600
+      const source = exactSchedule(noon, location, plain, t)
+      if (!source || source.nextFajr === null || !isInOrder(source, settings) || !ishaBeforeFajr(source, plain, STAND_IN_MARGIN)) continue
+      const own = plain === settings ? source : exactSchedule(noon, location, settings, t)
+      return own && moved(own, t, tz, other)
     }
   }
   return null
 }
 
+/** The day's own times where the sun gives them, or else the estimate `settings.polarRule` asks for. */
+function resolved(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
+  const exact = exactSchedule(t, location, settings)
+  const plain = uncorrected(settings)
+  const sound = plain === settings ? exact : exact && exactSchedule(t, location, plain)
+  const usable = exact !== null && sound !== null && isDaytimeInOrder(sound)
+  if (usable && ishaBeforeFajr(sound, plain)) return exact
+  const estimate = settings.polarRule === 'nearestPlace' ? nearestPlaceSchedule(t, location, settings)
+    : settings.polarRule === 'nearestDay' ? nearestDaySchedule(t, location, settings) : null
+  return estimate ?? (usable ? exact : null)
+}
+
+// The screens ask for the same few days every second, and an estimate looks at many days or places.
+const recent = new Map<string, DaySchedule | null>()
+
 /** The calculated times for the local day containing `t` (polar days estimated by `settings.polarRule`). */
 export function schedule(t: number, location: SavedLocation, settings: PrayerSettings): DaySchedule | null {
-  const exact = exactSchedule(t, location, settings)
-  if (exact && isDaytimeInOrder(exact)) return exact
-  switch (settings.polarRule) {
-    case 'none': return null
-    case 'nearestPlace': return nearestPlaceSchedule(t, location, settings)
-    case 'nearestDay': return nearestDaySchedule(t, location, settings)
+  const tz = zoneOf(location)
+  const key = JSON.stringify([dayKey(t, tz), location.latitude, location.longitude, tz, settings])
+  const known = recent.get(key)
+  if (known !== undefined) return known
+  const s = resolved(t, location, settings)
+  // Near polar day and night the next day can be estimated from another place or day: its Fajr ends this night.
+  if (s && Math.abs(location.latitude) >= 60) {
+    const next = resolved(addingDays(startOfDay(t, tz), 1, tz) + 12 * 3600, location, settings)
+    if (next && (s.estimate || next.estimate || s.nextFajr === null)) Object.assign(s, { nextFajr: next.dawn, ...nightFrom(s.sunset ?? timeOf(s, 'maghrib')!, next.dawn) })
   }
+  if (recent.size > 1000) recent.clear()
+  recent.set(key, s)
+  return s
+}
+
+/**
+ * The Hijri date at `now`. With "changes at Maghrib" on, it moves on at the day's Maghrib, also when that comes after
+ * midnight (Iceland in June): until then the day before goes on.
+ */
+export function hijriNow(now: number, location: SavedLocation, settings: PrayerSettings): HijriDate {
+  const tz = zoneOf(location)
+  if (!settings.hijriAdvancesAtMaghrib) return hijriDate(now, tz, settings.hijriOffset)
+  const maghrib = (t: number) => {
+    const s = schedule(t, location, settings)
+    return s && timeOf(s, 'maghrib')
+  }
+  const before = addingDays(now, -1, tz)
+  const late = maghrib(before)
+  if (late !== null && now < late) return hijriDate(before, tz, settings.hijriOffset)
+  return hijriDate(now, tz, settings.hijriOffset, maghrib(now))
 }
 
 /** Consecutive local days starting with the day containing `start`. */
@@ -552,15 +625,19 @@ export function rows(s: DaySchedule, settings: PrayerSettings): ScheduleRow[] {
   const out: ScheduleRow[] = []
   const add = (kind: RowKind, date: number | null, title: string, prayer: PrayerKind | null = null, note: string | null = null) =>
     out.push({ kind, date, title, prayer, note, dayKey: s.dayKey })
+  // A night or morning that can't be worked out leaves its rows out.
+  const extra = (kind: RowKind, date: number | null, title: string, note: string | null = null) => {
+    if (date !== null) add(kind, date, title, null, note)
+  }
   const p = (k: PrayerKind) => timeOf(s, k)
-  if (settings.showImsak) add('imsak', s.imsak, 'Imsak', null, 'A precaution before Fajr')
+  if (settings.showImsak) extra('imsak', s.imsak, 'Imsak', 'A precaution before Fajr')
   add('fajr', p('fajr'), 'Fajr', 'fajr')
   add('sunrise', p('sunrise'), 'Sunrise', 'sunrise')
-  if (settings.showDuha) add('duha', s.duha, 'Duha', null, 'Until shortly before Dhuhr')
+  if (settings.showDuha) extra('duha', s.duha, 'Duha', 'Until shortly before Dhuhr')
   add('dhuhr', p('dhuhr'), weekdayOfDayKey(s.dayKey) === 6 ? 'Jumuʿah' : 'Dhuhr', 'dhuhr')
   if (shia) {
     if (settings.showAsr) add('asr', p('asr'), 'Asr (prime time)', 'asr')
-    add('sunset', s.sunset, 'Sunset')
+    extra('sunset', s.sunset, 'Sunset')
     add('maghrib', p('maghrib'), 'Maghrib', 'maghrib')
     if (settings.showIsha) {
       add('isha', s.ishaTime, 'Isha', 'isha', s.ishaTime === null ? 'After Maghrib' : "The method's conventional Isha angle")
@@ -570,9 +647,9 @@ export function rows(s: DaySchedule, settings: PrayerSettings): ScheduleRow[] {
     add('maghrib', p('maghrib'), 'Maghrib', 'maghrib')
     add('isha', p('isha'), 'Isha', 'isha')
   }
-  if (settings.showFirstThird) add('firstThird', s.firstThirdOfTheNight, 'First third of the night')
-  if (settings.showMidnight) add('midnight', s.islamicMidnight, shia ? 'Islamic midnight' : 'Middle of the night')
-  if (settings.showLastThird) add('lastThird', s.lastThirdOfTheNight, 'Last third of the night')
+  if (settings.showFirstThird) extra('firstThird', s.firstThirdOfTheNight, 'First third of the night')
+  if (settings.showMidnight) extra('midnight', s.islamicMidnight, shia ? 'Islamic midnight' : 'Middle of the night')
+  if (settings.showLastThird) extra('lastThird', s.lastThirdOfTheNight, 'Last third of the night')
   return out
 }
 

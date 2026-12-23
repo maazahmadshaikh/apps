@@ -1,7 +1,7 @@
 import { useState } from 'preact/hooks'
-import { type RowKind, moment, momentProgress, rows, schedule, timeOf, zoneOf } from '../core/calculator'
+import { hijriNow, type RowKind, moment, momentProgress, rows, schedule, zoneOf } from '../core/calculator'
 import { arabicDigits, hijriDate, HIJRI_MONTHS_AR } from '../core/hijri'
-import { fastingLabel } from '../core/ramadan'
+import { fastingLabel, isRamadan } from '../core/ramadan'
 import { addingDays } from '../core/tz'
 import { ARABIC, alertName } from '../alerts'
 import { countdown, hijriText, longDate, time } from '../format'
@@ -39,8 +39,7 @@ export function Today() {
   const day = offset === 0 ? now : addingDays(now, offset, tz)
   const s = schedule(day, place, settings)
   const m = offset === 0 ? moment(now, place, settings) : null
-  const maghrib = s && settings.hijriAdvancesAtMaghrib && offset === 0 ? timeOf(s, 'maghrib') : null
-  const h = hijriDate(day, tz, settings.hijriOffset, maghrib)
+  const h = offset === 0 ? hijriNow(now, place, settings) : hijriDate(day, tz, settings.hijriOffset)
   const arabicHijri = `${arabicDigits(h.day)} ${HIJRI_MONTHS_AR[h.month - 1] ?? ''} ${arabicDigits(h.year)} هـ`
   const list = s ? rows(s, settings) : []
   // Isha without a time of its own (Najaf) begins with Maghrib: that row stays current unless Isha is shown.
@@ -48,7 +47,11 @@ export function Today() {
   const currentKind = kind === 'isha' && s?.ishaTime === null && !list.some((r) => r.prayer === 'isha') ? 'maghrib' : kind
   const next = m?.next
   // During Ramadan, the next Fajr is the end of suhoor and the next Maghrib is iftar.
-  const fasting = next ? fastingLabel(next.kind, next.date, tz, settings.hijriOffset) : null
+  const fasting = next ? fastingLabel(next.kind, next.date, tz, settings) : null
+  // A Fajr delayed by the Shia precaution comes after the fast has begun, so Ramadan's Fajr says when suhoor ends.
+  const suhoor = (fajr: number, dawn: number | undefined) =>
+    dawn !== undefined && dawn < fajr && isRamadan(fajr, tz, settings.hijriOffset) ? <small>{t('Suhoor ends')} · <bdi>{time(dawn, tz)}</bdi></small> : null
+  const nextSuhoor = next?.kind === 'fajr' ? suhoor(next.date, schedule(next.date, place, settings)?.dawn) : null
   // The Arabic names would only repeat the titles in an Arabic interface.
   const showArabic = language() !== 'ar'
 
@@ -57,7 +60,7 @@ export function Today() {
       <header class="day-head veil">
         <p class="place-line">{place.name || t('Current location')}</p>
         <h1>{longDate(day, tz)}</h1>
-        <p class="hijri">{hijriText(day, tz, settings.hijriOffset, maghrib)}</p>
+        <p class="hijri">{hijriText(h)}</p>
         <p class="hijri-ar" lang="ar" dir="rtl">{arabicHijri}</p>
       </header>
 
@@ -79,6 +82,7 @@ export function Today() {
             </p>
             <p class="next-count" dir="ltr">{countdown(next.date - now)}</p>
             <p class="at">{tf('at %@', time(next.date, tz))}</p>
+            {nextSuhoor && <p class="at">{nextSuhoor}</p>}
             <div class="progress" role="presentation"><span style={{ width: `${momentProgress(m, now) * 100}%` }} /></div>
           </div>
         )}
@@ -92,6 +96,7 @@ export function Today() {
                   <span class="title">{t(r.title)}</span>
                   {r.prayer && showArabic && <span class="ar" lang="ar" dir="rtl">{ARABIC[r.prayer]}</span>}
                   {r.note && r.date !== null && <small>{t(r.note)}</small>}
+                  {r.kind === 'fajr' && r.date !== null && suhoor(r.date, s.dawn)}
                 </span>
                 <bdi class="at">{r.date === null ? t('After Maghrib') : time(r.date, tz)}</bdi>
               </li>
@@ -115,7 +120,7 @@ export function Today() {
           </div>
         </div>
       )}
-      {s?.estimate && <p class="veil small">{t('Estimated times')}</p>}
+      {(s?.estimate || s?.maghribAtSunset) && <p class="veil small">{t('Estimated times')}</p>}
     </section>
   )
 }

@@ -79,3 +79,17 @@ describe('damaged storage', () => {
     expect(cleanSettings(JSON.parse(JSON.stringify(s)))).toEqual(s)
   })
 })
+
+describe('damaged storage', () => {
+  it('never keeps the app from opening', async () => {
+    store.set('urooj.web.fasting', '{"2027-02-08":{"status":"fasted","updatedAt":{"valueOf":1,"toString":1}}}')
+    store.set('urooj.web.makeup', '{"prayers":{"fajr":{"valueOf":1,"toString":1},"asr":3},"fasts":[]}')
+    store.set('urooj.web.v1', '{"settings":{"hijriOffset":1e12,"adjustments":{"isha":1e15,"fajr":2.4}}}')
+    const fasting = await tab(() => import('../src/fasting'))
+    expect(fasting.fastStatus('2027-02-08')).toBe('fasted')
+    const tracker = await tab(() => import('../src/tracker'))
+    expect([tracker.makeUpCount('fajr'), tracker.makeUpCount('asr')]).toEqual([0, 3])
+    const { getState } = await tab(() => import('../src/store'))
+    expect(getState().settings).toMatchObject({ hijriOffset: 2, adjustments: { isha: 60, fajr: 2 } })
+  })
+})

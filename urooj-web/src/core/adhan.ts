@@ -34,6 +34,9 @@ function quadrantShifted(d: number): number {
 
 // MARK: Astronomical
 
+/** How far (degrees) from its angle a time may leave the sun: a quarter is one or two minutes, rarely more. */
+const MAX_ALTITUDE_ERROR = 0.25
+
 const Astronomical = {
   meanSolarLongitude(T: number): number {
     return unwound(280.4664567 + 36000.76983 * T + 0.0003032 * T ** 2)
@@ -110,6 +113,11 @@ const Astronomical = {
     const term1 = Math.sin(rad(h0)) - Math.sin(rad(latitude)) * Math.sin(rad(d2))
     const term2 = Math.cos(rad(latitude)) * Math.cos(rad(d2))
     const H0 = deg(Math.acos(term1 / term2))
+    const altitudeAt = (m: number): number => {
+      const theta = unwound(theta0 + 360.985647 * m)
+      const a = unwound(Astronomical.interpolateAngles(a2, a1, a3, m))
+      return Astronomical.altitudeOfCelestialBody(latitude, Astronomical.interpolate(d2, d1, d3, m), theta - Lw - a)
+    }
     const m = afterTransit ? m0 + H0 / 360 : m0 - H0 / 360
     const theta = unwound(theta0 + 360.985647 * m)
     const a = unwound(Astronomical.interpolateAngles(a2, a1, a3, m))
@@ -119,7 +127,18 @@ const Astronomical = {
     const term3 = h - h0
     const term4 = 360 * Math.cos(rad(d)) * Math.cos(rad(latitude)) * Math.sin(rad(H))
     const dm = term3 / term4
-    return (m + dm) * 24
+    // Not in Adhan: where the sun only just reaches the angle (sunrise and sunset near the polar circles, twilight in
+    // summer), one correction step can land hours away, with the sun far from the angle. Find the crossing itself.
+    if (!(Math.abs(altitudeAt(m + dm) - h0) > MAX_ALTITUDE_ERROR)) return (m + dm) * 24
+    let high = m0
+    let low = afterTransit ? m0 + 0.5 : m0 - 0.5
+    if (altitudeAt(high) < h0 || altitudeAt(low) > h0) return NaN
+    for (let i = 0; i < 30; i++) {
+      const mid = (high + low) / 2
+      if (altitudeAt(mid) > h0) high = mid
+      else low = mid
+    }
+    return ((high + low) / 2) * 24
   },
   interpolate(y2: number, y1: number, y3: number, n: number): number {
     const a = y2 - y1

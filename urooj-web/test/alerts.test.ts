@@ -25,6 +25,17 @@ describe('alerts', () => {
     expect(dueTimes(asr - 3600, asr + LATE_LIMIT + 1, edmonton, settings)).toEqual([])
     expect(dueTimes(asr - 3600, asr + LATE_LIMIT - 1, edmonton, settings).map((p) => p.kind)).toEqual(['asr'])
   })
+  it("rings for tomorrow's Fajr when it comes before midnight (Vardø in June)", () => {
+    const vardo: Place = { name: 'Vardø', latitude: 70.3705, longitude: 31.1107, timeZoneID: 'Europe/Oslo', followsDevice: false }
+    let early = 0
+    for (let i = 0; i < 60; i++) {
+      const s = schedule(Date.UTC(2026, 4, 25 + i, 10) / 1000, vardo, settings)!
+      const fajr = s.times.find((x) => x.kind === 'fajr')!.date
+      if (fajr < s.referenceDate - 12 * 3600) early++
+      expect(dueTimes(fajr - 5, fajr + 1, vardo, settings).map((p) => p.kind), s.dayKey).toContain('fajr')
+    }
+    expect(early).toBeGreaterThan(0)
+  })
   it('rings once at Maghrib where Isha has no time of its own (Najaf)', () => {
     const najaf = chooseTradition(settings, 'shia')
     const maghrib = schedule(friday, edmonton, najaf)!.times.find((x) => x.kind === 'maghrib')!.date

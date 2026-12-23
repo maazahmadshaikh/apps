@@ -102,10 +102,11 @@ export function hijriDay(t: number, timeZone: string, offset: number): { hijri: 
   return { hijri, isLast: next.month !== hijri.month }
 }
 
-/** The events of a tradition's calendar on the local day containing `t` (handles last-day-of-month events). */
+/** The events of a tradition's calendar on the local day containing `t`; a night is on the day whose sunset begins it. */
 export function eventsOn(t: number, timeZone: string, offset: number, tradition: Tradition): IslamicEvent[] {
-  const { hijri, isLast } = hijriDay(t, timeZone, offset)
-  return eventsFor(tradition).filter((e) => falls(e, hijri, isLast))
+  const day = hijriDay(t, timeZone, offset)
+  const next = hijriDay(addingDays(t, 1, timeZone), timeZone, offset)
+  return eventsFor(tradition).filter((e) => (e.kind === 'night' ? falls(e, next.hijri, next.isLast) : falls(e, day.hijri, day.isLast)))
 }
 
 export interface UpcomingEvent {

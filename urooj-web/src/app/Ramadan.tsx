@@ -84,11 +84,11 @@ export function Ramadan() {
                   </span>
                   <span class="at">
                     <small class="muted">{t('Suhoor ends')}</small>
-                    <bdi>{time(day.suhoorEnds, tz)}</bdi>
+                    <bdi>{day.suhoorEnds === null ? '—' : time(day.suhoorEnds, tz)}</bdi>
                   </span>
                   <span class="at iftar">
                     <small class="muted">{t('Iftar')}</small>
-                    <bdi>{time(day.iftar, tz)}</bdi>
+                    <bdi>{day.iftar === null ? '—' : time(day.iftar, tz)}</bdi>
                   </span>
                   <FastPick day={day.dayKey} label={`${tf('%lld Ramadan', day.hijriDay)}, ${shortDay.format(day.date * 1000)}`}
                     status={open ? effectiveFast(day.dayKey, log) : fastStatus(day.dayKey, log)} enabled={open} />

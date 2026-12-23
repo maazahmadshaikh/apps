@@ -31,11 +31,11 @@ export function deviceLanguage(): string {
 let request = 0
 export async function loadLanguage(code: string): Promise<void> {
   const n = ++request
-  const res = await fetch(`./i18n/${code}.json`).catch(() => null)
-  const strings = res?.ok ? await res.json() : {}
+  // Offline, or a broken file: English, whose texts are the keys themselves.
+  const strings = await fetch(`./i18n/${code}.json`).then((res) => (res.ok ? res.json() : null)).catch(() => null)
   if (n !== request) return // a later choice won
-  table = strings
-  current = res?.ok ? code : 'en'
+  table = strings ?? {}
+  current = strings ? code : 'en'
   document.documentElement.lang = locale()
   document.documentElement.dir = isRightToLeft(current) ? 'rtl' : 'ltr'
 }

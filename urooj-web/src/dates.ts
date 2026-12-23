@@ -7,12 +7,6 @@ import { locale } from './i18n'
 export interface DateFormat { format(ms: number): string }
 interface Names { pattern: string; m?: string[]; w?: string[] }
 
-/** Whether this browser can write the language's dates by itself. */
-function known(lang: string): boolean {
-  if (!Intl.DateTimeFormat.supportedLocalesOf(lang).length) return false
-  return !/^M\d/.test(new Intl.DateTimeFormat(lang, { calendar: 'gregory', month: 'long', timeZone: 'UTC' }).format(0))
-}
-
 const formats = new Map<string, DateFormat>()
 
 export function dateFormat(timeZone: string, options: Intl.DateTimeFormatOptions): DateFormat {
@@ -38,7 +32,7 @@ function persian(timeZone: string, o: Intl.DateTimeFormatOptions): DateFormat | 
 
 function own(code: string, timeZone: string, o: Intl.DateTimeFormatOptions): DateFormat | null {
   const lang = code === 'pa-Arab-PK' ? 'pa-Arab' : code
-  if (!(lang in names) || o.hour || (lang !== 'pa-Arab' && known(lang))) return null
+  if (!(lang in names) || o.hour) return null
   const set = [o.weekday, o.month, o.year && 'year'].filter(Boolean).join(' ')
   const n = (names as unknown as Record<string, Record<string, Names>>)[lang]![set]
   if (!n) return null

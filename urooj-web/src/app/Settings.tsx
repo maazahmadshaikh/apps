@@ -21,14 +21,16 @@ function Section({ title, children }: { title: string; children: ComponentChildr
   )
 }
 
-function Choice<T extends string>({ name, value, options, onChange }: {
+function Choice<T extends string>({ name, label, value, options, onChange }: {
   name: string
+  /** The heading above, for screen readers. */
+  label: string
   value: T
   options: [T, string, (string | JSX.Element)?][]
   onChange: (v: T) => void
 }) {
   return (
-    <div class="choices" role="radiogroup">
+    <div class="choices" role="radiogroup" aria-label={label}>
       {options.map(([v, title, detail]) => (
         <label key={v} class={v === value ? 'on' : ''}>
           <input type="radio" name={name} checked={v === value} onChange={() => onChange(v)} />
@@ -104,13 +106,13 @@ export function Settings() {
       </Section>
 
       <Section title={t('Tradition')}>
-        <Choice<Tradition> name="tradition" value={s.tradition}
+        <Choice<Tradition> name="tradition" label={t('Tradition')} value={s.tradition}
           options={(['sunni', 'shia'] as Tradition[]).map((v) => [v, TRADITION_TITLES[v]])}
           onChange={(v) => updateSettings((x) => chooseTradition(x, v))} />
       </Section>
 
       <Section title={t('School (madhhab)')}>
-        <Choice<School> name="school" value={s.school}
+        <Choice<School> name="school" label={t('School (madhhab)')} value={s.school}
           options={schoolOptions(s.tradition).map((v) => [v, SCHOOL_TITLES[v]])}
           onChange={(v) => updateSettings((x) => chooseSchool(x, v))} />
         {s.tradition === 'sunni' && (finding
@@ -120,7 +122,7 @@ export function Settings() {
       </Section>
 
       <Section title={t('Method')}>
-        <Choice<CalculationMethodOption> name="method" value={s.method}
+        <Choice<CalculationMethodOption> name="method" label={t('Method')} value={s.method}
           options={methodOptions(s.tradition).map((v) => [v, METHOD_TITLES[v][0], v === 'ummAlQura' ? <>{t(METHOD_TITLES[v][1])}<br />{t('Ramadan')}: {tf('%lld min after Maghrib', UMM_AL_QURA_RAMADAN_ISHA)}</> : METHOD_TITLES[v][1]])}
           onChange={(v) => updateSettings({ method: v })} />
         {s.method === 'custom' && (
@@ -149,12 +151,13 @@ export function Settings() {
         )}
       </Section>
 
-      {shia && s.method !== 'custom' && (
+      {shia && (
         <Section title={t('Shia times')}>
-          <Choice<'angle' | 'minutes'> name="maghrib" value={minutesRule ? 'minutes' : 'angle'}
+          {/* A custom method has its own Maghrib settings above. */}
+          {s.method !== 'custom' && <Choice<'angle' | 'minutes'> name="maghrib" label={t('Maghrib')} value={minutesRule ? 'minutes' : 'angle'}
             options={[['angle', "By the method's angle"], ['minutes', 'Minutes after sunset']]}
-            onChange={(v) => updateSettings({ maghribRule: v === 'angle' ? { rule: 'angle' } : { rule: 'minutesAfterSunset', minutes: ShiaDefaults.maghribMinutesAfterSunset } })} />
-          {s.maghribRule.rule === 'minutesAfterSunset' && (
+            onChange={(v) => updateSettings({ maghribRule: v === 'angle' ? { rule: 'angle' } : { rule: 'minutesAfterSunset', minutes: ShiaDefaults.maghribMinutesAfterSunset } })} />}
+          {s.method !== 'custom' && s.maghribRule.rule === 'minutesAfterSunset' && (
             <NumberField label={t('Minutes after sunset')} value={s.maghribRule.minutes} min={ShiaDefaults.maghribMinutesRange[0]} max={ShiaDefaults.maghribMinutesRange[1]}
               onChange={(v) => updateSettings({ maghribRule: { rule: 'minutesAfterSunset', minutes: v } })} />
           )}
@@ -167,20 +170,20 @@ export function Settings() {
 
       {!shia && (
         <Section title={t('Asr')}>
-          <Choice<AsrMethod> name="asr" value={s.asrMethod}
+          <Choice<AsrMethod> name="asr" label={t('Asr')} value={s.asrMethod}
             options={(['standard', 'hanafi'] as AsrMethod[]).map((v) => [v, ...ASR_TITLES[v]])}
             onChange={(v) => updateSettings({ asrMethod: v })} />
         </Section>
       )}
 
       <Section title={t('High-latitude rule')}>
-        <Choice<HighLatitudeOption> name="hl" value={s.highLatitude}
+        <Choice<HighLatitudeOption> name="hl" label={t('High-latitude rule')} value={s.highLatitude}
           options={HIGH_LATITUDE_OPTIONS.map((v) => [v, ...HIGH_LATITUDE_TITLES[v]])}
           onChange={(v) => updateSettings({ highLatitude: v })} />
       </Section>
 
       <Section title={t('Prayer at High Latitudes')}>
-        <Choice<PolarRule> name="polar" value={s.polarRule}
+        <Choice<PolarRule> name="polar" label={t('Prayer at High Latitudes')} value={s.polarRule}
           options={(['nearestPlace', 'nearestDay', 'none'] as PolarRule[]).map((v) => [v, POLAR_TITLES[v]])}
           onChange={(v) => updateSettings({ polarRule: v })} />
       </Section>
