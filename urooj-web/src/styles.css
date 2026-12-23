@@ -236,6 +236,9 @@ button.plain { background: none; border: 0; color: var(--accent); }
 [dir='rtl'] .days .chev { transform: scaleX(-1); }
 
 .warn { color: #e8a25a; }
+/* Stays in view, since the change that wasn't saved may be far down the page. */
+.unsaved { position: sticky; top: 8px; z-index: 5; }
+.unsaved p { margin: 8px 0; padding: 10px 16px; border: 1px solid #e8a25a; border-radius: 14px; background: #2a2136; font-size: 0.92rem; }
 .settings section button:not(.big) { margin-top: 0.5rem; }
 
 /* Guides */

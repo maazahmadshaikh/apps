@@ -5,6 +5,7 @@ import { deviceLanguage, loadLanguage, t, tf } from '../i18n'
 import { ASR_TITLES, HIGH_LATITUDE_TITLES, METHOD_TITLES } from '../labels'
 import { AlertWatcher } from './AlertWatcher'
 import { type State, useNow, useStore } from '../store'
+import { hasUnsaved, onUnsaved } from '../stored'
 import { Onboarding } from './Onboarding'
 import { Qibla } from './Qibla'
 import { Calendar } from './Calendar'
@@ -79,6 +80,13 @@ function useSky(state: State, tab: Tab): PrayerKind | 'night' {
   return moment(now, state.place, state.settings)?.current.kind ?? 'isha'
 }
 
+/** Says so when the browser refuses to save: a prayer marked now would be gone at the next visit. */
+function SaveWarning() {
+  const [, setTick] = useState(0)
+  useEffect(() => onUnsaved(() => setTick((n) => n + 1)), [])
+  return <div class="unsaved" role="status">{hasUnsaved() && <p>{t("This browser couldn't save your changes. They will be lost when you close Urooj.")}</p>}</div>
+}
+
 export function App() {
   const state = useStore()
   // The language whose strings are loaded; a change re-renders every screen once its strings arrive.
@@ -149,6 +157,7 @@ export function App() {
         </div>
       </nav>
       <div class="app">
+        <SaveWarning />
         {/* The tab bar has no place for these pages, so narrow screens get a way back to More. */}
         {IN_MORE.includes(tab) && !(tab === 'guides' && path[1]) && <div class="to-more"><BackLink href="#more" label={t(LABELS.more)} /></div>}
         <main>{tab === 'today' ? <Today /> : tab === 'qibla' ? <Qibla /> : tab === 'sun' ? <Sun /> : tab === 'tracker' ? <Tracker /> : tab === 'calendar' ? <Calendar /> : tab === 'ramadan' ? <Ramadan /> : tab === 'quran' ? <Quran surah={path[1]} ayah={path[2]} /> : tab === 'guides' ? <Guides file={path[1]} item={path[2]} /> : tab === 'more' ? <More /> : <Settings />}</main>
