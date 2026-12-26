@@ -7,84 +7,153 @@
 <meta name="apple-itunes-app" content="app-id=6830488899">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
 <meta name="description" content="Urooj: prayer times, the Quran, masjid times and Qibla for iPhone, iPad, Apple Watch and Mac, with Android coming soon. Free, with no ads, ever.">
-<meta name="theme-color" content="#0a1636">
+<meta name="theme-color" content="#171e4c">
 <meta property="og:title" content="Urooj">
 <meta property="og:description" content="Prayer times, the Quran, masjid times and Qibla. Free, with no ads, ever.">
 <link rel="icon" href="../assets/favicon.png">
 <link rel="stylesheet" href="urooj.css">
 </head>
 <body>
+<div class="skybg" id="skybg" aria-hidden="true"></div>
+<div class="orb" id="orb" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="home" href="../">Maaz Shaikh Apps</a>
+  <nav class="days" aria-label="Sections of this page">
+    <a href="#fajr">Fajr</a><a href="#sunrise">Sunrise</a><a href="#dhuhr">Dhuhr</a><a href="#asr">Asr</a><a href="#maghrib">Maghrib</a><a href="#isha">Isha</a>
+  </nav>
+  <nav class="pages" aria-label="Urooj pages"><a href="privacy/">Privacy</a><a href="support/">Support</a></nav>
+</header>
+
 <main>
-<div class="sky" id="sky">
-  <div class="stars"></div>
-  <div class="wrap top">
-    <a href="../">Maaz Shaikh Apps</a>
-    <nav aria-label="Urooj pages"><a href="privacy/">Privacy</a><a href="support/">Support</a></nav>
-  </div>
-  <div class="wrap">
-    <div class="intro">
+<section id="fajr" class="sky fajr">
+  <div class="row">
+    <div>
+      <p class="when">Fajr <span class="ar" lang="ar" dir="rtl">فجر</span></p>
       <h1>Urooj <span class="ar" lang="ur" dir="rtl">عروج</span></h1>
-      <div>
-        <p class="lead">Prayer times, the Quran and your masjid, in an app with no ads, ever. In Urdu, urooj is the zenith, the sun’s highest point.</p>
-        <div class="get"><a class="btn" href="https://apps.apple.com/app/id6830488899">Get it on the App Store</a><span>Android: coming soon to Google Play</span></div>
+      <p class="lead">Prayer times, the Quran and your masjid, in an app with no ads, ever. Urooj works out the five prayers on your device from where the sun is. No account, and your prayer tracker and settings are kept on your device.</p>
+      <div class="get"><a class="store" href="https://apps.apple.com/app/id6830488899"><span class="s1">Get it on the</span><span class="s2">App Store</span></a><span class="soon">Android: coming soon to Google Play</span></div>
+      <p class="facts"><span>iPhone, iPad, Apple Watch and Mac</span><span>32 languages</span><span>Sunni and Shia</span></p>
+    </div>
+    <div class="live" id="live">
+      <div class="top"><label for="city">Today in</label>
+        <select id="city" disabled><option>Edmonton</option></select>
       </div>
-    </div>
-    <div class="dial">
-      <svg id="arc" viewBox="0 0 1000 330" aria-hidden="true">
-        <defs><radialGradient id="glow"><stop offset="0" stop-color="#fff2c9" stop-opacity=".85"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs>
-        <path id="path" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
-        <g id="dots" fill="#fff" font-size="17" text-anchor="middle"></g>
-        <g id="sun"><circle r="70" fill="url(#glow)"/><circle id="disc" r="19" fill="#ffe3a1"/></g>
-        <line x1="-2000" x2="3000" y1="205" y2="205" stroke="#fff" stroke-opacity=".45"/>
-      </svg>
+      <p class="next" id="next">Today’s times</p>
+      <p class="note" id="date">With JavaScript on, today’s times for a city appear here.</p>
+      <div class="times" id="times"></div>
+      <p class="note">A simplified example, worked out on this page with a common method for each city. The app uses the method and school you choose, and your masjid’s own times where it is listed on Masjidbox.</p>
     </div>
   </div>
-  <div class="ground"><div class="wrap read">
-    <div class="phase" id="phase">Zenith</div>
-    <p id="say" aria-live="polite">The sun’s highest point: urooj. Dhuhr begins just after it.</p>
-    <input id="time" type="range" min="2" max="22" step="0.25" value="12" aria-label="Move the sun through the day">
-    <small>Drag the sun. This is a simple picture of a day; the app works out the real times for your place.</small>
-  </div></div>
-</div>
+</section>
 
-<section><div class="wrap tour">
-  <div>
-    <h2>What’s inside</h2>
-    <div class="tabs" role="tablist" aria-label="Parts of the app">
-      <button role="tab" aria-controls="tour-panel" aria-selected="true" data-s="today" data-c="Iqamah times for a masjid listed on Masjidbox"><b>Prayer times</b><span>Worked out on your device, with all the major calculation methods, Hanafi or standard Asr, and rules for high latitudes. Reminders, and a Fajr alarm that moves with Fajr.</span></button>
-      <button role="tab" aria-controls="tour-panel" data-s="quran" data-c="Word-by-word highlighting is a Supporter extra"><b>The Quran</b><span>Read with a translation and listen ayah by ayah, with the recitation you choose. Translations come in many languages, shown exactly as published.</span></button>
-      <button role="tab" aria-controls="tour-panel" data-s="tajweed" data-c="Coloured tajweed on a white page"><b>Tajweed colours</b><span>See the rules of recitation in colour while you read, on a white or beige page. Or read the Madinah mushaf pages, or the IndoPak script.</span></button>
-      <button role="tab" aria-controls="tour-panel" data-s="masjids" data-c="Masjid search by Masjidbox"><b>Masjids near you</b><span>Find masjids on the map, choose yours and see its iqamah times beside the prayer times.</span></button>
-      <button role="tab" aria-controls="tour-panel" data-s="sun" data-c="Edmonton in December"><b>The sun’s path</b><span>See where the sun is now and where each prayer falls on its way across your sky.</span></button>
-      <button role="tab" aria-controls="tour-panel" data-s="guide" data-c="Each school’s view, with its sources"><b>Guides with sources</b><span>Wudu and tayammum, the Sunnah of prayer, travelling, and prayer at high latitudes. Each school’s view is shown with checked references.</span></button>
-      <button role="tab" aria-controls="tour-panel" data-s="tasbeeh" data-c="Tap anywhere to count"><b>Tasbeeh</b><span>Count the dhikr after prayer with a tap anywhere on the screen.</span></button>
+<section id="sunrise" class="sky sunrise">
+  <div class="row">
+    <figure class="phone"><img src="img/today.webp" width="640" height="1392" loading="lazy" alt="Today’s prayer times in Urooj, with a masjid’s iqamah times beside them"></figure>
+    <div>
+      <p class="when">Sunrise <span class="ar" lang="ar" dir="rtl">شروق</span></p>
+      <h2>Prayer times for where you are.</h2>
+      <p>All the major calculation methods, Hanafi or standard Asr, and rules for high latitudes, where the sky never gets fully dark in summer. Reminders before each prayer, and a Fajr alarm that moves with Fajr.</p>
+      <ul class="pts">
+        <li><b>Your masjid’s iqamah times</b> beside the prayer times, for masjids listed on Masjidbox</li>
+        <li><b>Widgets and Apple Watch</b> for the next prayer at a glance</li>
+        <li><b>Worked out on your device:</b> nothing to sign in to</li>
+      </ul>
     </div>
   </div>
-  <p id="what"></p>
-  <figure class="phone" id="tour-panel" role="tabpanel"><div id="shots"><img class="on" src="img/today.webp" width="640" height="1391" alt="Prayer times in Urooj"></div><figcaption id="cap">Iqamah times for a masjid listed on Masjidbox</figcaption></figure>
-</div></section>
+</section>
 
-<section class="band"><div class="wrap watch">
-  <div><h2>On your wrist and on your desk</h2><p>Urooj comes with an Apple Watch app and a Mac app. On the watch you see the next prayer, find the Qibla and mark your prayers without taking out your phone.</p></div>
-  <div class="faces"><img src="img/watch-qibla.webp" width="422" height="514" loading="lazy" alt="Qibla compass on Apple Watch"><img src="img/watch-today.webp" width="422" height="514" loading="lazy" alt="Today’s prayer times on Apple Watch"></div>
-</div></section>
+<section id="dhuhr" class="sky dhuhr">
+  <div class="row">
+    <div>
+      <p class="when">Dhuhr <span class="ar" lang="ar" dir="rtl">ظهر</span></p>
+      <h2>Urooj means zenith: the sun at its highest.</h2>
+      <p>In Urdu, urooj is the sun’s highest point. Dhuhr begins just after the sun passes it, so the moment that names the app also defines a prayer time.</p>
+      <ul class="pts">
+        <li><b>The sun’s path:</b> where the sun is now, and where each prayer falls on its way across your sky</li>
+        <li><b>Qibla:</b> a compass toward the Kaaba, on your phone and on your watch</li>
+      </ul>
+    </div>
+    <figure class="phone"><img src="img/sun.webp" width="640" height="1392" loading="lazy" alt="The sun’s path across the sky in Urooj, with each prayer marked on it"></figure>
+  </div>
+</section>
 
-<section><div class="wrap free">
-  <div><h2>Private</h2><p>No account, no ads, no analytics and no tracking. Prayer times are worked out on your device, and your prayer tracker and settings are kept on your device. <a href="privacy/">Read the privacy policy</a></p></div>
-  <div><h2>Free</h2><p>If Urooj helps you, you can become a Supporter and get a few extras as thanks: the Living Sky background, colour themes, alternate app icons, extra widget designs, Ask the guides, and word-by-word highlighting in the Quran. Everything you need to pray, including the full guides and the Quran, stays free for everyone.</p></div>
-  <div><h2>In 32 languages</h2><p>Choose the app’s language inside Urooj, whatever your phone is set to.</p></div>
-  <div><h2>From Edmonton</h2><p>Urooj is made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada. Questions and corrections are welcome. <a href="support/">Get in touch</a></p></div>
-</div></section>
+<section id="asr" class="sky asr">
+  <div class="row">
+    <figure class="phone"><img src="img/more.webp" width="640" height="1392" loading="lazy" alt="The More tab in Urooj: prayer tracker, Hijri date, Ramadan countdown, tasbeeh and the sun"></figure>
+    <div>
+      <p class="when">Asr <span class="ar" lang="ar" dir="rtl">عصر</span></p>
+      <h2>The rest of your day, at a glance.</h2>
+      <p>The More tab gathers it on cards: the prayers you have marked, today’s Hijri date, how long until Ramadan, your tasbeeh and the sun.</p>
+      <ul class="pts">
+        <li><b>Prayer tracker:</b> one tap to mark a prayer, kept on your device</li>
+        <li><b>Tasbeeh:</b> count the dhikr after prayer with a tap anywhere on the screen</li>
+        <li><b>Guides with sources:</b> wudu and tayammum, the Sunnah of prayer, travelling, and prayer at high latitudes, with each school’s view and checked references</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-<section class="end"><div class="wrap"><h2>Ready for the next prayer</h2>
-  <div class="get"><a class="btn" href="https://apps.apple.com/app/id6830488899">Get it on the App Store</a><span>Android: coming soon to Google Play</span></div></div></section>
+<section id="maghrib" class="sky maghrib">
+  <div class="row">
+    <div>
+      <p class="when">Maghrib <span class="ar" lang="ar" dir="rtl">مغرب</span></p>
+      <h2>Your masjid, and the evenings of Ramadan.</h2>
+      <p>Find masjids on the map, choose yours and see its times beside the prayer times. In Ramadan, Urooj shows when suhoor ends and when to break the fast, and after sunset it shows tomorrow’s times.</p>
+      <ul class="pts">
+        <li><b>Leave for Jumuah:</b> a reminder that comes your journey time before your masjid’s Jumuah adhan, so you are there for the khutbah</li>
+        <li><b>Suhoor and iftar</b> for your place</li>
+      </ul>
+    </div>
+    <figure class="phone"><img src="img/masjids.webp" width="640" height="1392" loading="lazy" alt="Masjids near you on a map in Urooj, with your chosen masjid"></figure>
+  </div>
+</section>
+
+<section id="isha" class="sky isha">
+  <div class="row">
+    <figure class="phone"><img src="img/quran.webp" width="640" height="1392" loading="lazy" alt="Surah al-Fatihah in Urooj with a translation, as an ayah is recited"><figcaption>Word-by-word highlighting is a Supporter extra</figcaption></figure>
+    <div>
+      <p class="when">Isha <span class="ar" lang="ar" dir="rtl">عشاء</span></p>
+      <h2>The Quran, before you sleep.</h2>
+      <p>Read with a translation and listen ayah by ayah, with the recitation you choose. Translations come in many languages, shown exactly as published.</p>
+      <ul class="pts">
+        <li><b>Tajweed colours</b> on a white or beige page</li>
+        <li><b>The Madinah mushaf pages,</b> or the IndoPak script</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="night" class="sky night">
+  <div class="row">
+    <div>
+      <h2>On your wrist and on your desk</h2>
+      <p>Urooj comes with an Apple Watch app and a Mac app. On the watch you see the next prayer, find the Qibla and mark your prayers without taking out your phone.</p>
+    </div>
+    <div class="faces"><img src="img/watch-qibla.webp" width="422" height="514" loading="lazy" alt="Qibla compass on Apple Watch"><img src="img/watch-today.webp" width="422" height="514" loading="lazy" alt="Today’s prayer times on Apple Watch"></div>
+  </div>
+</section>
+
+<section id="why" class="sky night last">
+  <div class="why">
+    <h2>Nothing you need to pray is ever locked.</h2>
+    <div class="grid">
+      <div><h3>Private</h3>No account, no ads, no analytics and no tracking. Prayer times are worked out on your device, and your prayer tracker and settings are kept on your device. <a href="privacy/">Read the privacy policy</a></div>
+      <div><h3>Free</h3>If Urooj helps you, you can become a Supporter and get a few extras as thanks: the Living Sky background, colour themes, alternate app icons, extra widget designs, Ask the guides, and word-by-word highlighting in the Quran. Everything you need to pray, including the full guides and the Quran, stays free for everyone.</div>
+      <div><h3>In 32 languages</h3>Choose the app’s language inside Urooj, whatever your phone is set to.</div>
+      <div><h3>From Edmonton</h3>Urooj is made by Maaz Ahmad Shaikh, an independent developer in Edmonton, Canada. Questions and corrections are welcome. <a href="support/">Get in touch</a></div>
+    </div>
+    <h2 class="ready">Ready for the next prayer</h2>
+    <div class="get"><a class="store" href="https://apps.apple.com/app/id6830488899"><span class="s1">Get it on the</span><span class="s2">App Store</span></a><span class="soon">Android: coming soon to Google Play</span></div>
+  </div>
+</section>
 </main>
 
-<footer><div class="wrap"><details><summary>Credits</summary>
+<footer class="foot"><div class="fw"><details><summary>Credits</summary>
 <p>Madinah mushaf pages: <a href="https://qurancomplex.gov.sa/">King Fahd Glorious Qur’an Printing Complex</a>, shown unchanged.</p>
 <p>IndoPak Nastaleeq text: Ayman Siddiqui and R. Siddiqua, from the <a href="https://qul.tarteel.ai/resources/quran-script/59">Quranic Universal Library</a> by Tarteel. Font: <a href="https://qul.tarteel.ai/resources/font/242">AlQuran IndoPak by QuranWBW</a>, by Ayman Siddiqui, based on the Al Qalam Quran Majeed fonts. Both are shown unchanged.</p>
 <p>Masjid search, and iqamah times for masjids listed there: Masjidbox.</p></details></div>
-<div class="wrap"><span>© 2026 Maaz Ahmad Shaikh</span><span><a href="privacy/">Privacy</a> · <a href="support/">Support</a> · <a href="../">Other apps</a></span></div></footer>
+<div class="fw row2"><span>© 2026 Maaz Ahmad Shaikh</span><span><a href="privacy/">Privacy</a> · <a href="support/">Support</a> · <a href="../">Other apps</a></span></div></footer>
 <script src="urooj.js" defer></script>
 </body>
 </html>
