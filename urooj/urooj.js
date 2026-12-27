@@ -1,87 +1,129 @@
-// The sky at the top and the tour of the app. No libraries, no network requests, nothing stored.
+/* Urooj page: today's times for a chosen city, and the sun moving across the sky as you scroll.
+   The page reads fully without this file. No libraries, no network requests, nothing stored. */
 (function () {
-  document.documentElement.classList.add('js');
-  var $ = function (id) { return document.getElementById(id); };
-  var H = 205, A = 165;                                   // horizon line, height of the arc
-  var alt = function (t) { return Math.sin((t - 6) / 12 * Math.PI); };
-  var X = function (t) { return 30 + t / 24 * 940; };
-  var Y = function (t) { var a = alt(t); return H - a * (a > 0 ? A : 95); };
-  var day = [[4.6, 'Fajr'], [6, 'Sunrise'], [12.25, 'Dhuhr'], [15.4, 'Asr'], [18, 'Maghrib'], [19.5, 'Isha']];
-  var phases = [
-    [0, 'Night', 'Isha has begun, and Fajr is still to come.'],
-    [4.6, 'Fajr', 'Begins at dawn, with the first light along the horizon, and ends at sunrise.'],
-    [6, 'Morning', 'The sun is up and Fajr has ended. The next prayer is Dhuhr.'],
-    [11.8, 'Zenith', 'The sun’s highest point: urooj. Dhuhr begins just after it.'],
-    [12.25, 'Dhuhr', 'Begins when the sun has passed its highest point.'],
-    [15.4, 'Asr', 'Begins when shadows have grown to a set length. The schools differ on which, and Urooj lets you choose.'],
-    [18, 'Maghrib', 'Begins when the sun has set.'],
-    [19.5, 'Isha', 'Its time is tied to the fading twilight; the schools differ on the details.']];
-  // sky colours by the sun's height: top, middle, horizon
-  var skies = [[-1, [6, 12, 34], [10, 22, 54], [20, 34, 78]], [-.36, [10, 20, 54], [34, 44, 98], [92, 72, 120]],
-    [-.05, [30, 44, 98], [134, 88, 124], [222, 134, 92]], [.2, [38, 84, 146], [112, 140, 178], [226, 180, 130]],
-    [.5, [24, 78, 142], [62, 124, 184], [140, 180, 208]], [1, [20, 74, 142], [52, 118, 184], [128, 176, 210]]];
-  function sky(a) {
-    var i = 1; while (i < skies.length - 1 && a > skies[i][0]) i++;
-    var p = skies[i - 1], q = skies[i], k = Math.max(0, Math.min(1, (a - p[0]) / (q[0] - p[0])));
-    return [1, 2, 3].map(function (n) {
-      return 'rgb(' + p[n].map(function (v, j) { return Math.round(v + (q[n][j] - v) * k); }).join(',') + ')';
-    });
-  }
-  var d = ''; for (var t = 2; t <= 22.01; t += .25) d += (d ? 'L' : 'M') + X(t).toFixed(1) + ' ' + Y(t).toFixed(1);
-  $('path').setAttribute('d', d);
-  $('dots').innerHTML = day.map(function (p) {
-    var x = X(p[0]), y = Y(p[0]), left = p[0] < 12, side = Math.abs(p[0] - 12) > 1;
-    return '<circle cx="' + x + '" cy="' + y + '" r="5"/><text x="' + (x + (side ? (left ? -12 : 12) : 14)) + '" y="' + (y + (side ? -10 : 34)) +
-      '" text-anchor="' + (side ? (left ? 'end' : 'start') : 'start') + '">' + p[1] + '</text>';
-  }).join('');
-  var shown = '';
-  function set(t) {
-    t = Math.max(2, Math.min(22, t));
-    var a = alt(t), c = sky(a), s = $('sky').style, ph = phases[0];
-    s.setProperty('--s1', c[0]); s.setProperty('--s2', c[1]); s.setProperty('--s3', c[2]);
-    s.setProperty('--stars', Math.max(0, Math.min(.9, -a * 1.3 - .1)));
-    $('sun').setAttribute('transform', 'translate(' + X(t) + ' ' + Y(t) + ')');
-    $('sun').setAttribute('opacity', a < -.02 ? .45 : 1);
-    phases.forEach(function (p) { if (t >= p[0]) ph = p; });
-    $('time').value = t; $('time').setAttribute('aria-valuetext', ph[1]);
-    if (shown !== ph[1]) { shown = ph[1]; $('phase').textContent = ph[1]; $('say').textContent = ph[2]; }
-  }
-  $('time').addEventListener('input', function () { set(+this.value); });
-  var svg = $('arc'), drag = false;
-  function at(e) { var r = svg.getBoundingClientRect(); var v = svg.viewBox.baseVal; set((v.x + (e.clientX - r.left) / r.width * v.width - 30) / 940 * 24); }
-  svg.addEventListener('pointerdown', function (e) { drag = true; svg.setPointerCapture(e.pointerId); at(e); });
-  svg.addEventListener('pointermove', function (e) { if (drag) at(e); });
-  ['pointerup', 'pointercancel'].forEach(function (n) { svg.addEventListener(n, function () { drag = false; }); });
-  // on a phone the picture is cut closer, so that its labels can be read
-  var small = matchMedia('(max-width:760px)');
-  function fit() { svg.setAttribute('viewBox', small.matches ? '100 -14 800 310' : '0 0 1000 330'); $('dots').setAttribute('font-size', small.matches ? 27 : 17); }
-  small.addEventListener('change', fit); fit();
-  set(12);
+  "use strict";
+  document.documentElement.classList.add("js");
 
-  var tabs = [].slice.call(document.querySelectorAll('.tabs button'));
-  tabs.forEach(function (b, i) {
-    b.id = 'tab-' + b.dataset.s;
-    var im = i === 0 && $('shots').querySelector('img');   // the first screenshot is already in the page
-    if (!im) {
-      im = new Image(); im.alt = b.querySelector('b').textContent + ' in Urooj'; im.width = 640; im.height = 1391;
-      im.loading = 'lazy'; im.decoding = 'async'; im.src = 'img/' + b.dataset.s + '.webp'; $('shots').appendChild(im);
-    }
-    b._im = im;
-    b.addEventListener('click', function () { pick(i); });
-    b.addEventListener('keydown', function (e) {
-      var n = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-      if (n) { e.preventDefault(); n = (i + n + tabs.length) % tabs.length; pick(n); tabs[n].focus(); }
-    });
-  });
-  function pick(i) {
-    tabs.forEach(function (b, n) {
-      b.setAttribute('aria-selected', n === i); b.tabIndex = n === i ? 0 : -1;
-      b._im.className = n === i ? 'on' : ''; b._im.setAttribute('aria-hidden', n !== i);
-    });
-    $('what').textContent = tabs[i].querySelector('span').textContent;
-    $('cap').textContent = tabs[i].dataset.c;
-    $('tour-panel').setAttribute('aria-labelledby', tabs[i].id);
-    if (small.matches) { var row = tabs[i].parentNode; row.scrollTo({ left: tabs[i].offsetLeft - 20, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+  /* ---- prayer times (each city's usual method; a demo of what the app does on the phone) ---- */
+  var CITIES = [
+    { n: "Edmonton", lat: 53.5461, lng: -113.4938, tz: "America/Edmonton", f: 15, i: 15 },
+    { n: "Toronto", lat: 43.6532, lng: -79.3832, tz: "America/Toronto", f: 15, i: 15 },
+    { n: "New York", lat: 40.7128, lng: -74.006, tz: "America/New_York", f: 15, i: 15 },
+    { n: "London", lat: 51.5072, lng: -0.1276, tz: "Europe/London", f: 18, i: 17 },
+    { n: "Makkah", lat: 21.4225, lng: 39.8262, tz: "Asia/Riyadh", f: 18.5, i: -90 },
+    { n: "Dubai", lat: 25.2048, lng: 55.2708, tz: "Asia/Dubai", f: 18.2, i: 18.2 },
+    { n: "Karachi", lat: 24.8607, lng: 67.0011, tz: "Asia/Karachi", f: 18, i: 18, h: 2 },
+    { n: "Delhi", lat: 28.6139, lng: 77.209, tz: "Asia/Kolkata", f: 18, i: 18, h: 2 },
+    { n: "Dhaka", lat: 23.8103, lng: 90.4125, tz: "Asia/Dhaka", f: 18, i: 18, h: 2 },
+    { n: "Kuala Lumpur", lat: 3.139, lng: 101.6869, tz: "Asia/Kuala_Lumpur", f: 20, i: 18 },
+    { n: "Jakarta", lat: -6.2088, lng: 106.8456, tz: "Asia/Jakarta", f: 20, i: 18 },
+    { n: "Cairo", lat: 30.0444, lng: 31.2357, tz: "Africa/Cairo", f: 19.5, i: 17.5 },
+    { n: "Istanbul", lat: 41.0082, lng: 28.9784, tz: "Europe/Istanbul", f: 18, i: 17 }
+  ];
+  var rad = Math.PI / 180;
+  function sin(d) { return Math.sin(d * rad); }
+  function cos(d) { return Math.cos(d * rad); }
+  function tan(d) { return Math.tan(d * rad); }
+  function asin(x) { return Math.asin(x) / rad; }
+  function acos(x) { return Math.acos(x) / rad; }
+  function atan2(y, x) { return Math.atan2(y, x) / rad; }
+  function fix(a, b) { a = a - b * Math.floor(a / b); return a < 0 ? a + b : a; }
+  function sun(jd) {
+    var D = jd - 2451545, g = fix(357.529 + 0.98560028 * D, 360), q = fix(280.459 + 0.98564736 * D, 360);
+    var L = fix(q + 1.915 * sin(g) + 0.02 * sin(2 * g), 360), e = 23.439 - 0.00000036 * D;
+    var RA = atan2(cos(e) * sin(L), cos(L)) / 15;
+    return { dec: asin(sin(e) * sin(L)), eqt: fix(q / 15 - fix(RA, 24) + 12, 24) - 12 };
   }
-  pick(0);
+  function ymd(tz, date) {
+    var o = {};
+    new Intl.DateTimeFormat("en-CA", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit" })
+      .formatToParts(date).forEach(function (x) { o[x.type] = x.value; });
+    return [+o.year, +o.month, +o.day];
+  }
+  function times(c, date) {
+    var d = ymd(c.tz, date), base = Date.UTC(d[0], d[1] - 1, d[2]), jd0 = base / 864e5 + 2440587.5;
+    function at(h) { return sun(jd0 + h / 24); }
+    function T(ang, h) { var s = at(h); return acos((-sin(ang) - sin(s.dec) * sin(c.lat)) / (cos(s.dec) * cos(c.lat))) / 15; }
+    var dh = 12 - c.lng / 15 - at(12 - c.lng / 15).eqt;
+    var sr = dh - T(0.833, dh - 6), ss = dh + T(0.833, dh + 6);
+    var s3 = at(dh + 3), asrAng = -Math.atan(1 / ((c.h || 1) + tan(Math.abs(c.lat - s3.dec)))) / rad, asr = dh + T(asrAng, dh + 3);
+    var night = 24 - (ss - sr);
+    var fj = dh - T(c.f, dh - 8); if (isNaN(fj)) fj = sr - night * c.f / 60;
+    var is = c.i < 0 ? ss + (-c.i) / 60 : dh + T(c.i, dh + 8); if (isNaN(is)) is = ss + night * c.i / 60;
+    /* two minutes of caution after Dhuhr, Asr, Maghrib and Isha begin; none on Fajr or sunrise, which mark ends */
+    function t(h, m) { return new Date(base + (h + m / 60) * 36e5); }
+    return [["Fajr", t(fj, 0)], ["Sunrise", t(sr, 0)], ["Dhuhr", t(dh, 2)], ["Asr", t(asr, 2)], ["Maghrib", t(ss, 2)], ["Isha", t(is, 2)]];
+  }
+  function span(mins) { return mins < 60 ? mins + " min" : Math.floor(mins / 60) + " h " + (mins % 60) + " min"; }
+
+  var sel = document.getElementById("city"), next = document.getElementById("next"),
+      dateEl = document.getElementById("date"), box = document.getElementById("times");
+  if (sel && window.Intl && Intl.DateTimeFormat.prototype.formatToParts) try {
+    sel.textContent = "";
+    CITIES.forEach(function (c, k) { var o = document.createElement("option"); o.value = k; o.textContent = c.n; sel.appendChild(o); });
+    var pick = 0;
+    try { var z = Intl.DateTimeFormat().resolvedOptions().timeZone; CITIES.forEach(function (c, k) { if (c.tz === z) pick = k; }); } catch (e) {}
+    sel.value = pick; sel.disabled = false;
+    var render = function () {
+      var c = CITIES[+sel.value], now = new Date();
+      var list = times(c, now), fmt = new Intl.DateTimeFormat("en", { timeZone: c.tz, hour: "numeric", minute: "2-digit" });
+      var nx = null;
+      list.forEach(function (p) { if (!nx && p[0] !== "Sunrise" && p[1] > now) nx = p; });
+      if (!nx) nx = times(c, new Date(now.getTime() + 864e5))[0];
+      next.textContent = "";
+      var em = document.createElement("em"); em.textContent = nx[0];
+      next.appendChild(em); next.appendChild(document.createTextNode(" in " + span(Math.round((nx[1] - now) / 6e4))));
+      dateEl.textContent = new Intl.DateTimeFormat("en", { timeZone: c.tz, weekday: "long", month: "long", day: "numeric" }).format(now);
+      box.textContent = "";
+      list.forEach(function (p) {
+        var d = document.createElement("div"); if (p === nx) d.className = "on";
+        var a = document.createElement("span"); a.textContent = p[0];
+        var b = document.createElement("b"); b.textContent = fmt.format(p[1]);
+        d.appendChild(a); d.appendChild(b); box.appendChild(d);
+      });
+    };
+    sel.addEventListener("change", render);
+    render();
+    setInterval(render, 60000);
+  } catch (err) { /* an old browser: the page still reads without the times */ }
+
+  /* ---- the sky behind the page, blending from Fajr to Isha (the app's own sky colours) ---- */
+  var SKIES = {
+    fajr: ["#171e4c", "#615385", "#e6997f"], sunrise: ["#4d80cc", "#9eb3db", "#facc94"],
+    dhuhr: ["#246bcc", "#5c9eeb", "#9ed1f7"], asr: ["#386bbd", "#8f9ec7", "#f5c280"],
+    maghrib: ["#382966", "#bd5c5c", "#faa35c"], isha: ["#050d24", "#0f1a42", "#1f2b61"],
+    night: ["#03081a", "#060c24", "#0b1433"], why: ["#03081a", "#060c24", "#0b1433"]
+  };
+  function hex(s) { return [1, 3, 5].map(function (i) { return parseInt(s.slice(i, i + 2), 16); }); }
+  function mix(a, b, t) { var x = hex(a), y = hex(b); return "rgb(" + x.map(function (v, i) { return Math.round(v + (y[i] - v) * t); }).join(",") + ")"; }
+  /* text sits on dark cards, and the light bottom of the midday skies is kept behind a soft veil */
+  var bg = document.getElementById("skybg");
+  /* ---- the sun crossing the sky ---- */
+  var orb = document.getElementById("orb");
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var secs = Array.prototype.slice.call(document.querySelectorAll("main section"));
+  var links = Array.prototype.slice.call(document.querySelectorAll(".days a"));
+  var ticking = false;
+  function frame() {
+    ticking = false;
+    var w = innerWidth, h = innerHeight, mid = scrollY + h * 0.45, cur = "", k = 0;
+    secs.forEach(function (s, n) { if (s.offsetTop <= mid) { k = n; cur = s.id === "why" || s.id === "night" ? "isha" : s.id; } });
+    var s0 = secs[k], s1 = secs[k + 1] || s0, f = Math.min(1, Math.max(0, (mid - s0.offsetTop) / s0.offsetHeight));
+    /* the sun rises through Sunrise, peaks at Dhuhr and sets at the end of Maghrib (sections 1 to 4); then the moon */
+    if (orb && !reduce) {
+      var night = k >= 5, q = Math.min(1, Math.max(0, (k + f - 0.6) / 4.4));
+      var x = w * 0.06 + q * w * 0.84, y = h * 0.62 - Math.sin(q * Math.PI) * h * 0.5;
+      orb.className = night ? "orb moon" : "orb";
+      orb.style.transform = night ? "translate(" + (w * 0.88) + "px," + (h * 0.12) + "px)" : "translate(" + (x - 38) + "px," + y + "px)";
+    }
+    if (bg) {
+      var e = f < 0.55 ? 0 : (f - 0.55) / 0.45, A = SKIES[s0.id], B = SKIES[s1.id];
+      bg.style.background = "linear-gradient(" + mix(A[0], B[0], e) + "," + mix(A[1], B[1], e) + "," + mix(A[2], B[2], e) + ")";
+    }
+    links.forEach(function (a) { var on = a.getAttribute("href") === "#" + cur; a.classList.toggle("on", on); if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+  }
+  function ask() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
+  addEventListener("scroll", ask, { passive: true });
+  addEventListener("resize", ask);
+  frame();
 })();
