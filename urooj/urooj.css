@@ -54,6 +54,8 @@ ul.pts li{padding:12px 16px;background:var(--card);border:1px solid var(--line);
 .store:hover{border-color:var(--gold)}
 .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .facts span{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.hl{font-size:15px;margin-top:14px}
+.hl a{color:var(--gold);text-underline-offset:3px;display:inline-block;padding:6px 0}
 
 /* live times */
 .live{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px}
