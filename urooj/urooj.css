@@ -114,3 +114,24 @@ main,.foot{position:relative;z-index:2}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .orb{display:none}}
 .js .orb.moon{opacity:.85}
+
+/* Feature guides */
+@media(max-width:960px){.bar .days{display:none}.bar .pages{margin-inline-start:auto}}
+@media(max-width:540px){.bar{gap:8px;flex-wrap:wrap}.bar nav{gap:12px;font-size:14px}.bar .home{font-size:14px}}
+.guide-links{display:grid;gap:0;margin:20px 0 38px}
+.guide-links a{display:flex;align-items:center;justify-content:space-between;gap:1em;border-bottom:1px solid var(--line);padding:13px 0;text-decoration:none;color:var(--soft)}
+.guide-links a:after{content:"→";color:var(--gold)}
+.guide-links a:hover,.guide-links a:focus-visible{color:var(--gold);text-decoration:underline}
+.guide{background:linear-gradient(155deg,#242e61,#101738 46%,#050a1c);min-height:100vh}
+.guide .pages{margin-left:auto}
+.guide main{max-width:1120px;margin:auto;padding:clamp(36px,6vw,88px) 6vw}
+.guide article{max-width:640px;margin:auto}
+.guide .layout{display:grid;grid-template-columns:minmax(0,1fr) 30%;gap:7%;align-items:start}
+.guide h1,.fajr h1 .tagline{font-size:clamp(36px,4.6vw,56px);text-wrap:balance}
+.fajr h1 .tagline{flex-basis:100%;font-size:clamp(30px,3.3vw,44px)}
+.guide h2,.why #guides{font-size:clamp(26px,3vw,34px);margin:36px 0 12px;scroll-margin-top:48px}
+.guide p{color:var(--soft);line-height:1.65}
+.guide p a,.guide .when{color:var(--gold)}
+.guide .phone{width:100%}
+.guide .faces img{max-width:100%}
+@media(max-width:800px){.guide .layout{display:block}.guide .phone{width:min(240px,80%);margin:32px auto}.guide .faces{margin-top:32px}}
