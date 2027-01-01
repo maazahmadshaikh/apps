@@ -29,8 +29,10 @@ async function until<T>(get: () => T | Promise<T>, good: (v: T) => boolean, seco
 }
 
 const running = () => Number(ps(`@(Get-Process urooj -ErrorAction SilentlyContinue).Count`))
-/** Only a visible window counts. */
-const visible = () => ps(`@(Get-Process urooj -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowHandle -ne 0 }).Count`) !== '0'
+/** Whether Urooj's own window can be seen (or sits in the taskbar); the tray icon's hidden helper windows don't count. */
+const visible = () => ps(`Add-Type -Namespace U -Name W -MemberDefinition '[DllImport("user32.dll", CharSet = CharSet.Unicode)] public static extern IntPtr FindWindow(string c, string t);
+  [DllImport("user32.dll")] public static extern bool IsWindowVisible(IntPtr h);'
+  [U.W]::IsWindowVisible([U.W]::FindWindow([NullString]::Value, 'Urooj'))`) === 'True'
 const closeWindow = () => ps(`(Get-Process urooj | Where-Object { $_.MainWindowHandle -ne 0 }).CloseMainWindow()`)
 const atLogIn = () => ps(`(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run').PSObject.Properties | Where-Object { $_.Value -like '*urooj*' } | ForEach-Object { $_.Value }`)
 const notifications = () => ps(`[void][Windows.UI.Notifications.ToastNotificationManager, Windows.UI.Notifications, ContentType = WindowsRuntime]
@@ -58,7 +60,7 @@ async function connect(): Promise<{ browser: Browser; page: Page }> {
       Get-WinEvent -FilterHashtable @{ LogName = 'Application'; StartTime = (Get-Date).AddMinutes(-5) } -ErrorAction SilentlyContinue | Where-Object { $_.Message -match 'urooj' } | ForEach-Object { $_.Message }`))
     throw new Error(`the window never answered: ${why}`)
   }
-  const page = (await until(() => browser.contexts()[0]?.pages()[0], (p) => p !== undefined))!
+  const page = (await until(() => browser.contexts()[0]?.pages()[0], (p) => p !== undefined && p.url() !== 'about:blank'))!
   await page.waitForLoadState('load')
   return { browser, page }
 }
@@ -104,14 +106,28 @@ async function main() {
   check('alerts also turn on starting with Windows', await until(() => login.isChecked(), (v) => v), atLogIn())
   check('Windows will start it hidden', atLogIn().includes('--hidden'))
   await page.screenshot({ path: `${PICTURES}/2-settings.png` })
+  for (const tab of ['today', 'qibla', 'calendar', 'guides', 'quran/112']) {
+    await page.goto(`https://tauri.localhost/#${tab}`)
+    await sleep(700)
+    await page.screenshot({ path: `${PICTURES}/tab-${tab.replace('/', '-')}.png` })
+  }
+  check('the Quran opens', (await page.locator('main').innerText()).includes('أَحَدٌ'))
+  // The recitations' ayah times and the translations come from these two (src/quran/).
+  for (const url of ['https://mp3quran.net/api/v3/ayat_timing?surah=112&read=5', 'https://quranenc.com/api/v1/translations/list/en']) {
+    const got = await page.evaluate((u) => fetch(u, { credentials: 'omit', referrerPolicy: 'no-referrer' }).then((r) => r.status, String), url)
+    check(`the page may read ${new URL(url).host}`, got === 200, got)
+  }
   check('no errors on the page', errors.length === 0, errors)
+  await page.goto('https://tauri.localhost/#settings')
 
   // Links to the web open in the browser, not in Urooj.
-  await page.evaluate(() => { const a = document.createElement('a'); a.href = 'https://sunnah.com/'; a.target = '_blank'; document.body.append(a); a.click(); a.remove() })
+  await page.evaluate(() => { const a = document.createElement('a'); a.href = 'https://sunnah.com/'; a.target = '_blank'; a.textContent = 'test link'; a.style.cssText = 'position:fixed;top:0;left:0;z-index:99'; document.body.append(a) })
+  await page.getByText('test link').click()
   await sleep(1500)
   check('a link leaves Urooj where it is', page.url().startsWith('https://tauri.localhost/') && browser.contexts()[0]?.pages().length === 1)
   const outside = await until(() => ps(`@(Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*https://sunnah.com*' -and $_.Name -notlike 'powershell*' -and $_.Name -ne 'node.exe' }).Name`), (v) => v !== '', 10)
   check('and opens in the browser', outside !== '', outside)
+  if (!outside) picture('link')
 
   // The alert comes with the window closed.
   closeWindow()
