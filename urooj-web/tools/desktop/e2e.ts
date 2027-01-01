@@ -46,14 +46,14 @@ let exe = ''
 const IMPATIENT = { UROOJ_QUIET_LIMIT: '20' }
 let extra: Record<string, string> = {}
 const start = (...args: string[]) => spawn(exe, args, {
-  detached: true, stdio: 'ignore', env: { ...process.env, ...extra, WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: `--remote-debugging-port=${PORT}` },
+  detached: true, stdio: 'ignore', env: { ...process.env, ...extra },
 }).unref()
 
 async function connect(): Promise<{ browser: Browser; page: Page }> {
   let why: unknown
   const browser = await until(() => chromium.connectOverCDP(`http://127.0.0.1:${PORT}`, { timeout: 5000 }).catch((e) => { why = e; return null }), (b) => b !== null, 40)
   if (!browser) {
-    console.log(ps(`Get-CimInstance Win32_Process | Where-Object { $_.Name -match 'urooj|webview2' } | ForEach-Object { $_.ProcessId.ToString() + ' ' + $_.CommandLine }
+    console.log(ps(`Get-CimInstance Win32_Process | Where-Object { $_.Name -match 'urooj|webview2' } | ForEach-Object { $_.ProcessId.ToString() + ' ' + $_.CommandLine.Substring(0, [Math]::Min(500, $_.CommandLine.Length)) }
       Get-NetTCPConnection -State Listen -LocalPort ${PORT} -ErrorAction SilentlyContinue | Out-String
       Get-WinEvent -FilterHashtable @{ LogName = 'Application'; StartTime = (Get-Date).AddMinutes(-5) } -ErrorAction SilentlyContinue | Where-Object { $_.Message -match 'urooj' } | ForEach-Object { $_.Message }`))
     throw new Error(`the window never answered: ${why}`)
@@ -68,6 +68,11 @@ async function main() {
   execFileSync(join(folder, readdirSync(folder).find((f) => f.endsWith('.exe'))!), ['/S'])
   exe = join(process.env.LOCALAPPDATA!, 'Urooj', 'urooj.exe')
   check('installs for this person only', existsSync(exe), exe)
+
+  // Lets this script see the page. The build machine runs everything as administrator, where WebView2 ignores its
+  // environment variable and listens only to this policy.
+  ps(`$k = 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge\\WebView2\\AdditionalBrowserArguments'
+    New-Item $k -Force | Out-Null; Set-ItemProperty $k 'urooj.exe' '--remote-debugging-port=${PORT}'`)
 
   // First start.
   start()

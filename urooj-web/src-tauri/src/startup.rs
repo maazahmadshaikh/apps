@@ -20,9 +20,23 @@ mod windows {
         listed && !refused
     }
 
+    fn command() -> Option<String> {
+        std::env::current_exe().ok().map(|exe| format!("\"{}\" {}", exe.display(), crate::HIDDEN))
+    }
+
+    /// Urooj may have moved since it was turned on: the list then gets its new place.
+    pub fn refresh() {
+        let Ok(key) = CURRENT_USER.options().read().write().open(RUN) else { return };
+        if let (Ok(listed), Some(command)) = (key.get_string(NAME), command()) {
+            if listed != command {
+                let _ = key.set_string(NAME, command);
+            }
+        }
+    }
+
     fn turn_on() -> Result<()> {
-        let Ok(exe) = std::env::current_exe() else { return Ok(()) };
-        CURRENT_USER.create(RUN)?.set_string(NAME, format!("\"{}\" {}", exe.display(), crate::HIDDEN))?;
+        let Some(command) = command() else { return Ok(()) };
+        CURRENT_USER.create(RUN)?.set_string(NAME, command)?;
         // The person has just turned it on here, so an older "off" from Task Manager goes.
         if let Ok(key) = CURRENT_USER.options().read().write().open(APPROVED) {
             let _ = key.remove_value(NAME);
@@ -40,7 +54,7 @@ mod windows {
 }
 
 #[cfg(windows)]
-pub use windows::{is_on, set};
+pub use windows::{is_on, refresh, set};
 
 #[cfg(not(windows))]
 pub fn is_on() -> bool {
@@ -48,3 +62,5 @@ pub fn is_on() -> bool {
 }
 #[cfg(not(windows))]
 pub fn set(_: bool) {}
+#[cfg(not(windows))]
+pub fn refresh() {}

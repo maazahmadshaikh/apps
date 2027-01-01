@@ -43,6 +43,9 @@ fn show(app: &AppHandle) {
         let _ = window.show();
         let _ = window.unminimize();
         let _ = window.set_focus();
+    } else {
+        // Its window couldn't be made again earlier (look_after_the_page).
+        open_window_soon(app, true);
     }
 }
 
@@ -64,6 +67,9 @@ fn saved_watch(app: &AppHandle) -> Option<PathBuf> {
 
 /// Written beside the old file first, so that a power cut never leaves half a file.
 fn save(app: &AppHandle) {
+    // The page and the clock both save: one at a time, each with what is true at that moment.
+    static ONE_AT_A_TIME: Mutex<()> = Mutex::new(());
+    let _one = ONE_AT_A_TIME.lock().unwrap();
     let Some(file) = saved_watch(app) else { return };
     let Ok(bytes) = serde_json::to_vec(&*app.state::<Mutex<Watch>>().lock().unwrap()) else { return };
     let new = file.with_extension("new");
@@ -118,9 +124,16 @@ fn show_next(app: &AppHandle) {
 
 fn watch_the_clock(app: AppHandle) {
     std::thread::spawn(move || {
-        let mut shown = 0.0;
+        let (mut shown, mut before) = (0.0, now());
         loop {
             let t = now();
+            // Awake again, perhaps in another city: the page looks where it is and sends the times of that place.
+            if t - before > 60.0 {
+                if let Some(window) = app.get_webview_window(MAIN) {
+                    let _ = window.eval("dispatchEvent(new Event('urooj-awake'))");
+                }
+            }
+            before = t;
             let (due, sound) = {
                 let state = app.state::<Mutex<Watch>>();
                 let mut watch = state.lock().unwrap();
@@ -159,8 +172,30 @@ fn look_after_the_page(app: &AppHandle) {
         if let Some(window) = window {
             let _ = window.destroy();
         }
-        std::thread::sleep(Duration::from_secs(2));
-        let _ = open_window(app, visible);
+        open_window_soon(app, visible);
+    }
+}
+
+/// On a thread of its own: making a window can take long, and must neither hold up the clock nor wait for the main thread
+/// that it needs. If it fails, look_after_the_page tries again after a few minutes.
+fn open_window_soon(app: &AppHandle, visible: bool) {
+    let app = app.clone();
+    std::thread::spawn(move || {
+        static ONE_AT_A_TIME: Mutex<()> = Mutex::new(());
+        let _one = ONE_AT_A_TIME.lock().unwrap();
+        std::thread::sleep(Duration::from_secs(1)); // until the old one is gone
+        if app.get_webview_window(MAIN).is_some() {
+            return show_if(&app, visible);
+        }
+        if open_window(&app, visible).is_err() {
+            app.state::<Quiet>().0.store(quiet_limit(), Ordering::Relaxed);
+        }
+    });
+}
+
+fn show_if(app: &AppHandle, visible: bool) {
+    if visible {
+        show(app);
     }
 }
 
@@ -273,6 +308,7 @@ fn main() {
             show_next(&handle);
 
             open_window(&handle, !std::env::args().any(|a| a == HIDDEN))?;
+            startup::refresh();
             watch_the_clock(handle);
             Ok(())
         })

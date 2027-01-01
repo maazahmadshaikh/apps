@@ -61,8 +61,13 @@ impl Watch {
 
     /// The alerts to show now: times that arrived since the last look, at most LATE_LIMIT ago, each once.
     pub fn due(&mut self, now: f64) -> Vec<Entry> {
+        let last = *self.last.get_or_insert(now);
+        // Before the first plan nothing can be due: what comes meanwhile rings once the plan is there.
+        if self.plan.entries.is_empty() {
+            return vec![];
+        }
         // The clock may be set back.
-        let after = self.last.unwrap_or(now).min(now).max(now - LATE_LIMIT);
+        let after = last.min(now).max(now - LATE_LIMIT);
         self.last = Some(now);
         if !self.plan.alerts {
             return vec![];
@@ -108,6 +113,15 @@ mod tests {
         let mut w = watch(vec![entry("dhuhr", 1000.0)]);
         assert!(w.due(1005.0).is_empty());
         assert!(w.due(1006.0).is_empty());
+    }
+
+    #[test]
+    fn a_prayer_that_comes_before_the_first_plan_still_rings() {
+        let mut w = watch(vec![]);
+        assert!(w.due(998.0).is_empty());
+        assert!(w.due(1002.0).is_empty());
+        w.plan.entries = vec![entry("asr", 990.0), entry("dhuhr", 1000.0)];
+        assert_eq!(ids(w.due(1004.0)), ["dhuhr"]);
     }
 
     #[test]

@@ -5,7 +5,8 @@ import { getState, update } from '../store'
 
 /**
  * Keeps a place that follows the device up to date: when Urooj opens, and when it comes back to the front. The Windows
- * app sends alerts from the tray for weeks without its window, so there it also looks while hidden, every half hour.
+ * app sends alerts from the tray for weeks without its window, so there it also looks while hidden: every half hour, and
+ * when the computer wakes up (src-tauri/src/main.rs).
  */
 export function PlaceWatcher() {
   useEffect(() => {
@@ -20,8 +21,13 @@ export function PlaceWatcher() {
     }
     void check()
     document.addEventListener('visibilitychange', check)
+    addEventListener('urooj-awake', check)
     const id = isDesktop ? setInterval(check, 30 * 60_000) : undefined
-    return () => { document.removeEventListener('visibilitychange', check); clearInterval(id) }
+    return () => {
+      document.removeEventListener('visibilitychange', check)
+      removeEventListener('urooj-awake', check)
+      clearInterval(id)
+    }
   }, [])
   return null
 }

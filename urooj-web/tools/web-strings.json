@@ -1,5 +1,5 @@
 {
-  "_note": "Strings only the web app has, in all 33 languages (19 Dec 2026: drafted per language by Claude, reviewed by Gemini then ChatGPT; the app's existing terms and register kept). The school finder: 22 Dec 2026, drafted by Claude, then reviewed by ChatGPT.",
+  "_note": "Strings only the web app has, in all 33 languages (19 Dec 2026: drafted per language by Claude, reviewed by Gemini then ChatGPT; the app's existing terms and register kept). The school finder: 22 Dec 2026, drafted by Claude, then reviewed by ChatGPT. The Windows tray sentence: 31 Dec 2026, drafted by Claude, then reviewed by ChatGPT.",
   "Alerts come only while Urooj is open, in a browser tab or as an installed app. A minimised window still rings; a closed one doesn't.": {
     "ar": "لا تصل التنبيهات إلا عندما يكون Urooj مفتوحًا، في تبويب بالمتصفح أو كتطبيق مثبّت. النافذة المصغّرة تظلّ ترنّ، أما المغلقة فلا.",
     "az": "Xəbərdarlıqlar yalnız Urooj açıq olanda gəlir: brauzer tabında və ya quraşdırılmış tətbiq kimi. Kiçildilmiş pəncərə yenə də səslənir, bağlanmış pəncərə isə yox.",
@@ -1234,11 +1234,11 @@
     "ms": "Urooj kekal berhampiran jam apabila tetingkapnya ditutup, jadi makluman tetap muncul. Untuk menghentikannya, klik kanan ikonnya di situ dan pilih “%@”.",
     "fr": "Urooj reste près de l’horloge quand vous fermez sa fenêtre, et les alertes continuent d’arriver. Pour l’arrêter, faites un clic droit sur son icône à cet endroit et choisissez « %@ ».",
     "es": "Urooj permanece junto al reloj cuando cierras su ventana, así que las alertas siguen llegando. Para detenerlo, haz clic derecho en su icono allí y elige «%@».",
-    "pt-BR": "O Urooj continua perto do relógio quando você fecha a janela, então os alertas continuam chegando. Para pará-lo, clique com o botão direito no ícone dele ali e escolha “%@”.",
-    "de": "Urooj bleibt neben der Uhr, wenn du das Fenster schließt, sodass die Hinweise weiterhin kommen. Um es zu stoppen, klicke dort mit der rechten Maustaste auf das Symbol und wähle „%@“.",
+    "pt-BR": "O Urooj continua perto do relógio quando você fecha a janela, e os alertas continuam chegando. Para encerrar o aplicativo, clique com o botão direito no ícone do Urooj e escolha “%@”.",
+    "de": "Urooj bleibt neben der Uhr, wenn du das Fenster schließt, sodass du weiterhin Hinweise erhältst. Um Urooj zu beenden, klicke dort mit der rechten Maustaste auf sein Symbol und wähle „%@“.",
     "it": "Urooj resta vicino all’orologio quando chiudi la finestra, quindi gli avvisi continuano ad arrivare. Per fermarlo, fai clic destro sulla sua icona lì e scegli “%@”.",
     "nl": "Urooj blijft bij de klok staan als je het venster sluit, dus de meldingen blijven komen. Klik daar met de rechtermuisknop op het pictogram en kies ‘%@’ om Urooj te stoppen.",
-    "ru": "Когда вы закрываете окно, Urooj остаётся рядом с часами, и уведомления продолжают приходить. Чтобы остановить его, нажмите там на значок правой кнопкой мыши и выберите «%@».",
+    "ru": "Когда вы закрываете окно, Urooj остаётся рядом с часами, и уведомления продолжают приходить. Чтобы завершить работу Urooj, щёлкните правой кнопкой мыши по его значку рядом с часами и выберите «%@».",
     "zh-Hans": "关闭窗口后，Urooj 仍会留在时钟旁边，提醒照常出现。要停止它，请右键点击那里的图标，然后选择“%@”。",
     "zh-Hant": "關閉視窗後，Urooj 仍會留在時鐘旁邊，提醒照常出現。要停止它，請在那裡的圖示上按一下滑鼠右鍵，然後選擇「%@」。",
     "ja": "ウィンドウを閉じてもUroojは時計のそばに残り、アラートは届き続けます。停止するには、そこにあるアイコンを右クリックして「%@」を選んでください。",
@@ -1250,12 +1250,12 @@
     "gu": "વિન્ડો બંધ કરો ત્યારે પણ Urooj ઘડિયાળની પાસે રહે છે, એટલે અલર્ટ આવતા રહે છે. તેને રોકવા માટે ત્યાં તેના આઇકન પર રાઇટ-ક્લિક કરો અને “%@” પસંદ કરો.",
     "sw": "Urooj hubaki karibu na saa unapofunga dirisha lake, kwa hivyo arifa huendelea kuja. Ili kuisimamisha, bofya ikoni yake hapo kwa kitufe cha kulia na uchague “%@”.",
     "so": "Urooj wuxuu ku sii jirayaa agta saacadda marka aad xirto daaqaddiisa, markaa ogeysiisyadu way sii imanayaan. Si aad u joojiso, midig-guji astaantiisa halkaas ka dibna dooro “%@”.",
-    "ha": "Urooj yana ci gaba da kasancewa kusa da agogo idan ka rufe tagarsa, don haka faɗakarwa za ta ci gaba da zuwa. Don dakatar da shi, danna alamarsa a can da maɓallin dama na linzamin kwamfuta, ka zaɓi “%@”.",
+    "ha": "Urooj yana ci gaba da kasancewa kusa da agogo idan kun rufe tagarsa, don haka faɗakarwa za ta ci gaba da zuwa. Don dakatar da shi, ku danna alamarsa a can da maɓallin dama na linzamin kwamfuta, sannan ku zaɓi “%@”.",
     "uz": "Oynasini yopganingizda Urooj soat yonida qoladi, shuning uchun ogohlantirishlar kelaveradi. Uni toʻxtatish uchun oʻsha yerdagi belgisini sichqonchaning oʻng tugmasi bilan bosib, “%@”ni tanlang.",
     "kk": "Терезесін жапқанда Urooj сағаттың жанында қалады, сондықтан хабарландырулар келе береді. Оны тоқтату үшін сол жердегі белгішесін тінтуірдің оң жақ түймесімен басып, «%@» пәрменін таңдаңыз.",
-    "az": "Pəncərəsini bağladıqda Urooj saatın yanında qalır və xəbərdarlıqlar gəlməyə davam edir. Onu dayandırmaq üçün oradakı nişanına sağ klikləyib “%@” seçin.",
+    "az": "Pəncərəsini bağladıqda Urooj saatın yanında qalır və xəbərdarlıqlar gəlməyə davam edir. Onu dayandırmaq üçün oradakı nişanına siçanın sağ düyməsi ilə klikləyin və “%@” seçimini edin.",
     "bs": "Kada zatvorite prozor, Urooj ostaje pored sata, pa obavještenja i dalje stižu. Da ga zaustavite, kliknite desnim tasterom miša na njegovu ikonu i odaberite „%@“.",
     "sq": "Kur e mbyllni dritaren, Urooj qëndron pranë orës, ndaj sinjalizimet vazhdojnë të vijnë. Për ta ndalur, klikoni me të djathtën mbi ikonën e tij atje dhe zgjidhni “%@”.",
-    "ps": "کله چې کړکۍ وتړئ، Urooj د ساعت ترڅنګ پاتې کېږي، نو خبرتیاوې راځي. د درولو لپاره یې هلته پر نښان ښي کلیک وکړئ او «%@» وټاکئ."
+    "ps": "کله چې کړکۍ وتړئ، Urooj د ساعت ترڅنګ پاتې کېږي، نو خبرتیاوې لا هم راځي. د درولو لپاره یې هلته پر نښه د موږک په ښي تڼۍ کلیک وکړئ او «%@» وټاکئ."
   }
 }
