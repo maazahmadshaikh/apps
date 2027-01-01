@@ -95,7 +95,7 @@ async function main() {
   // Links to the web open in the browser, not in Urooj.
   await page.evaluate(() => { const a = document.createElement('a'); a.href = 'https://sunnah.com/'; a.target = '_blank'; document.body.append(a); a.click(); a.remove() })
   await sleep(1500)
-  check('a link leaves Urooj where it is', page.url().startsWith('https://tauri.localhost/') && browser.contexts()[0].pages().length === 1)
+  check('a link leaves Urooj where it is', page.url().startsWith('https://tauri.localhost/') && browser.contexts()[0]?.pages().length === 1)
   const outside = await until(() => ps(`@(Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*https://sunnah.com*' -and $_.Name -notlike 'powershell*' -and $_.Name -ne 'node.exe' }).Name`), (v) => v !== '', 10)
   check('and opens in the browser', outside !== '', outside)
 
