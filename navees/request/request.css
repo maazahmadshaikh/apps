@@ -1,0 +1,15 @@
+/* Language request form. Uses the tokens in assets/style.css. */
+.js-form { display: none; }
+.js .js-form { display: block; }
+.js-form label, .js-form legend { display: block; margin: 18px 0 6px; font-weight: 600; }
+.js-form input:not([type="checkbox"]), .js-form select, .js-form textarea {
+  box-sizing: border-box; width: 100%; padding: 11px 12px; font: inherit; color: var(--ink);
+  background: var(--panel); border: 1px solid var(--soft); border-radius: 10px;
+}
+.js-form :is(input, select, textarea, button):focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.js-form [aria-invalid="true"] { border: 2px solid #b3261e; }
+.js-form fieldset { margin: 22px 0 0; padding: 0; border: 0; }
+.js-form .check { display: flex; gap: 10px; align-items: flex-start; margin: 8px 0; font-weight: 400; }
+.js-form .check input { flex: none; width: 20px; height: 20px; margin: 3px 0 0; }
+.js-form button { border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+.form-error { min-height: 1.5em; margin: 14px 0 0; font-weight: 600; }
