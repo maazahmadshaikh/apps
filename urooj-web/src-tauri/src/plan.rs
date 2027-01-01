@@ -1,7 +1,7 @@
 //! The prayer times the page has worked out for the coming weeks, and which of them are due. The page does all the
 //! calculating (src/desktop.ts), so the times are the same as everywhere else in Urooj; this only watches the clock.
 
-use serde::Deserialize;
+use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
 
 /// An alert is still worth showing this long after its time (a laptop waking from sleep shouldn't ring for Fajr at noon).
@@ -9,7 +9,7 @@ pub const LATE_LIMIT: f64 = 10.0 * 60.0;
 /// A prayer time that moves by more than this after its alert (a change of school or method) gets another alert.
 const MOVED: f64 = 10.0 * 60.0;
 
-#[derive(Clone, Debug, Deserialize)]
+#[derive(Clone, Debug, Deserialize, Serialize)]
 pub struct Entry {
     /// "2027-01-08.maghrib": one alert per prayer.
     pub id: String,
@@ -21,13 +21,13 @@ pub struct Entry {
     pub line: String,
 }
 
-#[derive(Clone, Debug, Default, Deserialize)]
+#[derive(Clone, Debug, Default, Deserialize, Serialize)]
 pub struct Labels {
     pub open: String,
     pub quit: String,
 }
 
-#[derive(Clone, Debug, Default, Deserialize)]
+#[derive(Clone, Debug, Default, Deserialize, Serialize)]
 pub struct Plan {
     pub entries: Vec<Entry>,
     pub alerts: bool,
@@ -35,14 +35,26 @@ pub struct Plan {
     pub labels: Labels,
 }
 
-#[derive(Default)]
+/// Saved on this computer, so that alerts work from the first second after a restart, before the page has loaded, and
+/// one that already came doesn't come again.
+#[derive(Default, Deserialize, Serialize)]
 pub struct Watch {
     pub plan: Plan,
-    last: Option<f64>,
     rung: HashMap<String, f64>,
+    #[serde(skip)]
+    last: Option<f64>,
 }
 
 impl Watch {
+    /// What was saved, or an empty start if there is nothing usable. A prayer that began up to LATE_LIMIT before Urooj
+    /// started still gets its alert.
+    pub fn restored(saved: Option<&[u8]>, now: f64) -> Watch {
+        match saved.and_then(|s| serde_json::from_slice::<Watch>(s).ok()) {
+            Some(watch) => Watch { last: Some(now - LATE_LIMIT), ..watch },
+            None => Watch::default(),
+        }
+    }
+
     pub fn next(&self, now: f64) -> Option<&Entry> {
         self.plan.entries.iter().filter(|e| e.at > now).min_by(|a, b| a.at.total_cmp(&b.at))
     }
@@ -134,6 +146,18 @@ mod tests {
         assert!(w.due(1000.0).is_empty());
         w.plan.alerts = true;
         assert!(w.due(1001.0).is_empty());
+    }
+
+    #[test]
+    fn a_restart_keeps_the_plan_and_rings_only_what_has_not_rung() {
+        let mut w = watch(vec![entry("fajr", 100.0), entry("dhuhr", 1000.0), entry("asr", 1100.0)]);
+        w.due(900.0);
+        assert_eq!(w.due(1000.0).len(), 1);
+        let saved = serde_json::to_vec(&w).unwrap();
+        assert_eq!(ids(Watch::restored(Some(&saved), 1105.0).due(1105.0)), ["asr"]);
+        assert!(Watch::restored(Some(&saved), 1050.0).due(1050.0).is_empty());
+        assert!(Watch::restored(Some(b"damaged"), 1105.0).due(1105.0).is_empty());
+        assert!(Watch::restored(None, 1105.0).due(1105.0).is_empty());
     }
 
     #[test]

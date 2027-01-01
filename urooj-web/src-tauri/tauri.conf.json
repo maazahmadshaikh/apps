@@ -10,7 +10,8 @@
   "app": {
     "windows": [],
     "security": {
-      "csp": null,
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: https:; connect-src 'self' ipc: http://ipc.localhost https://ipc.localhost https://quranenc.com https://mp3quran.net https://*.mp3quran.net; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'",
+      "dangerousDisableAssetCspModification": ["style-src"],
       "capabilities": []
     }
   },

@@ -85,7 +85,7 @@ function DesktopAlerts() {
       <Toggle label={t('Alert sound')} checked={alertSound} onChange={(v) => update({ alertSound: v })} />
       <button type="button" onClick={playChime}>{t('Preview')}</button>
       <Toggle label={t('Open Urooj when I log in')} checked={atStart} onChange={startWithWindows} />
-      <p class="muted small">{t('Urooj stays near the clock when you close its window, so alerts still come. To stop it, right-click its icon there and choose Quit.')}</p>
+      <p class="muted small">{tf('Urooj stays near the clock when you close its window, so alerts still come. To stop it, right-click its icon there and choose %@.', t('Quit'))}</p>
     </Section>
   )
 }

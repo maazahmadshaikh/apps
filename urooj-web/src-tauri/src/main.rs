@@ -1,22 +1,31 @@
 // Urooj for Windows: the web app in a window of its own, with a tray icon that shows the next prayer and prayer alerts
-// that come with the window closed. Nothing leaves the computer: no server, no account.
+// that come with the window closed. Places, settings and prayer times stay on the computer; only Quran audio, downloaded
+// translations and links use the internet, as on the web.
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 mod plan;
+mod startup;
 
 use plan::{Plan, Watch};
+use std::path::PathBuf;
+use std::sync::atomic::{AtomicU32, Ordering};
 use std::sync::Mutex;
 use std::time::{Duration, SystemTime, UNIX_EPOCH};
 use tauri::menu::{Menu, MenuItem, PredefinedMenuItem};
 use tauri::tray::{MouseButton, MouseButtonState, TrayIcon, TrayIconBuilder, TrayIconEvent};
 use tauri::webview::NewWindowResponse;
-use tauri::{AppHandle, Manager, State, WebviewUrl, WebviewWindowBuilder, WindowEvent, Wry};
-use tauri_plugin_autostart::ManagerExt;
+use tauri::{AppHandle, Manager, RunEvent, State, WebviewUrl, WebviewWindowBuilder, WindowEvent, Wry};
 use tauri_plugin_opener::OpenerExt;
 
 /// Given to Urooj when Windows starts it at sign-in: only the tray icon appears.
-const HIDDEN: &str = "--hidden";
+pub const HIDDEN: &str = "--hidden";
 const MAIN: &str = "main";
+
+/// Seconds (awake) without a word from the page, which writes every hour. Then it has probably crashed, and it is loaded
+/// again; if that doesn't help, in a new window.
+const QUIET_LIMIT: u32 = 3 * 3600;
+const QUIET_AFTER_RELOAD: u32 = 300;
+struct Quiet(AtomicU32);
 
 struct Tray {
     icon: TrayIcon<Wry>,
@@ -44,17 +53,33 @@ fn open_outside(app: &AppHandle, url: &tauri::Url) {
     }
 }
 
-/// The page's own address inside the app.
+/// The page's own address inside the app, and nothing else.
 fn is_own_page(url: &tauri::Url) -> bool {
-    url.host_str() == Some("tauri.localhost") || url.scheme() == "tauri"
+    url.origin().ascii_serialization() == "https://tauri.localhost"
+}
+
+fn saved_watch(app: &AppHandle) -> Option<PathBuf> {
+    app.path().app_local_data_dir().ok().map(|d| d.join("alerts.json"))
+}
+
+/// Written beside the old file first, so that a power cut never leaves half a file.
+fn save(app: &AppHandle) {
+    let Some(file) = saved_watch(app) else { return };
+    let Ok(bytes) = serde_json::to_vec(&*app.state::<Mutex<Watch>>().lock().unwrap()) else { return };
+    let new = file.with_extension("new");
+    let _ = file.parent().map(std::fs::create_dir_all);
+    if std::fs::write(&new, bytes).is_ok() {
+        let _ = std::fs::rename(new, file);
+    }
 }
 
 /// The prayer times of the coming weeks, in the interface language. Sent at the start, after every change and every hour.
 #[tauri::command]
-fn set_plan(app: AppHandle, watch: State<Mutex<Watch>>, tray: State<Tray>, plan: Plan) {
-    let _ = tray.open.set_text(&plan.labels.open);
-    let _ = tray.quit.set_text(&plan.labels.quit);
+fn set_plan(app: AppHandle, watch: State<Mutex<Watch>>, quiet: State<Quiet>, plan: Plan) {
     watch.lock().unwrap().plan = plan;
+    quiet.0.store(0, Ordering::Relaxed);
+    save(&app);
+    show_labels(&app);
     show_next(&app);
 }
 
@@ -64,15 +89,24 @@ fn play_chime() {
 }
 
 #[tauri::command]
-fn starts_with_windows(app: AppHandle) -> bool {
-    app.autolaunch().is_enabled().unwrap_or(false)
+fn starts_with_windows() -> bool {
+    startup::is_on()
 }
 
 /// Returns what is true afterwards, so that the switch never claims more than Windows accepted.
 #[tauri::command]
-fn set_starts_with_windows(app: AppHandle, on: bool) -> bool {
-    let _ = if on { app.autolaunch().enable() } else { app.autolaunch().disable() };
-    starts_with_windows(app)
+fn set_starts_with_windows(on: bool) -> bool {
+    startup::set(on);
+    startup::is_on()
+}
+
+fn show_labels(app: &AppHandle) {
+    let labels = app.state::<Mutex<Watch>>().lock().unwrap().plan.labels.clone();
+    let tray = app.state::<Tray>();
+    if !labels.open.is_empty() && !labels.quit.is_empty() {
+        let _ = tray.open.set_text(labels.open);
+        let _ = tray.quit.set_text(labels.quit);
+    }
 }
 
 fn show_next(app: &AppHandle) {
@@ -98,13 +132,67 @@ fn watch_the_clock(app: AppHandle) {
                 }
                 notify(&app, &entry.title, &entry.body);
             }
+            if !due.is_empty() {
+                save(&app);
+            }
             if !due.is_empty() || (t - shown).abs() >= 30.0 {
                 show_next(&app);
                 shown = t;
             }
+            look_after_the_page(&app);
             std::thread::sleep(Duration::from_secs(1));
         }
     });
+}
+
+fn look_after_the_page(app: &AppHandle) {
+    let quiet = app.state::<Quiet>().0.fetch_add(1, Ordering::Relaxed);
+    let limit = quiet_limit();
+    let window = app.get_webview_window(MAIN);
+    if quiet == limit {
+        if let Some(window) = window {
+            let _ = window.reload();
+        }
+    } else if quiet > limit + QUIET_AFTER_RELOAD {
+        app.state::<Quiet>().0.store(0, Ordering::Relaxed);
+        let visible = window.as_ref().is_some_and(|w| w.is_visible().unwrap_or(false));
+        if let Some(window) = window {
+            let _ = window.destroy();
+        }
+        std::thread::sleep(Duration::from_secs(2));
+        let _ = open_window(app, visible);
+    }
+}
+
+/// The build machine can't wait three hours (tools/desktop/e2e.ts).
+fn quiet_limit() -> u32 {
+    std::env::var("UROOJ_QUIET_LIMIT").ok().and_then(|v| v.parse().ok()).unwrap_or(QUIET_LIMIT)
+}
+
+fn open_window(app: &AppHandle, visible: bool) -> tauri::Result<()> {
+    let (for_links, for_pages) = (app.clone(), app.clone());
+    WebviewWindowBuilder::new(app, MAIN, WebviewUrl::default())
+        .title("Urooj")
+        .inner_size(1120.0, 780.0)
+        .min_inner_size(380.0, 560.0)
+        .center()
+        .theme(Some(tauri::Theme::Dark))
+        // Part of the address that the page's settings are stored under: never change it.
+        .use_https_scheme(true)
+        .visible(visible)
+        .on_new_window(move |url, _| {
+            open_outside(&for_links, &url);
+            NewWindowResponse::Deny
+        })
+        .on_navigation(move |url| {
+            let own = is_own_page(url);
+            if !own {
+                open_outside(&for_pages, url);
+            }
+            own
+        })
+        .build()?;
+    Ok(())
 }
 
 #[cfg(windows)]
@@ -148,9 +236,9 @@ fn main() {
                 show(app);
             }
         }))
-        .plugin(tauri_plugin_autostart::init(tauri_plugin_autostart::MacosLauncher::LaunchAgent, Some(vec![HIDDEN])))
         .plugin(tauri_plugin_opener::init())
         .manage(Mutex::new(Watch::default()))
+        .manage(Quiet(AtomicU32::new(0)))
         .invoke_handler(tauri::generate_handler![set_plan, play_chime, starts_with_windows, set_starts_with_windows])
         .setup(|app| {
             let handle = app.handle().clone();
@@ -178,29 +266,13 @@ fn main() {
                 .build(app)?;
             app.manage(Tray { icon, next, open, quit });
 
-            let (for_links, for_pages) = (handle.clone(), handle.clone());
-            WebviewWindowBuilder::new(app, MAIN, WebviewUrl::default())
-                .title("Urooj")
-                .inner_size(1120.0, 780.0)
-                .min_inner_size(380.0, 560.0)
-                .center()
-                .theme(Some(tauri::Theme::Dark))
-                // Part of the address that the page's settings are stored under: never change it.
-                .use_https_scheme(true)
-                .visible(!std::env::args().any(|a| a == HIDDEN))
-                .on_new_window(move |url, _| {
-                    open_outside(&for_links, &url);
-                    NewWindowResponse::Deny
-                })
-                .on_navigation(move |url| {
-                    let own = is_own_page(url);
-                    if !own {
-                        open_outside(&for_pages, url);
-                    }
-                    own
-                })
-                .build()?;
+            // What was saved rings from the first second, before the page is there.
+            let saved = saved_watch(&handle).and_then(|f| std::fs::read(f).ok());
+            *app.state::<Mutex<Watch>>().lock().unwrap() = Watch::restored(saved.as_deref(), now());
+            show_labels(&handle);
+            show_next(&handle);
 
+            open_window(&handle, !std::env::args().any(|a| a == HIDDEN))?;
             watch_the_clock(handle);
             Ok(())
         })
@@ -211,6 +283,12 @@ fn main() {
                 let _ = window.hide();
             }
         })
-        .run(tauri::generate_context!())
-        .expect("Urooj couldn't start");
+        .build(tauri::generate_context!())
+        .expect("Urooj couldn't start")
+        // Urooj lives in the tray: having no window for a moment (look_after_the_page) doesn't end it, Quit does.
+        .run(|_, event| {
+            if let RunEvent::ExitRequested { code: None, api, .. } = event {
+                api.prevent_exit();
+            }
+        });
 }

@@ -2,7 +2,7 @@
 // window, and waits for a real prayer time. Only for the build machine: it installs Urooj and changes its settings.
 // Run from urooj-web on Windows: npx tsx tools/desktop/e2e.ts
 import { execFileSync, spawn } from 'node:child_process'
-import { existsSync, mkdirSync, readdirSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { chromium, type Browser, type Page } from 'playwright-core'
 import { defaultSettings } from '../../src/core/settings'
@@ -42,13 +42,22 @@ const picture = (name: string) => ps(`Add-Type -AssemblyName System.Windows.Form
   $i.Save('${join(process.cwd(), PICTURES, name)}.png')`)
 
 let exe = ''
+/** What people get, but waiting 20 seconds, not three hours, before looking after a crashed page. */
+const IMPATIENT = { UROOJ_QUIET_LIMIT: '20' }
+let extra: Record<string, string> = {}
 const start = (...args: string[]) => spawn(exe, args, {
-  detached: true, stdio: 'ignore', env: { ...process.env, WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: `--remote-debugging-port=${PORT}` },
+  detached: true, stdio: 'ignore', env: { ...process.env, ...extra, WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: `--remote-debugging-port=${PORT}` },
 }).unref()
 
 async function connect(): Promise<{ browser: Browser; page: Page }> {
-  const browser = await until(() => chromium.connectOverCDP(`http://127.0.0.1:${PORT}`).catch(() => null), (b) => b !== null, 40)
-  if (!browser) throw new Error('the window never answered')
+  let why: unknown
+  const browser = await until(() => chromium.connectOverCDP(`http://127.0.0.1:${PORT}`, { timeout: 5000 }).catch((e) => { why = e; return null }), (b) => b !== null, 40)
+  if (!browser) {
+    console.log(ps(`Get-CimInstance Win32_Process | Where-Object { $_.Name -match 'urooj|webview2' } | ForEach-Object { $_.ProcessId.ToString() + ' ' + $_.CommandLine }
+      Get-NetTCPConnection -State Listen -LocalPort ${PORT} -ErrorAction SilentlyContinue | Out-String
+      Get-WinEvent -FilterHashtable @{ LogName = 'Application'; StartTime = (Get-Date).AddMinutes(-5) } -ErrorAction SilentlyContinue | Where-Object { $_.Message -match 'urooj' } | ForEach-Object { $_.Message }`))
+    throw new Error(`the window never answered: ${why}`)
+  }
   const page = (await until(() => browser.contexts()[0]?.pages()[0], (p) => p !== undefined))!
   await page.waitForLoadState('load')
   return { browser, page }
@@ -132,6 +141,29 @@ async function main() {
   check('the settings are kept', saved.alerts === true && saved.place?.name === 'Test', saved)
   await sleep(3000)
   check('no second alert for the same prayer after a restart', notifications().split('<toast').length <= 2)
+
+  // A crashed page comes back by itself, so that the alerts don't run out after some weeks.
+  await browser.close().catch(() => {})
+  ps('Stop-Process -Name urooj -Force')
+  await until(running, (v) => v === 0)
+  await sleep(2000)
+  extra = IMPATIENT
+  start('--hidden')
+  ;({ browser, page } = await connect())
+  const plan = join(process.env.LOCALAPPDATA!, ID, 'alerts.json')
+  await sleep(3000)
+  const before = statSync(plan).mtimeMs
+  const cdp = await page.context().newCDPSession(page)
+  cdp.send('Page.crash').catch(() => {})
+  check('a crashed page is loaded again', (await until(() => statSync(plan).mtimeMs, (v) => v > before, 60)) > before)
+  check('without showing the window', running() === 1 && !visible())
+  await browser.close().catch(() => {})
+  ps('Stop-Process -Name urooj -Force')
+  await until(running, (v) => v === 0)
+  await sleep(2000)
+  extra = {}
+  start('--hidden')
+  ;({ browser, page } = await connect())
 
   // The switch turns it off again.
   start()
