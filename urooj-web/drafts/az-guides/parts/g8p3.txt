@@ -1,0 +1,64 @@
+[1016] summary
+EN: The night here means the time from the day's sunset to the next sunrise; the same length is used for that day's Fajr. In every setting the rule acts as a limit: if the twilight-based Fajr would fall earlier than the limit, or does not occur, the app uses the limit, and likewise if Isha would fall later. When the rule moves Fajr, it also moves Imsak, the Islamic midnight and the thirds of the night, because they are worked out from the computed Fajr. In Shia mode, however, a Maghrib worked out by the method's angle is not pulled back to sunset by the rule; only where the sun never gets that far below the horizon, as from about 62°N around the June solstice for a 4.5° angle, does the app show Maghrib at sunset, in line with Sayyid al-Sistani's office's answer that if the redness never goes, sunset is the measure (see "Maghrib when the redness lingers"). On a day with no sunset or no sunrise, or when the next morning has no sunrise, the night cannot be measured. The app then follows the setting "When the sun doesn't rise or set": by default it shows the times at the nearest latitude, on the same longitude, where that day has a sunrise and a sunset, and marks them as estimated. It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
+AZ: Burada gecə həmin günün gün batmasından növbəti gün çıxmasına qədər olan vaxt deməkdir; həmin günün Sübhü üçün də eyni uzunluq götürülür. Qayda hər ayarda hədd kimi işləyir: alaqaranlığa əsaslanan Sübh bu həddən erkən düşərsə və ya ümumiyyətlə baş verməzsə, tətbiq həddi götürür; İşa ondan gec düşərsə, yenə belə edir. Qayda Sübhü dəyişəndə imsakı, şəri gecəyarısını və gecənin üçdə birlərini də dəyişir, çünki onlar hesablanmış Sübhə görə tapılır. Lakin şiə rejimində üsulun bucağı ilə hesablanan Məğrib bu qayda ilə gün batmasına geri çəkilmir; yalnız günəşin üfüqdən heç vaxt o qədər aşağı enmədiyi yerdə, məsələn, 4,5° bucaq üçün iyun gündönümü ətrafında təxminən 62° şimal enliyindən etibarən, tətbiq Məğribi gün batmasında göstərir; bu, Ayətullah Sistaninin dəftərxanasının qızartı heç getmirsə, meyarın gün batması olduğu cavabına uyğundur (bax: “Qızartı uzun müddət qaldıqda Məğrib”). Günəşin batmadığı və ya çıxmadığı gündə, habelə növbəti səhər günəş çıxmadıqda gecəni ölçmək mümkün deyil. Onda tətbiq “Günəş doğmadıqda və ya batmadıqda” ayarına əməl edir: standart olaraq eyni uzunluq dairəsində həmin gün günəşin çıxıb-batdığı ən yaxın enliyin vaxtlarını göstərir və onları təxmini kimi işarələyir. Əvəzinə günəşin çıxıb-batdığı ən yaxın günü götürə və ya heç bir vaxt göstərməyə bilər; sonuncu halda başqa bir vaxt cədvəli lazımdır.
+
+[1017] summary
+EN: Uses one-seventh of the night north of 48°N and the middle of the night elsewhere, including the far south, following the default built into the calculation library.
+AZ: Hesablama kitabxanasının standart qaydasına uyğun olaraq 48° şimal enliyindən şimalda gecənin yeddidə birini, uzaq cənub da daxil olmaqla qalan yerlərdə isə gecənin ortasını götürür.
+
+[1018] summary
+EN: Fajr is no earlier than the start of the last seventh of the night, and Isha no later than the end of the first seventh.
+AZ: Sübh gecənin sonuncu yeddidə birinin başlanğıcından erkən, İşa isə birinci yeddidə birinin sonundan gec olmur.
+
+[1019] summary
+EN: Fajr and Isha never cross the midpoint of the night: on nights when the limit applies, both are shown at the midpoint. This is a calculation limit measured from sunset to sunrise; it is not the Islamic midnight that Urooj shows on Today.
+AZ: Sübh və İşa gecənin orta nöqtəsini heç vaxt keçmir: həddin tətbiq olunduğu gecələrdə hər ikisi orta nöqtədə göstərilir. Bu, gün batandan gün çıxana qədər ölçülən hesablama həddidir; Urooj-un “Bu gün” səhifəsində göstərdiyi şəri gecəyarısı deyil.
+
+[1020] intro
+EN: In Sayyid al-Sistani's rulings the fast runs from true dawn until night, however long the day, for anyone who can bear it. The questions in the North are what to do when it becomes too hard, when there is no true dawn, and when there is no sunset at all.
+AZ: Ayətullah Sistaninin hökmlərinə görə, buna dözə bilən hər kəs üçün oruc, gün nə qədər uzun olsa da, həqiqi dan yeri ağarandan gecəyə qədər davam edir. Şimalda suallar bunlardır: oruc həddindən artıq çətin olduqda, həqiqi dan yeri olmadıqda və günəş heç batmadıqda nə etmək lazımdır.
+
+[1021] summary
+EN: Where there is a sunrise and a sunset, fasting is obligatory however long the day, unless it causes severe hardship that is not normally bearable; one may also travel the sharʿi distance, break the fast there and make it up later. The Code of Practice applies this even to a day of 23 hours and a night of one hour: if one cannot fast, the duty that month falls away, the fast is made up later, and fidya is paid if even that is impossible.
+AZ: Gün çıxması və gün batması olan yerdə, adətən dözülməz olan ağır çətinlik yaratmadıqca, gün nə qədər uzun olsa da, oruc vacibdir; həmçinin şəri məsafəyə səfər edib orada orucu açmaq və sonra qəzasını tutmaq olar. “Fiqh təlimi” bunu hətta 23 saatlıq gündüzə və bir saatlıq gecəyə də tətbiq edir: oruc tutmaq mümkün deyilsə, həmin ayda oruc vəzifəsi ondan düşür, orucun qəzası sonra tutulur, bu da mümkün deyilsə, fidyə verilir.
+
+[1022] title
+EN: When the fast becomes too hard
+AZ: Oruc həddindən artıq çətin olduqda
+
+[1023] summary
+EN: Someone who expects severe hardship still intends the fast at dawn; if it becomes unbearable during the day, he may eat or drink, and as an obligatory precaution he takes only what is necessary and refrains for the rest of the day, then makes the day up later with no kaffarah. If fasting would harm him, he is treated like a sick person: the fast is waived and made up later, or replaced by fidya if it cannot be made up.
+AZ: Ağır çətinlik gözləyən şəxs yenə də dan yeri ağaranda oruca niyyət edir; gün ərzində oruc dözülməz olarsa, yeyə və ya içə bilər, vacib ehtiyata görə yalnız zəruri miqdarda yeyib-içir, günün qalanında imsak edir və sonra həmin günün qəzasını kəffarəsiz tutur. Oruc ona zərər verəcəksə, xəstə hökmündədir: oruc ondan düşür və sonra qəzası tutulur, qəzası mümkün deyilsə, fidyə ilə əvəz olunur.
+
+[1024] differences
+EN: His office allows breaking the fast, as an obligatory precaution taking only what is necessary, when fasting leaves someone unable to do the work he needs for his living and he has no alternative. It allowed a nine-year-old girl in Sweden with 23-hour days to break her fast if she feared harm, or a weakness that reaches unbearable hardship.
+AZ: Oruc tutmaq şəxsi dolanışığı üçün lazım olan işi görə bilməyəcək hala salırsa və başqa yolu yoxdursa, dəftərxanası vacib ehtiyata görə yalnız zəruri miqdarda yeyib-içməklə orucu açmağa icazə verir. Dəftərxana İsveçdə 23 saatlıq günlərdə oruc tutan doqquz yaşlı qıza zərərdən və ya dözülməz çətinliyə çatan zəiflikdən qorxduqda orucunu açmağa icazə verib.
+
+[1025] title
+EN: Imsak on light summer nights
+AZ: İşıqlı yay gecələrində imsak
+
+[1026] summary
+EN: A follower in Sweden found his centre's Imsak time very early. Sayyid al-Sistani's office answered that the time to stop eating is true dawn, which each person should establish for where he lives; once he has a definite time, he need not stop earlier as a precaution, even if dawn might have come sooner.
+AZ: İsveçdə bir müqəllid mərkəzinin imsak vaxtını çox erkən hesab edib. Ayətullah Sistaninin dəftərxanası cavab verib ki, yeməyi dayandırmağın vaxtı həqiqi dan yerinin ağarmasıdır və hər kəs bunu yaşadığı yer üçün müəyyən etməlidir; qəti vaxtı bildikdən sonra, dan yerinin daha tez ağarmış ola bilməsi ehtimalı olsa belə, ehtiyat üçün daha erkən dayanması lazım deyil.
+
+[1027] title
+EN: Fasting where true dawn never appears
+AZ: Həqiqi dan yerinin heç görünmədiyi yerdə oruc
+
+[1028] summary
+EN: Where the sun sets and rises but the light never fully goes, Sayyid al-Sistani's office answered that if the light fades after sunset and then begins to grow again, even two or three hours later, the fast begins when it starts to grow.
+AZ: Günəşin batıb-çıxdığı, lakin işığın heç vaxt tam getmədiyi yer haqqında Ayətullah Sistaninin dəftərxanası cavab verib ki, işıq gün batdıqdan sonra azalıb, hətta iki-üç saat sonra, yenidən artmağa başlayırsa, oruc işığın artmağa başladığı andan başlayır.
+
+[1029] differences
+EN: Where the light does not change at all between sunset and sunrise, the office's Arabic answer (23759) says that, as an obligatory precaution, one fasts from sunrise to sunset in the hope that it is required and makes the day up later. Its English answer to the same question (25374) says instead that the precaution is to take the middle point as the start of the fast. Both say one can avoid this precaution by moving to a place where dawn appears, or by travelling and making the fast up later. Because the two answers differ, ask Sayyid al-Sistani's office or your local centre before relying on either.
+AZ: Gün batması ilə gün çıxması arasında işığın heç dəyişmədiyi yer haqqında dəftərxananın ərəbcə cavabında (23759) deyilir ki, vacib ehtiyata görə, tələb olunduğuna ümid edərək (rəca niyyəti ilə) gün çıxandan gün batana qədər oruc tutulur və sonra həmin günün qəzası tutulur. Eyni suala ingiliscə cavabında (25374) isə ehtiyatın orta nöqtəni orucun başlanğıcı kimi götürmək olduğu deyilir. Hər ikisində deyilir ki, dan yerinin göründüyü yerə getməklə və ya səfərə çıxıb orucun qəzasını sonra tutmaqla bu ehtiyatdan qaçmaq olar. İki cavab fərqli olduğu üçün hər hansı birinə əsaslanmazdan əvvəl Ayətullah Sistaninin dəftərxanasından və ya yerli mərkəzinizdən soruşun.
+
+[1030] summary
+EN: Where there is no day and night within 24 hours, Sayyid al-Sistani's office answers that fasting is not possible there: one moves to a place where one can fast, during Ramadan or afterwards to make it up. If moving is impossible, one pays fidya instead, one mudd of food to a poor person for each day, which the Code of Practice gives as 750 grams of food such as rice or flour.
+AZ: 24 saat ərzində gecə və gündüzün olmadığı yer haqqında Ayətullah Sistaninin dəftərxanası cavab verir ki, orada oruc tutmaq mümkün deyil: Ramazanda və ya qəzasını tutmaq üçün ondan sonra oruc tutmağın mümkün olduğu yerə getmək lazımdır. Getmək mümkün deyilsə, əvəzinə fidyə, hər gün üçün bir kasıba bir müdd yemək verilir; “Fiqh təlimi” bunu düyü və ya un kimi 750 qram yemək kimi göstərir.
+
+[1031] title
+EN: Ramadan in Iqaluit
+AZ: İkaluitdə Ramazan
+

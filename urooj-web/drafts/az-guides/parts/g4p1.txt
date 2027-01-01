@@ -1,0 +1,100 @@
+[524] title
+EN: Prayer at High Latitudes
+AZ: Yüksək enliklərdə namaz
+
+[525] disclaimer
+EN: This guide summarises how scholars and fiqh councils have addressed prayer and fasting where twilight, sunset or sunrise do not follow the usual pattern. The councils and schools differ, and their positions are described without choosing between them. The app's high-latitude settings are calculation conventions, not rulings. It is not a fatwa: for rulings that apply to you, please consult a qualified scholar or your local imam.
+AZ: Bu bələdçi alaqaranlığın, gün batmasının və ya gün çıxmasının adi qaydada baş vermədiyi yerlərdə namaz və oruc məsələsinə alimlərin və fiqh şuralarının necə yanaşdığını yığcam şəkildə təqdim edir. Şuralar və məzhəblər fərqlənir; onların rəyləri biri digərindən üstün tutulmadan göstərilir. Tətbiqin yüksək enlik ayarları şəri hökm deyil, hesablama qaydalarıdır. Bu, fətva deyil: sizə aid hökmlər üçün səlahiyyətli alimə və ya yerli imamınıza müraciət edin.
+
+[526] title
+EN: Why Times Change in the North
+AZ: Şimalda vaxtlar niyə dəyişir
+
+[527] intro
+EN: Fajr and Isha are tied to twilight, and Maghrib and the start of the day to sunset and sunrise. Far from the equator these signs behave differently in summer and winter. The figures below are approximate values derived from simple geometry and ignore atmospheric refraction.
+AZ: Sübh və İşa alaqaranlığa, Məğrib və günün başlanğıcı isə gün batmasına və gün çıxmasına bağlıdır. Ekvatordan uzaqda bu əlamətlər yayda və qışda fərqli olur. Aşağıdakı rəqəmlər sadə həndəsi hesablamadan alınmış təxmini qiymətlərdir və atmosferdə işığın sınmasını nəzərə almır.
+
+[528] title
+EN: Twilight marks Fajr and Isha
+AZ: Alaqaranlıq Sübhü və İşanı bildirir
+
+[529] summary
+EN: Fajr begins at true dawn and Isha when the evening twilight has disappeared. Calculation methods express these signs as angles of the sun below the horizon: the Muslim World League method uses 18° for Fajr and 17° for Isha, ISNA uses 15° for both, and the methods listed by PrayTimes.org range from 12° to 20°.
+AZ: Sübh həqiqi dan yeri (fəcri-sadiq) ağardıqda, İşa isə axşam alaqaranlığı itdikdə başlayır. Hesablama üsulları bu əlamətləri günəşin üfüqdən neçə dərəcə aşağıda olması ilə ifadə edir: Dünya İslam Liqası üsulu Sübh üçün 18°, İşa üçün 17°, ISNA hər ikisi üçün 15° götürür, PrayTimes.org-da sadalanan üsullar isə 12°-dən 20°-yə qədər dəyişir.
+
+[530] title
+EN: Why twilight can last all night
+AZ: Alaqaranlıq niyə bütün gecə davam edə bilər
+
+[531] summary
+EN: Because Earth's axis is tilted by about 23.44°, at the June solstice the sun at local midnight is only about (90° − latitude − 23.44°) below the horizon. So an 18° twilight does not fully end that night from about 48.6°N, and a 15° twilight from about 51.6°N; the further north, the more nights this affects.
+AZ: Yerin oxu təxminən 23,44° əyildiyi üçün iyun gündönümündə yerli gecəyarısı günəş üfüqdən cəmi təxminən (90° − enlik − 23,44°) aşağıda olur. Buna görə də həmin gecə 18°-lik alaqaranlıq təxminən 48,6° şimal enliyindən, 15°-lik alaqaranlıq isə təxminən 51,6° şimal enliyindən etibarən tam bitmir; şimala getdikcə belə gecələrin sayı artır.
+
+[532] when
+EN: Around the June solstice. Edmonton, at about 53.5°N, is north of both figures.
+AZ: İyun gündönümü ətrafında. Təxminən 53,5° şimal enliyində yerləşən Edmonton hər iki həddən şimaldadır.
+
+[533] title
+EN: Midnight sun and polar night
+AZ: Gecəyarısı günəşi və qütb gecəsi
+
+[534] summary
+EN: North of the Arctic Circle, at about 66.56°N (66°33′), the sun stays above the horizon for at least one full day around the June solstice and below it for at least one day around the December solstice, and the closer to the pole, the longer this lasts. Inuvik and Cambridge Bay lie north of the circle; Whitehorse, Yellowknife and Iqaluit lie south of it but still have summer nights when the twilight does not disappear.
+AZ: Təxminən 66,56° şimal enliyində (66°33′) yerləşən Şimal Qütb Dairəsindən şimalda günəş iyun gündönümü ətrafında ən azı bir tam gün üfüqdən yuxarıda, dekabr gündönümü ətrafında isə ən azı bir gün üfüqdən aşağıda qalır; qütbə yaxınlaşdıqca bu, daha uzun sürür. İnuvik və Kembric-Bey dairədən şimalda yerləşir; Uaythors, Yellounayf və İkaluit ondan cənubdadır, lakin orada da yayda alaqaranlığın itmədiyi gecələr olur.
+
+[535] title
+EN: The Texts Scholars Cite
+AZ: Alimlərin istinad etdiyi mətnlər
+
+[536] intro
+EN: Councils and scholars who address high latitudes base their answers mainly on the obligation of five daily prayers, the hadith of the Dajjal's long days, and the texts on removing hardship.
+AZ: Yüksək enlik məsələsinə baxan şuralar və alimlər cavablarını əsasən gündə beş namazın fərz olmasına, Dəccalın uzun günləri haqqında hədisə və çətinliyin aradan qaldırılması haqqında mətnlərə əsaslandırırlar.
+
+[537] title
+EN: Five prayers in a day and night
+AZ: Bir gün və gecədə beş namaz
+
+[538] summary
+EN: In the hadith of Talhah ibn ʿUbaydullah, the Prophet ﷺ said that five prayers are required in a day and night, and the Qur'an describes prayer as a duty on the believers at appointed times. These texts are cited to show that the five prayers remain due in every 24 hours even where the usual signs fail.
+AZ: Talhə ibn Ubeydullahın hədisində Peyğəmbər ﷺ bir gün və gecədə beş namazın fərz olduğunu buyurub, Quran isə namazı möminlərə müəyyən vaxtlarda yazılmış bir vəzifə kimi təsvir edir. Bu mətnlər adi əlamətlər olmadıqda belə, hər 24 saatda beş namazın vacib qaldığını göstərmək üçün gətirilir.
+
+[539] title
+EN: "Make an estimate of its extent"
+AZ: “Onun miqdarını təxmin edin”
+
+[540] summary
+EN: The Prophet ﷺ said the Dajjal would remain forty days: one like a year, one like a month, one like a week, and the rest like ordinary days. When asked whether one day's prayers would suffice in the day like a year, he replied that they would not, and that they must estimate its extent.
+AZ: Peyğəmbər ﷺ Dəccalın qırx gün qalacağını buyurub: bir gün bir il kimi, bir gün bir ay kimi, bir gün bir həftə kimi, qalanları isə adi günlər kimi. Bir il kimi olan gündə bir günün namazlarının kifayət edib-etməyəcəyi soruşulduqda o, kifayət etməyəcəyini və onun miqdarını təxmin etməli olduqlarını buyurub.
+
+[541] meaning
+EN: No, you must make an estimate of its extent.
+AZ: Xeyr, onun miqdarını təxmin edin.
+
+[542] differences
+EN: The Saudi Council of Senior Scholars, the Islamic Fiqh Council of the Muslim World League and Dar al-Ifta al-Misriyyah all cite this hadith as the basis for estimating times where the signs do not appear, but they differ on what to estimate by (see below). IslamQA cites the same hadith from Sahih Muslim (no. 2937).
+AZ: Səudiyyə Böyük Alimlər Şurası, Dünya İslam Liqasının İslam Fiqh Şurası və Misir Darul-İftası əlamətlərin görünmədiyi yerlərdə vaxtların təxmin edilməsinə əsas kimi bu hədisi gətirir, lakin nəyə görə təxmin etmək barədə fərqlənirlər (aşağıya baxın). IslamQA eyni hədisi “Səhih Muslim”dən (№ 2937) gətirir.
+
+[543] title
+EN: Combining to remove hardship
+AZ: Çətinliyi aradan qaldırmaq üçün birləşdirmək
+
+[544] summary
+EN: Ibn ʿAbbas reported that the Prophet ﷺ combined Dhuhr with Asr and Maghrib with Isha in Madinah when there was neither fear nor rain, so that there would be no hardship on his Ummah. Councils cite this hadith when discussing whether Maghrib and Isha may be combined on short summer nights.
+AZ: İbn Abbas rəvayət edib ki, Peyğəmbər ﷺ ümmətinə çətinlik olmasın deyə Mədinədə nə qorxu, nə də yağış olduğu halda Zöhrlə Əsri, Məğriblə İşanı birləşdirib. Şuralar qısa yay gecələrində Məğriblə İşanın birləşdirilib-birləşdirilə bilməməsini müzakirə edərkən bu hədisi gətirirlər.
+
+[545] differences
+EN: The councils and scholars cited here that allow combining tie it to real hardship, and the European Council for Fatwa and Research also warns against making it a constant habit. An article in Alukah reports the view of the majority, the Saudi Council of Senior Scholars and the Permanent Committee that combining requires a legitimate excuse, and IslamQA, quoting Ibn Baz, holds that the hadith of Ibn ʿAbbas does not allow combining without an excuse.
+AZ: Burada adı çəkilən və birləşdirməyə icazə verən şuralar və alimlər bunu əsl çətinliyə bağlayır; Avropa Fətva və Araşdırmalar Şurası həmçinin bunu daimi vərdişə çevirməkdən çəkindirir. Alukah-dakı bir məqalə alimlərin əksəriyyətinin, Səudiyyə Böyük Alimlər Şurasının və Daimi Komitənin birləşdirmək üçün şəri üzr tələb edən rəyini nəql edir; IslamQA isə İbn Bazdan sitat gətirərək İbn Abbasın hədisinin üzrsüz birləşdirməyə icazə vermədiyini bildirir.
+
+[546] view
+EN: Citing the hadith of Ibn ʿAbbas, al-Qaradawi permits combining Maghrib and Isha in Europe in summer, when Isha is delayed until midnight or later and people must go to work early in the morning. He adds that combining is also permitted there in winter, because the day is very short and working people find it hard to pray each prayer in its time without hardship.
+AZ: Əl-Qərdavi İbn Abbasın hədisini gətirərək İşanın gecəyarısına və ya daha gec vaxta qaldığı və insanların səhər tezdən işə getməli olduğu Avropada yayda Məğriblə İşanı birləşdirməyə icazə verir. O əlavə edir ki, orada qışda da birləşdirməyə icazə var, çünki gün çox qısadır və işləyən insanlar hər namazı çətinlik olmadan öz vaxtında qıla bilmirlər.
+
+[547] view
+EN: Where the twilight disappears with enough time left to pray Isha, people wait for it unless waiting would cause them hardship, in which case they may combine Isha with Maghrib in Maghrib's time to remove the hardship, citing the hadith of Ibn ʿAbbas.
+AZ: Alaqaranlığın itdiyi və İşanı qılmaq üçün kifayət qədər vaxtın qaldığı yerdə insanlar onun itməsini gözləyirlər; gözləmək onlara çətinlik yaradarsa, çətinliyi aradan qaldırmaq üçün İşanı Məğribin vaxtında Məğriblə birləşdirə bilərlər; İbn Abbasın hədisi dəlil gətirilir.
+
+[548] view
+EN: In a decision quoted by IslamOnline, the Council permits combining Dhuhr and Asr in European countries in winter, when the day is very short and employees find it hard to pray each prayer in its time. It warns against combining without real need and against making it a constant habit.
+AZ: IslamOnline-ın sitat gətirdiyi qərarda Şura qışda gün çox qısa olduqda və işçilər hər namazı öz vaxtında qılmaqda çətinlik çəkdikdə Avropa ölkələrində Zöhrlə Əsri birləşdirməyə icazə verir. Şura əsl ehtiyac olmadan birləşdirməkdən və bunu daimi vərdişə çevirməkdən çəkindirir.
+

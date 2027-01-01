@@ -1,0 +1,31 @@
+[800] meaning
+EN: In the name of Allah and by Allah. All praise is for Allah, and the best names belong to Allah.
+AZ: Allahın adı ilə və Allahın köməyi ilə. Bütün həmd Allaha məxsusdur və ən gözəl adlar Allahındır.
+
+[801] when
+EN: Sitting for the tashahhud
+AZ: Təşəhhüd üçün oturarkən
+
+[802] title
+EN: Missed Prayers (Qaḍāʾ)
+AZ: Buraxılmış namazlar (qəza)
+
+[803] intro
+EN: Sayyid al-Sistani's rulings on making up missed prayers, and on the prayers at the start and end of a woman's period.
+AZ: Ayətullah Sistaninin buraxılmış namazların qəzası, habelə qadının aybaşısının (heyz) əvvəlindəki və sonundakı namazlar haqqında hökmləri.
+
+[804] title
+EN: A prayer not prayed in its time
+AZ: Vaxtında qılınmayan namaz
+
+[805] summary
+EN: Whoever does not pray a daily prayer in its time must make it up, even if they slept through the whole of its time (ruling 1355). It need not be made up at once, but must not be neglected (ruling 1357). Missed prayers need not be made up in the order they were missed, except prayers of the same day that are prayed in order, such as Dhuhr and Asr, or Maghrib and Isha (ruling 1360).
+AZ: Gündəlik namazı vaxtında qılmayan şəxs, hətta bütün vaxtı yuxuda keçirmiş olsa belə, onun qəzasını qılmalıdır (1355-ci hökm). Qəzanı dərhal qılmaq lazım deyil, lakin ona laqeyd yanaşmaq olmaz (1357-ci hökm). Buraxılmış namazların qəzasını buraxıldığı ardıcıllıqla qılmaq lazım deyil; eyni günün Zöhr və Əsr, yaxud Məğrib və İşa kimi ardıcıl qılınan namazları istisnadır (1360-cı hökm).
+
+[806] title
+EN: Prayers around a period
+AZ: Aybaşının başlanması və bitməsi vaxtı namazlar
+
+[807] summary
+EN: A woman does not make up the prayers she missed during ḥayḍ or nifās, although she makes up the Ramadan fasts she missed during ḥayḍ (rulings 459 and 1355). If enough of a prayer's time had passed to pray it with its preparations before her period started, and she had not prayed it, she must make it up; by obligatory precaution she must also make it up if there was time to pray it with wuḍūʾ, ghusl or even tayammum, even without time for its other preparations (ruling 461). If her period ends near the end of a prayer's time and there is time for ghusl and at least one rakʿah, she must pray it, and make it up if she does not (ruling 462). If there is time only for tayammum, the obligatory precaution is to pray with tayammum, and to make it up if she does not (ruling 463). If she is unsure whether there is enough time, she must pray (ruling 464). In the tracker, mark a prayer owed in this way as missed, so that it is counted.
+AZ: Qadın heyz və ya nifas zamanı buraxdığı namazların qəzasını qılmır, lakin heyz zamanı buraxdığı Ramazan oruclarının qəzasını tutur (459 və 1355-ci hökmlər). Aybaşı başlamazdan əvvəl namazı hazırlıqları ilə birlikdə qılmağa çatacaq qədər vaxt keçibsə və o, namazı qılmayıbsa, qəzasını qılmalıdır; digər hazırlıqlara vaxt olmasa belə, dəstəmaz, qüsl və ya hətta təyəmmümlə qılmağa vaxt olubsa, vacib ehtiyata görə yenə də qəzasını qılmalıdır (461-ci hökm). Aybaşı namaz vaxtının sonuna yaxın kəsilərsə və qüsl ilə ən azı bir rükətə vaxt varsa, namazı qılmalıdır, qılmasa, qəzasını qılmalıdır (462-ci hökm). Yalnız təyəmmümə vaxt varsa, vacib ehtiyat təyəmmümlə qılmaq, qılmadıqda isə qəzasını qılmaqdır (463-cü hökm). Kifayət qədər vaxtın olub-olmadığına əmin deyilsə, namazı qılmalıdır (464-cü hökm). Bu qaydada borc olan namazı izləyicidə buraxılmış kimi qeyd edin ki, hesaba alınsın.
