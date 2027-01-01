@@ -52,7 +52,13 @@ fn show(app: &AppHandle) {
 /// Opens a web page in the person's browser. Only web addresses: never files or programs.
 fn open_outside(app: &AppHandle, url: &tauri::Url) {
     if matches!(url.scheme(), "https" | "http") {
-        let _ = app.opener().open_url(url.as_str(), None::<&str>);
+        let (app, url) = (app.clone(), url.to_string());
+        // Not inside WebView2's own callback: starting a browser can take a moment.
+        std::thread::spawn(move || {
+            if let Err(e) = app.opener().open_url(&url, None::<&str>) {
+                eprintln!("open {url}: {e}");
+            }
+        });
     }
 }
 

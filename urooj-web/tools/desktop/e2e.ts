@@ -2,7 +2,7 @@
 // window, and waits for a real prayer time. Only for the build machine: it installs Urooj and changes its settings.
 // Run from urooj-web on Windows: npx tsx tools/desktop/e2e.ts
 import { execFileSync, spawn } from 'node:child_process'
-import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs'
+import { existsSync, mkdirSync, openSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { chromium, type Browser, type Page } from 'playwright-core'
 import { defaultSettings } from '../../src/core/settings'
@@ -47,8 +47,9 @@ let exe = ''
 /** What people get, but waiting 20 seconds, not three hours, before looking after a crashed page. */
 const IMPATIENT = { UROOJ_QUIET_LIMIT: '20' }
 let extra: Record<string, string> = {}
+const log = openSync(join(PICTURES, 'app.log'), 'a')
 const start = (...args: string[]) => spawn(exe, args, {
-  detached: true, stdio: 'ignore', env: { ...process.env, ...extra },
+  detached: true, stdio: ['ignore', log, log], env: { ...process.env, ...extra },
 }).unref()
 
 async function connect(): Promise<{ browser: Browser; page: Page }> {
@@ -93,7 +94,7 @@ async function main() {
   let found: { place: Place; at: number; line: string; title: string } | null = null
   for (let longitude = -180; longitude <= 180 && !found; longitude += 0.05) {
     const place: Place = { name: 'Test', latitude: 20, longitude, timeZoneID: 'Etc/UTC', followsDevice: false }
-    const entry = planEntries(now, place, settings).find((e) => e.id.endsWith('.dhuhr') && e.at > now + 100 && e.at < now + 165)
+    const entry = planEntries(now, place, settings).find((e) => e.id.endsWith('.dhuhr') && e.at > now + 120 && e.at < now + 185)
     if (entry) found = { place, ...entry }
   }
   if (!found) throw new Error('no place with Dhuhr soon')
@@ -125,9 +126,16 @@ async function main() {
   await page.getByText('test link').click()
   await sleep(1500)
   check('a link leaves Urooj where it is', page.url().startsWith('https://tauri.localhost/') && browser.contexts()[0]?.pages().length === 1)
-  const outside = await until(() => ps(`@(Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*https://sunnah.com*' -and $_.Name -notlike 'powershell*' -and $_.Name -ne 'node.exe' }).Name`), (v) => v !== '', 10)
+  const inBrowser = () => ps(`Get-CimInstance Win32_Process | Where-Object { $_.Name -match 'msedge.exe|chrome.exe|firefox.exe|iexplore' -and $_.CommandLine -like '*sunnah.com*' } | ForEach-Object { $_.Name }`)
+  const outside = await until(inBrowser, (v) => v !== '', 10)
   check('and opens in the browser', outside !== '', outside)
-  if (!outside) picture('link')
+  if (!outside) {
+    picture('link')
+    console.log('log:', readFileSync(join(PICTURES, 'app.log'), 'utf8'))
+    console.log(ps(`try { Start-Process 'https://sunnah.com/?by-hand' } catch { "by hand: $_" }; Start-Sleep 6
+      Get-CimInstance Win32_Process | Where-Object { $_.Name -notmatch 'svchost|webview2' -and $_.CommandLine -match 'sunnah|edge|http' } | ForEach-Object { $_.Name + ' ' + $_.CommandLine.Substring(0, [Math]::Min(200, $_.CommandLine.Length)) }`))
+    picture('link-by-hand')
+  }
 
   // The alert comes with the window closed.
   closeWindow()
