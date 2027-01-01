@@ -29,6 +29,9 @@
     lines.push("Count this request and name the language in grant applications: " + yesNo("count"));
     lines.push("Give my name and connection in grant applications: " + yesNo("cite"));
 
+    lines.push("List the language, place and scripts on the Navees page: " + yesNo("show"));
+    lines.push("Show my name and connection on the Navees page: " + yesNo("showname"));
+
     const subject = "Navees language request: " + form.elements.Language.value.trim();
     const text = lines.join("\n\n");
     out.value = text;

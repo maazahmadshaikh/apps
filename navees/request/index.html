@@ -38,6 +38,16 @@
 </ul>
 <p>You don’t need all of this to send a request. Please don’t send recordings or unpublished materials yet.</p>
 
+<h2>Languages requested so far</h2>
+<!-- Add a row only for a request whose sender ticked "Show on this page". Show the name and connection only with the second tick. Row: language (ISO code) | where spoken | script(s) | requested by, or "Name not shown".
+<div class="table-scroll" tabindex="0" role="region" aria-label="Languages requested">
+<table>
+  <tr><th>Language</th><th>Where it is spoken</th><th>Script</th><th>Requested by</th></tr>
+</table>
+</div>
+-->
+<p>This page is new, so the list is still empty. Requests appear here only when the person who sent them agrees, and names are shown only with separate permission.</p>
+
 <h2>Your request</h2>
 <form id="request" class="js-form" novalidate>
   <p class="small muted">This form writes an email for you to check and send. Nothing leaves your device until you send it. Only the fields marked “required” are needed.</p>
@@ -79,6 +89,12 @@
     <label class="check"><input type="checkbox" name="cite"> You may also give my name and connection to the language</label>
   </fieldset>
 
+  <fieldset>
+    <legend>Show on this page</legend>
+    <label class="check"><input type="checkbox" name="show"> You may list the language, where it is spoken and its scripts</label>
+    <label class="check"><input type="checkbox" name="showname"> You may also show my name and connection to the language</label>
+  </fieldset>
+
   <p id="form-error" class="form-error" role="alert"></p>
   <p class="get"><button class="btn" type="submit">Write the email</button></p>
 
@@ -92,7 +108,7 @@
 <noscript><p>Please email <a href="mailto:maazshaikh.apps@gmail.com?subject=Navees%20language%20request">maazshaikh.apps@gmail.com</a> with your name, your connection to the language, the language, where it is spoken, its script, how people type it today, which materials exist, and whether I may mention your request in grant applications.</p></noscript>
 
 <h2>What happens to your details</h2>
-<p>Your request reaches me as an ordinary email. I use it to answer you and to plan which languages to work on. I mention it in a grant application only as far as you have allowed above, and I delete it if you ask me to.</p>
+<p>Your request reaches me as an ordinary email. I use it to answer you and to plan which languages to work on. I show it on this page or mention it in a grant application only as far as you have allowed above. You can change your mind at any time: write to me, and I will take it off this page and delete it. I can’t recall a grant application that has already been sent.</p>
 
 <h2>Including a keyboard in your own project</h2>
 <p>If you are applying for a documentation or community grant, you could ask whether your funder allows a keyboard as part of the budget. Write to me before you apply, and we can work out what it would involve.</p>
