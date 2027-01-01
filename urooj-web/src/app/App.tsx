@@ -4,6 +4,7 @@ import type { PrayerKind } from '../core/settings'
 import { deviceLanguage, loadLanguage, t, tf } from '../i18n'
 import { ASR_TITLES, HIGH_LATITUDE_TITLES, METHOD_TITLES } from '../labels'
 import { AlertWatcher } from './AlertWatcher'
+import { isDesktop, useDesktopPlan } from '../desktop'
 import { type State, useNow, useStore } from '../store'
 import { hasUnsaved, onUnsaved } from '../stored'
 import { Onboarding } from './Onboarding'
@@ -95,6 +96,7 @@ export function App() {
   const [path, setPath] = useState(route())
   const lang = state.language ?? deviceLanguage()
   const sky = useSky(state, tab)
+  useDesktopPlan(state, loaded)
 
   useEffect(() => {
     let live = true
@@ -142,7 +144,7 @@ export function App() {
 
   return (
     <div class="shell">
-      {state.alerts && <AlertWatcher />}
+      {state.alerts && !isDesktop && <AlertWatcher />}
       <PlaceWatcher />
       <nav class="sidebar" aria-label="Urooj">
         <div class="brand"><img src="./icons/icon-192.png" alt="" width="28" height="28" />Urooj</div>
