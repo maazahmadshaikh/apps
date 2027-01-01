@@ -100,7 +100,7 @@ AZ: Namazın vaxtı girdikdən sonra aybaşı başladıqda
 
 [186] summary
 EN: Prayers missed during a period are not made up: ʿAʾishah said that in the Prophet's ﷺ time women were not told to make them up. The schools differ over one prayer: the one whose time had begun before the period started and that had not yet been prayed. In the tracker, mark that prayer as missed if your view counts it as owed, and leave it as excused if not.
-AZ: Aybaşı zamanı buraxılan namazların qəzası qılınmır: Aişə demişdir ki, Peyğəmbərin ﷺ dövründə qadınlara onların qəzasını qılmaq buyurulmazdı. Məzhəblər bir namaz barədə fərqlənir: aybaşı başlamazdan əvvəl vaxtı girmiş, lakin hələ qılınmamış namaz. Rəyinizə görə o, borc sayılırsa, izləyicidə onu buraxılmış kimi qeyd edin, sayılmırsa, üzrlü kimi saxlayın.
+AZ: Aybaşı zamanı buraxılan namazların qəzası qılınmır: Aişə demişdir ki, Peyğəmbərin ﷺ dövründə qadınlara onların qəzasını qılmaq buyurulmazdı. Məzhəblər bir namaz barədə fərqli rəydədir: aybaşı başlamazdan əvvəl vaxtı girmiş, lakin hələ qılınmamış namaz. Rəyinizə görə o, borc sayılırsa, izləyicidə onu buraxılmış kimi qeyd edin, sayılmırsa, üzrlü kimi saxlayın.
 
 [187] school
 EN: Hanafi
