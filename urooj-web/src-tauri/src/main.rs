@@ -15,7 +15,6 @@ use tauri::menu::{Menu, MenuItem, PredefinedMenuItem};
 use tauri::tray::{MouseButton, MouseButtonState, TrayIcon, TrayIconBuilder, TrayIconEvent};
 use tauri::webview::NewWindowResponse;
 use tauri::{AppHandle, Manager, RunEvent, State, WebviewUrl, WebviewWindowBuilder, WindowEvent, Wry};
-use tauri_plugin_opener::OpenerExt;
 
 /// Given to Urooj when Windows starts it at sign-in: only the tray icon appears.
 pub const HIDDEN: &str = "--hidden";
@@ -50,16 +49,38 @@ fn show(app: &AppHandle) {
 }
 
 /// Opens a web page in the person's browser. Only web addresses: never files or programs.
-fn open_outside(app: &AppHandle, url: &tauri::Url) {
+fn open_outside(url: &tauri::Url) {
     if matches!(url.scheme(), "https" | "http") {
-        let (app, url) = (app.clone(), url.to_string());
+        let url = url.to_string();
         // Not inside WebView2's own callback: starting a browser can take a moment.
         std::thread::spawn(move || {
-            if let Err(e) = app.opener().open_url(&url, None::<&str>) {
-                eprintln!("open {url}: {e}");
-            }
+            let answer = open_in_browser(&url);
+            eprintln!("link {url}: {answer}");
         });
     }
+}
+
+/// Above 32 means it worked (ShellExecuteW).
+#[cfg(windows)]
+fn open_in_browser(url: &str) -> isize {
+    use windows_sys::Win32::System::Com::{CoInitializeEx, CoUninitialize, COINIT_APARTMENTTHREADED, COINIT_DISABLE_OLE1DDE};
+    use windows_sys::Win32::UI::{Shell::ShellExecuteW, WindowsAndMessaging::SW_SHOWNORMAL};
+    let wide = |s: &str| s.encode_utf16().chain(Some(0)).collect::<Vec<u16>>();
+    let (verb, url) = (wide("open"), wide(url));
+    // SAFETY: both strings end in zero and live until the call is over; COM is closed only if it was opened here.
+    unsafe {
+        let com = CoInitializeEx(std::ptr::null(), (COINIT_APARTMENTTHREADED | COINIT_DISABLE_OLE1DDE) as u32);
+        let none = std::ptr::null();
+        let answer = ShellExecuteW(std::ptr::null_mut(), verb.as_ptr(), url.as_ptr(), none, none, SW_SHOWNORMAL) as isize;
+        if com >= 0 {
+            CoUninitialize();
+        }
+        answer
+    }
+}
+#[cfg(not(windows))]
+fn open_in_browser(_: &str) -> isize {
+    0
 }
 
 /// The page's own address inside the app, and nothing else.
@@ -211,7 +232,6 @@ fn quiet_limit() -> u32 {
 }
 
 fn open_window(app: &AppHandle, visible: bool) -> tauri::Result<()> {
-    let (for_links, for_pages) = (app.clone(), app.clone());
     WebviewWindowBuilder::new(app, MAIN, WebviewUrl::default())
         .title("Urooj")
         .inner_size(1120.0, 780.0)
@@ -221,14 +241,14 @@ fn open_window(app: &AppHandle, visible: bool) -> tauri::Result<()> {
         // Part of the address that the page's settings are stored under: never change it.
         .use_https_scheme(true)
         .visible(visible)
-        .on_new_window(move |url, _| {
-            open_outside(&for_links, &url);
+        .on_new_window(|url, _| {
+            open_outside(&url);
             NewWindowResponse::Deny
         })
-        .on_navigation(move |url| {
+        .on_navigation(|url| {
             let own = is_own_page(url);
             if !own {
-                open_outside(&for_pages, url);
+                open_outside(url);
             }
             own
         })
@@ -277,7 +297,6 @@ fn main() {
                 show(app);
             }
         }))
-        .plugin(tauri_plugin_opener::init())
         .manage(Mutex::new(Watch::default()))
         .manage(Quiet(AtomicU32::new(0)))
         .invoke_handler(tauri::generate_handler![set_plan, play_chime, starts_with_windows, set_starts_with_windows])

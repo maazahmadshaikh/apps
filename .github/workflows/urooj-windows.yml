@@ -59,4 +59,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view urooj-windows-test >/dev/null 2>&1 || gh release create urooj-windows-test --draft --prerelease --title "Urooj for Windows, test build" --notes "Draft for testing. Not published."
-          gh release upload urooj-windows-test --clobber src-tauri/target/release/bundle/nsis/*.exe e2e/*.png
+          for try in 1 2 3; do gh release upload urooj-windows-test --clobber src-tauri/target/release/bundle/nsis/*.exe e2e/*.png && break; sleep 5; done

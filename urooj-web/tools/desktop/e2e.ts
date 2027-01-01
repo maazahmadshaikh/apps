@@ -131,6 +131,10 @@ async function main() {
   check('and opens in the browser', outside !== '', outside)
   if (!outside) {
     picture('link')
+    // The other way out of the page: an ordinary link.
+    await page.evaluate(() => { location.href = 'https://sunnah.com/?same-window' })
+    await sleep(3000)
+    console.log('same window:', inBrowser(), page.url())
     console.log('log:', readFileSync(join(PICTURES, 'app.log'), 'utf8'))
     console.log(ps(`try { Start-Process 'https://sunnah.com/?by-hand' } catch { "by hand: $_" }; Start-Sleep 6
       Get-CimInstance Win32_Process | Where-Object { $_.Name -notmatch 'svchost|webview2' -and $_.CommandLine -match 'sunnah|edge|http' } | ForEach-Object { $_.Name + ' ' + $_.CommandLine.Substring(0, [Math]::Min(200, $_.CommandLine.Length)) }`))
