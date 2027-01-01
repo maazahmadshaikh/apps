@@ -66,6 +66,7 @@ function PageReady { try { (Js 'location.origin + document.readyState') -eq 'htt
 try {
   Start-Process $Installer '/S' -Wait
   Test 'installs without administrator rights' (Test-Path "$app\urooj.exe")
+  try { [Windows.UI.Notifications.ToastNotificationManager]::History.Clear($id) } catch { } # of an earlier try
   Start-Process "$app\urooj.exe"
   Test 'the page opens' (Until { PageReady } 40)
   Test 'the window shows' (Until { Visible })
