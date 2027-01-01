@@ -1,10 +1,11 @@
-import { useState } from 'preact/hooks'
+import { useEffect, useState } from 'preact/hooks'
 import type { ComponentChildren, JSX } from 'preact'
 import {
   type AsrMethod, type CalculationMethodOption, type HighLatitudeOption, type PolarRule, type PrayerKind, type School, type Tradition,
   CustomRanges, HIGH_LATITUDE_OPTIONS, PRAYER_KINDS, ShiaDefaults, chooseSchool, chooseTradition, methodOptions, schoolOptions,
 } from '../core/settings'
 import { chime, notificationsSupported, unlockSound } from '../alerts'
+import { isDesktop, playChime, setStartsWithWindows, SITE, startsWithWindows } from '../desktop'
 import { UMM_AL_QURA_RAMADAN_ISHA } from '../core/calculator'
 import { LANGUAGES, nativeName, t, tf } from '../i18n'
 import { ASR_TITLES, HIGH_LATITUDE_TITLES, METHOD_TITLES, POLAR_TITLES, PRAYER_NAMES, SCHOOL_TITLES, TRADITION_TITLES } from '../labels'
@@ -68,6 +69,27 @@ function NumberField({ label, value, min, max, step = 1, onChange }: {
   )
 }
 
+/** Prayer alerts in the Windows app, where they come from the tray, with the window open or closed. */
+function DesktopAlerts() {
+  const { alerts, alertSound } = useStore()
+  const [atStart, setAtStart] = useState(false)
+  useEffect(() => { void startsWithWindows().then(setAtStart) }, [])
+  const startWithWindows = (on: boolean) => void setStartsWithWindows(on).then(setAtStart)
+  return (
+    <Section title={t('Prayer alerts')}>
+      <Toggle label={t('Turn on prayer alerts')} checked={alerts} onChange={(on) => {
+        update({ alerts: on })
+        // Alerts that stop after the next restart would surprise people; the switch below shows it and turns it off.
+        if (on) startWithWindows(true)
+      }} />
+      <Toggle label={t('Alert sound')} checked={alertSound} onChange={(v) => update({ alertSound: v })} />
+      <button type="button" onClick={playChime}>{t('Preview')}</button>
+      <Toggle label={t('Open Urooj when I log in')} checked={atStart} onChange={startWithWindows} />
+      <p class="muted small">{tf('Urooj stays near the clock when you close its window, so alerts still come. To stop it, right-click its icon there and choose %@.', t('Quit'))}</p>
+    </Section>
+  )
+}
+
 export function Settings() {
   const { settings: s, place, language, alerts, alertSound } = useStore()
   const [permission, setPermission] = useState(notificationsSupported() ? Notification.permission : 'unsupported')
@@ -90,7 +112,7 @@ export function Settings() {
         )}
       </Section>
 
-      <Section title={t('Prayer alerts')}>
+      {isDesktop ? <DesktopAlerts /> : <Section title={t('Prayer alerts')}>
         <Toggle label={t('Turn on prayer alerts')} checked={alerts} onChange={async (on) => {
           unlockSound()
           if (on && notificationsSupported() && Notification.permission === 'default') {
@@ -103,7 +125,7 @@ export function Settings() {
         {alerts && permission === 'denied' && <p class="small warn">{t("Notifications are blocked for this site. Allow them in your browser's site settings, then turn alerts on again.")}</p>}
         {alerts && permission === 'unsupported' && <p class="small warn">{t("This browser can't show notifications. Urooj will still play the chime while it's open.")}</p>}
         <p class="muted small">{t("Alerts come only while Urooj is open, in a browser tab or as an installed app. A minimised window still rings; a closed one doesn't.")}</p>
-      </Section>
+      </Section>}
 
       <Section title={t('Tradition')}>
         <Choice<Tradition> name="tradition" label={t('Tradition')} value={s.tradition}
@@ -231,7 +253,7 @@ export function Settings() {
         <p class="small muted" dir="ltr">
           {t('Calculations: Adhan library (MIT)')} · <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> (CC BY 4.0)
         </p>
-        <p class="small"><a href="../privacy/">{t('Privacy Policy')}</a> · <a href="../support/">{t('Support')}</a></p>
+        <p class="small"><a href={`${SITE}privacy/`}>{t('Privacy Policy')}</a> · <a href={`${SITE}support/`}>{t('Support')}</a></p>
         <p class="small muted">{tf('Version %@', __APP_VERSION__)}</p>
       </Section>
     </div>

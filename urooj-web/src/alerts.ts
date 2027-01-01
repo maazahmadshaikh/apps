@@ -2,7 +2,7 @@
 // later (the Notification Triggers API was abandoned), and Urooj has no server to push one, so the page itself
 // watches the clock: when a prayer time arrives it shows a notification and plays a chime made in the browser.
 // Wording follows the apps' NotificationPlanner: "Fajr · الفجر", "It is time for Fajr (5:12 AM)."
-import { schedules, zoneOf, type PrayerTime } from './core/calculator'
+import { schedules, zoneOf, type DaySchedule, type PrayerTime } from './core/calculator'
 import { OBLIGATORY, type PrayerKind, type PrayerSettings } from './core/settings'
 import { addingDays, weekdayOfDayKey } from './core/tz'
 import { time } from './format'
@@ -16,15 +16,20 @@ export const ARABIC: Record<PrayerKind, string> = {
 /** An alert is still worth showing this long after its time (a laptop waking from sleep shouldn't ring for Fajr at noon). */
 export const LATE_LIMIT = 10 * 60
 
+/** The times that get an alert: the five prayers, never sunrise. */
+export const rings = (days: DaySchedule[]): PrayerTime[] =>
+  days
+    // With a method that has no Isha time of its own (Najaf), Isha stands at Maghrib: one alert, not two.
+    .flatMap((s) => s.times.filter((e) => e.kind !== 'isha' || s.ishaTime !== null))
+    .filter((e) => OBLIGATORY.includes(e.kind))
+
 /** The prayer times that arrived in (after, now], at most LATE_LIMIT ago. */
 export function dueTimes(after: number, now: number, place: Place, settings: PrayerSettings): PrayerTime[] {
   const tz = zoneOf(place)
   const from = Math.max(after, now - LATE_LIMIT)
   // Tomorrow's Fajr can come before midnight in the far north.
-  return schedules(addingDays(now, -1, tz), 3, place, settings)
-    // With a method that has no Isha time of its own (Najaf), Isha stands at Maghrib: one alert, not two.
-    .flatMap((s) => s.times.filter((e) => e.kind !== 'isha' || s.ishaTime !== null))
-    .filter((e) => OBLIGATORY.includes(e.kind) && e.date > from && e.date <= now)
+  return rings(schedules(addingDays(now, -1, tz), 3, place, settings))
+    .filter((e) => e.date > from && e.date <= now)
     .sort((a, b) => a.date - b.date)
 }
 
