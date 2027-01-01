@@ -60,7 +60,7 @@ AZ: 11
 
 [654] notes
 EN: Ṣalāt al-Layl (the night prayer, also called ṣalāt al-tahajjud) is 11 rakʿahs: 8 of the night nāfilah, 2 of shafʿ and 1 of witr. Most jurists hold that its time begins at midnight; Sayyid al-Sistani calls this the recommended precaution and better, and holds that it may also be prayed from the start of the night until dawn, best near dawn.
-AZ: Gecə namazı (salatul-leyl, təhəccüd namazı da deyilir) 11 rükətdir: 8-i gecə nafiləsi, 2-si şəf və 1-i vitr. Fəqihlərin çoxuna görə vaxtı gecəyarısı başlayır; Ayətullah Sistani gecəyarısından sonra qılmağı müstəhəb ehtiyat və daha yaxşı sayır, gecənin əvvəlindən dan yeri ağarana qədər qılmağın da mümkün olduğunu, ən yaxşısının isə dan yerinin ağarmasına yaxın vaxt olduğunu bildirir.
+AZ: Gecə namazı (salatul-leyl, təhəccüd namazı da deyilir) 11 rükətdir: 8-i gecə nafiləsi, 2-si şəf və 1-i vitr. Fəqihlərin çoxuna görə vaxtı gecəyarısından başlayır; Ayətullah Sistani gecəyarısından sonra qılmağı müstəhəb ehtiyat və daha yaxşı sayır, gecənin əvvəlindən dan yeri ağarana qədər qılmağın da mümkün olduğunu, ən yaxşısının isə dan yerinin ağarmasına yaxın vaxt olduğunu bildirir.
 
 [655] title
 EN: Fifty-one rakʿahs a day
@@ -200,7 +200,7 @@ AZ: Üçüncü və dördüncü rükətlər
 
 [689] summary
 EN: In the third and fourth rakʿahs, one may recite Sūrat al-Ḥamd or say the four glorifications (al-tasbīḥāt al-arbaʿah), quietly in either case (obligatory precaution). Once is enough, and it is better to say them three times.
-AZ: Üçüncü və dördüncü rükətlərdə Həmd surəsi və ya dörd təsbih (təsbihati-ərbəə), hər iki halda astadan (vacib ehtiyat) oxunur. Bir dəfə kifayətdir, üç dəfə demək daha yaxşıdır.
+AZ: Üçüncü və dördüncü rükətlərdə Həmd surəsi oxunur və ya dörd təsbih (təsbihati-ərbəə) deyilir, hər iki halda astadan (vacib ehtiyat). Bir dəfə kifayətdir, üç dəfə demək daha yaxşıdır.
 
 [690] meaning
 EN: I declare emphatically that Allah is free from imperfections, and all praise is for Allah, and there is no god but Allah, and Allah is greater [than what He is described as].
@@ -452,7 +452,7 @@ AZ: Nə vaxt qılınır
 
 [752] summary
 EN: Most jurists hold that its time begins at midnight and lasts until true dawn; Sayyid al-Sistani calls this the recommended precaution and better, while holding that it may be prayed from the start of the night. Its best time is the saḥar, the last third of the night, near the call to the morning prayer.
-AZ: Fəqihlərin çoxuna görə vaxtı gecəyarısı başlayır və həqiqi dan yeri ağarana qədər davam edir; Ayətullah Sistani bu vaxtda qılmağı müstəhəb ehtiyat və daha yaxşı sayır, eyni zamanda onun gecənin əvvəlindən qılına biləcəyini bildirir. Ən yaxşı vaxtı səhər çağı, yəni gecənin sübh azanına yaxın olan son üçdə biridir.
+AZ: Fəqihlərin çoxuna görə vaxtı gecəyarısından başlayır və həqiqi dan yeri ağarana qədər davam edir; Ayətullah Sistani bu vaxtda qılmağı müstəhəb ehtiyat və daha yaxşı sayır, eyni zamanda onun gecənin əvvəlindən qılına biləcəyini bildirir. Ən yaxşı vaxtı səhər çağı, yəni gecənin sübh azanına yaxın olan son üçdə biridir.
 
 [753] differences
 EN: Someone who wakes at daybreak may still pray it, without intending it as on time or as qaḍāʾ. Imam al-Ṣādiq (ʿa) described the Prophet ﷺ sleeping after Isha, waking to pray four rakʿahs, sleeping again, praying four more, and rising near dawn for witr.

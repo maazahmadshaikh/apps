@@ -72,7 +72,7 @@ AZ: İnuvikin məscidi Vinnipeqdə yığma şəkildə hazırlanıb, yük maşın
 
 [615] differences
 EN: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
-AZ: Vikipediya qeyd edir ki, Rusiyanın Norilsk şəhərindəki Nurd-Kamal məscidi daha şimaldadır.
+AZ: Vikipediya qeyd edir ki, Rusiyanın Norilsk şəhərindəki Nord-Kamal məscidi daha şimaldadır.
 
 [616] title
 EN: Ramadan in Inuvik and Iqaluit
@@ -156,7 +156,7 @@ AZ: Krasnoyarsk diyarı, Rusiya
 
 [636] note
 EN: Home of the Nord Kamal Mosque, inaugurated in 1998.
-AZ: 1998-ci ildə açılmış Nurd-Kamal məscidi buradadır.
+AZ: 1998-ci ildə açılmış Nord-Kamal məscidi buradadır.
 
 [637] region
 EN: Norway

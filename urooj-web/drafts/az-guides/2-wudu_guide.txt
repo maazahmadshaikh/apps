@@ -144,7 +144,7 @@ AZ: Nə qədər su
 
 [240] summary
 EN: Anas reported that the Prophet ﷺ performed wudu with one mudd of water and bathed with one saʿ up to five mudds. Maliki texts list using an excessive amount of water among the disliked acts of wudu, and a Hanafi scholar describes doing wudu well as doing its obligatory, sunnah and recommended acts while avoiding blameworthy things such as wasting water.
-AZ: Ənəs rəvayət edib ki, Peyğəmbər ﷺ bir müdd su ilə dəstəmaz alar, bir sa ilə beş müdd arasında su ilə qüsl edərdi. Maliki mətnləri həddindən artıq su işlətməyi dəstəmazın məkruhlarından sayır; bir Hənəfi alimi isə gözəl dəstəmazı onun fərzlərini, sünnələrini və tövsiyə olunan əməllərini yerinə yetirmək, suyu israf etmək kimi qınanan şeylərdən çəkinmək kimi təsvir edir.
+AZ: Ənəs rəvayət edib ki, Peyğəmbər ﷺ bir müdd su ilə dəstəmaz alar, bir sadan beş müddə qədər su ilə qüsl edərdi. Maliki mətnləri həddindən artıq su işlətməyi dəstəmazın məkruhlarından sayır; bir Hənəfi alimi isə gözəl dəstəmazı onun fərzlərini, sünnələrini və tövsiyə olunan əməllərini yerinə yetirmək, suyu israf etmək kimi qınanan şeylərdən çəkinmək kimi təsvir edir.
 
 [241] title
 EN: What Breaks Wudu
@@ -164,7 +164,7 @@ AZ: Sidik, nəcis və ya yel çıxması dəstəmazı pozur. Səfvan ibn Əssal r
 
 [245] view
 EN: The sleep of someone whose seat is not firmly settled breaks wudu. Someone sitting firmly does not lose his wudu by sleeping, even if leaning on something so that he would fall if it were removed.
-AZ: Ombası oturduğu yerə möhkəm söykənməyən şəxsin yuxusu dəstəmazı pozur. Möhkəm oturan şəxs, götürüləndə yıxılacağı bir şeyə söykənsə belə, yatmaqla dəstəmazını itirmir.
+AZ: Oturduğu yerdə möhkəm oturmayan şəxsin yuxusu dəstəmazı pozur. Möhkəm oturan şəxs, götürüləndə yıxılacağı bir şeyə söykənsə belə, yatmaqla dəstəmazını itirmir.
 
 [246] view
 EN: Deep sleep, in which one is unaware of what one does, breaks wudu whether long or short; light dozing in which one stays aware does not, although renewing wudu after a long light sleep is recommended.
@@ -336,7 +336,7 @@ AZ: Adi parça və pambıq corablar
 
 [288] summary
 EN: A hadith in Sunan Abi Dawud says the Prophet ﷺ wiped over his stockings (jawrabayn) and shoes, and Sunnah.com shows it as sahih (al-Albani), but Abu Dawud notes that the well-known version from al-Mughirah mentions khuffs, and many hadith scholars judged it weak. Wiping over socks is reported from a number of Companions; the schools set conditions for it, and some contemporary scholars drop them.
-AZ: Əbu Davudun “Sünən”indəki bir hədisdə Peyğəmbərin ﷺ corablarına (cövrəbeyn) və ayaqqabılarına məsh çəkdiyi deyilir və Sunnah.com onu səhih (əl-Albani) kimi göstərir; lakin Əbu Davud qeyd edir ki, əl-Muğirədən gələn məşhur rəvayətdə xuflar xatırlanır və bir çox hədis alimi bu hədisi zəif sayıb. Corablara məsh bir sıra səhabədən rəvayət olunub; məzhəblər bunun üçün şərtlər qoyur, bəzi müasir alimlər isə bu şərtləri tələb etmir.
+AZ: Əbu Davudun “Sünən”indəki bir hədisdə Peyğəmbərin ﷺ corablarına (cövrəbeyn) və ayaqqabılarına məsh çəkdiyi deyilir və Sunnah.com onu səhih (əl-Albani) kimi göstərir; lakin Əbu Davud qeyd edir ki, əl-Muğirədən gələn məşhur rəvayətdə xuflar xatırlanır və bir çox hədis alimi bu hədisi zəif sayıb. Corablara məsh bir sıra səhabədən rəvayət olunub; məzhəblər bunun üçün şərtlər qoyur, bəzi müasir alimlər isə bu şərtlərdən imtina edir.
 
 [289] view
 EN: Socks may be wiped over if they stay up by themselves, can be walked in for about three miles (3.5 miles in one answer) without tearing, are thick enough that water does not seep through to the foot, and have no hole larger than three small toes. Many dress socks do not qualify, while hiking or trekking socks often can.
@@ -344,7 +344,7 @@ AZ: Corablar öz-özünə, aşağı sürüşmədən ayaqda qalırsa, cırılmada
 
 [290] view
 EN: Wiping is for leather socks; cloth socks qualify only if they are covered with leather, so that they resemble khuffs.
-AZ: Məsh dəri məstlər üçündür; parça corablar yalnız dəri ilə üzlənib xufa bənzədikdə buna uyğun gəlir.
+AZ: Məsh dəri corablar (məstlər) üçündür; parça corablar yalnız dəri ilə üzlənib xufa bənzədikdə buna uyğun gəlir.
 
 [291] view
 EN: Socks may be wiped over if they are strong enough to walk in continuously for a traveller's ordinary errands, thick enough that poured water does not soon seep through, cover the feet including the ankles, are pure, and were put on after a complete wudu.
@@ -384,7 +384,7 @@ AZ: AMJA
 
 [300] view
 EN: A 2012 AMJA answer holds that wiping over socks is the correct view based on the evidence and rejects the added condition that they be thick. It strongly condemns refusing to pray behind someone who wipes over fabric socks.
-AZ: AMJA-nın 2012-ci il tarixli cavabına görə corablara məsh çəkmək dəlillərə əsasən düzgün rəydir və onların qalın olması barədə əlavə şərt qəbul edilmir. Cavabda parça corablara məsh çəkən şəxsin arxasında namaz qılmaqdan imtina etmək sərt şəkildə pislənir.
+AZ: AMJA-nın 2012-ci il tarixli cavabına görə corablara məsh çəkmək dəlillərə əsasən düzgün rəydir və onların qalın olması barədə əlavə şərt rədd edilir. Cavabda parça corablara məsh çəkən şəxsin arxasında namaz qılmaqdan imtina etmək sərt şəkildə pislənir.
 
 [301] title
 EN: How to wipe, and what ends it
@@ -404,7 +404,7 @@ AZ: Məshdən dərhal sonra müddətin bitdiyini anlayan şəxs xufları çıxar
 
 [305] title
 EN: Casts, Bandages and Dressings
-AZ: Gips, sarğı və yara bağları
+AZ: Gips və sarğılar
 
 [306] intro
 EN: Someone with a wound, fracture or dressing washes what he can and, where washing would cause harm, wipes instead. The schools differ on whether tayammum is also needed.
@@ -448,7 +448,7 @@ AZ: Dırnaq lakı, boya, makiyaj və xına
 
 [316] summary
 EN: Anything that stops water reaching the skin or nails, such as grease, paint, wax, glue, ordinary nail polish or make-up that forms a layer, must be removed before wudu or ghusl, otherwise the purification is not valid. Henna and similar dyes that leave only colour do not stop water reaching the skin and do not affect wudu.
-AZ: Yağ, boya, mum, yapışqan, adi dırnaq lakı və ya təbəqə yaradan makiyaj kimi suyun dəriyə və ya dırnağa çatmasına mane olan hər şey dəstəmazdan və ya qüsldən əvvəl təmizlənməlidir, əks halda təmizlik etibarlı olmur. Xına və yalnız rəng saxlayan oxşar boyalar suyun dəriyə çatmasına mane olmur və dəstəmaza təsir etmir.
+AZ: Yağ, boya, mum, yapışqan, adi dırnaq lakı və ya təbəqə yaradan makiyaj kimi suyun dəriyə və ya dırnağa çatmasına mane olan hər şey dəstəmazdan və ya qüsldən əvvəl təmizlənməlidir, əks halda təmizlik etibarlı olmur. Xına və yalnız rəng buraxan oxşar boyalar suyun dəriyə çatmasına mane olmur və dəstəmaza təsir etmir.
 
 [317] view
 EN: If the colour is impermeable, wudu is not valid unless it is removed; if it is not impermeable, wudu is valid, as with henna.
@@ -456,7 +456,7 @@ AZ: Rəng su keçirməyəndirsə, təmizlənmədən dəstəmaz etibarlı deyil; 
 
 [318] view
 EN: A 2015 answer explains that breathable nail polish is made to let air and moisture through to the nail, so it is not waterproof and acts like henna.
-AZ: 2015-ci il tarixli cavabda izah olunur ki, “nəfəs alan” dırnaq lakı hava və nəmi dırnağa keçirmək üçün hazırlanıb, buna görə də su keçirməyən deyil və xına kimidir.
+AZ: 2015-ci il tarixli cavabda izah olunur ki, “nəfəs alan” dırnaq lakı hava və nəmi dırnağa keçirmək üçün hazırlanıb, buna görə də sukeçirməz deyil və xına kimidir.
 
 [319] school
 EN: SeekersGuidance (Hanafi)
@@ -508,7 +508,7 @@ AZ: Təyəmmümə nə vaxt icazə verilir
 
 [331] summary
 EN: Tayammum is allowed when there is no water, when the water is needed for drinking, when using it would cause or worsen illness or delay recovery, and in severe cold when the water cannot be heated. ʿAmr ibn al-ʿAs performed tayammum on a cold night for fear that bathing would kill him, recited "Do not kill yourselves", and the Prophet ﷺ laughed and said nothing.
-AZ: Su olmadıqda, su içmək üçün lazım olduqda, ondan istifadə xəstəlik yaradacaq, onu ağırlaşdıracaq və ya sağalmanı gecikdirəcəksə, habelə şiddətli soyuqda suyu isitmək mümkün olmadıqda təyəmmümə icazə verilir. Əmr ibn əl-As soyuq bir gecədə qüslün onu öldürəcəyindən qorxaraq təyəmmüm edib, “Özünüzü öldürməyin” ayəsini oxuyub, Peyğəmbər ﷺ isə gülüb və heç nə deməyib.
+AZ: Su olmadıqda, su içmək üçün lazım olduqda, ondan istifadə xəstəlik yaradacaq, onu ağırlaşdıracaq və ya sağalmanı gecikdirəcəksə, habelə şiddətli soyuqda suyu isitmək mümkün olmadıqda təyəmmümə icazə verilir. Əmr ibn əl-As soyuq bir gecədə qüslün onu öldürəcəyindən qorxaraq təyəmmüm edib, “Özünüzü öldürməyin” sözlərini oxuyub, Peyğəmbər ﷺ isə gülüb və heç nə deməyib.
 
 [332] view
 EN: Fear that the prayer time will end is not a reason for tayammum if water can be used: one performs wudu or ghusl and then prays, even if the time has passed.
@@ -724,7 +724,7 @@ AZ: İlıq su tapa, soyuq suyu isidə və ya su satın ala bilirsinizsə, həmin
 
 [385] view
 EN: If the water in the jug is freezing and using it would give a person in janabah a fever, he may perform tayammum; if he can heat it with fire or the like, he must bathe.
-AZ: Səhəngdəki su buz kimidirsə və ondan istifadə cənabətli şəxsdə qızdırma yaradacaqsa, o, təyəmmüm edə bilər; onu od və ya buna bənzər bir şeylə isidə bilirsə, qüsl etməlidir.
+AZ: Səhəngdəki su buz kimi soyuqdursa və ondan istifadə cənabətli şəxsdə qızdırma yaradacaqsa, o, təyəmmüm edə bilər; onu od və ya buna bənzər bir şeylə isidə bilirsə, qüsl etməlidir.
 
 [386] view
 EN: Tayammum for severe cold is allowed when the water cannot be heated, but in the school's more apparent view the prayer must be made up later, because being without any means of heating water is rare.
@@ -752,7 +752,7 @@ AZ: Hər fərz namaz üçün vaxtı girdikdən sonra dəstəmaz alın; namaz və
 
 [392] view
 EN: If the discharge is present at least half the time, it does not break wudu; renewing wudu is recommended unless the discharge is constant or renewing is hard. If it is present less than that, it breaks wudu. The Jordanian Iftaa' Department allows others facing extreme hardship, for example in the crowds of Hajj, to follow the Maliki view.
-AZ: İfrazat vaxtın ən azı yarısında olursa, dəstəmazı pozmur; ifrazat daimi deyilsə və təzələmək çətin deyilsə, dəstəmazı təzələmək tövsiyə olunur. Bundan az olursa, dəstəmazı pozur. İordaniya İfta İdarəsi məsələn, Həcc izdihamında, son dərəcə çətinlik çəkən başqa məzhəb mənsublarına da Maliki rəyinə əməl etməyə icazə verir.
+AZ: İfrazat vaxtın ən azı yarısında olursa, dəstəmazı pozmur; ifrazat daimi deyilsə və təzələmək çətin deyilsə, dəstəmazı təzələmək tövsiyə olunur. Bundan az olursa, dəstəmazı pozur. İordaniya İfta İdarəsi məsələn, Həcc izdihamında, son dərəcə çətinlik çəkən başqalarına da Maliki rəyinə əməl etməyə icazə verir.
 
 [393] school
 EN: IslamQA (citing Ibn ʿUthaymin)

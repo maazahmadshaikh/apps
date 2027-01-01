@@ -100,7 +100,7 @@ AZ: IslamOnline-ın sitat gətirdiyi qərarda Şura qışda gün çox qısa oldu
 
 [549] view
 EN: Answering a questioner in Britain whose mosque combined Maghrib and Isha because the time between Isha and Fajr left too little rest, IslamQA held that the hadith of Ibn ʿAbbas does not allow combining without an excuse such as illness, travel or rain, quoting Ibn Baz's explanation that the Prophet ﷺ combined because of a particular difficulty on that day, such as widespread illness, severe cold or mud. In another answer (89695) it allows combining Isha with Maghrib when Isha is very late and Fajr early, so that praying Isha on time would cause hardship.
-AZ: İşa ilə Sübh arasındakı vaxt istirahət üçün çox az qaldığına görə məscidində Məğriblə İşa birləşdirilən Britaniyadan bir sual verənə cavabında IslamQA İbn Abbasın hədisinin xəstəlik, səfər və ya yağış kimi üzr olmadan birləşdirməyə icazə vermədiyini bildirib; İbn Bazın izahını gətirib ki, Peyğəmbər ﷺ həmin gün yayılmış xəstəlik, şiddətli soyuq və ya palçıq kimi xüsusi bir çətinliyə görə birləşdirib. Başqa bir cavabında (89695) isə İşa çox gec, Sübh isə erkən olduqda, yəni İşanı vaxtında qılmaq çətinlik yaradacaqsa, onu Məğriblə birləşdirməyə icazə verir.
+AZ: İşa ilə Sübh arasındakı vaxt istirahət üçün çox az qaldığına görə məscidində Məğriblə İşanın birləşdirildiyi Britaniyadan bir sual verənə cavabında IslamQA İbn Abbasın hədisinin xəstəlik, səfər və ya yağış kimi üzr olmadan birləşdirməyə icazə vermədiyini bildirib; İbn Bazın izahını gətirib ki, Peyğəmbər ﷺ həmin gün yayılmış xəstəlik, şiddətli soyuq və ya palçıq kimi xüsusi bir çətinliyə görə birləşdirib. Başqa bir cavabında (89695) isə İşa çox gec, Sübh isə erkən olduqda, yəni İşanı vaxtında qılmaq çətinlik yaradacaqsa, onu Məğriblə birləşdirməyə icazə verir.
 
 [550] title
 EN: Scholarly Positions and Council Resolutions
@@ -132,7 +132,7 @@ AZ: İslam Fiqh Şurası (Dünya İslam Liqası)
 
 [557] view
 EN: A resolution of the Council states that where day and night are distinct and total 24 hours, people fast from dawn to sunset in their own land, and may eat only in their night even if it is short. An Alukah article reports that the Council, with the Saudi bodies, holds that each prayer is prayed in its time and combining needs a valid excuse.
-AZ: Şuranın bir qərarında deyilir ki, gecə ilə gündüzün ayrıldığı və cəmi 24 saat olduğu yerdə insanlar öz yerlərində dan yeri ağarandan gün batana qədər oruc tuturlar və gecə qısa olsa belə, yalnız gecələri yeyə bilərlər. Alukah-dakı bir məqalə bildirir ki, Şura, Səudiyyə qurumları ilə birlikdə, hər namazın öz vaxtında qılındığını və birləşdirmək üçün etibarlı üzr lazım olduğunu hesab edir.
+AZ: Şuranın bir qərarında deyilir ki, gecə ilə gündüzün ayrıldığı və cəmi 24 saat olduğu yerdə insanlar öz yerlərində dan yeri ağarandan gün batana qədər oruc tuturlar və gecə qısa olsa belə, yalnız gecə vaxtı yeyə bilərlər. Alukah-dakı bir məqalə bildirir ki, Şura, Səudiyyə qurumları ilə birlikdə, hər namazın öz vaxtında qılındığını və birləşdirmək üçün etibarlı üzr lazım olduğunu hesab edir.
 
 [558] view
 EN: Fatwa no. 2347 (2013) treats 6 to 18 hours of daylight as the normal range, in which local times are followed. On days with more than 18 hours of daylight it advises beginning the fast at local dawn and completing the number of hours fasted in Makkah that day, with the prayers after Fajr spaced by Makkah's intervals.
@@ -364,7 +364,7 @@ AZ: İnuvikin məscidi Vinnipeqdə yığma şəkildə hazırlanıb, yük maşın
 
 [615] differences
 EN: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
-AZ: Vikipediya qeyd edir ki, Rusiyanın Norilsk şəhərindəki Nurd-Kamal məscidi daha şimaldadır.
+AZ: Vikipediya qeyd edir ki, Rusiyanın Norilsk şəhərindəki Nord-Kamal məscidi daha şimaldadır.
 
 [616] title
 EN: Ramadan in Inuvik and Iqaluit
@@ -448,7 +448,7 @@ AZ: Krasnoyarsk diyarı, Rusiya
 
 [636] note
 EN: Home of the Nord Kamal Mosque, inaugurated in 1998.
-AZ: 1998-ci ildə açılmış Nurd-Kamal məscidi buradadır.
+AZ: 1998-ci ildə açılmış Nord-Kamal məscidi buradadır.
 
 [637] region
 EN: Norway
