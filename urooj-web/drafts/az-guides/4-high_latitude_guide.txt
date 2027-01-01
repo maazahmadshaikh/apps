@@ -20,7 +20,7 @@ AZ: Alaqaranlıq Sübhü və İşanı bildirir
 
 [529] summary
 EN: Fajr begins at true dawn and Isha when the evening twilight has disappeared. Calculation methods express these signs as angles of the sun below the horizon: the Muslim World League method uses 18° for Fajr and 17° for Isha, ISNA uses 15° for both, and the methods listed by PrayTimes.org range from 12° to 20°.
-AZ: Sübh həqiqi dan yeri ağardıqda (fəcri-sadiq), İşa isə axşam alaqaranlığı itdikdə başlayır. Hesablama üsulları bu əlamətləri günəşin üfüqdən aşağı bucağı ilə ifadə edir: Dünya İslam Liqası üsulu Sübh üçün 18°, İşa üçün 17°, ISNA hər ikisi üçün 15° götürür, PrayTimes.org-da sadalanan üsullar isə 12°-dən 20°-yə qədər dəyişir.
+AZ: Sübh həqiqi dan yeri (fəcri-sadiq) ağardıqda, İşa isə axşam alaqaranlığı itdikdə başlayır. Hesablama üsulları bu əlamətləri günəşin üfüqdən neçə dərəcə aşağıda olması ilə ifadə edir: Dünya İslam Liqası üsulu Sübh üçün 18°, İşa üçün 17°, ISNA hər ikisi üçün 15° götürür, PrayTimes.org-da sadalanan üsullar isə 12°-dən 20°-yə qədər dəyişir.
 
 [530] title
 EN: Why twilight can last all night
@@ -88,11 +88,11 @@ AZ: Burada adı çəkilən və birləşdirməyə icazə verən şuralar və alim
 
 [546] view
 EN: Citing the hadith of Ibn ʿAbbas, al-Qaradawi permits combining Maghrib and Isha in Europe in summer, when Isha is delayed until midnight or later and people must go to work early in the morning. He adds that combining is also permitted there in winter, because the day is very short and working people find it hard to pray each prayer in its time without hardship.
-AZ: Əl-Qərdavi İbn Abbasın hədisini gətirərək İşanın gecəyarısına və ya daha geciyə qaldığı və insanların səhər tezdən işə getməli olduğu Avropada yayda Məğriblə İşanı birləşdirməyə icazə verir. O əlavə edir ki, orada qışda da birləşdirməyə icazə var, çünki gün çox qısadır və işləyən insanlar hər namazı çətinlik olmadan öz vaxtında qıla bilmirlər.
+AZ: Əl-Qərdavi İbn Abbasın hədisini gətirərək İşanın gecəyarısına və ya daha gec vaxta qaldığı və insanların səhər tezdən işə getməli olduğu Avropada yayda Məğriblə İşanı birləşdirməyə icazə verir. O əlavə edir ki, orada qışda da birləşdirməyə icazə var, çünki gün çox qısadır və işləyən insanlar hər namazı çətinlik olmadan öz vaxtında qıla bilmirlər.
 
 [547] view
 EN: Where the twilight disappears with enough time left to pray Isha, people wait for it unless waiting would cause them hardship, in which case they may combine Isha with Maghrib in Maghrib's time to remove the hardship, citing the hadith of Ibn ʿAbbas.
-AZ: Alaqaranlığın itdiyi və İşanı qılmaq üçün kifayət qədər vaxtın qaldığı yerdə insanlar bunu gözləyirlər; gözləmək onlara çətinlik yaradarsa, çətinliyi aradan qaldırmaq üçün İşanı Məğribin vaxtında Məğriblə birləşdirə bilərlər; İbn Abbasın hədisi dəlil gətirilir.
+AZ: Alaqaranlığın itdiyi və İşanı qılmaq üçün kifayət qədər vaxtın qaldığı yerdə insanlar onun itməsini gözləyirlər; gözləmək onlara çətinlik yaradarsa, çətinliyi aradan qaldırmaq üçün İşanı Məğribin vaxtında Məğriblə birləşdirə bilərlər; İbn Abbasın hədisi dəlil gətirilir.
 
 [548] view
 EN: In a decision quoted by IslamOnline, the Council permits combining Dhuhr and Asr in European countries in winter, when the day is very short and employees find it hard to pray each prayer in its time. It warns against combining without real need and against making it a constant habit.
@@ -136,7 +136,7 @@ AZ: Şuranın bir qərarında deyilir ki, gecə ilə gündüzün ayrıldığı v
 
 [558] view
 EN: Fatwa no. 2347 (2013) treats 6 to 18 hours of daylight as the normal range, in which local times are followed. On days with more than 18 hours of daylight it advises beginning the fast at local dawn and completing the number of hours fasted in Makkah that day, with the prayers after Fajr spaced by Makkah's intervals.
-AZ: 2347 saylı fətva (2013) gündüzün 6–18 saat olmasını yerli vaxtlara əməl olunan normal hədd sayır. Gündüzün 18 saatdan çox olduğu günlərdə oruca yerli dan yeri ağaranda başlamağı və həmin gün Məkkədə tutulan saatların sayını tamamlamağı, Sübhdən sonrakı namazları isə Məkkədəki aralıqlara uyğun qılmağı məsləhət görür.
+AZ: 2347 saylı fətva (2013) gündüzün 6–18 saat olmasını yerli vaxtlara əməl olunan normal hədd sayır. Gündüzün 18 saatdan çox olduğu günlərdə oruca yerli dan yeri ağaranda başlamağı və həmin gün Məkkədə oruc tutulan saatların sayı qədər oruc tutmağı, Sübhdən sonrakı namazları isə Məkkədəki aralıqlara uyğun qılmağı məsləhət görür.
 
 [559] title
 EN: When Isha's twilight never disappears
@@ -160,7 +160,7 @@ AZ: İslam Fiqh Şurası (Dünya İslam Liqası), 9-cu sessiya, rəcəb 1406 h.
 
 [564] view
 EN: For lands between 48° and 66°, Isha and Fajr are set by proportion to their times in the night of the nearest place where their signs are distinct, and the Council proposed latitude 45° as that place. For example, if Isha begins after one-third of the night at 45°, it begins after one-third of the local night.
-AZ: 48° ilə 66° arasındakı yerlər üçün İşa və Sübh əlamətlərinin aydın seçildiyi ən yaxın yerin gecəsindəki vaxtlarına mütənasib olaraq müəyyən edilir və Şura bu yer kimi 45° enliyini təklif edib. Məsələn, 45°-də İşa gecənin üçdə biri keçdikdən sonra başlayırsa, həmin yerdə də yerli gecənin üçdə birindən sonra başlayır.
+AZ: 48° ilə 66° arasındakı yerlər üçün İşa və Sübhün vaxtları onların əlamətlərinin aydın seçildiyi ən yaxın yerin gecəsindəki müvafiq vaxtlara mütənasib olaraq müəyyən edilir və Şura bu yer kimi 45° enliyini təklif edib. Məsələn, 45°-də İşa gecənin üçdə biri keçdikdən sonra başlayırsa, həmin yerdə də yerli gecənin üçdə birindən sonra başlayır.
 
 [565] school
 EN: Islamic Fiqh Council (MWL), later clarification
@@ -172,7 +172,7 @@ AZ: Şura izah edib ki, mütənasib təxmin əlamətlər olmadıqda tətbiq olun
 
 [567] view
 EN: The Council endorsed the Fiqh Council's zone-based resolution. In its resolution 3/3 and later decisions it permitted combining Maghrib and Isha in summer when Isha's sign is missing or Isha is delayed until midnight or later, to ease hardship.
-AZ: Şura Fiqh Şurasının zonalara əsaslanan qərarını təsdiqləyib. 3/3 saylı qərarında və sonrakı qərarlarında çətinliyi yüngülləşdirmək üçün yayda İşanın əlaməti olmadıqda və ya İşa gecəyarısına və ya daha geciyə qaldıqda Məğriblə İşanı birləşdirməyə icazə verib.
+AZ: Şura Fiqh Şurasının zonalara əsaslanan qərarını təsdiqləyib. 3/3 saylı qərarında və sonrakı qərarlarında çətinliyi yüngülləşdirmək üçün yayda İşanın əlaməti olmadıqda və ya İşa gecəyarısına və ya daha gec vaxta qaldıqda Məğriblə İşanı birləşdirməyə icazə verib.
 
 [568] view
 EN: Fatwa no. 2259 (2012) holds that prayer is in principle at its time, and that combining is permitted when this causes hardship, including in congregation at mosques. Once the hardship ends, for example when the signs become regular again, the normal rule of praying each prayer in its time returns.
@@ -196,7 +196,7 @@ AZ: Hənəfi fəqihləri fərqlənib: əş-Şurunbulali və əl-Haskəfi kimi b�
 
 [573] view
 EN: Zakariyya al-Ansari wrote that those who have no Isha, because their twilight does not set, estimate its time by the nearest land to them. A SeekersGuidance answer citing Reliance of the Traveller likewise says to follow the nearest city that has true times.
-AZ: Zəkəriyya əl-Ənsari yazıb ki, alaqaranlığı itmədiyi üçün İşası olmayanlar onun vaxtını özlərinə ən yaxın yerə görə təxmin edirlər. SeekersGuidance-in “Reliance of the Traveller” (“Umdətus-Salik”) kitabına istinad edən cavabında da həqiqi vaxtları olan ən yaxın şəhərə əməl etmək deyilir.
+AZ: Zəkəriyya əl-Ənsari yazıb ki, alaqaranlığı itmədiyi üçün İşa vaxtı olmayanlar onun vaxtını özlərinə ən yaxın yerə görə təxmin edirlər. SeekersGuidance-in “Reliance of the Traveller” (“Umdətus-Salik”) kitabına istinad edən cavabında da həqiqi vaxtları olan ən yaxın şəhərin vaxtlarına əməl etmək deyilir.
 
 [574] title
 EN: An old question: the land of the Bulghar
@@ -204,7 +204,7 @@ AZ: Qədim bir sual: Bulğar diyarı
 
 [575] summary
 EN: Under the heading "the ruling of prayer and fasting in the land of the Bulghar", Siddiq Hasan Khan reviews the Hanafi debate over people who never find Isha's time, sides with Ibn al-Humam that it remains obligatory, and rejects the view that it falls away. Bolghar, the Muslim centre of Volga Bulgaria, lies on the Volga at about 55°N, close to Edmonton's latitude.
-AZ: Siddiq Həsən Xan “Bulğar diyarında namaz və orucun hökmü” başlığı altında İşa vaxtını heç tapmayan insanlar barədə Hənəfi mübahisəsini nəzərdən keçirir, İşanın fərz qaldığı barədə İbn əl-Hümamın tərəfini tutur və onun düşdüyü rəyini rədd edir. Volqa Bulqarıstanının müsəlman mərkəzi olan Bolqar şəhəri Volqa çayı üzərində, təxminən 55° şimal enliyində, Edmontonun enliyinə yaxın yerləşir.
+AZ: Siddiq Həsən Xan “Bulğar diyarında namaz və orucun hökmü” başlığı altında İşa vaxtı heç girməyən yerdə yaşayan insanlar barədə Hənəfi mübahisəsini nəzərdən keçirir, İşanın fərz qaldığı barədə İbn əl-Hümamın tərəfini tutur və İşanın fərz olmaqdan çıxdığı rəyini rədd edir. Volqa Bulqarıstanının müsəlman mərkəzi olan Bolqar şəhəri Volqa çayı üzərində, təxminən 55° şimal enliyində, Edmontonun enliyinə yaxın yerləşir.
 
 [576] differences
 EN: He also discusses a report, transmitted by al-Zahidi, of an exchange involving al-Hulwani and al-Baqqali, and questions which al-Baqqali is meant, since the one usually named lived too late to have met al-Hulwani and several scholars bore that name.
@@ -256,7 +256,7 @@ AZ: Urooj-un yüksək enlik ayarları
 
 [588] intro
 EN: Settings › High-latitude rule decides what the app shows when the twilight-based Fajr or Isha time is missing or falls far into the night. These are calculation conventions; they do not decide which scholarly position you follow.
-AZ: Ayarlar › Yüksək enlik qaydası alaqaranlığa əsaslanan Sübh və ya İşa vaxtı olmadıqda və ya gecənin dərinliyinə düşdükdə tətbiqin nə göstərəcəyini müəyyən edir. Bunlar hesablama qaydalarıdır; hansı alim rəyinə əməl etdiyinizi müəyyən etmir.
+AZ: Ayarlar › Yüksək enlik qaydası alaqaranlığa əsaslanan Sübh və ya İşa vaxtı olmadıqda və ya gecənin çox gec saatlarına düşdükdə tətbiqin nə göstərəcəyini müəyyən edir. Bunlar hesablama qaydalarıdır; hansı alim rəyinə əməl etdiyinizi müəyyən etmir.
 
 [589] title
 EN: How the rule is applied
@@ -264,7 +264,7 @@ AZ: Qayda necə tətbiq olunur
 
 [590] summary
 EN: The night here means the time from the day's sunset to the next sunrise; the same length is used for that day's Fajr. In every setting the rule acts as a limit: if the twilight-based Fajr would fall earlier than the limit, or does not occur, the app uses the limit, and likewise if Isha would fall later. On a day with no sunset or no sunrise, or when the next morning has no sunrise, the night cannot be measured. The app then follows the setting "When the sun doesn't rise or set": by default it shows the times at the nearest latitude, on the same longitude, where that day has a sunrise and a sunset, and marks them as estimated. It can instead use the nearest day with a sunrise and sunset, or show no times, in which case another timetable is needed.
-AZ: Burada gecə həmin günün gün batmasından növbəti gün çıxmasına qədər olan vaxt deməkdir; həmin günün Sübhü üçün də eyni uzunluq götürülür. Qayda hər ayarda hədd kimi işləyir: alaqaranlığa əsaslanan Sübh bu həddən erkən düşərsə və ya heç olmazsa, tətbiq həddi götürür; İşa ondan gec düşərsə, yenə belə edir. Günəşin batmadığı və ya çıxmadığı gündə, habelə növbəti səhər günəş çıxmadıqda gecəni ölçmək mümkün deyil. Onda tətbiq “Günəş doğmadıqda və ya batmadıqda” ayarına əməl edir: standart olaraq eyni uzunluq dairəsində həmin gün günəşin çıxıb-batdığı ən yaxın enliyin vaxtlarını göstərir və onları təxmini kimi işarələyir. Əvəzinə günəşin çıxıb-batdığı ən yaxın günü götürə və ya heç bir vaxt göstərməyə bilər; sonuncu halda başqa bir vaxt cədvəli lazımdır.
+AZ: Burada gecə həmin günün gün batmasından növbəti gün çıxmasına qədər olan vaxt deməkdir; həmin günün Sübhü üçün də eyni uzunluq götürülür. Qayda hər ayarda hədd kimi işləyir: alaqaranlığa əsaslanan Sübh bu həddən erkən düşərsə və ya ümumiyyətlə baş verməzsə, tətbiq həddi götürür; İşa ondan gec düşərsə, yenə belə edir. Günəşin batmadığı və ya çıxmadığı gündə, habelə növbəti səhər günəş çıxmadıqda gecəni ölçmək mümkün deyil. Onda tətbiq “Günəş doğmadıqda və ya batmadıqda” ayarına əməl edir: standart olaraq eyni uzunluq dairəsində həmin gün günəşin çıxıb-batdığı ən yaxın enliyin vaxtlarını göstərir və onları təxmini kimi işarələyir. Əvəzinə günəşin çıxıb-batdığı ən yaxın günü götürə və ya heç bir vaxt göstərməyə bilər; sonuncu halda başqa bir vaxt cədvəli lazımdır.
 
 [591] differences
 EN: With the Moonsighting Committee method, the library ignores this setting and uses that method's own seasonal adjustment; at 55° and above it also starts from one-seventh of the night. With the Umm al-Qura and Qatar methods, Isha is always a fixed 90 minutes after Maghrib, so the setting only limits Fajr.
@@ -316,7 +316,7 @@ AZ: Uzun yay orucları
 
 [603] summary
 EN: Where dawn and sunset both occur, the councils cited here hold that the fast runs from local dawn to local sunset, however long. Someone who cannot complete a fast because of its length, or fears serious harm, may break it and make it up later.
-AZ: Dan yerinin ağarması və gün batması hər ikisi baş verdikdə, burada adı çəkilən şuralara görə, nə qədər uzun olsa da, oruc yerli dan yeri ağarmasından yerli gün batmasına qədər davam edir. Uzunluğuna görə orucu tamamlaya bilməyən və ya ciddi zərərdən qorxan şəxs onu aça və sonra qəzasını tuta bilər.
+AZ: Dan yerinin ağarması və gün batması hər ikisi baş verdikdə, burada adı çəkilən şuralara görə, nə qədər uzun olsa da, oruc yerli dan yerinin ağarmasından yerli gün batmasına qədər davam edir. Uzunluğuna görə orucu tamamlaya bilməyən və ya ciddi zərərdən qorxan şəxs onu aça və sonra qəzasını tuta bilər.
 
 [604] view
 EN: People fast from dawn to sunset in their own land as long as day and night are distinct and total 24 hours. Whoever cannot complete a day's fast because of its length, or fears serious illness, breaks it and makes it up in any month they can.
@@ -360,7 +360,7 @@ AZ: Gecəyarısı Günəşi Məscidi, İnuvik
 
 [614] summary
 EN: Inuvik's mosque was prefabricated in Winnipeg, trucked through Edmonton to Hay River and carried by barge across Great Slave Lake and along the Mackenzie River, a journey of over 4,000 km. It opened on 10 November 2010 and is described as the only mosque in North America above the Arctic Circle.
-AZ: İnuvikin məscidi Vinnipeqdə yığma şəkildə hazırlanıb, yük maşını ilə Edmontondan keçməklə Hey-Riverə, oradan barja ilə Böyük Kölə gölü və Makkenzi çayı boyunca aparılıb; yol 4000 km-dən çox olub. O, 10 noyabr 2010-cu ildə açılıb və Şimali Amerikada Şimal Qütb Dairəsindən yuxarıda yerləşən yeganə məscid kimi təsvir olunur.
+AZ: İnuvikin məscidi Vinnipeqdə yığma şəkildə hazırlanıb, yük maşını ilə Edmontondan keçməklə Hey-Riverə, oradan barja ilə Böyük Kölə gölündən keçərək və Makkenzi çayı boyunca aparılıb; yol 4000 km-dən çox olub. O, 10 noyabr 2010-cu ildə açılıb və Şimali Amerikada Şimal Qütb Dairəsindən yuxarıda yerləşən yeganə məscid kimi təsvir olunur.
 
 [615] differences
 EN: Wikipedia notes that the Nord Kamal Mosque in Norilsk, Russia, is further north.
@@ -372,7 +372,7 @@ AZ: İnuvik və İkaluitdə Ramazan
 
 [617] summary
 EN: In 2016, Radio Canada International reported that Inuvik's Muslims had first followed Makkah's times, then Winnipeg's on the advice of the Council of Canadian Imams, and then voted to use Edmonton's sunrise and sunset. In Iqaluit the community followed Ottawa's times, while some members said they would follow Makkah's and others that they would fast the full local day of about 21.5 hours.
-AZ: 2016-cı ildə Kanada Beynəlxalq Radiosu bildirib ki, İnuvik müsəlmanları əvvəlcə Məkkə vaxtlarına, sonra Kanada İmamlar Şurasının məsləhəti ilə Vinnipeq vaxtlarına əməl ediblər, daha sonra isə səsvermə ilə Edmontonun gün çıxması və gün batmasını seçiblər. İkaluitdə icma Ottava vaxtlarına əməl edib; bəzi üzvlər Məkkə vaxtlarına əməl edəcəklərini, digərləri isə təxminən 21,5 saatlıq bütün yerli gün boyu oruc tutacaqlarını deyiblər.
+AZ: 2016-cı ildə Kanada Beynəlxalq Radiosu bildirib ki, İnuvik müsəlmanları əvvəlcə Məkkə vaxtlarına, sonra Kanada İmamlar Şurasının məsləhəti ilə Vinnipeq vaxtlarına əməl ediblər, daha sonra isə səsvermə ilə Edmontonda günəşin çıxıb-batdığı vaxtları seçiblər. İkaluitdə icma Ottava vaxtlarına əməl edib; bəzi üzvlər Məkkə vaxtlarına əməl edəcəklərini, digərləri isə təxminən 21,5 saatlıq bütün yerli gün boyu oruc tutacaqlarını deyiblər.
 
 [618] title
 EN: Choosing a timetable
@@ -388,7 +388,7 @@ AZ: Arktikada və onun yaxınlığında yerlər
 
 [621] intro
 EN: For each place, the app works out today whether the sun sets and rises and whether the Fajr and Isha twilight disappears. Edmonton is included for comparison.
-AZ: Tətbiq hər yer üçün bu gün günəşin batıb-çıxmadığını və Sübhlə İşanın alaqaranlığının itib-itmədiyini hesablayır. Edmonton müqayisə üçün əlavə edilib.
+AZ: Tətbiq hər yer üçün bu gün günəşin batıb-batmadığını və çıxıb-çıxmadığını və Sübhlə İşanın alaqaranlığının itib-itmədiyini hesablayır. Edmonton müqayisə üçün əlavə edilib.
 
 [622] region
 EN: Alberta, Canada
@@ -396,7 +396,7 @@ AZ: Alberta, Kanada
 
 [623] note
 EN: In 2016 Inuvik's Muslim community voted to use Edmonton's sunrise and sunset for the Ramadan fast.
-AZ: 2016-cı ildə İnuvikin müsəlman icması Ramazan orucu üçün Edmontonun gün çıxması və gün batmasını səsvermə ilə seçib.
+AZ: 2016-cı ildə İnuvikin müsəlman icması Ramazan orucu üçün Edmontonda günəşin çıxıb-batdığı vaxtları səsvermə ilə seçib.
 
 [624] region
 EN: Yukon, Canada

@@ -48,7 +48,7 @@ AZ: Cümə namazı 2 rükətdir, ondan əvvəl xütbə oxunur və namazda iştir
 
 [15] notes
 EN: Witr is an odd-numbered prayer (most commonly 1 or 3 rak'ahs, and up to 11 with night prayer) prayed after Isha and before Fajr. The Hanafi school regards it as wajib (necessary) and prays 3 rak'ahs with one taslim; the other schools regard it as a strongly emphasised sunnah. Practice also differs on how 3 rak'ahs are joined and on qunut.
-AZ: Vitr İşadan sonra və Sübhdən əvvəl qılınan, rükətlərinin sayı tək olan namazdır (adətən 1 və ya 3, gecə namazı ilə birlikdə 11 rükətə qədər). Hənəfi məzhəbi onu vacib sayır və 3 rükəti bir salamla qılır; digər məzhəblər onu müəkkəd (çox təkid olunan) sünnə hesab edir. 3 rükətin necə birləşdirilməsi və qunut barədə də əməl fərqlənir.
+AZ: Vitr İşadan sonra və Sübhdən əvvəl qılınan, rükətlərinin sayı tək olan namazdır (adətən 1 və ya 3, gecə namazı ilə birlikdə 11 rükətə qədər). Hənəfi məzhəbi onu vacib sayır və 3 rükəti bir salamla qılır; digər məzhəblər onu müəkkəd (çox təkid olunan) sünnə hesab edir. 3 rükətin necə birləşdirilməsi və qunutun oxunması qaydası da fərqlənir.
 
 [16] title
 EN: How the obligatory rak'ahs were set
@@ -124,11 +124,11 @@ AZ: Bunlar, adətən, müntəzəm qılınan sünnə namazlarından deyil, tövsi
 
 [34] title
 EN: Witr: an odd number to close the night
-AZ: Vitr: gecəni tək rükətlə bitirmək
+AZ: Vitr: gecəni tək sayda rükətlə bitirmək
 
 [35] summary
 EN: Night prayer is offered two rak'ahs at a time, and one who fears dawn approaching closes with a single rak'ah to make it odd. The Prophet ﷺ told his followers to make witr the last of their night prayer, and advised praying it early if one fears not waking, or late in the night if one expects to wake.
-AZ: Gecə namazı iki-iki rükət qılınır; sübhün açılmasından ehtiyat edən şəxs onu bir rükətlə bitirərək tək edir. Peyğəmbər ﷺ vitri gecə namazının sonuncusu etməyi buyurub, oyana bilməyəcəyindən ehtiyat edənə onu erkən, oyanacağına ümid edənə isə gecənin sonunda qılmağı məsləhət görüb.
+AZ: Gecə namazı iki-iki rükət qılınır; sübhün açılmasından ehtiyat edən şəxs onu bir rükətlə bitirərək rükətlərin sayını tək edir. Peyğəmbər ﷺ vitri gecə namazının sonuncusu etməyi buyurub, oyana bilməyəcəyindən ehtiyat edənə onu erkən, oyanacağına ümid edənə isə gecənin sonunda qılmağı məsləhət görüb.
 
 [36] when
 EN: Between Isha and Fajr
@@ -148,11 +148,11 @@ AZ: Peyğəmbərin ﷺ öz namazının səhih təsvirlərinə əsasən namazın 
 
 [40] title
 EN: "Pray as you have seen me pray"
-AZ: “Məni necə namaz qılan gördünüzsə, elə də qılın”
+AZ: “Mənim necə namaz qıldığımı gördünüzsə, elə də qılın”
 
 [41] summary
 EN: When sending a group of young companions home to teach their families, the Prophet ﷺ told them to pray as they had seen him praying. This is the basis for learning the prayer from his example.
-AZ: Peyğəmbər ﷺ bir qrup gənc səhabəni ailələrini öyrətmək üçün evlərinə göndərərkən onlara özünün necə namaz qıldığını gördükləri kimi qılmağı buyurub. Namazın onun nümunəsindən öyrənilməsinin əsası budur.
+AZ: Peyğəmbər ﷺ bir qrup gənc səhabəni ailələrinə öyrətmək üçün evlərinə göndərərkən onlara özünün necə namaz qıldığını gördükləri kimi qılmağı buyurub. Namazın onun nümunəsindən öyrənilməsinin əsası budur.
 
 [42] title
 EN: Intention and the opening takbir
@@ -176,11 +176,11 @@ AZ: Namazı tələsik qılan adam
 
 [47] summary
 EN: A man prayed hurriedly three times and was told each time to repeat his prayer. The Prophet ﷺ then taught him: say the takbir, recite what you can of the Qur'an, bow until at rest, stand fully upright, prostrate until at rest, sit until at rest, and do this throughout the prayer. Calmness (tuma'ninah) in each position is therefore essential.
-AZ: Bir adam üç dəfə tələsik namaz qılıb və hər dəfə ona namazı təkrar qılması deyilib. Sonra Peyğəmbər ﷺ ona öyrədib: təkbir de, Qurandan bacardığını oxu, sakit dayanana qədər rüku et, tam dik qalx, sakitləşənə qədər səcdə et, sakitləşənə qədər otur və bütün namaz boyu belə et. Buna görə də hər vəziyyətdə sakitlik (tumaninə) zəruridir.
+AZ: Bir adam üç dəfə tələsik namaz qılıb və hər dəfə ona namazı təkrar qılması deyilib. Sonra Peyğəmbər ﷺ ona öyrədib: təkbir de, Qurandan bacardığını oxu, bədənin hərəkətsiz qalana qədər rüku et, tam dik qalx, hərəkətsiz qalana qədər səcdə et, hərəkətsiz qalana qədər otur və bütün namaz boyu belə et. Buna görə də hər vəziyyətdə sakitlik (tumaninə) zəruridir.
 
 [48] differences
 EN: The majority hold that stillness in each position is a pillar of the prayer; the Hanafi school counts it as wajib (necessary) rather than a pillar.
-AZ: Alimlərin əksəriyyətinə görə hər vəziyyətdə sakit dayanmaq namazın rüknüdür; Hənəfi məzhəbi onu rükn deyil, vacib sayır.
+AZ: Alimlərin əksəriyyətinə görə hər vəziyyətdə hərəkətsiz qalmaq namazın rüknüdür; Hənəfi məzhəbi onu rükn deyil, vacib sayır.
 
 [49] title
 EN: Raising the hands
@@ -188,11 +188,11 @@ AZ: Əlləri qaldırmaq
 
 [50] summary
 EN: Ibn Umar reported that the Prophet ﷺ raised his hands to shoulder level when opening the prayer, when going into ruku', and when rising from it, but not in the prostrations.
-AZ: İbn Ömər rəvayət edib ki, Peyğəmbər ﷺ namaza başlayanda, rükuya gedəndə və rükudan qalxanda əllərini çiyinləri səviyyəsinə qaldırar, səcdələrdə isə qaldırmazdı.
+AZ: İbn Ömər rəvayət edib ki, Peyğəmbər ﷺ namaza başlayanda, rükuya gedəndə və rükudan qalxanda əllərini çiyinlərinin səviyyəsinə qaldırar, səcdələrdə isə qaldırmazdı.
 
 [51] differences
 EN: The Shafi'i and Hanbali schools raise the hands at the opening takbir, before ruku' and after rising from it. The Hanafi school, and the well-known Maliki position, raise the hands only at the opening takbir. Schools also differ on whether the hands are raised to the shoulders or to the earlobes.
-AZ: Şafii və Hənbəli məzhəblərində əllər iftitah təkbirində, rükudan əvvəl və rükudan qalxdıqdan sonra qaldırılır. Hənəfi məzhəbində və məşhur Maliki rəyində əllər yalnız iftitah təkbirində qaldırılır. Əllərin çiyinlərə, yoxsa qulaqların mərcəyinə qədər qaldırılması barədə də məzhəblər fərqlənir.
+AZ: Şafii və Hənbəli məzhəblərində əllər iftitah təkbirində, rükudan əvvəl və rükudan qalxdıqdan sonra qaldırılır. Hənəfi məzhəbində və məşhur Maliki rəyində əllər yalnız iftitah təkbirində qaldırılır. Əllərin çiyinlərə, yoxsa qulaqların yumşaq hissəsinə (mərcəyinə) qədər qaldırılması barədə də məzhəblər fərqlənir.
 
 [52] title
 EN: Placing the right hand over the left
@@ -200,7 +200,7 @@ AZ: Sağ əli sol əlin üstünə qoymaq
 
 [53] summary
 EN: Sahl ibn Sa'd reported that people were instructed to place the right hand on the left forearm while standing in prayer.
-AZ: Səhl ibn Səd rəvayət edib ki, insanlara namazda ayaq üstə ikən sağ əli sol qolun biləkdən yuxarı hissəsinə (saidə) qoymaq buyurulardı.
+AZ: Səhl ibn Səd rəvayət edib ki, insanlara namazda ayaq üstə ikən sağ əli sol qolun biləklə dirsək arasındakı hissəsinə qoymaq buyurulardı.
 
 [54] differences
 EN: Where the hands are placed differs: below the navel (Hanafi), on the chest or between chest and navel (Shafi'i and other views), or below the navel in a well-known Hanbali view. The well-known Maliki position is to let the arms hang by the sides in obligatory prayers, although some Malikis hold the hands.
@@ -288,7 +288,7 @@ AZ: İbn Məsudun təşəhhüdü
 
 [75] summary
 EN: The Prophet ﷺ taught the tashahhud in place of the greetings the companions used to say in prayer, and said that its greeting of peace reaches every righteous servant of Allah in the heavens and on earth. It is recited after every two rak'ahs and in the final sitting.
-AZ: Peyğəmbər ﷺ səhabələrin namazda dedikləri salamların yerinə təşəhhüdü öyrədib və buyurub ki, ondakı salam göylərdə və yerdə Allahın hər bir saleh quluna çatır. O, hər iki rükətdən sonra və son oturuşda oxunur.
+AZ: Peyğəmbər ﷺ səhabələrin namazda dedikləri salamların yerinə təşəhhüdü öyrədib və buyurub ki, ondakı salam göylərdə və yerdə Allahın hər bir saleh quluna çatır. O, hər iki rükətdən bir və son oturuşda oxunur.
 
 [76] meaning
 EN: All greetings, prayers and good things belong to Allah. Peace be on you, O Prophet, with Allah's mercy and blessings. Peace be on us and on Allah's righteous servants. I testify that there is no god but Allah, and that Muhammad is His servant and Messenger.
@@ -476,11 +476,11 @@ AZ: “Axşama çatdıq...”
 
 [122] summary
 EN: The Prophet ﷺ said this in the evening, affirming that all dominion belongs to Allah, asking for the good of the night and seeking refuge from its harm, from laziness, the ills of old age, and punishment in the Fire and the grave. In the morning he said the same, beginning "Asbahna wa asbaha l-mulku lillah" and referring to "this day".
-AZ: Peyğəmbər ﷺ bunu axşam deyər, bütün mülkün Allaha məxsus olduğunu təsdiqləyər, gecənin xeyrini istəyər, onun şərindən, tənbəllikdən, qocalığın pisliyindən, Cəhənnəm və qəbir əzabından Allaha sığınardı. Səhər də eynisini “Əsbəhnə və əsbəhəl-mulku lilləh” ilə başlayıb “bu gün” ifadəsi ilə deyərdi.
+AZ: Peyğəmbər ﷺ bunu axşam deyər, bütün mülkün Allaha məxsus olduğunu təsdiqləyər, gecənin xeyrini istəyər, onun şərindən, tənbəllikdən, qocalığın çətinliklərindən, Cəhənnəm və qəbir əzabından Allaha sığınardı. Səhər də eynisini “Əsbəhnə və əsbəhəl-mulku lilləh” ilə başlayıb “bu gün” ifadəsi ilə deyərdi.
 
 [123] meaning
 EN: We have reached the evening and all dominion has reached it belonging to Allah; praise is for Allah. There is no god but Allah alone, with no partner; His is the dominion and the praise, and He has power over all things. My Lord, I ask You for the good of this night and what follows it, and I seek refuge in You from the harm of this night and what follows it. My Lord, I seek refuge in You from laziness and the hardships of old age. My Lord, I seek refuge in You from punishment in the Fire and in the grave.
-AZ: Axşama çatdıq və bütün mülk də Allaha məxsus olaraq axşama çatdı; həmd Allaha məxsusdur. Tək olan Allahdan başqa ilah yoxdur, Onun şəriki yoxdur. Mülk Onundur, həmd Ona məxsusdur və O, hər şeyə qadirdir. Rəbbim, Səndən bu gecənin və ondan sonrakının xeyrini diləyirəm, bu gecənin və ondan sonrakının şərindən Sənə sığınıram. Rəbbim, tənbəllikdən və qocalığın pisliyindən Sənə sığınıram. Rəbbim, Cəhənnəm əzabından və qəbir əzabından Sənə sığınıram.
+AZ: Axşama çatdıq və bütün mülk də Allaha məxsus olaraq axşama çatdı; həmd Allaha məxsusdur. Tək olan Allahdan başqa ilah yoxdur, Onun şəriki yoxdur. Mülk Onundur, həmd Ona məxsusdur və O, hər şeyə qadirdir. Rəbbim, Səndən bu gecənin və ondan sonrakının xeyrini diləyirəm, bu gecənin və ondan sonrakının şərindən Sənə sığınıram. Rəbbim, tənbəllikdən və qocalığın çətinliklərindən Sənə sığınıram. Rəbbim, Cəhənnəm əzabından və qəbir əzabından Sənə sığınıram.
 
 [124] when
 EN: Evening (morning version: "asbahna wa asbaha l-mulku lillah" and "this day")
@@ -576,7 +576,7 @@ AZ: Azanla iqamə arasında
 
 [147] title
 EN: Entering and leaving the masjid
-AZ: Məscidə girmək və çıxmaq
+AZ: Məscidə girmək və məsciddən çıxmaq
 
 [148] summary
 EN: The Prophet ﷺ taught one du'a for entering the masjid, asking for the doors of Allah's mercy to be opened, and another for leaving, asking for His bounty.
@@ -600,7 +600,7 @@ AZ: İftitah təkbirindən sonra və qiraətdən əvvəl Peyğəmbər ﷺ bir q�
 
 [153] meaning
 EN: O Allah, put as much distance between me and my sins as You have put between east and west. O Allah, cleanse me of sins as a white garment is cleansed of dirt. O Allah, wash away my sins with water, snow and hail.
-AZ: Allahım, şərqlə qərbin arasını uzaqlaşdırdığın kimi, mənimlə günahlarımın arasını da uzaqlaşdır. Allahım, ağ paltar kirdən təmizləndiyi kimi məni günahlardan təmizlə. Allahım, günahlarımı su, qar və dolu ilə yu.
+AZ: Allahım, şərqlə qərb arasına məsafə qoyduğun kimi, mənimlə günahlarımın arasına da məsafə qoy. Allahım, ağ paltar kirdən təmizləndiyi kimi məni günahlardan təmizlə. Allahım, günahlarımı su, qar və dolu ilə yu.
 
 [154] when
 EN: After the opening takbir, before al-Fatiha
@@ -640,7 +640,7 @@ AZ: Əbu Bəkr Peyğəmbərdən ﷺ namazında deyəcəyi bir dua istəyib və o
 
 [163] meaning
 EN: O Allah, I have wronged myself greatly, and none forgives sins except You; so grant me forgiveness from Yourself and have mercy on me. You are the Forgiving, the Merciful.
-AZ: Allahım, mən özümə çox zülm etmişəm və günahları Səndən başqa heç kim bağışlamaz. Öz tərəfindən məni bağışla və mənə rəhm et. Həqiqətən, Sən Bağışlayansan, Rəhmlisən.
+AZ: Allahım, mən özümə çox zülm etmişəm və günahları Səndən başqa heç kim bağışlamaz. Öz dərgahından mənə bağışlanma bəxş et və mənə rəhm et. Həqiqətən, Sən Bağışlayansan, Rəhmlisən.
 
 [164] when
 EN: In the final sitting, after the tashahhud and salawat, before the taslim
@@ -664,7 +664,7 @@ AZ: Son təşəhhüddən sonra, salamdan əvvəl
 
 [169] differences
 EN: Most scholars regard this as strongly recommended; a minority held it to be obligatory.
-AZ: Alimlərin əksəriyyəti bunu çox tövsiyə olunan sayır; azlıq isə onun fərz olduğunu hesab edib.
+AZ: Alimlərin əksəriyyəti bunu təkidlə tövsiyə olunan sayır; azlıq isə onun fərz olduğunu hesab edib.
 
 [170] title
 EN: Missed Prayers
@@ -680,7 +680,7 @@ AZ: Yuxuya qalaraq və ya unudularaq buraxılan namaz
 
 [173] summary
 EN: The Prophet ﷺ said that whoever misses a prayer through sleep or forgets it should pray it when they remember it. Every view in this section agrees that such a prayer is made up, including the scholars who hold that a prayer left on purpose is not.
-AZ: Peyğəmbər ﷺ buyurub ki, kim yuxuya qalıb namazı buraxarsa və ya onu unudarsa, yadına düşəndə qılsın. Bu bölmədəki bütün rəylər, o cümlədən qəsdən tərk edilən namazın qəzası olmadığını deyən alimlər, belə namazın qəzasının qılındığı barədə həmfikirdir.
+AZ: Peyğəmbər ﷺ buyurub ki, kim yuxuya qalıb namazı buraxarsa və ya onu unudarsa, yadına düşəndə qılsın. Bu bölmədə rəyləri verilən bütün alimlər, o cümlədən qəsdən tərk edilən namazın qəzası olmadığını deyənlər, belə namazın qəzasının qılındığı barədə həmfikirdir.
 
 [174] title
 EN: Making up a prayer missed on purpose
@@ -708,7 +708,7 @@ AZ: İbn Teymiyyə
 
 [180] view
 EN: Making up a prayer left on purpose is neither prescribed nor valid; one prays more voluntary prayers instead (al-Ikhtiyarat, p. 34).
-AZ: Qəsdən tərk edilən namazın qəzası nə buyurulub, nə də etibarlıdır; əvəzində daha çox könüllü namaz qılınır (əl-İxtiyarat, s. 34).
+AZ: Qəsdən tərk edilən namazın qəzası nə şəriətdə nəzərdə tutulub, nə də etibarlıdır; əvəzində daha çox könüllü namaz qılınır (əl-İxtiyarat, s. 34).
 
 [181] school
 EN: Ibn ʿUthaymin
